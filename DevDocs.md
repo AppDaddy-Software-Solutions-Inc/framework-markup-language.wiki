@@ -1,15 +1,15 @@
 ## Developer Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the [`Flutter Markup Language`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/DevDocs) Developer wiki! Here you can find specific documentation and examples outlining `Flutter Markup Language's` developer environment. If you are looking to simply use `Flutter Markup Language` to build your own application, please [**`Visit The Language Wiki`**](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Home).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the [`Flutter Markup Language`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/DevDocs) Developer wiki! Here you can find specific documentation and examples outlining `Flutter Markup Language's` developer environment. If you are looking to simply use `Flutter Markup Language` to build your own application, please [**`Visit The Language Wiki`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Home).
 
-For a more in depth description, [**`Visit The About Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/About)!
+For a more in depth description, [**`Visit The About Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/About)!
 
 ```NOTE: This documentation is **NOT** compatible with versions older than ENGINE 1.0.0 beta - Dec 1 2021. For documentation on an older or forked versions, please refer to its respective wiki.```
 
 
 ### Table Of Contents
 - [Overview](#overview)
-    - [About](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/About)
+    - [About](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/About)
     - [Table Of Contents](#table-of-contents)
 - [Developer Basics](#basics)
     - [Flutter and Dart](#setting-up-a-new-project)

@@ -1,7 +1,7 @@
 
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The [WIDGET] is the building block of the entire UI in AppDaddy's RTS-CORE software. Each [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Template) , which is a WIDGET in its own, is composed of a hierarchy of widgets called PARENT and CHILD/CHILDREN widgets that collectively define the UI and make up the Widget Tree. Most WIDGETS can take multiple children, although some can only take specialized or specific children. Further, some widgets such as HEADER can only have a specific parent in order to be displayed. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The [WIDGET] is the building block of the entire UI in AppDaddy's RTS-CORE software. Each [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template) , which is a WIDGET in its own, is composed of a hierarchy of widgets called PARENT and CHILD/CHILDREN widgets that collectively define the UI and make up the Widget Tree. Most WIDGETS can take multiple children, although some can only take specialized or specific children. Further, some widgets such as HEADER can only have a specific parent in order to be displayed. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A WIDGET is composed of its opening an closing <TAGS></TAGS> that wrap its children, the attributes on each <TAG attribute=""/>, as well as in most cases, its parent WIDGET. ATTRIBUTES are used to further modify and control both a widgets initial appearance, state, and interactions with other widgets. An attribute can also be defined as <ATTRIBUTE><ATTRIBUE/> within the WIDGET as a child. Most attributes can be bound to and updated dynamically as they are bindables.
 
@@ -91,7 +91,7 @@ The basic structure of widget trees. The `<WIDGET>` in this example is also cons
 ###### (*fig. a*)
 
 
-A [CARD](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Card)  widget with multiple attributes.
+A [CARD](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card)  widget with multiple attributes.
 
 ```xml
 <TEMPLATE>
@@ -113,7 +113,7 @@ A databound TEXT widget that returns a color based on the users input.
 
 ### Other Widgets You May Find Useful:
 - [Container](https://github.com/x2ecom/core-client/wiki/Container)
-- [Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Databroker) 
+- [Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) 
 - [Template](https://github.com/x2ecom/core-client/wiki/Template)
 <br/>
 <br/>

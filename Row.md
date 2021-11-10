@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row) widget returns a row with infinite width in the x direction. [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row), like [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column) has specialized alignment properties on its main-axis and can be sized.
+The [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) widget returns a row with infinite width in the x direction. [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row), like [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) has specialized alignment properties on its main-axis and can be sized.
 
 <br/>
 
@@ -22,13 +22,13 @@ The [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Ro
 
 
 ## Usage
-A [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget) is best used to position multiple children in a horizontal orientation for layout purposes. 
+A [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Ideals:
 - For horizontal layout and spacing of widgets.
 
 #### Restrictions:
-- The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column) for horizontal layouts.
+- The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) for horizontal layouts.
 
 <br/>
 <br/>
@@ -66,7 +66,7 @@ A [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Atta
 ## Examples
 <br/>
 
-For further explanation see, [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Layout-Basics)
+For further explanation see, [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Layout-Basics)
 
 ```xml
 
@@ -136,8 +136,8 @@ For further explanation see, [Layout Basics](https://github.com/AppDaddy-Softwar
 
 
 ### Other Widgets You May Find Useful:
-- [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Layout-Basics)
-- [Column Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column)
+- [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Layout-Basics)
+- [Column Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
 <br/>
 <br/>
 <br/>

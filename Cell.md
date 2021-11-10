@@ -1,6 +1,6 @@
 ## Overview
 
-The [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) widget is the container for displaying data within [`TABLE`]. It is a direct child of [`DATACOLUMN`] and can house any number of widgets.
+The [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is the container for displaying data within [`TABLE`]. It is a direct child of [`DATACOLUMN`] and can house any number of widgets.
 
 <br/>
 
@@ -95,9 +95,9 @@ A [`CELL`] with an [`ICON`], a [`selectedcolor`] and other children.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

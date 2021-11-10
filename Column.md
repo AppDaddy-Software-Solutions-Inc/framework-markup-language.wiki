@@ -1,6 +1,6 @@
 ## Overview
 
-The [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column) widget returns a column that lays its children out vertically. [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column), like [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row), Column has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow in the Y direction to its parents size, and shrink to its largest child in the X direction. 
+The [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) widget returns a column that lays its children out vertically. [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column), like [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row), Column has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow in the Y direction to its parents size, and shrink to its largest child in the X direction. 
 
 <br/>
 
@@ -22,14 +22,14 @@ The [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki
 
 
 ## Usage
-A [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column) is best used to position multiple children in a vertical orientation for layout purposes.
+A [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) is best used to position multiple children in a vertical orientation for layout purposes.
 
 #### Ideals:
 - For vertical layout and spacing of widgets.
 - To use valign your column must have a parent with a size that it can expand to.
 
 #### Restrictions:
-- The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row) for horizontal layouts.
+- The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) for horizontal layouts.
 
 <br/>
 <br/>
@@ -67,7 +67,7 @@ A [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/C
 ## Examples
 <br/>
 
-For further explanation see, [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Layout-Basics)
+For further explanation see, [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Layout-Basics)
 
 ```xml
 
@@ -135,8 +135,8 @@ For further explanation see, [Layout Basics](https://github.com/AppDaddy-Softwar
 
 
 ### Other Widgets You May Find Useful:
-- [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Layout-Basics)
-- [Row Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row)
+- [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Layout-Basics)
+- [Row Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
 <br/>
 <br/>
 <br/>

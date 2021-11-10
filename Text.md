@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/text) element creates a text widget that displays text. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with any degree of styling and formatting set by parameters.
+The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/text) element creates a text widget that displays text. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with any degree of styling and formatting set by parameters.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)

@@ -80,8 +80,8 @@ Any but will require a self-constrained layout
 <br/>
 
 ### Other Links You May Find Useful:
-- [POSITIONED](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Positioned-XML-Element-Wrapper)
-- [CANVAS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Canvas-Layout-Widget)
+- [POSITIONED](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned-XML-Element-Wrapper)
+- [CANVAS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Canvas-Layout-Widget)
 <br/>
 <br/>
 <br/>

@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Table) widget is a datatable that sections content in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
+The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) widget is a datatable that sections content in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,21 +14,21 @@ The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Table) gives a functional way to show, compare and sort large amounts of simple data points. A good example is weather data taken for a year, each data point is small, a temperature value or a short string but when put into a table it can be sorted by date, temperature high or temperature low all in the same table. If you need something for larger/non comparable data consider a [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Grid) which offers more layout options to suit.
+The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) gives a functional way to show, compare and sort large amounts of simple data points. A good example is weather data taken for a year, each data point is small, a temperature value or a short string but when put into a table it can be sorted by date, temperature high or temperature low all in the same table. If you need something for larger/non comparable data consider a [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid) which offers more layout options to suit.
 
 #### Ideals:
  - Use `TABLE` to display large amounts of comparable data in a compact way
 
 #### Restrictions: 
-> `TABLE` has a limited layout style, keep in mind each child `CELL` of [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datarow) is sized by the largest piece of data. It requires all children to conform to each other and assimilate in size, data that varies too much should be handled before building a the widget.
+> `TABLE` has a limited layout style, keep in mind each child `CELL` of [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow) is sized by the largest piece of data. It requires all children to conform to each other and assimilate in size, data that varies too much should be handled before building a the widget.
 
 #### Parent: 
 Any
 
 #### Children:
-- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Filter)
-- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Pivot)
-- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Sort)
+- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter)
+- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
+- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
 
 ## Widget Attributes
 
@@ -199,7 +199,7 @@ Image example, see [img. a](#img-a)
 ![Table](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/TABLE-FIGA.gif)
 
 ### Other Widgets You May Find Useful
-- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Cell)
-- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datacolumn)
-- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datafooter)
-- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datarow)
+- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
+- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
+- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datafooter)
+- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)

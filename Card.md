@@ -1,6 +1,6 @@
 ## Overview
 
-The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget) widget returns a raised [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget) with rounded corners. The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget) sizes to its children by default when not given constraints.
+The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) widget returns a raised [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) with rounded corners. The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) sizes to its children by default when not given constraints.
 
 <br/>
 
@@ -22,14 +22,14 @@ The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/A
 
 
 ## Usage
-The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget) is best used to hold children widgets in a stylized manner.
+The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) is best used to hold children widgets in a stylized manner.
 
 
 #### Ideals:
 - Used to organize multiple inputs, text, or groups of related children.
 
 #### Restrictions:
-- If a border is not desired, consider using [`CONTAINER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget).
+- If a border is not desired, consider using [`CONTAINER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget).
 
 
 <br/>
@@ -53,7 +53,7 @@ The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/A
 
 ## Examples
 <br/>
-An XML example of a card with [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget) as a child.
+An XML example of a card with [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) as a child.
 
 ```xml
 
@@ -68,7 +68,7 @@ An XML example of a card with [`INPUT`](https://github.com/AppDaddy-Software-Sol
 ![Card Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/CARD-figa.png)
 ###### (*img. a*)
 
-Default behavior of ['CARD'](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget).
+Default behavior of ['CARD'](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget).
 
 ```xml
 
@@ -91,9 +91,9 @@ Default behavior of ['CARD'](https://github.com/AppDaddy-Software-Solutions-Inc/
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

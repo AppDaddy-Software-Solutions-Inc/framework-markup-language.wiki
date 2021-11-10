@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) widget wraps a URL that sends an api call and recieves a response body for databinding. [`DATABROKER`] widgets can have multiple [`FILTER`] widgets to selectively return data from a query.
+The [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget wraps a URL that sends an api call and recieves a response body for databinding. [`DATABROKER`] widgets can have multiple [`FILTER`] widgets to selectively return data from a query.
 
 <br/>
 
@@ -121,9 +121,9 @@ A [`TEXT`]  widget reporting the status of the databroker, and a [`BUTTON`] call
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

@@ -1,6 +1,6 @@
 ## Overview
 
-The [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) widget creates an expanded area that stacks its children, which can be positioned with other children or with [`POSITIONED`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Positioned).
+The [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates an expanded area that stacks its children, which can be positioned with other children or with [`POSITIONED`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned).
 
 <br/>
 
@@ -92,9 +92,9 @@ A link navigating to an internal `url`, openining the page as a part of the curr
 
 
 ### Other Widgets You May Find Useful:
-- [Positioned Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Positioned)
-- [Button Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Button)
-- [Shape Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Shape)
+- [Positioned Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
+- [Button Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)
+- [Shape Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Shape)
 <br/>
 <br/>
 <br/>

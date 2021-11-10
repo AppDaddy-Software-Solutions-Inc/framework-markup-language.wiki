@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart) framework element displays a graphical representation of a dataset. 
+The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) framework element displays a graphical representation of a dataset. 
 
 
 #### Table Of Contents  <!-- omit in toc -->
@@ -17,7 +17,7 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Stack) so you can place widgets on a overlay layer using [`POSITIONED`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Positioned) wrapper from within `<CHART />` tags. [(*fig. b*)](#fig-b)
+The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack) so you can place widgets on a overlay layer using [`POSITIONED`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned) wrapper from within `<CHART />` tags. [(*fig. b*)](#fig-b)
 
 #### Ideals:
  - Choose a chart type that best displays the type of information supplied
@@ -31,17 +31,17 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/
 
 > The y axis (usually vertical) must be numeric
 
-> Requires [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Databroker) child(ren) or a global scope `DATABROKER` set as the `databroker` attribute on the chart
+> Requires [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) child(ren) or a global scope `DATABROKER` set as the `databroker` attribute on the chart
 
-> Requires both a [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis) and a [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis) child
+> Requires both a [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and a [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) child
 
-> Requires [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series) child(ren)
+> Requires [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) child(ren)
 
 #### Children:
-- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)
-- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)
-- [SERIES](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series)
-- [POSITIONED](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Positioned)
+- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
+- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
+- [SERIES](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
+- [POSITIONED](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
 
 
 ## Widget Attributes
@@ -167,6 +167,6 @@ A brief comment on the code / image displayed, with the figure number above for 
 
 
 ### Other Widgets You May Find Useful:
-- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)
-- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)
-- [SERIES](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series)
+- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
+- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
+- [SERIES](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)

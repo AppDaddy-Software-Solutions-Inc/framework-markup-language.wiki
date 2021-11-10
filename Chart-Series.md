@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series) element depicts a dataset related to the [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis) and/or [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis) within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart) element. The `SERIES` element is the most adjustable as it dynamically displays data within the Chart's Axes and has a variety of ways to output to the plot.
+The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) element depicts a dataset related to the [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and/or [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. The `SERIES` element is the most adjustable as it dynamically displays data within the Chart's Axes and has a variety of ways to output to the plot.
 
 
 #### Table Of Contents  <!-- omit in toc -->
@@ -60,7 +60,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series) outputs a dataset plotting its X and Y data points within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart) element. It has multiple settings to configure how it graphs the visual data for both cartesian and circle charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer.
+The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) outputs a dataset plotting its X and Y data points within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. It has multiple settings to configure how it graphs the visual data for both cartesian and circle charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer.
 
 ##### Cartesian Series Types: 
 - [`fastline` (*fig. 2a*)](#fig-2a)
@@ -408,6 +408,6 @@ Plot series included in example for demonstration purposes
 
 
 ### Other Widgets You May Find Useful:
-- [CHART](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart)
-- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)
-- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)
+- [CHART](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart)
+- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
+- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)

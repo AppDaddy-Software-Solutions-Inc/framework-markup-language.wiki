@@ -96,10 +96,10 @@ Using a SET EVENT to manipulate the color of a card.
 
 
 ### Other Widgets You May Find Useful:
-- [List Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/List)
-- [Form Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Form)
+- [List Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List)
+- [Form Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

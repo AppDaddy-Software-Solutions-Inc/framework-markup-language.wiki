@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Filter) databroker is a custom URL that returns nfc data that is read on the device. It can be accessed by using the url="nfc:\\\\localHost?" in the [DATABROKER] widget.
+The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is a custom URL that returns nfc data that is read on the device. It can be accessed by using the url="nfc:\\\\localHost?" in the [DATABROKER] widget.
 
 #### Table Of Contents 
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Fi
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/NFC) is used to read, write and display NFC tag data on an NFC capable device.
+The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/NFC) is used to read, write and display NFC tag data on an NFC capable device.
 
 #### Ideals:
  - NFC can both read and write to tags using databroker/postbrokers.
@@ -49,7 +49,7 @@ An example outlining a bindable uri field called '99' in the NFC data.
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Sort)
+- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
+- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
+- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
+- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)

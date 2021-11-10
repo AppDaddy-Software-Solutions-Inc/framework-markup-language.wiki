@@ -1,6 +1,6 @@
 ## Overview
 
-The [`EVENTS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) are positional arguments that can be chained together and bound to data or widgets. [`EVENTS`]() are used in trigger parameters such as onclick and oncomplete, as well as being chanined with `eval()` statements. 
+The [`EVENTS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) are positional arguments that can be chained together and bound to data or widgets. [`EVENTS`]() are used in trigger parameters such as onclick and oncomplete, as well as being chanined with `eval()` statements. 
 <br/>
 
 
@@ -91,9 +91,9 @@ A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

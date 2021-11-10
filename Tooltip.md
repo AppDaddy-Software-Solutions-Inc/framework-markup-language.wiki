@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TOOLTIP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) wraps another widget and creates a mouseover area around it. This area when hovered brings up a [`TOOLTIP`] box that is configurable with text.
+The [`TOOLTIP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) wraps another widget and creates a mouseover area around it. This area when hovered brings up a [`TOOLTIP`] box that is configurable with text.
 
 <br/>
 
@@ -81,9 +81,9 @@ A multiline [`TOOLTIP`] around an [`ICON`].
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Browser-Widget) widget (https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Widgets) displays a [`url`](#url) or a .pdf in a web view window and is always at the top of the stack. The browser sizes itself based on its parent and will try to expand to the screen dimensions if not given constraints. When given constraints it will size its width to fit the constraints and become vertically scrollable while maintaining aspect ratio.
+The [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser-Widget) widget (https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Widgets) displays a [`url`](#url) or a .pdf in a web view window and is always at the top of the stack. The browser sizes itself based on its parent and will try to expand to the screen dimensions if not given constraints. When given constraints it will size its width to fit the constraints and become vertically scrollable while maintaining aspect ratio.
 <br/>
 
 #### Table Of Contents
@@ -26,8 +26,8 @@ The [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wik
 - To display a .pdf link to a manual or other resource. 
 
 #### Restrictions:
-- Items positioned on top of [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Browser-Widget) will be hidden as this widget is built on top of the stack.
-- Users can interact with links within the [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Browser-Widget) page.
+- Items positioned on top of [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser-Widget) will be hidden as this widget is built on top of the stack.
+- Users can interact with links within the [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser-Widget) page.
 - PDF links must contain ".pdf " to be displayed correctly. 
 
 <br/>
@@ -45,7 +45,7 @@ The [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wik
 ## Examples
 <br/>
 
-An XML example showing a [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Browser-Widget) widget's default behavior.
+An XML example showing a [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser-Widget) widget's default behavior.
 
 
 ```xml

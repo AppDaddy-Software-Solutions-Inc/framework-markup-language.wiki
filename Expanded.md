@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-[`EXPANDED`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Expanded) is really useful for creating dynamic [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row) or [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column) widgets which have variable sized children expanding them to a uniform size, which allows you to create really consistent and reuseable layouts regardless of varying children widgets. 
+[`EXPANDED`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded) is really useful for creating dynamic [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) or [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) widgets which have variable sized children expanding them to a uniform size, which allows you to create really consistent and reuseable layouts regardless of varying children widgets. 
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -23,7 +23,7 @@
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`EXPANDED`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Expanded) widget is used as a direct child of either [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row) or [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column) and to equalize the space children take up and to match the parent's size. 
+The [`EXPANDED`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded) widget is used as a direct child of either [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) or [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) and to equalize the space children take up and to match the parent's size. 
 
 #### Ideals:
  - Use `EXPANDED` completely fill a row with the child(ren)
@@ -33,10 +33,10 @@ The [`EXPANDED`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wi
 #### Restrictions: 
 > `EXPANDED` does not increase the parent `ROW` / `COLUMN` size, the parent needs to be larger than the combined children to utilize `EXPANDED`'s wrapping expansion effect
 
-> Some children have built in alignments causing them to appear not to be affected by an `EXPANDED` wrapper, an example is [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Text). `TEXT` is left aligned for reading so if you need to expand a `TEXT` widget and align it center you would need to first wrap `TEXT` in a `ROW` with a `halign="center"` attribute to center it then `EXPAND` that row. [(*fig. 1*)](#fig-1) example shows a comparison, without the `EXPANDED` wrapper the `ROW` shrinks to the `TEXT` child making the `halign` attribute moot.
+> Some children have built in alignments causing them to appear not to be affected by an `EXPANDED` wrapper, an example is [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text). `TEXT` is left aligned for reading so if you need to expand a `TEXT` widget and align it center you would need to first wrap `TEXT` in a `ROW` with a `halign="center"` attribute to center it then `EXPAND` that row. [(*fig. 1*)](#fig-1) example shows a comparison, without the `EXPANDED` wrapper the `ROW` shrinks to the `TEXT` child making the `halign` attribute moot.
 
 #### Parent: 
-[`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row) or [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column)
+[`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) or [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
 
 #### Children:
 Any
@@ -140,6 +140,6 @@ Template: [(*fig. 3*)](#fig-3)
 ![EXPANDED to fill row](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/EXPANDED-FIG3.png)
 
 ### Other Widgets You May Find Useful:
-- [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row) 
-- [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Column)
+- [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) 
+- [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
 

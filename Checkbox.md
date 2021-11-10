@@ -1,6 +1,6 @@
 ## Overview
 
-The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Checkbox) widget creates a list of [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Option) widgets with an interactive checkbox. The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Checkbox) can return multiple values in an array.
+The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) widget creates a list of [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option) widgets with an interactive checkbox. The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) can return multiple values in an array.
 
 <br/>
 
@@ -20,14 +20,14 @@ The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wi
 
 
 ## Usage
-A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Checkbox) can be used when multiple user inputs are needed, or for simple binary selections.
+A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) can be used when multiple user inputs are needed, or for simple binary selections.
 
 #### Ideals:
-- Tied to a [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Databroker) to provide a list of options when multiple selections are needed.
+- Tied to a [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) to provide a list of options when multiple selections are needed.
 - To display user preferences with some selected beforehand.
 
 #### Restrictions:
-- For more complex selections, consider using the [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Select) widget.
+- For more complex selections, consider using the [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) widget.
 
 
 <br/>
@@ -42,7 +42,7 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Attachment-Widget). |
+| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget). |
 | value        | String   | null   | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | defaultvalue        | String   | null   | The default value of the widget if selection of a value is null or empty. |
 | width        | Int / %   | null   | The width of the widgets text field. |
@@ -58,7 +58,7 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki
 ## Examples
 <br/>
 
-[`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Checkbox) with a value of yes selected on startup.
+[`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) with a value of yes selected on startup.
 
 ```xml
 <TEMPLATE>
@@ -86,9 +86,9 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki
 
 
 ### Other Widgets You May Find Useful:
-- [Input](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Input)
-- [Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Databroker)
-- [Form](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Form)
+- [Input](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input)
+- [Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
+- [Form](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
 <br/>
 <br/>
 <br/>

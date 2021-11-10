@@ -270,7 +270,7 @@ _WIP__
 ---
 
 ### Other Links You May Find Useful:
-- [Column/Row](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Row-Column-Widgets-XML-Attributes)
-- [Shape](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Shape-Widget)
-- [Toolbar](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
-- [Menu](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Menu-Widget)
+- [Column/Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row-Column-Widgets-XML-Attributes)
+- [Shape](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Shape-Widget)
+- [Toolbar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
+- [Menu](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Widget)

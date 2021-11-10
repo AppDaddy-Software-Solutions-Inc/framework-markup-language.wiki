@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datarow) widget is a required child of [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Table) and is used to create each internal row, which is the parent of each [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Cell).
+The [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow) widget is a required child of [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) and is used to create each internal row, which is the parent of each [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell).
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,19 +14,19 @@ The [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wik
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datarow) is mostly a stylistic child of table for setting style 
+The [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow) is mostly a stylistic child of table for setting style 
 
 #### Ideals:
  - Setup how you want your rows to look for example if you want alternating colored rows see the use of a `mod` within a `eval` function in [fig. a](#fig-a) on the `color` attribute.
 
 #### Restrictions: 
-> Applies attributes to every row, evals can be used to handle cases for separate rows but if you need a more granular solution consider [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Cell)
+> Applies attributes to every row, evals can be used to handle cases for separate rows but if you need a more granular solution consider [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
 
 #### Parent: 
-- [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Table)
+- [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table)
 
 #### Children:
-- [`POSTBROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Postbroker)
+- [`POSTBROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postbroker)
 
 ## Widget Attributes
 
@@ -174,7 +174,7 @@ Image example, see [img. a](#img-a)
 ![Datarow](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/DATAROW-FIGA.png)
 
 ### Other Widgets You May Find Useful
-- [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Table)
-- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Cell)
-- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datacolumn)
-- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Datafooter)
+- [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table)
+- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
+- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
+- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datafooter)

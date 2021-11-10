@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-[`AXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis) lets you control the view format for the x and y axis.
+[`AXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) lets you control the view format for the x and y axis.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis)/[`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Axis) are required children of [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart), it conveys the scope of the data within the chart to the user by giving visual control over how [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series) data is plotted in relation to the axes.
+The [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)/[`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) are required children of [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart), it conveys the scope of the data within the chart to the user by giving visual control over how [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) data is plotted in relation to the axes.
 
 #### Ideals:
  - Use `labelrotation` on the `XAXIS` when you have longer labels, recommended value being between -90(vertical) and -30. See example: [(*fig. a*)](#fig-a)  
@@ -25,7 +25,7 @@ The [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/
 > `XAXIS` with a type of date / time / datetime must have datetime formatted point data (ie: 2021-11-21T21:21:21)
 
 #### Parent: 
-[`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart)
+[`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart)
 
 #### Children:
 N/a
@@ -79,6 +79,6 @@ Template: [(*fig. a*)](#fig-a)
 ![Chart](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/CHART-FIGB.png)
 
 ### Other Widgets You May Find Useful
-- [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart) 
-- [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Chart-Series)
+- [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) 
+- [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
 

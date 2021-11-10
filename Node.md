@@ -1,6 +1,6 @@
 ## Overview
 
-The [`NODE`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) widget is a direct child of [`TREEVIEW`] or another [`NODE`]. A NODE can take any children, but some attributes will be overridden when given children that are not other [`NODE`] widgets.
+The [`NODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is a direct child of [`TREEVIEW`] or another [`NODE`]. A NODE can take any children, but some attributes will be overridden when given children that are not other [`NODE`] widgets.
 
 <br/>
 
@@ -87,9 +87,9 @@ A [`NODE`] with nested subnodes, and custom icons that override the example in [
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

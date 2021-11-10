@@ -1,7 +1,7 @@
 
 
 ### Overview
-The `ITEM` widget creates a menu tile in the template model of [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Menu-Widget)
+The `ITEM` widget creates a menu tile in the template model of [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Widget)
 
 ##### Table Of Contents
 - [Overview](#overview)
@@ -57,10 +57,10 @@ The `ITEM` widget creates a menu tile in the template model of [`MENU`](https://
 
 ### Restrictions and Caveats 
 
-> `ITEM` has min/max dimensions so that [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Menu-Widget) can arrange the tiles in a responsive menu, QA testing recommended for extensive `ITEM` tiles.
+> `ITEM` has min/max dimensions so that [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Widget) can arrange the tiles in a responsive menu, QA testing recommended for extensive `ITEM` tiles.
 
 ##### Parent:
-[`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Menu-Widget) is the only parent of `ITEM`.
+[`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Widget) is the only parent of `ITEM`.
 
 ##### Child(ren):
 `ITEM` can be built without children using its specific attributes **or** with children overriding all attributes and building out the children inside the tile confines.

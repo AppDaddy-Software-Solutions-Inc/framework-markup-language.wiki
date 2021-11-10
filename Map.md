@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Map-Widget) widget is a [`Framework Widget`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Widgets) that displays a Google Map window. The [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Map-Widget) widget can be populated by a list of [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget).
+The [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map-Widget) widget is a [`Framework Widget`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Widgets) that displays a Google Map window. The [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map-Widget) widget can be populated by a list of [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget).
 
 <br/>
 
@@ -27,12 +27,12 @@ The [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Ma
 
 
 #### Ideals:
-- [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Map-Widget) should always be passed seperate [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget) files.
-- [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Map-Widget) can update [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget) in real time via [`DATABROKER`]().
+- [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map-Widget) should always be passed seperate [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget) files.
+- [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map-Widget) can update [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget) in real time via [`DATABROKER`]().
 
 #### Restrictions:
 - [`style`](#style) will always override [`maptype`](#maptype), but a [`maptype`](#maptype) can be set in the [style builder](https://mapstyle.withgoogle.com/).
-- [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Map-Widget) will reload [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget) when it detects a change. 
+- [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map-Widget) will reload [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget) when it detects a change. 
 
 
 <br/>
@@ -84,7 +84,7 @@ The [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Ma
 </MAP>
 ```
 ###### (*fig. a*)
-An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget) lists passed to the map to be displayed. Each [`DATABROKER`]() is then assigned to a [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget) template.  
+An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget) lists passed to the map to be displayed. Each [`DATABROKER`]() is then assigned to a [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget) template.  
 
 <br/>
 <br/>
@@ -123,7 +123,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 
 ```
 ###### (*fig. b*)
-An alternate template assigning a single marker to all [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
+An alternate template assigning a single marker to all [`LOCATIONS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
 <br/>
 <br/>
 <br/>
@@ -131,9 +131,9 @@ An alternate template assigning a single marker to all [`LOCATIONS`](https://git
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

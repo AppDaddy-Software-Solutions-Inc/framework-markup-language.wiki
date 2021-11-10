@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) widget is the parent for the [`CELL`]. [`DATACOLUMN`] takes a specialized child [`HEADER`](different from the [HEADER] widget), and [`CELL`] which defines the contents of each cell in the column of [`TABLE`]. 
+The [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is the parent for the [`CELL`]. [`DATACOLUMN`] takes a specialized child [`HEADER`](different from the [HEADER] widget), and [`CELL`] which defines the contents of each cell in the column of [`TABLE`]. 
 
 <br/>
 
@@ -92,9 +92,9 @@ A [`DATACOLUMN`] with an [`CELL`] and a [`HEADER`] with an icon.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>
