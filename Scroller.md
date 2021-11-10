@@ -1,0 +1,92 @@
+## Overview
+
+The [`SCROLLER`](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Container-Widget) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
+
+<br/>
+
+
+
+#### Table Of Contents
+
+- [Overview](#overview)
+		- [Table Of Contents](#table-of-contents)
+- [Usage](#usage)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Attributes](#attributes)
+- [Examples](#examples)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
+	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
+<br/>
+
+
+## Usage
+- To allow an area to become scrollable.
+
+#### Ideals:
+- When a child with larger realestate needs to be fit within a smaller area.
+- When a child overflows and has inaccessable items during resize.
+
+#### Restrictions:
+- The SCROLLER should only be used when needed, as it can interfere with the scrolling flow of a page. Consider more windows or a realestate friendly alternative.
+
+
+<br/>
+<br/>
+
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| Id   | String   | null   | Direction to be scrollable, can be `horizontal` or `vertical`.  | . |
+| Scrollbar | bool  | 'false'  | Shows a scrollbar over the scroller.| |
+
+<br/>
+<br/>
+
+
+## Examples
+<br/>
+
+```xml
+<TEMPLATE>
+<CONTAINER width="200" height="30">
+<SCROLLER direction="horizontal">
+	<ROW>
+		<ICON color="black" icon="save"/>
+		<ICON color="blue" icon="save"/>
+		<ICON color="yellow" icon="save"/>
+		<ICON color="green" icon="save"/>
+		<ICON color="grey" icon="save"/>
+		<ICON color="blue" icon="save"/>
+		<ICON color="orange" icon="save"/>
+	</ROW>
+</SCROLLER>
+</CONTAINER>
+</TEMPLATE>
+```
+###### (*fig. a*)
+A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`.   
+
+<br/>
+<br/>
+
+![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/SCROLLER-figa.png)
+###### (*img. a*)
+
+
+<br/>
+<br/>
+<br/>
+
+
+
+### Other Widgets You May Find Useful:
+- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Locations-Widget)
+- [Databroker Widget]()
+- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/wiki/Framework-Wrapped-Widgets)
+<br/>
+<br/>
+<br/>
