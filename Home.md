@@ -89,6 +89,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`BREADCRUMB`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Breadcrumb) Display a breadcrumb list of visited pages.
 * [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser) Embed a webpage and navigate within the application.
 * [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button) A visually pleasing clickable element.
+* [`CAMERA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/CameraWidget) A template embedded camera that works with mobile or webcams. Can be sized, and used with other widgets.
 * [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) A checklist form field that returns multiple values.
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
 * [`DATETIME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datepicker) An input that opens date and/or time pickers.
@@ -125,41 +126,40 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 
 ### Databinding and Function Widgets
-* [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-  - [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/NFC)
-  - [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS)
-  - [`MQTT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/MQTT)
-  - [`BEACON(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Beacon)-->
-  - [`OCR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/OCR)
-  - [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Barcode)
-  - [`SQL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/SQL)
-  - [`BIOMETRICS(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Biometrics)-->
-  - [`WS(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Websocket)-->
+* [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) A widget for returning and storing data, locally or API driven.
+  - [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/NFC) Read, write and store NFC data.
+  - [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS) Listen to the device's GPS.
+  - [`MQTT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/MQTT) Communicate with activeMQ.
+  - [`BEACON(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Beacon)--> Communicate with and track distances of bluetooth beacons.
+  - [`OCR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/OCR) Grab and store OCR data from images or the camera.
+  - [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Barcode) Store and scan barcode data from the camera or images.
+  - [`SQL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/SQL) Access local tables on the device.
+  - [`BIOMETRICS(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Biometrics)--> Capture and store facial recognition data. 
   - [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data)
-  - [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera)
+  - [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native device camera and capture images.
+  - [`FILE(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native filepicker and store device files.
 
-  - [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-  - [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter)
-  - [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-  - [`SORT(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)-->
+  - [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc) Do a calculation on data being returned.
+  - [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter)  Filter data being returned using eval events.
+  - [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot) Pivot data being returned.
+  - [`SORT(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)--> Sort data being returned.
 
 
-* [`POSTBROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postbroker)
-* [`SCOPE(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scope)-->
-* [`VAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Variable)
-* [`TRIGGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Trigger)
+* [`POSTBROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postbroker) Post data to an API or a locally stored table.
+* [`VAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Variable) Create variables to store and manipulate data within tempates.
+* [`TRIGGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Trigger) A case statement that can trigger events. 
 
 ***
 
 ## User Defined Documents
-* [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Theme)
-* [`CONFIG(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Config)-->
+* [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Theme) The color and widget themes for the application.
+* [`CONFIG(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Config)--> The default settings file for the application.
 
 ## Events, Bindings, and System Processes
-* [`Postmaster`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postmaster)
-* [`Global Bindings`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Global-Bindings)
-* [`Events`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event)
-    * [`Eval()`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Eval)
+* [`Postmaster`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postmaster) The posting process for online and offline work.
+* [`Global Bindings`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Global-Bindings) The bindables that are available system wide. 
+* [`Events`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event) The events that can be called within a template.
+    * [`Eval()`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Eval) The evaluation event and its subclasses.
 
 
 ## Versions and Changes
