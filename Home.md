@@ -135,7 +135,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
   - [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Barcode) Store and scan barcode data from the camera or images.
   - [`SQL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/SQL) Access local tables on the device.
   - [`BIOMETRICS(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Biometrics)--> Capture and store facial recognition data. 
-  - [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data)
+  - [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data) Return a data set from a widgets xml structure, or other databroker.
   - [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native device camera and capture images.
   - [`FILE(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native filepicker and store device files.
 
