@@ -58,68 +58,67 @@ For developer specific documentation, download the codebase and [**`Visit The De
 ## Widgets
 
 ### Layout Widgets
-* [`ANIMATE(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Animation)-->
-* [`BOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container)
-* [`BUSY(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Busy)-->
-* [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
-  - [`EXPAND`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded)
-* [`FOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Footer)
-* [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid)
-* [`HEADER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Header)
-* [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon)
-* [`IMAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image)
-* [`LIST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List)
-* [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu)
+* [`ANIMATE(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Animation)--> Animate any widget.
+* [`BOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container) The building block for most templates with decorative components.
+* [`BUSY(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Busy)--> Create a custom or use the default busy spinner.
+* [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) Lay widgets out vertically.
+  - [`EXPAND`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded) Force widgets to share space in a ratio.
+* [`FOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Footer) A footer that sits at the bottom of the page.
+* [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid) Layout items in a dynamic grid format from a prototype.
+* [`HEADER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Header) A floating or scrolling header that sits at the top of the page.
+* [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon) Insert and control the look of font based flutter icons.
+* [`IMAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image) Place an image from a URL or local source.
+* [`LIST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List) Lay items out in a list view from a protoype. 
+* [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu) A quick menu prototype for rapid UI's.
    - [`ITEM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Item)
-* [`PAD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Padding)
-* [`PAGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Page)
-* [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
+* [`PAD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Padding) Add whitespace around and between widgets.
+* [`PAGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Page) Horizontally swipeable pages with event controls. 
+* [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) Lay children out horizontally.
   - [`EXPAND`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded)
-* [`SPLITVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Splitview)
+* [`SPLITVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Splitview) Split the screen into two views with an adjustable divider.
   - [`VIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/View)
-* [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack)
+* [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack) Stack widgets on top of each other and precisely position them on the screen.
   - [`POSITION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
-* [`TABVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tabview)
-* [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template)
-* [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text)
-* [`TOOLBAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Toolbar)
+* [`TABVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tabview) A view that generates tabs to swap between opened templates.
+* [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template) The outer wrapper of every page.
+* [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text) Format and insert text elements with built in styling.
+
 
 
 ### User Interaction Widgets
-* [`BREADCRUMB`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Breadcrumb)
-* [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser)
-* [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)
-* [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox)
+* [`BREADCRUMB`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Breadcrumb) Display a breadcrumb list of visited pages.
+* [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser) Embed a webpage and navigate within the application.
+* [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button) A visually pleasing clickable element.
+* [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) A checklist form field that returns multiple values.
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
-* [`DATETIME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datepicker)
-* [`DRAG(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drag-&-Drop) -->
-* [`DRAWER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drawer)-->
-* [`DROP(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drag-&-Drop) -->
-* [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input)
-* [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link)
-* [`MODAL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Modal)
-* [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Popover)
-* [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio)
+* [`DATETIME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datepicker) An input that opens date and/or time pickers.
+* [`DRAG(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drag-&-Drop) --> Make a widget draggable.
+* [`DRAWER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drawer)--> A custom draggable drawer that can be opened from any side of the screen.
+* [`DROP(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drag-&-Drop) --> Make a widget or area accept draggable widgets.
+* [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input) A text input with formatters and error handling.
+* [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link) A non-visual wrapper to make any widget interactable. 
+* [`MODAL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Modal) A resizable and minimizable modal window that can be opened over the existing page.
+* [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Popover) A button that opens a context menu over its location.
+* [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio) A radio button that can only have one option selected.
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
-* [`SCRIBBLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scribble)
-* [`SCROLL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scroller)
-* [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select)
+* [`SCRIBBLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scribble) A canvas that can be drawn on and saves the drawing.
+* [`SCROLL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scroller) A widget that creates an endlessly scrollable area.
+* [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) A dropdown menu with multiple options. 
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
-* [`SLIDER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Slider)-->
-* [`SPEECH`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Speech-to-Text)
-* [`TOOLTIP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tooltip)
-* [`TREE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tree)
+* [`SLIDER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Slider)--> A sliding value selector within a range.
+* [`TOOLTIP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tooltip) A wrapper that will return a small context menu when hovering or long-pressing a widget. 
+* [`TREE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tree) A collapsible navigation tree with nodes.
   - [`NODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Node)
 
 ### Data UI Widgets
-* [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart)
+* [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) Multiple charts for data visualization.
    - [`CHART AXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
    - [`CHART SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
-* [`FORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
+* [`FORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form) A wrapper that automatically handles input fields with built in error handling.
    - [`ALARM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Alarm)
-* [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map)
+* [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map) A feature packed google map that can display locations.
   - [`PIN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Location)
-* [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table)
+* [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) A table for data display and editing.
   - [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
   - [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
   - [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)
