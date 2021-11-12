@@ -10,20 +10,16 @@ The [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) wid
 #### Table Of Contents
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
+	- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Container Attributes](#container-attributes)
+	- [Ideals:](#ideals)
+	- [Restrictions:](#restrictions)
+- [Attributes](#box-attributes)
+	- [Data](#data)
+	- [Layout](#layout)
+        - [Decoration](#decoration)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
-				- [(*fig. c*)](#fig-c)
-				- [(*img. c*)](#img-c)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
+	
 <br/>
 
 
