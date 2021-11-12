@@ -92,7 +92,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser) Embed a webpage and navigate within the application.
 * [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button) A visually pleasing clickable element.
 * [`CAMERA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/CameraWidget) A template embedded camera that works with mobile or webcams. Can be sized, and used with other widgets.
-* [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) A checklist form field that returns multiple values.
+* [`CHECK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) A checklist form field that returns multiple values.
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
 * [`DATETIME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datepicker) An input that opens date and/or time pickers.
 * [`DRAG(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drag-&-Drop) --> Make a widget draggable.
@@ -109,7 +109,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) A dropdown menu with multiple options. 
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
 * [`SLIDER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Slider)--> A sliding value selector within a range.
-* [`TOOLTIP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tooltip) A wrapper that will return a small context menu when hovering or long-pressing a widget. 
+* [`TIP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tooltip) A wrapper that will return a small context menu when hovering or long-pressing a widget. 
 * [`TREE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tree) A collapsible navigation tree with nodes.
   - [`NODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Node)
 
