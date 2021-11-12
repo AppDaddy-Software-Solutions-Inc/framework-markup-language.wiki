@@ -165,7 +165,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 
 ## Versions and Changes
-For the most recent version, click [`here`].
-* [`Version 1.0.0 beta - DATEHERE`]
+For the most recent version, click [`here`](https://fml.dev).
+* [`Version 1.0.0 beta - 2021-12-01`]
 
 ***
