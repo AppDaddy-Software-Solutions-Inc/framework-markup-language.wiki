@@ -61,7 +61,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 ### Layout Widgets
 * [`ANIMATE(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Animation)--> Animate any widget.
-* [`BOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container) The building block for most templates with decorative components.
+* [`BOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box) The building block for most templates with decorative components.
 * [`BUSY(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Busy)--> Create a custom or use the default busy spinner.
 * [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) Lay widgets out vertically.
   - [`EXPAND`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded) Force widgets to share space in a ratio.
