@@ -56,8 +56,8 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 | expand          | Int    | null   | The minimum height of the widget. Used when width/height is a % or null. |
 | width           | Int / %    | null   | The width of the widget. |
 | height          | Int / %    | null   | The height of the widget. |
-| maxwidth           | Int    | SYSTEM.screenwidth | The maximum width of the widget. Used when width/height is a % or null.|
-| maxheight          | Int   |  SYSTEM.screenheight | The maximum height of the widget. Used when width/height is a % or null. |
+| maxwidth           | Int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | Int   |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minwidth           | Int    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight          | Int    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 | center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
