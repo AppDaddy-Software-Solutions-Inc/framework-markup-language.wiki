@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) widget returns a box to hold its children. By default, the container has no aesthetic, but can configured with a border, elevation, gradient, radius and more. If the [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) widget is not given a constraint, it will grow as large as it can within its constraints.
+The [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) widget returns a box to hold its children. By default, the `BOX` has no aesthetic, but can configured with a border, elevation, gradient, radius and more. The widget, by default, lays its children out in a column configuration. This can be changed using the `layout=` attribute. If the [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) widget is not given a constraint, it will grow as large as it can within its constraints. If given the attribute `expand="false"`, the widget will shrink to its largest child.
 
 <br/>
 
@@ -28,17 +28,16 @@ The [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) wid
 
 
 ## Usage
-The container is a [`LAYOUT WIDGET`] used to hold multiple children, create visual separation between sections, or to provide invisible whitespace. 
+The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified layout, and to create aesthetic divisions in the UI. 
 
 #### Ideals:
 - To hold children.
 - To create aesthetic boundaries. 
-- To provide whitespace between widgets.
 - To allow overflow of children.
 
 #### Restrictions:
-- 
-- 
+- If trying to create whitespace, consider the `PAD` widget.
+- An unbounded widget such as row or column will force BOX to grow in the unbounded direction, even if `expand="false"`.
 
 
 <br/>
@@ -51,6 +50,10 @@ The container is a [`LAYOUT WIDGET`] used to hold multiple children, create visu
 | id              | String   | null   | The id of the widget used for databinding. |
 | width           | Int / %    | null   | The width of the widget. |
 | height          | Int / %    | null   | The height of the widget. |
+| maxwidth           | Int    | null   | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | Int   | null   | The maximum height of the widget. Used when width/height is a % or null. |
+| minwidth           | Int    | null   | The minimum width of the widget. Used when width/height is a % or null. |
+| minheight          | Int    | null   | The minimum height of the widget. Used when width/height is a % or null. |
 | color           | List: Colors   | transparent    |   The Color of the widget, takes hex, RGB, and color names. If given multiple values, a gradient will be applied using the first two comma separated values.  |
 | start*           | Alignment | null |   Start alignment of the gradient  |
 | end*            | Alignment   | null |   End alignment of the gradient |
@@ -76,64 +79,32 @@ The container is a [`LAYOUT WIDGET`] used to hold multiple children, create visu
 <br/>
 
 ```xml
-<TEMPLATE>
-<CARD width="300" height="300" color="blue">
-	<CONTAINER   color="grey" width="" height="">
-	<INPUT hint="testing"/>
-	</CONTAINER> 
-	</CARD>
-</TEMPLATE>
 
 ```
 ###### (*fig. a*)
-A [CONTAINER] will size to its child if given no constraints.   
 
 <br/>
 <br/>
 
-![Map Example](https://github.com/BrayFlex/AppDaddy-Core-Public/blob/main/doc/img/CONTAINER-figa.PNG)
-###### (*img. a*)
+
 
 
 ```xml
-<TEMPLATE>
-<CARD width="300" height="300" color="blue">
-	<CONTAINER   color="grey" width="400" height="">
-	<INPUT hint="testing"/>
-	</CONTAINER> 
-	</CARD>
-</TEMPLATE>
+
 ```
 ###### (*fig. b*)
 
-[CONTAINER] will overflow its parent when given a larger size, positioning its children within itself.
-
 <br/>
 <br/>
 
-![Map Example](https://github.com/BrayFlex/AppDaddy-Core-Public/blob/main/doc/img/CONTAINER-figb.PNG)
-###### (*img. b*)
 
 
 
 ```xml
-<TEMPLATE>
-<CARD width="300" height="300" color="blue">
-	<CONTAINER   color="grey" width="50" height="">
-	<INPUT hint="testing"/>
-	</CONTAINER> 
-	</CARD>
-</TEMPLATE>
 ```
 ###### (*fig. c*)
 
-[CONTAINER] with a smaller dimension than its child will resize its child if the child allows. 
 
-<br/>
-<br/>
-
-![Map Example](https://github.com/BrayFlex/AppDaddy-Core-Public/blob/main/doc/img/CONTAINER-figc.PNG)
-###### (*img. c*)
 
 <br/>
 <br/>
@@ -142,9 +113,10 @@ A [CONTAINER] will size to its child if given no constraints.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Framework-Wrapped-Widgets)
+- [PAD](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/PAD)
+- [ROW](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW)
+- [COLUMN](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN)
+- [STACK](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/STACK)
 <br/>
 <br/>
 <br/>
