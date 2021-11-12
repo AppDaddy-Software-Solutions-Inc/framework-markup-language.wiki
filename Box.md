@@ -71,8 +71,8 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 |-----------------|--------|---------|-------------|:--------:|
 | border | String | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom, none.  |
 | color           | List: Colors   | transparent    |   The Color of the widget, takes hex, RGB, and color names. If given multiple values, a gradient will be applied using the first two comma separated values.  |
-| start*           | Alignment | null |   Start alignment of the gradient  |
-| end*            | Alignment   | null |   End alignment of the gradient |
+| start*           | Alignment | null |   Start alignment of the gradient. Must be the opposing value to end from the following pairs: 'top'/'bottom', 'left'/'right', 'topleft'/'bottomright', 'topright'/'bottomleft'.  |
+| end*            | Alignment   | null |   End alignment of the gradient. Must be the opposing value to start from the following pairs: 'top'/'bottom', 'left'/'right', 'topleft'/'bottomright', 'topright'/'bottomleft'. |
 | opacity         | Double   | 0       |   The opacity of the widget and its children from 0.0-1.0.  |
 | border | String | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom  |
 | bordercolor | Color   | transparent    |   The Color of the widget, takes hex, RGB, and color names.  |
@@ -84,10 +84,6 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 | shadowx | Color   | 4    |   The x offset of the shadow with 0 being center. Negatives will move the shadow right.   |
 | shadowy | Color   | -4 |   The y offset of the shadow with 0 being center. Negatives will move the shadow left.   |
 | shadowcolor | Color   | grey |   The Color of the widgets shadow, takes hex, RGB, and color names.  |
-
-
-###### *The order of start/end pairs can be swapped but you can't mix and match them. 
-`[top/bottom, left/right, topleft/bottomright, topright/bottomleft]`
 
 ###### ** `radius` can only be used with `border='all' or border='none'`
 
