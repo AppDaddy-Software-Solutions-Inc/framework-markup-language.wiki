@@ -43,27 +43,47 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 <br/>
 <br/>
 
-
-## Container Attributes
+## Data Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | String   | null   | The id of the widget used for databinding. |
+
+
+## Layout Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| layout           | String | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
+| expand          | Int    | null   | The minimum height of the widget. Used when width/height is a % or null. |
 | width           | Int / %    | null   | The width of the widget. |
 | height          | Int / %    | null   | The height of the widget. |
-| maxwidth           | Int    | null   | The maximum width of the widget. Used when width/height is a % or null.|
-| maxheight          | Int   | null   | The maximum height of the widget. Used when width/height is a % or null. |
-| minwidth           | Int    | null   | The minimum width of the widget. Used when width/height is a % or null. |
-| minheight          | Int    | null   | The minimum height of the widget. Used when width/height is a % or null. |
+| maxwidth           | Int    | SYSTEM.screenwidth | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | Int   |  SYSTEM.screenheight | The maximum height of the widget. Used when width/height is a % or null. |
+| minwidth           | Int    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
+| minheight          | Int    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+| center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
+| halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| wrap               | bool| false | If the children will wrap instead of overflow when laid out in a row or column. |
+
+
+## Decoration Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| border | String | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom, none.  |
 | color           | List: Colors   | transparent    |   The Color of the widget, takes hex, RGB, and color names. If given multiple values, a gradient will be applied using the first two comma separated values.  |
 | start*           | Alignment | null |   Start alignment of the gradient  |
 | end*            | Alignment   | null |   End alignment of the gradient |
 | opacity         | Double   | 0       |   The opacity of the widget and its children from 0.0-1.0.  |
-| border | String | 'all'       |   Set sides of container to have a border, all, left, right, top, bottom  |
+| border | String | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom  |
 | bordercolor | Color   | transparent    |   The Color of the widget, takes hex, RGB, and color names.  |
-| borderwidth | int | 0    |   The width of the border.  |
+| borderwidth | int | 2 |   The width of the border in logical pixels.  |
 | radius**     | Double   | 0       |   The radius of the border edge, set to greater of width/height to create a full circle.  |
 | opacity         | Double   | 0       |   The opacity of the widget from 0.0-1.0.  |
-| blur | bool | false       |  If the widget blurs itself and its children or not.  |
+| blur | bool | false       |  The widget will blur itself and its children.  |
+| elevation | Int | 0 |   The elevation of the widget. when set, the shadow will be offset from the original size and position  |
+| shadowx | Color   | 4    |   The x offset of the shadow with 0 being center. Negatives will move the shadow right.   |
+| shadowy | Color   | -4 |   The y offset of the shadow with 0 being center. Negatives will move the shadow left.   |
+| shadowcolor | Color   | grey |   The Color of the widgets shadow, takes hex, RGB, and color names.  |
 
 
 ###### *The order of start/end pairs can be swapped but you can't mix and match them. 
