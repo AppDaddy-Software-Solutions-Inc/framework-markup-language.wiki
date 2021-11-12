@@ -1,16 +1,18 @@
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the [`Flutter Markup Language`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Home) wiki! Here you can find specific documentation and examples outlining `Flutter Markup Language`. This includes examples of each widget, guidelines and best practices to follow while building your own application, as well as more in depth articles outlining advanced functions within the `FML` package.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the [`Flutter Markup Language`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Home) wiki! Here you can find specific documentation and examples outlining [`Flutter Markup Language`](https://fml.dev). This includes examples of each widget, guidelines and best practices to follow while building your own application, as well as more in depth articles outlining advanced functions within the [`FML`](https://fml.dev) package.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Flutter Markup Language` is built on Google's cross platform UI framework [Flutter](https://flutter.dev/) and powered by Google's [Dart](https://dart.dev/) language. The `FML` package is a complete application building solution to create functional and aesthetic UI's tied together with powerful data-binding and manipulation.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`Flutter Markup Language`](https://fml.dev) is built on Google's cross platform UI framework [Flutter](https://flutter.dev/) and powered by Google's [Dart](https://dart.dev/) language. The [`FML`](https://fml.dev) package is a complete application building solution to create functional and aesthetic UI's tied together with powerful data-binding and manipulation.
+
+To download the pre-compiled latest release, see licensing information, and more, visit [**'fml.dev'**](https://fml.dev).
 
 For a more in depth description, [**`Visit The About Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/About)!
 
 For developer specific documentation, download the codebase and [**`Visit The DevDocs Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/DevDocs)!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, you can find links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more below!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below!
 
-```NOTE: This documentation is **NOT** compatible with versions older than ENGINE 1.0.0 beta - Dec 1 2021. For documentation on an older or forked versions, please refer to its respective wiki.```
+```NOTE: This documentation is **NOT** compatible with versions older than **FML 1.0.0 beta** released **2021-12-01**. For documentation on alpha or forked versions, please refer to thier respective wikis.```
 
 
 ### Table Of Contents
@@ -37,7 +39,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 ## Basics
 ### Setting Up a New Project
-* [Setting up a New RTS-CORE Project]
+* [Setting up a New FML Project]
 
 ### Creating Your Templates
 
