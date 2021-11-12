@@ -51,11 +51,11 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 ### Deploying Your Project
 
-* [Building for Mobile]
-* [Building for Web]
-* [Building for Desktop]
-* [Building for Windows]
-* [Accessing From the App Store]
+* [Root Structure and Pointers]
+* [iOS and Android Deployment]
+* [Web Deployment]
+* [Desktop Application Deployment]
+* [Deploying Custom Apps to the App Store]
 
 ## Widgets
 
