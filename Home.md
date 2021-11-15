@@ -4,7 +4,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`Flutter Markup Language`](https://fml.dev) is built on Google's cross platform UI framework [Flutter](https://flutter.dev/) and powered by Google's [Dart](https://dart.dev/) language. The [`FML`](https://fml.dev) package is a complete application building solution to create functional and aesthetic UI's tied together with powerful data-binding and manipulation.
 
-To download the pre-compiled latest release, see licensing information, and more, visit [**'fml.dev'**](https://fml.dev).
+To download the pre-compiled latest release, see licensing information, and more, visit [**fml.dev**](https://fml.dev).
 
 For a more in depth description, [**`Visit The About Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/About)!
 
