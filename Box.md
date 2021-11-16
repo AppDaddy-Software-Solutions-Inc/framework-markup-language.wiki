@@ -73,7 +73,7 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 | border | String | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom  |
 | bordercolor | Color   | transparent    |   The Color of the widget, takes hex, RGB, and color names.  |
 | borderwidth | int | 2 |   The width of the border in logical pixels.  |
-| radius**     | Double   | 0       |   The radius of the border edge, set to greater of width/height to create a full circle.  |
+| radius**     | List | 0       |   The radius of the border edge, set to greater of width/height to create a full circle. If comma seperated, the radius will be TR, BR, BL, TL |
 | opacity         | Double   | 0       |   The opacity of the widget from 0.0-1.0.  |
 | blur | bool | false       |  The widget will blur itself and its children.  |
 | elevation | Int | 0 |   The elevation of the widget. when set, the shadow will be offset from the original size and position  |
