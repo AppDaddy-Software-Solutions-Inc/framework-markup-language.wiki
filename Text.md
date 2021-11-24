@@ -53,6 +53,10 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | bold | Boolean | follows theme.style | bold font | |
 | italic | Boolean | follows theme.style | italic font | |
 | underline | Boolean | follows theme.style | underline font | |
+| elevation | int | 0 | adds shadow to the text | |
+| shadowx | int | 2 | the x offset of the shadow | |
+| shadowy | int | 2 | the y offset of the shadow | |
+| shadowcolor | Color | Opaque Grey | the color of the shadow | |
 
 ## Examples
 
