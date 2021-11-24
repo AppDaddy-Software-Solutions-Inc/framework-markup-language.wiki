@@ -10,7 +10,7 @@ For a more in depth description, [**`Visit The About Page`**](https://github.com
 
 For developer specific documentation, download the codebase and [**`Visit The DevDocs Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/DevDocs)!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below.
 
 ```NOTE: This documentation is **NOT** compatible with versions older than **FML 1.0.0 beta** released **2021-12-01**. For documentation on alpha or forked versions, please refer to thier respective wikis.```
 
