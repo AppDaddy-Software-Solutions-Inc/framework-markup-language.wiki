@@ -41,8 +41,9 @@ A [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Lang
 | visible   | Bool     | true   | Setting the widgets visibility. |
 | width      | Int / %  | false   | The width of the widget. |
 | height       |  Int / % | true   |  The height of the widget. |
-| valign       | String  | start   | The vertical alignment of the widgets children. |
-| halign        | String   | start   | The horizontal alignment of the widgets children. |
+| center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
+| halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | shrinkwrap        | bool   | false | If true will size to children instead of parent |
 | wrap        | bool   | false | If true will size to children instead of parent |
 
