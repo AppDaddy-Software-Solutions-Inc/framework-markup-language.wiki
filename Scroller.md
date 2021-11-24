@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCROLLER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
+The [`SCROLL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
 
 <br/>
 
@@ -30,7 +30,7 @@ The [`SCROLLER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 - When a child overflows and has inaccessable items during resize.
 
 #### Restrictions:
-- The SCROLLER should only be used when needed, as it can interfere with the scrolling flow of a page. Consider more windows or a realestate friendly alternative.
+- The SCROLL Widget should only be used when needed, as it can interfere with the scrolling flow of a page. Consider more windows or a realestate friendly alternative.
 
 
 <br/>
@@ -40,8 +40,12 @@ The [`SCROLLER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id   | String   | null   | Direction to be scrollable, can be `horizontal` or `vertical`.  | . |
-| Scrollbar | bool  | 'false'  | Shows a scrollbar over the scroller.| |
+| Id   | String   | null   | The ID of the widget used for databinding.  | . |
+| Layout | String   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
+| Scrollbar | bool  | null  | Shows a scrollbar over the scroller. If true, it will show all the time, if null, it will show when scrolled.| |
+| center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
+| halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 
 <br/>
 <br/>
