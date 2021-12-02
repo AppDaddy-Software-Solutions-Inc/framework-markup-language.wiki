@@ -44,8 +44,11 @@ The [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 | editable | bool | true | allows/prevents the field being edited if a value is set | |
 | allow | String | All | regex characters to allow | |
 | deny | String | None | regex characters to block | |
+| mask | String | null | # denote any characters, 0 denotes numeric. | |
 | ~~capitalization~~ | String | string/text | other types: numeric, integer, boolean | | * in development
 | ~~type~~ | String | string/text | other types: numeric, integer, boolean | | * in development
+| keyboardinput | String | next | *mobile* keyboard input action (next, done, go, search, send) | |
+| keyboardtype | String | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/<br/>emailaddress/phone/streetaddress/multiline) | |
 
 ## Style Attributes
 | Name    | Type    | Default | Description | Req |
@@ -64,8 +67,7 @@ The [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 | border | String | null | "outline", "none", null | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | halign | String | start | alignment of input  (start/end/center) | |
-| keyboardinput | String | next | *mobile* keyboard input action (next, done, go, search, send) | |
-| keyboardtype | String | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/<br/>emailaddress/phone/streetaddress/multiline) | |
+
 
 
 ## Examples
