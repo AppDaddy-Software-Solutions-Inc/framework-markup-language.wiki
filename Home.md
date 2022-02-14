@@ -63,7 +63,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`ANIMATE(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Animation)--> Animate any widget.
 * [`BOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box) The building block for most templates with decorative components.
 * [`BUSY(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Busy)--> Create a custom or use the default busy spinner.
-* [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) Lay widgets out vertically.
+* [`COLUMN/COL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) Lay widgets out vertically.
   - [`EXPAND`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Expanded) Force widgets to share space in a ratio.
 * [`FOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Footer) A footer that sits at the bottom of the page.
 * [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid) Layout items in a dynamic grid format from a prototype.
@@ -123,8 +123,8 @@ For developer specific documentation, download the codebase and [**`Visit The De
   - [`PIN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Location)
 * [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) A table for data display and editing.
   - [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
-  - [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
-  - [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)
+  - [`TABLEHEADER/TH`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
+  - [`TABLEROW/TR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)
 
 
 ### Databinding and Function Widgets
