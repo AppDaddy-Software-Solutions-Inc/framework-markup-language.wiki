@@ -82,7 +82,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack) Stack widgets on top of each other and precisely position them on the screen.
   - [`POSITION/POS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
 * [`TABVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tabview) A view that generates tabs to swap between opened templates.
-* [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template) The outer wrapper of every page.
+* [`FML`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template) The outer wrapper of every page.
 * [`TEXT/TXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text) Format and insert text elements with built in styling.
 
 
