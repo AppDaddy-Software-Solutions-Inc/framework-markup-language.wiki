@@ -80,10 +80,10 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`SPLITVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Splitview) Split the screen into two views with an adjustable divider.
   - [`VIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/View)
 * [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack) Stack widgets on top of each other and precisely position them on the screen.
-  - [`POSITION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
+  - [`POSITION/POS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
 * [`TABVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tabview) A view that generates tabs to swap between opened templates.
 * [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template) The outer wrapper of every page.
-* [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text) Format and insert text elements with built in styling.
+* [`TEXT/TXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text) Format and insert text elements with built in styling.
 
 
 
