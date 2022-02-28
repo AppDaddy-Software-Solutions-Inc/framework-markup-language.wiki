@@ -25,13 +25,16 @@ The  `eval()` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutt
 ## Usage
 - To evaluate an expression.
 - To create a function.
+- To return data.
 
 
 #### Ideals:
-- Multiple conditional operators in eval can be nested to provide if else expressions.
+- Multiple ternary operators in eval can be nested to provide if else expressions.
 
 #### Restrictions:
--`eval()` will assume the first part of the equation is a string, and anything following the ? is its own type. For return types of String, ensure the value is 'wrapped in single quotes'. 
+-`eval` will attempt to autotype all data being passed through it. 
+- An event should only be returned to an attribute that accepts an event such as onclick.
+- A return type should match that of the expected attribute.
 
 
 
@@ -42,6 +45,7 @@ The  `eval()` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutt
 ## Operators
 | Name            | Type   | Description | 
 |-----------------|--------|-------------|
+| noe(value)    | string  |  true if the value is null or empty. |
 | number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
 | round(value, precision, pad)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 | truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
@@ -71,17 +75,17 @@ The  `eval()` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutt
 
 ```xml
 <VAR id="isred" value="true"/>
-<TEXT color="eval({isred}?'red':'green')" label="amired"/>
+<TEXT color="={isred}?red:green" label="amired"/>
 ```
 ###### (*fig. a*)
-An `eval()` returning a color string based on a variables value. 
+An `eval` returning a color string based on a variables value. 
 <br/>
 <br/>
 
 
 
 ```xml
-<DATAROW id="datarow" color="eval(mod({datarow.index}, 2)==0?'#0AFF0000':'#0A0000FF')"/>
+<DATAROW id="datarow" color="=mod({datarow.index}, 2)==0?#0AFF0000:#0A0000FF"/>
 ```
 ###### (*fig. b*)
 An `eval()` setting a [DATAROW] widgets color to alternating based on the modulus of the index. 
@@ -90,11 +94,10 @@ An `eval()` setting a [DATAROW] widgets color to alternating based on the modulu
 <br/>
 
 ```xml
-<TEXT value="eval(round(123.4, 2, true))"/>
 <TEXT value="=round(123.4, 2, true))" />
 ```
 ###### (*fig. c*)
-Both ways to round with an `eval()` and return the value 123.40. 
+Round and return the value 123.40. 
 
 
 <br/>
@@ -103,11 +106,11 @@ Both ways to round with an `eval()` and return the value 123.40.
 ```xml
 <TEMPLATE>
 <VAR id="inputvalue" value="Hello"/>
-<TEXT color="eval(contains('{inputvalue}', 'He')?'green':'red')" label="Succeeded?"/>
+<TEXT color="=contains({inputvalue}, He)?green:red" label="Succeeded?"/>
 </TEMPLATE>
 ```
 ###### (*fig. d*)
-An `eval()` setting the texts color to green using `contains()` if the input variable contains 'He'. 
+An `eval` setting the texts color to green using `contains()` if the input variable contains 'He'. 
 
 
 <br/>
@@ -116,11 +119,11 @@ An `eval()` setting the texts color to green using `contains()` if the input var
 ```xml
 <TEMPLATE>
 <VAR id="inputvalue" value="HelloThereHi"/>
-<TEXT color="black" label="eval(substring('{inputvalue}', 5, 10))"/>
+<TEXT color="black" label="=substring('{inputvalue}', 5, 10)"/>
 </TEMPLATE>
 ```
 ###### (*fig. e*)
-An `eval()` with a `substring()` returning the word 'There'. 
+An `eval` with a `substring()` returning the word 'There'. 
 
 
 <br/>
