@@ -1,6 +1,6 @@
 ## Overview
 
-The  `eval()` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) allows for evaluation of expressions within the `eval()` statement and a return of data, or execution of other nested events. `Eval()` can use conditional operator statements within it, as well as simple checks to return true false and calculations. `Eval()` has its own set of internal events that can be used to further assist operations. `Eval()` can also be declared with `=statement` opposed to `eval(statement)`.
+The  `eval` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) allows for evaluation of expressions within the `eval` statement and a return of data, or execution of other nested events. Eval is denoted by beginning an attribute string with `=`. `Eval` can use conditional operator statements within it, as well as simple checks to return true false and calculations. `Eval` has its own set of internal events that can be used to further assist operations.
 
 <br/>
 
@@ -35,6 +35,7 @@ The  `eval()` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutt
 -`eval` will attempt to autotype all data being passed through it. 
 - An event should only be returned to an attribute that accepts an event such as onclick.
 - A return type should match that of the expected attribute.
+- You cannot return multiple types from a single condition (ie. event and a string).
 
 
 
