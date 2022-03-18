@@ -32,7 +32,7 @@ The  `eval` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter
 - Multiple ternary operators in eval can be nested to provide if else expressions.
 
 #### Restrictions:
--`eval` will autotype all data being passed through it via a binding. Non-bound Strings should be denoted with `''`
+- `eval` will autotype all data being passed through it via a binding. Non-bound Strings should be denoted with `''`
 - An event should only be returned to an attribute that accepts an event such as onclick.
 - A return type should match that of the expected attribute.
 - You cannot return multiple types from a single condition (ie. event and a string).
