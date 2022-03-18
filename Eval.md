@@ -46,11 +46,11 @@ The  `eval` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter
 ## Operators
 | Name (escaped char)         | Type   | Description | 
 |-----------------|--------|-------------|
-| `!` | Logical Negotiation |  Returns the reversed meaning of operand. |
+| `\!` | Logical Negotiation |  Returns the reversed meaning of operand. |
 | `??`   | Null Aware | `left ?? right` returns right if left is null. |
-| `||`  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
+| `\|\|`  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
 | `&&` (&amp;&amp;)  | Logical AND | Returns true if both operands are true, returns false otherwise. |
-| `|`  | Binary OR | Preforms bitwise OR on two operands. |
+| `\|`  | Binary OR | Preforms bitwise OR on two operands. |
 | `^`    | Binary XOR | Preforms bitwise XOR on two operands. |
 | `& (&amp;)`  | Binary AND | Compares each bit of the first operand to the corresponding bit of the second operand. If both bits are 1, the corresponding result bit is set to 1. Otherwise, the corresponding result bit is set to 0. |
 | `==` | Equal To | Returns true if left equals right. |
