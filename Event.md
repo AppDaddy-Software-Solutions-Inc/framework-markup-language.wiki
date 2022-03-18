@@ -41,18 +41,18 @@ To manipulate custom behavior and data dynamically within the system.
 ## Event Types
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
-| set('id', 'value')  | String, dynamic  | Sets the value of a widget property. | all |
-| save('id', 'complete')  | String, bool   | saves locally or to the api if possible. | 'id' |
-| complete('id')  | String   | completes a form, table, list or grid. | n/a |
-| export('format', 'raw')  | String, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
-| scroll('Direction', 'Pixels')  | String, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
+| set(id, value)  | String, dynamic  | Sets the value of a widget property. | all |
+| save(id, complete)  | String, bool   | saves locally or to the api if possible. | 'id' |
+| complete(id)  | String   | completes a form, table, list or grid. | n/a |
+| export('format', raw)  | String, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
+| scroll('Direction', Pixels)  | String, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
 | back()  | String   |  pops the current page off the navigation stack  | n/a |
 | refresh()  | String   | refreshes the current page, for data refresh use `fire('id')` | n/a |
-| fire('databrokerID', 'Refresh')  | String, bool   | Querys a `DATABROKER`, if refresh is true it forces all values to be re-queried. | 'databrokerID' |
-| wait('seconds')  | String   | waits x seconds before performing the next action in sequence | 'seconds' |
-| post('postbrokerID')  | String   | send posting data from the `POSTBROKER` | 'postbrokerID' |
-| alert('type', 'title', 'message', 'phrase1', 'phrase2')  | Strings   | pops an alert dialog, types are 'error','info','modal','success','warning','none' | 'type' |
-| continue('type', 'title', 'message', 'phrase1', 'phrase2')  | Strings  | pops an alert dialog with y/n options that exits the event chain if 'no' is selected | 'type' |
+| fire(databrokerID, Refresh)  | String, bool   | Querys a `DATABROKER`, if refresh is true it forces all values to be re-queried. | 'databrokerID' |
+| wait(seconds)  | String   | waits x seconds before performing the next action in sequence | 'seconds' |
+| post(postbrokerID)  | String   | send posting data from the `POSTBROKER` | 'postbrokerID' |
+| alert(type, 'title', 'message', 'phrase1', 'phrase2')  | Strings   | pops an alert dialog, types are 'error','info','modal','success','warning','none' | 'type' |
+| continue(type, 'title', 'message', 'phrase1', 'phrase2')  | Strings  | pops an alert dialog with y/n options that exits the event chain if 'no' is selected | 'type' |
 | open('url', 'modal', 'transition')  | String, bool, string   | opens a url as a new window or modal, with transitions if added | 'url' |
 | close('windowID')  | String   | closes the window with the correstponding ID | 'windowID' |
 | page('pageID/Number/Command')  | String   | Opens a page in the [`PAGE`] widget, and navigates to the specified page. Can also use 'previous', 'next', 'first', and 'last' | 'pageID/Number/Command' |
