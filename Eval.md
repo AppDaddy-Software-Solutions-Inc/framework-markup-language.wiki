@@ -46,7 +46,7 @@ The  `eval` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter
 ## Operators
 | Name (escaped char)         | Type   | Description | 
 |-----------------|--------|-------------|
-| `\!` | Logical Negotiation |  Returns the reversed meaning of operand. |
+| `!` | Logical Negotiation |  Returns the reversed meaning of operand. |
 | `??`   | Null Aware | `left ?? right` returns right if left is null. |
 | `\|\|`  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
 | `&&` (&amp;&amp;)  | Logical AND | Returns true if both operands are true, returns false otherwise. |
