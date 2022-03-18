@@ -46,26 +46,26 @@ The  `eval` [`EVENT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter
 ## Operators
 | Name (escaped char)         | Type   | Description | 
 |-----------------|--------|-------------|
-| ! | Logical Negotiation |  Returns the reversed meaning of operand. |
-| ??   | Null Aware | `left ?? right` returns right if left is null. |
-| ||  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
-| && (&amp;&amp;)  | Logical AND | Returns true if both operands are true, returns false otherwise. |
-| |  | Binary OR | Preforms bitwise OR on two operands. |
-| ^    | Binary XOR | Preforms bitwise XOR on two operands. |
-| & (&amp;)  | Binary AND | Compares each bit of the first operand to the corresponding bit of the second operand. If both bits are 1, the corresponding result bit is set to 1. Otherwise, the corresponding result bit is set to 0. |
-| == | Equal To | Returns true if left equals right. |
-| !=  | Not Equal To  |  Returns true if left does not equal right. |
-| <= (&lt;=) | Less Than or Equal To |  Returns true if left is less than or equal to right. |
-| >= (&gt;=) | Greater Than or Equal To | Returns true if left is greater than or equal to right. |
-| < (&lt;) | Less Than |  Returns true if left is less than right. |
-| > (&gt;) | Greater Than | Returns true if left is greater than right. |
-| << (&lt;&lt;) | Left Shift |  Shifts a binary representation to b bits to left and inserting 0 from right. |
-| >> (&gt;&lt;) | Right Shift | Shifts a binary representation to b bits to left and inserting 0 from left. |
-| + | addition |  Adds to operands. |
-| - | subtraction | Subtracts to operands. |
-| * | multiplication  | Multiplies to operands. |
-| / | division | Divides two operands. |
-| % | Modulus  | Gives the remainder of two operands. |
+| `!` | Logical Negotiation |  Returns the reversed meaning of operand. |
+| `??`   | Null Aware | `left ?? right` returns right if left is null. |
+| `||`  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
+| `&&` (&amp;&amp;)  | Logical AND | Returns true if both operands are true, returns false otherwise. |
+| `|`  | Binary OR | Preforms bitwise OR on two operands. |
+| `^`    | Binary XOR | Preforms bitwise XOR on two operands. |
+| `& (&amp;)`  | Binary AND | Compares each bit of the first operand to the corresponding bit of the second operand. If both bits are 1, the corresponding result bit is set to 1. Otherwise, the corresponding result bit is set to 0. |
+| `==` | Equal To | Returns true if left equals right. |
+| `!=`  | Not Equal To  |  Returns true if left does not equal right. |
+| `<= (&lt;=)` | Less Than or Equal To |  Returns true if left is less than or equal to right. |
+| `>= (&gt;=)` | Greater Than or Equal To | Returns true if left is greater than or equal to right. |
+| `< (&lt;)` | Less Than |  Returns true if left is less than right. |
+| `> (&gt;)` | Greater Than | Returns true if left is greater than right. |
+| `<< (&lt;&lt;)` | Left Shift |  Shifts a binary representation to b bits to left and inserting 0 from right. |
+| `>> (&gt;&lt;)` | Right Shift | Shifts a binary representation to b bits to left and inserting 0 from left. |
+| `+` | addition |  Adds to operands. |
+| `-` | subtraction | Subtracts to operands. |
+| `*` | multiplication  | Multiplies to operands. |
+| `/` | division | Divides two operands. |
+| `%` | Modulus  | Gives the remainder of two operands. |
 
 
 ## Functions
