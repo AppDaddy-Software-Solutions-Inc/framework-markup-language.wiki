@@ -33,7 +33,8 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 
 #### Restrictions:
 - If trying to create whitespace between widgets, or around individual widgets consider the [`PAD`] widget.
-- An unbounded widget such as [`ROW`] or [`COL`] will force [`BOX`] to grow in the unbounded direction, even if `expand="false"`.
+- An unbounded widget such as [`ROW`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW) or [`COL`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN) will force `BOX` to grow in the unbounded direction, even if `expand="false"`.
+- If `layout=` `"row"` or `"col"`, the [`EXPAND`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/EXPAND) widget can be used as a child of `BOX`.
 
 
 <br/>
