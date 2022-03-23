@@ -49,7 +49,7 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout           | String | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
-| expand          | Int    | null   | The minimum height of the widget. Used when width/height is a % or null. |
+| expand          | Int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | width           | Int / %    | null   | The width of the widget. |
 | height          | Int / %    | null   | The height of the widget. |
 | maxwidth           | Int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
@@ -111,7 +111,6 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 
 ### Other Widgets You May Find Useful:
-- [PAD](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/PAD)
 - [ROW](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW)
 - [COLUMN](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN)
 - [STACK](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/STACK)
