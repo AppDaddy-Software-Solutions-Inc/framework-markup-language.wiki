@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) widget returns a box to hold its children. By default, the `BOX` has no aesthetic, but can configured with a border, elevation, gradient, radius and more. The widget, by default, lays its children out in a column configuration. This can be changed using the `layout=` attribute. If the [`BOX`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Container) widget is not given a constraint, it will grow as large as it can within its constraints. If given the attribute `expand="false"`, the widget will shrink to its largest child.
+The [`BOX`] widget returns a box to hold its children. By default, the `BOX` has no aesthetic, but can configured with a border, elevation, gradient, radius and more. The widget, by default, lays its children out in a column configuration. This can be changed using the `layout=` attribute. If the [`BOX`] widget is not given a constraint, it will grow as large as it can within its constraints. If given the attribute `expand="false"`, the widget will shrink to its largest child.
 
 <br/>
 
@@ -32,8 +32,8 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 - To allow overflow of children.
 
 #### Restrictions:
-- If trying to create whitespace, consider the `PAD` widget.
-- An unbounded widget such as row or column will force BOX to grow in the unbounded direction, even if `expand="false"`.
+- If trying to create whitespace between widgets, or around individual widgets consider the [`PAD`] widget.
+- An unbounded widget such as [`ROW`] or [`COL`] will force [`BOX`] to grow in the unbounded direction, even if `expand="false"`.
 
 
 <br/>
