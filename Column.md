@@ -22,7 +22,7 @@ The `COLUMN/COL` widget returns a column that lays its children out vertically. 
 
 
 ## Usage
-A [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) is best used to position multiple children in a vertical orientation for layout purposes.
+A `COL` is best used to position multiple children in a vertical orientation for layout purposes.
 
 #### Ideals:
 - For vertical layout and spacing of widgets.
