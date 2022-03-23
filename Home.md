@@ -129,18 +129,19 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 
 ### Data Storage and Retrieval Widgets
-* [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data) Return a data set from a widgets xml structure, or other databroker.
-* [`GET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) A widget for returning and storing data, locally or API driven.
-* [`POST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postbroker) Post data to an API or a locally stored table.
+* [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data) Return a data set from a widgets xml structure, file, or other data widget.
+* [`GET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) A widget for returning data from a network.
+* [`POST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postbroker) Post data to an API.
+* [`SOCKET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Socket) Open a websocket to send and receive data.
 * [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/NFC) Read, write and store NFC data.
 * [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS) Listen to the device's GPS.
 * [`MQTT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/MQTT) Communicate with activeMQ.
 * [`BEACON(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Beacon)--> Communicate with and track distances of bluetooth beacons.
-* [`OCR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/OCR) Grab and store OCR data from images or the camera.
-* [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Barcode) Store and scan barcode data from the camera or images.
 * [`LOCAL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/SQL) Access local tables on the device.
 * [`BIOMETRIC(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Biometrics)--> Capture and store facial recognition data. 
-* [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native device camera and capture images.
+* [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native device camera and capture 
+images.
+      - [`DETECTOR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/OCR) Use ML and harvest actionable data from image and video streams.
 * [`FILE(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native filepicker and store device files.
 * [`TRANSFORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc) Do a calculation on data being returned.
   - [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc) Do a calculation on data being returned.
