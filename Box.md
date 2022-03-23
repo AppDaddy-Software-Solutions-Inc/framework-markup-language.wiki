@@ -50,6 +50,7 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 ## Layout Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
+| visible          | bool | true | If the widget is visible on the screen. |
 | layout           | String | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
 | expand          | Int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | width           | Int / %    | null   | The width of the widget. |
@@ -61,7 +62,7 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 | center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
 | halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| wrap               | bool| false | If the children will wrap instead of overflow when laid out in a row or column. |
+| wrap               | bool| false | If the children will wrap in the main axis direction instead of overflow when laid out in a row or column. |
 | pad   | String Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
 
 
