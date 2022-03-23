@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`BOX`] widget returns a box to hold its children. By default, the `BOX` has no aesthetic, but can configured with a border, elevation, gradient, radius and more. The widget, by default, lays its children out in a column configuration. This can be changed using the `layout=` attribute. If the [`BOX`] widget is not given a constraint, it will grow as large as it can within its constraints. If given the attribute `expand="false"`, the widget will shrink to its largest child.
+The `BOX` widget returns a box to hold its children. By default, the `BOX` has no aesthetic, but can configured with a border, elevation, gradient, radius and more. The widget, by default, lays its children out in a column configuration. This can be changed using the `layout=` attribute. If the `BOX` widget is not given a constraint, it will grow as large as it can within its constraints. If given the attribute `expand="false"`, the widget will shrink to its largest child.
 
 <br/>
 
