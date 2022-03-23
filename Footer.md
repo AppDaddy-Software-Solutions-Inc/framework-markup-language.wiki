@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FOOTER`] widget is a specialized type of [`STACK`] that is a direct descendant of [`TEMPLATE`]. [`FOOTER`] will always be positioned at the bottom of the page.
+The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descendant of [`FML`]. `FOOTER` will always be positioned at the bottom of the page.
 
 <br/>
 
@@ -29,7 +29,7 @@ The [`FOOTER`] widget is a specialized type of [`STACK`] that is a direct descen
 - When a persistent footer is needed to aid the user.
 
 #### Restrictions:
-- [`FOOTER`] will not paint if it is not a direct child of [`TEMPLATE`].
+- `FOOTER` will not paint if it is not a direct child of [`TEMPLATE`].
 - [`POSITIONED`] is used to position children inside of the [`FOOTER`].
 
 
