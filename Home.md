@@ -153,7 +153,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`VAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Variable) Create variables to store and manipulate data within tempates.
 * [`TRIGGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Trigger) A case statement that can trigger events. 
 
-## Events and Bindings
+### Events and Bindings
 * [`Events`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event) The events that can be called within a template.
     * [`Eval()`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Eval) The evaluation event and its subclasses.
 * [`Global Bindings`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Global-Bindings) The bindables that are available system wide. 
