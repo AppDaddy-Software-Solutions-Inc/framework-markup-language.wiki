@@ -93,34 +93,18 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 <br/>
 
 ```xml
-
+<FML>
+    <BOX color="blue" width="50%" height="50%" center="true">
+       <TEXT value="Hello World!"/>
+    </BOX>
+</FML>
 ```
 ###### (*fig. a*)
 
 <br/>
-<br/>
 
+For more examples and full applications, [visit fml.dev](https://fml.dev/)!
 
-
-
-```xml
-
-```
-###### (*fig. b*)
-
-<br/>
-<br/>
-
-
-
-
-```xml
-```
-###### (*fig. c*)
-
-
-
-<br/>
 <br/>
 <br/>
 
