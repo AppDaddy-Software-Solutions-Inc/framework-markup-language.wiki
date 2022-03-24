@@ -6,7 +6,7 @@
 - the current system will remain in place without updates until then.
 ```
 
-**NEW THEME**
+**NEW SCHEME** (blue)
 ![](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Flutter%20Theming.png)
 
 Theme Attributes:
