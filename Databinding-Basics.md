@@ -63,14 +63,14 @@ Two TEXT widgets reflecting their values.
 
 ```xml
 
-<TEMPLATE id="temp1">
+<FML id="temp1">
       <TEXT id="text1" value="A Value">
-</TEMPLATE>
-<TEMPLATE>
+</FML>
+<FML>
     <CARD width="600" height="300" elevation="10" padding="50" color="blue">
        <TEXT value="{temp1@text1.value}">
     </CARD>
-</TEMPLATE>
+</FML>
 ```
 ###### (*fig. a*)
 
@@ -78,11 +78,11 @@ Two TEXT widgets reflecting their values.
 Calling a variable within a different scope.
 
 ```xml
-<TEMPLATE>
+<FML>
     <CARD id="card1" width="600" height="300" elevation="10" padding="50" color="blue">
-       <BUTTON onclick="set('card1.color', 'green')">
+       <BUTTON onclick="card1.set('color', 'green')">
     </CARD>
-</TEMPLATE>
+</FML>
 ```
 ###### (*fig. b*)
 
