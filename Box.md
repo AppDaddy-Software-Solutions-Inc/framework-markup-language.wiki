@@ -63,7 +63,7 @@ The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified lay
 | halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | wrap               | bool| false | If the children will wrap in the main axis direction instead of overflow when laid out in a row or column. |
-| pad   | String Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
+| padd   | String Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
 
 
 
