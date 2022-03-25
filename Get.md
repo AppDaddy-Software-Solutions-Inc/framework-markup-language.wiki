@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget wraps a URL that sends an api call and recieves a response body for databinding. [`DATABROKER`] widgets can have multiple [`FILTER`] widgets to selectively return data from a query.
+The `GET` widget grabs data packets from a REST Api's url, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Transform) widgets to selectively return data from a query.
 
 <br/>
 
@@ -25,13 +25,14 @@ The [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Ma
 
 
 ## Usage
-The [`DATABROKER`] widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
+The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
 #### Ideals:
-- To return bindable data to inform the user.
+- To return bindable data to drive the the template.
 - To populate populable widgets like [LIST] or [SELECT].
 
 #### Restrictions:
-- ['DATABROKER'] must return valid xml datapackage.
+- `GET must return valid xml.
+- `GET` plans to accept json in future releases.
 
 <br/>
 <br/>
@@ -71,7 +72,7 @@ The [`DATABROKER`] widget is used to return a data package to be used and bound 
 <br/>
 
 ```xml
-<DATABROKER id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
+<GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
 
 <TEXT label="{UserData.username}"/>
 <TEXT label="{UserData.age}"/>
@@ -79,7 +80,7 @@ The [`DATABROKER`] widget is used to return a data package to be used and bound 
 
 ```
 ###### (*fig. a*)
-A [DATABROKER] with text bound to the data packet fields(#figb).   
+A `GET` with text bound to the data packet fields(#figb).   
 
 <br/>
 <br/>
@@ -100,7 +101,7 @@ A [DATABROKER] with text bound to the data packet fields(#figb).
 ```
 ###### (*fig. b*)
 
-The datapacket the [`DATABROKER`] is expecting.
+The data the `GET` is expecting.
 
 <br/>
 <br/>
@@ -111,7 +112,7 @@ The datapacket the [`DATABROKER`] is expecting.
 ```
 ###### (*fig. c*)
 
-A [`TEXT`]  widget reporting the status of the databroker, and a [`BUTTON`] calling the `fire()` event. 
+A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
 
 <br/>
@@ -121,9 +122,9 @@ A [`TEXT`]  widget reporting the status of the databroker, and a [`BUTTON`] call
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [DATA Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [POST Widget]()
+- [TABLE Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>
