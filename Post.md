@@ -1,6 +1,6 @@
 ## Overview
 
-The [`POSTBROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget contains a posting URL and builds a posting BODY to send data payloads.
+The `POST` widget contains a posting URL and builds a posting body to send data payloads.
 
 <br/>
 
@@ -25,7 +25,8 @@ The [`POSTBROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Ma
 
 
 ## Usage
-The [`POSTBROKER`] widget is used to post data within the [`FORM`].  
+The `POST` widget is used to automatically build a posting body within A [`FORM`] using id's, or manually inside of the framework if a `body` is specified. `POST`, like `GET`, will also create a response body that is bindable.
+  
 #### Ideals:
 - To return bindable data to inform the user.
 - To populate populable widgets like [LIST] or [SELECT].
@@ -81,7 +82,7 @@ The [`POSTBROKER`] widget is used to post data within the [`FORM`].
 </FORM>
 ```
 ###### (*fig. a*)
-An automatically built [POSTBROKER] with a sample form that will submit oncomplete.   
+An automatically built `POST` widget with a sample form that will submit oncomplete.   
 
 <br/>
 <br/>
