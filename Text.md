@@ -82,8 +82,8 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | ^^value^^ | subscript | Makes the segment subscript |
 | ^value^ | superscript | Makes the segment superscript |
 | _value_ | underline | Adds an underline to the segment. Color, type and size can be controlled. |
-| __value__ | overline | Adds an overline to the segment. Color, type and size can be controlled. |
-| ___value___ | strikethrough | Adds a strikethrough to the segment. Color, type and size can be controlled. |
+| \_\_value\_\_ | overline | Adds an overline to the segment. Color, type and size can be controlled. |
+| \_\_\_value\_\_\_ | strikethrough | Adds a strikethrough to the segment. Color, type and size can be controlled. |
 | emoji | unicode emoji | adds any unicode emoji to the text |
 
 ## Examples
