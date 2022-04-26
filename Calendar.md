@@ -9,9 +9,6 @@ The [`Calendar`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 		- [Children:](#children)
 - [Widget Attributes](#widget-attributes)
 - [Examples](#examples)
-<!--				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*fig. c*)](#fig-c) -->
 				- [(*img. a*)](#img-a)
 				- [(*img. b*)](#img-b)
 				- [(*img. c*)](#img-c)
