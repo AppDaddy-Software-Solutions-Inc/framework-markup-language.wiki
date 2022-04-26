@@ -77,14 +77,14 @@ For restrictions example see [(*fig. a*)](#fig-a)
 |---------|---------|:---:|
 | \n | newline |  | Creates a newline. |
 | \t | tab | Creates a 4 space tab. |
-| *value* | bold | Makes the segment bold. |
-| **value** | italic | Makes the segment italic |
+| \*value\* | bold | Makes the segment bold. |
+| \*\*value\*\* | italic | Makes the segment italic |
 | ^^value^^ | subscript | Makes the segment subscript |
 | ^value^ | superscript | Makes the segment superscript |
-| _value_ | underline | Adds an underline to the segment. Color, type and size can be controlled. |
+| \_value\_ | underline | Adds an underline to the segment. Color, type and size can be controlled. |
 | \_\_value\_\_ | overline | Adds an overline to the segment. Color, type and size can be controlled. |
 | \_\_\_value\_\_\_ | strikethrough | Adds a strikethrough to the segment. Color, type and size can be controlled. |
-| emoji | unicode emoji | adds any unicode emoji to the text |
+| \:name\: | markdown emoji | adds any markdown emoji to the text. [A list can be found here]https://gist.github.com/rxaviers/7360908) |
 
 ## Examples
 
