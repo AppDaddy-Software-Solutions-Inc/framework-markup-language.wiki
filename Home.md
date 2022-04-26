@@ -69,6 +69,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`FOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Footer) A footer that sits at the bottom of the page.
 * [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid) Layout items in a dynamic grid format from a prototype.
 * [`HEADER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Header) A floating or scrolling header that sits at the top of the page.
+* [`HTML`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HTML) Allows for the use of native HTML and CSS elements within the templates.
 * [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon) Insert and control the look of font based flutter icons.
 * [`IMAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image) Place an image from a URL or local source.
 * [`LIST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List) Lay items out in a list view from a protoype. 
@@ -82,6 +83,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
   - [`VIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/View)
 * [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack) Stack widgets on top of each other and precisely position them on the screen.
   - [`POSITION/POS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
+* [`SPAN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Span) Allows multiple TEXT widgets as well as other widgets to be built inline.
 * [`TABVIEW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tabview) A view that generates tabs to swap between opened templates.
 * [`FML`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Template) The outer wrapper of every page.
 * [`TEXT/TXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text) Format and insert text elements with built in styling.
