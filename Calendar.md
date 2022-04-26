@@ -37,7 +37,7 @@ The [`CALENDAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | databroker| String | n/a | |✔|
-| mode | String | n/a| WIP |✔|
+| mode | String | n/a | planning/schedule/none |✔|
 | layout| String| grid | How to display the calendar data (grid/timeline) |✔|
 | color | Color | blue | event/goal/task/reminder color | |
 | calendarcolor | Color | white | calendar basecolor |✔|
@@ -49,9 +49,10 @@ The [`CALENDAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
  - Events:
  - Countdowns/Remaining:
  - Progress Tracking:
+ - Auto Scheduling
 
 ###### (*img. a*)
-![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/CALENDAR-FIGA.png)
+![Image Example of a complete chart](https://www.smartsheet.com/sites/default/files/IC-Project-Timeline-Template.jpg)
 
 ###### (*img. b*)
 ![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/CALENDAR-FIGB.png)
