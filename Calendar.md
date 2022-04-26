@@ -55,7 +55,7 @@ The [`CALENDAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 ![Image Example of a complete chart](https://www.smartsheet.com/sites/default/files/IC-Project-Timeline-Template.jpg)
 
 ###### (*img. b*)
-![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/CALENDAR-FIGB.png)
+![Image Example of a complete chart](https://img.officetimeline.com/website/Content/images/home/ppt-slider/business-planning-roadmap.svg)
 
 
 <!--
