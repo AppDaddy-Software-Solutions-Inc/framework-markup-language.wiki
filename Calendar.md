@@ -52,9 +52,12 @@ The [`CALENDAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
  - Auto Scheduling
 
 ###### (*img. a*)
-![Image Example of a complete chart](https://www.smartsheet.com/sites/default/files/IC-Project-Timeline-Template.jpg)
+![Image Example of a complete chart](https://www.ntaskmanager.com/wp-content/uploads/2019/02/calendar-1.png)
 
 ###### (*img. b*)
+![Image Example of a complete chart](https://www.smartsheet.com/sites/default/files/IC-Project-Timeline-Template.jpg)
+
+###### (*img. c*)
 ![Image Example of a complete chart](https://img.officetimeline.com/website/Content/images/home/ppt-slider/business-planning-roadmap.svg)
 
 
