@@ -115,6 +115,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
   - [`NODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Node)
 
 ### Data UI Widgets
+* [`CALENDAR (nf)`]() A google-style calendar widget for scheduling.
 * [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) Multiple charts for data visualization.
    - [`CHART AXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
    - [`CHART SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
