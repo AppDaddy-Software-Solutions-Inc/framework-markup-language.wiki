@@ -102,7 +102,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`DRAWER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drawer)--> A custom draggable drawer that can be opened from any side of the screen.
 * [`DROP(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Drag-&-Drop) --> Make a widget or area accept draggable widgets.
 * [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input) A text input with formatters and error handling.
-* [`GESTURE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link) A non-visual wrapper to make any widget interactable. 
+* [`GESTURE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link) A non-visual wrapper to make any widget interactable through multiple actions. 
 * [`MODAL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Modal) A resizable and minimizable modal window that can be opened over the existing page.
 * [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Popover) A button that opens a context menu over its location.
 * [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio) A radio button that can only have one option selected.
