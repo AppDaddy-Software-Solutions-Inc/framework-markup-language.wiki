@@ -17,7 +17,7 @@ The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
 ## Usage
 By default `TEXT` uses the base theme and style which matches the rest of your app and is intended for outputting general text strings. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to give it its own `TEXT` element wrapper.
 
-You can use the `label` parameter for short text with regular alphanumeric characters, if you need to write a complex string with other characters wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags. [(*fig. a*)](#fig-a)
+You can use the `value` parameter for short text with regular alphanumeric characters, if you need to write a complex string with other characters wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags. [(*fig. a*)](#fig-a)
 
 #### Ideals:
  - Avoid using `theme` emphasis purposes, it should be used primarily based on the background that your `TEXT` will be on, this ensures your text design will be consistent with the rest of your application.
@@ -26,15 +26,15 @@ You can use the `label` parameter for short text with regular alphanumeric chara
 
 #### Character Restrictions:
 
-> **"** - must be inside `TEXT` element
+> **"** - must be inside `TEXT` element or escaped using &quot;
 
-> **'** - must be inside `TEXT` element
+> **'** - must be inside `TEXT` element or escaped using &apos;
 
-> **&** - must be inside `TEXT` element wrapped by `CDATA`
+> **&** - must be inside `TEXT` element wrapped by `CDATA`, or escaped using &amp;
 
-> **<** - must be inside `TEXT` element wrapped by `CDATA`
+> **<** - must be inside `TEXT` element wrapped by `CDATA`, or escaped using &lt;
 
-> **\>** - must be inside `TEXT` element wrapped by `CDATA`
+> **\>** - must be inside `TEXT` element wrapped by `CDATA`, or escaped using &gt;
 
 For restrictions example see [(*fig. a*)](#fig-a)
 
@@ -50,6 +50,8 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | style | String | bodytext2 | The style of the text, see [(*fig. b*)](#fig-b) for options | |
 | size | int | follows theme.style | font size | |
 | color | Color | follows theme.style | font color | |
+| halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | |
+| valign | string | none | Specifies the vertical line alignment of the text: baseline, middle, sub, super, top, bottom, texttop, textbottom, | |
 | bold | Boolean | follows theme.style | bold font | |
 | italic | Boolean | follows theme.style | italic font | |
 | underline | Boolean | follows theme.style | underline font | |
@@ -57,6 +59,32 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | shadowx | int | 2 | the x offset of the shadow | |
 | shadowy | int | 2 | the y offset of the shadow | |
 | shadowcolor | Color | Opaque Grey | the color of the shadow | |
+| weight | int | 2 | the y offset of the shadow | |
+| decoration | string | null | The attribute controlling the decoration: underline, strikethrough, overline. | |
+| decorationweight | double | null | The decoration weight. | |
+| decorationcolor | Color | black | the color of the decoration | |
+| decorationstyle | string | none | Specifies the style of text decorations: none, left, right, center, justify. | |
+| raw | bool | false | If the text will use inline markdown styling or not. | |
+| wordspace | double | 1.0 | Sets the space between words. | |
+| letterspace | double |  1.0 | Sets the space between individual characters. | |
+| lineheight | double | 1.0 | Specifies the height of each line independent of the font. | |
+| overflow | string | wrap | Specifies the overflow behavior of text: wrap, ellipses, fade ,clip. | |
+
+
+## Inline Styling Parameters
+
+| Name    | Type    | Description |
+|---------|---------|:---:|
+| \n | newline |  | Creates a newline. |
+| \t | tab | Creates a 4 space tab. |
+| *value* | bold | Makes the segment bold. |
+| **value** | italic | Makes the segment italic |
+| ^^value^^ | subscript | Makes the segment subscript |
+| ^value^ | superscript | Makes the segment superscript |
+| _value_ | underline | Adds an underline to the segment. Color, type and size can be controlled. |
+| __value__ | overline | Adds an overline to the segment. Color, type and size can be controlled. |
+| ___value___ | strikethrough | Adds a strikethrough to the segment. Color, type and size can be controlled. |
+| emoji | unicode emoji | adds any unicode emoji to the text |
 
 ## Examples
 
