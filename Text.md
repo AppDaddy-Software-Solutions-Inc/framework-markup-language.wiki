@@ -84,7 +84,7 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | \_value\_ | underline | Adds an underline to the segment. Color, type and size can be controlled. |
 | \_\_value\_\_ | overline | Adds an overline to the segment. Color, type and size can be controlled. |
 | \_\_\_value\_\_\_ | strikethrough | Adds a strikethrough to the segment. Color, type and size can be controlled. |
-| \:name\: | markdown emoji | adds any markdown emoji to the text. [A list can be found here](https://gist.github.com/rxaviers/7360908) |
+| \:name\: | markdown emoji | adds any markdown emoji to the text. [A list can be found here.](https://www.npmjs.com/package/emoji-store?activeTab=readme) |
 
 ## Examples
 
