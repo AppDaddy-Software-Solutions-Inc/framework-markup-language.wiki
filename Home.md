@@ -158,8 +158,8 @@ images.
 * [`TRIGGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Trigger) A case statement that can trigger events. 
 
 ### Events and Bindings
-* [`Events`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event) The events that can be called within a template.
-    * [`Eval()`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Eval) The evaluation event and its subclasses.
+* [`Events`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event) The events that can be called within a template to manipulate widgets and data.
+* [`Evaluation`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Eval) The evaluation function and its subclasses.
 * [`Global Bindings`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Global-Bindings) The bindables that are available system wide. 
 
 
