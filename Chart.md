@@ -52,6 +52,7 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 | databroker | String | n/a | Databroker for chart |✔|
 | showlegend | Boolean | true | display legend |✔|
 | legendcolor | Color | black | legend colour | |
+| legendposition | String | bottom | legend position | |
 | backgroundcolor | Color | transparent | Plot background color |✔|
 | backgroundimage | Asset | n/a | Plot background image | |
 | disablezoom | Boolean | false | prevents zooming | |
