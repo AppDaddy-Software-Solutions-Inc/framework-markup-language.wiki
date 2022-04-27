@@ -156,7 +156,7 @@ images.
 
 
 * [`VAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Variable) Create variables to store and manipulate data within tempates.
-* [`TRIGGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Trigger) A case statement that can trigger events. 
+* [`TRIGGER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Trigger) A case statement that can trigger events with or without with breaks. 
 
 ### Events and Bindings
 * [`Events`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event) The events that can be called within a template to manipulate widgets and data.
