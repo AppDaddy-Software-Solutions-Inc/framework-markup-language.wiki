@@ -144,7 +144,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`BIOMETRIC(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Biometrics)--> Capture and store facial recognition data. 
 * [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native device camera and capture 
 images.
-      * [`DETECTOR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/OCR) Use ML and harvest actionable data from image and video streams such as faces, barcodes, OCR and more.
+  - [`DETECTOR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/OCR) Use ML and harvest actionable data from image and video streams such as faces, barcodes, OCR and more.
 * [`FILE(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native filepicker and store device files.
 * [`TRANSFORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc) Do a calculation on data being returned.
   - [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc) Do a calculation on data being returned.
