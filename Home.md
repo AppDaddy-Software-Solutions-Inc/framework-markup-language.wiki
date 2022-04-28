@@ -71,7 +71,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`HEADER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Header) A floating or scrolling header that sits at the top of the page.
 * [`HTML`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HTML) Allows for the use of native HTML and CSS elements within the templates.
 * [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon) Insert and control the look of font based flutter icons.
-* [`IMAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image) Place an image from a URL or local source.
+* [`IMAGE/IMG`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image) Place an image from a URL or local source.
 * [`LIST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List) Lay items out in a list view from a protoype. 
 * [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu) A quick menu prototype for rapid UI's.
    - [`ITEM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Item)
@@ -93,7 +93,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 ### User Interaction Widgets
 * [`BREADCRUMB`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Breadcrumb) Display a breadcrumb list of visited pages.
 * [`BROWSER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Browser) Embed a webpage and navigate within the application.
-* [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button) A visually pleasing clickable element.
+* [`BUTTON/BTN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button) A visually pleasing clickable element.
 * [`CAMERA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/CameraWidget) A template embedded camera that works with mobile or webcams. Can be sized, and used with other widgets.
 * [`CHECK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) A checklist form field that returns multiple values.
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
