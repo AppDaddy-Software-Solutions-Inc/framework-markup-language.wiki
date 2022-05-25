@@ -12,7 +12,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below.
 
-```NOTE: This documentation is **NOT** compatible with versions older than **FML 1.0.0 beta** released **2022-04-01**. For documentation on alpha or forked versions, please refer to their respective wikis.```
+```NOTE: This documentation is **NOT** compatible with versions older than **FML 1.0.0 beta** released **2022-06-01**. For documentation on alpha or alternate versions, please refer to their respective wikis.```
 
 
 ### Table Of Contents
