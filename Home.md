@@ -140,7 +140,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS) Listen to the device's GPS.
 * [`MQTT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/MQTT) Communicate with activeMQ.
 * [`BEACON(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Beacon)--> Communicate with and track distances of bluetooth beacons.
-* [`LOCAL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/SQL) Access local tables on the device.
+* [`LOCAL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/SQL) Preform CRUD tasks and create local tables on the device.
 * [`BIOMETRIC(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Biometrics)--> Capture and store facial recognition data. 
 * [`CAMERA(nf)`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Camera) Access the native device camera and capture 
 images.
