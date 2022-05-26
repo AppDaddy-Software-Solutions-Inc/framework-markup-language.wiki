@@ -48,6 +48,7 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | label | String |  | The text string, which can also be put directly inside the element | |
 | theme | String | default | The theme of the text, default / primary / accent | |
 | style | String | bodytext2 | The style of the text, see [(*fig. b*)](#fig-b) for options | |
+| font | String | roboto | The font used for the text. Any google font can be named. | |
 | size | int | follows theme.style | font size | |
 | color | Color | follows theme.style | font color | |
 | halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | |
