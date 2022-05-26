@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`WS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is a custom URL that returns Web Services data that is read on the device. It can be accessed by using the url="ws:\\\\LocalHost?" in the [DATABROKER] widget.
+The [`SOCKET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) Data Widget is a URL that returns Web Services data that is read on the device.
 
 
 #### Table Of Contents  <!-- omit in toc -->
