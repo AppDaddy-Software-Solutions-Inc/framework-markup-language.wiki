@@ -60,6 +60,7 @@ To manipulate custom behavior and data dynamically within the system.
 | sound('file', 'url', 'duration(s)')  | String, string, int   | plays a sound when triggered | all |
 | id.clear()  | String   |  Clears the data from a DATA type widget.  | . |
 | id.trigger()  || Triggers the 'TRIGGER' widget.  | . |
+| id.animate(enabled)  | bool  | Animates the widget. | all |
 |||||
 |(F) quit('id', 'value')  | String |   null   | . |
 |(F) zoom('zoom')  | String   | zooms a certain amount around the coordinate given | all |
