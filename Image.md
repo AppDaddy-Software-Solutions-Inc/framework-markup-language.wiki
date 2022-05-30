@@ -50,6 +50,7 @@ The [`IMAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 | Opacity | Int | null | The opacity of the image. |
 | Width | Int/% | null | The width of the image. |
 | Height | Int/%  | null | The height of the image. |
+| Rotation| Int, +/-360°  | 0 | The rotation of the image. |
 | Fit | String  | 'none'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
 
 
