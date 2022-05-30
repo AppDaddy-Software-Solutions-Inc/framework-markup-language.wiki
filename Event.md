@@ -53,6 +53,7 @@ To manipulate custom behavior and data dynamically within the system.
 | id.stop()  | String   | Stops the process of a `DATA` type widget | 'id' |
 | wait(seconds)  | String   | waits x seconds before performing the next action in sequence | 'seconds' |
 | alert(type, 'title', 'message', 'phrase1', 'phrase2')  | Strings   | pops an alert dialog, types are 'error','info','modal','success','warning','none' | 'type' |
+| toast('message', duration)  | String, int   | Toasts a message from the bottom of the screen with a duration in seconds (3 by default). | 'type' |
 | continue(type, 'title', 'message', 'phrase1', 'phrase2')  | Strings  | pops an alert dialog with y/n options that exits the event chain if 'no' is selected | 'type' |
 | open('url', 'modal', 'transition')  | String, bool, string   | opens a url as a new window or modal, with transitions if added | 'url' |
 | id.close()  | String   | closes the window with the correstponding ID. If no id is given, it will close the first closeable widget walking up the tree. | 'windowID' |
@@ -61,6 +62,7 @@ To manipulate custom behavior and data dynamically within the system.
 | id.clear()  | String   |  Clears the data from a DATA type widget.  | . |
 | id.trigger()  || Triggers the 'TRIGGER' widget.  | . |
 | id.animate(enabled)  | bool  | Animates the widget. | all |
+| id.copy()  | bool  | Copies the value of the widget to clipboard. | all |
 |||||
 |(F) quit('id', 'value')  | String |   null   | . |
 |(F) zoom('zoom')  | String   | zooms a certain amount around the coordinate given | all |
