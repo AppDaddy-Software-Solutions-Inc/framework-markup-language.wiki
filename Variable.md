@@ -47,6 +47,7 @@ The [`VAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 | Id    | String   | null     | The id of the widget used for databinding. |
 | Value  | Int  | null     | The value of the variable, can be an eval that returns a value. |
 | Onchange  | String | null     | A string of events that will execute AFTER the value has changed. |
+| global | bool | false | Sets if the var is accessible across all templates. |
 
 
 
