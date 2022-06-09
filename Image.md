@@ -52,6 +52,7 @@ The [`IMAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 | Height | Int/%  | null | The height of the image. |
 | Rotation| Int, +/-360°  | 0 | The rotation of the image. |
 | Fit | String  | 'cover'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
+| Interactive | Bool | false | Allows for zoom/pan/rotate gestures on mobile |
 
 
 <br/>
