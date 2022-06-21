@@ -1,6 +1,9 @@
+### Card Deprecated
+#### Please use [`BOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box) with the elevated property.
+
 ## Overview
 
-The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) widget returns a raised [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) with rounded corners. The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) sizes to its children by default when not given constraints.
+The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card) widget returns a raised [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card) with rounded corners. The [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card) sizes to its children by default when not given constraints.
 
 <br/>
 
