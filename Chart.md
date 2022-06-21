@@ -31,8 +31,6 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 
 > The y axis (usually vertical) must be numeric
 
-> Requires [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) child(ren) or a global scope `DATABROKER` set as the `databroker` attribute on the chart
-
 > Requires both a [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and a [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) child
 
 > Requires [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) child(ren)
@@ -49,7 +47,6 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | type | String | cartesian | can be either 'cartesian' or 'circle' chart type|✔|
-| databroker | String | n/a | Databroker for chart |✔|
 | showlegend | Boolean | true | display legend |✔|
 | legendcolor | Color | black | legend colour | |
 | legendposition | String | bottom | legend position | |
@@ -68,42 +65,44 @@ Databroker for examples
 	</summary>
 
 	```xml
-	<SET>
-		<DATA>
-			<x>1</x> <x2>1</x2> <x3>December</x3> <y>10</y> <y2>2</y2> <y3>45</y3> 	<label>label-1</label>	<category>A</category> <color>#bcf1e2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-1</TEXT></CARD></tooltip>
-		</DATA>
-		<DATA>
-			<x>2</x> <x2>2</x2> <x3>January</x3> <y>3</y> <y2>6</y2> <y3>40</y3>	<label>label-2</label>	<category>A</category> <color>#ae2fbc</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-2</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>3</x> <x2>3</x2> <x3>February</x3> <y>5</y> <y2>10</y2> <y3>35</y3>	<label>label-3</label>	<category>B</category> <color>#2cebaf</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-3</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>4</x> <x2>4</x2> <x3>March</x3> <y>6</y> <y2>12</y2> <y3>30</y3> 	<label>label-4</label>	<category>B</category> <color>#afbea2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-4</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>5</x> <x2>5</x2> <x3>April</x3> <y>7</y> <y2>14</y2> <y3>35</y3> 	<label>label-5</label>	<category>C</category> <color>#cef34a</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-5</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>6</x> <x2>6</x2> <x3>May</x3> <y>9</y> <y2>18</y2> <y3>20</y3> 		<label>label-6</label>	<category>D</category> <color>#1ab21b</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-6</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>7</x> <x2>7</x2> <x3>June</x3> <y>7</y> <y2>14</y2> <y3>15</y3> 		<label>label-7</label>	<category>E</category> <color>yellow</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-7</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>8</x> <x2>8</x2> <x3>July</x3> <y>10</y> <y2>20</y2> <y3>10</y3> 	<label>label-8</label>	<category>F</category> <color>orange</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-8</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>9</x> <x2>9</x2> <x3>August</x3>	<y>13</y> <y2>26</y2> <y3>5</y3> 	<label>label-9</label>	<category>G</category> <color>red</color>		<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-9</TEXT></CARD></tooltip>	
-		</DATA>
-	</SET>
+	<DATA id="DB1" root="COORD" autoexecute="true">
+		<VALUE>
+			<COORD>
+				<x>1</x> <x2>1</x2> <x3>December</x3> <y>10</y> <y2>2</y2> <y3>45</y3> 	<label>label-1</label>	<category>A</category> <color>#bcf1e2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-1</TEXT></CARD></tooltip>
+			</COORD>
+			<COORD>
+				<x>2</x> <x2>2</x2> <x3>January</x3> <y>3</y> <y2>6</y2> <y3>40</y3>	<label>label-2</label>	<category>A</category> <color>#ae2fbc</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-2</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>3</x> <x2>3</x2> <x3>February</x3> <y>5</y> <y2>10</y2> <y3>35</y3>	<label>label-3</label>	<category>B</category> <color>#2cebaf</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-3</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>4</x> <x2>4</x2> <x3>March</x3> <y>6</y> <y2>12</y2> <y3>30</y3> 	<label>label-4</label>	<category>B</category> <color>#afbea2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-4</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>5</x> <x2>5</x2> <x3>April</x3> <y>7</y> <y2>14</y2> <y3>35</y3> 	<label>label-5</label>	<category>C</category> <color>#cef34a</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-5</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>6</x> <x2>6</x2> <x3>May</x3> <y>9</y> <y2>18</y2> <y3>20</y3> 		<label>label-6</label>	<category>D</category> <color>#1ab21b</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-6</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>7</x> <x2>7</x2> <x3>June</x3> <y>7</y> <y2>14</y2> <y3>15</y3> 		<label>label-7</label>	<category>E</category> <color>yellow</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-7</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>8</x> <x2>8</x2> <x3>July</x3> <y>10</y> <y2>20</y2> <y3>10</y3> 	<label>label-8</label>	<category>F</category> <color>orange</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-8</TEXT></CARD></tooltip>	
+			</COORD>
+			<COORD>
+				<x>9</x> <x2>9</x2> <x3>August</x3>	<y>13</y> <y2>26</y2> <y3>5</y3> 	<label>label-9</label>	<category>G</category> <color>red</color>		<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-9</TEXT></CARD></tooltip>	
+			</COORD>
+		</VALUE>
+	</DATA>
 	```
 </details>
 
 ###### (*fig. a*)
 Basic Cartesian Chart Wrapper
 ```xml
-<CHART id="graph-A" type="cartesian" databroker="DB1" showlegend="true" legendcolor="green" backgroundcolor="#cdcfd1">
+<CHART id="graph-A" type="cartesian" showlegend="true" legendcolor="green" backgroundcolor="#cdcfd1">
     <XAXIS ... />
     <YAXIS ... />
     <SERIES ... />
@@ -115,7 +114,7 @@ Basic Cartesian Chart Wrapper
 Example of a full chart, for visualization see [*img. b*](#img-b)
 Chart:
 ```xml
-<CHART id="testchart" type="cartesian" databroker="DB1" backgroundcolor="#FFFF99" showlegend="false" legendcolor="black">
+<CHART id="testchart" type="cartesian" backgroundcolor="#FFFF99" showlegend="false" legendcolor="black">
 	<XAXIS type="category" title="X"  fontsize="18" fontcolor="blue" gridcolor="black" interval="1" labelrotation="-45" />
 	<YAXIS type="numeric"  title="Y" fontsize="18" fontcolor="blue" gridcolor="blue" interval="2" /> 
 	<SERIES name="Line Series" type="line" databroker="DB1" x="{x3}" y="{y}" color="red" />
