@@ -30,7 +30,7 @@ The BOX is a [`DECORATIVE WIDGET`] and a [`LAYOUT WIDGET`] used to hold multiple
 #### Ideals:
 - To hold children.
 - To create aesthetic boundaries. 
-- To allow overflow of children.
+- To add a decorative wrapper.
 
 #### Restrictions:
 - If trying to create whitespace between widgets, or around individual widgets consider the [`PAD`] widget.
