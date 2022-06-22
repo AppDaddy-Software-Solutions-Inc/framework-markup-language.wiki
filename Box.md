@@ -25,12 +25,12 @@ The `BOX` widget returns a box to hold its children. By default, the `BOX` has n
 
 
 ## Usage
-The BOX is a [`LAYOUT WIDGET`] used to hold multiple children in a specified layout, and to create aesthetic divisions in the UI. 
+The BOX is a [`DECORATIVE WIDGET`] and a [`LAYOUT WIDGET`] used to hold multiple children in a specified layout, and to create aesthetic divisions in the UI. 
 
 #### Ideals:
 - To hold children.
 - To create aesthetic boundaries. 
-- To allow overflow of children.
+- To add a decorative wrapper.
 
 #### Restrictions:
 - If trying to create whitespace between widgets, or around individual widgets consider the [`PAD`] widget.
