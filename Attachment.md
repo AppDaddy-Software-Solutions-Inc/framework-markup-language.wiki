@@ -97,7 +97,7 @@ An example of [`ATTACHMENT`](https://github.com/AppDaddy-Software-Solutions-Inc/
 <br/>
 <br/>
 
-![Attachment Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/ATTACHMENT-figa.png)
+![Attachment Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/ATTACHMENT-figa.png)
 ###### (*img. a*)
 
 

@@ -62,7 +62,7 @@ The default behavior of breadcrumb.
 ```
 ###### (*fig. a*)
 
-![Breadcrumb Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/BREADCRUMB-figa.png)
+![Breadcrumb Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/BREADCRUMB-figa.png)
 ###### (*img. a*)
 
 ['BREADCRUMB'] within a parent that imposes constraints, stretching the breadcrumb
@@ -76,7 +76,7 @@ The default behavior of breadcrumb.
 ###### (*fig. b*)
 
 
-![BREADCRUMB Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/BREADCRUMB-figb.png)
+![BREADCRUMB Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/BREADCRUMB-figb.png)
 ###### (*img. b*)
 
 

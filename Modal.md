@@ -24,7 +24,7 @@ The `MODAL` widget opens a overlay panel that acts as a 'call-to-action' for the
 
 ### Examples
 ###### View
-![Modal](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/mdoal.png)
+![Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/mdoal.png)
 
 ###### Template
 ```xml

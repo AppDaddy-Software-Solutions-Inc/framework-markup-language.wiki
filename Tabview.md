@@ -98,7 +98,7 @@ A [`TABVIEW`] with its [TAB] to be opened initially. The [`TABVIEW`] is nested w
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/TABVIEW-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/TABVIEW-figa.png)
 ###### (*img. a*)
 
 <br/>

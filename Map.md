@@ -89,7 +89,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 <br/>
 <br/>
 
-![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/MAP-figa.png)
+![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/MAP-figa.png)
 ###### (*img. a*)
 
 

@@ -89,7 +89,7 @@ A SELECT returning databroker values that is searchable.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/SELECT-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SELECT-figa.png)
 ###### (*img. a*)
 
 
@@ -112,7 +112,7 @@ A `SELECT` with hardcoded `OPTION`s that is not searchable and its width to defa
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/SELECT-figb.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SELECT-figb.png)
 ###### (*img. b*)
 
 

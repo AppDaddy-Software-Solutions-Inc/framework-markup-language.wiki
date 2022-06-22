@@ -27,7 +27,7 @@ The `SPEECH` widget inputs from the microphone and determines speech into text.
 ### Examples
 ###### View
 STT
-![Speech To Text](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/STT.png)
+![Speech To Text](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/STT.png)
 
 ###### Model
 ```xml

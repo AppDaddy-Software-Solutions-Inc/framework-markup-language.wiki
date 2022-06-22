@@ -70,7 +70,7 @@ A multiline [`TOOLTIP`] around an [`ICON`].
 <br/>
 <br/>
 
-![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/TOOLTIP-figa.png)
+![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/TOOLTIP-figa.png)
 ###### (*img. a*)
 
 

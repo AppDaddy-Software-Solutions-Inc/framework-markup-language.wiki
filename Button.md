@@ -154,7 +154,7 @@ __*only required for Stateful buttons__
 ###### (*img. a*)
 > Flat Button
 
-![Flat Button](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/flat-btn.png)
+![Flat Button](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/flat-btn.png)
 ```xml
 <ROW>
     <PADDING all="50">
@@ -183,7 +183,7 @@ __*only required for Stateful buttons__
 ###### (*img. b*)
 > Raised Button
 
-![Raised Button](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/raised-btn.png)
+![Raised Button](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/raised-btn.png)
 ```xml
 <BUTTON onclick="event?param=value" label="Search" color="blue" type="raised">
     <ICON color="white" icon="search"/>
@@ -196,7 +196,7 @@ __*only required for Stateful buttons__
 ###### (*img. c*)
 > Outline Button
 
-![Outline Button](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/outline-btn.png)
+![Outline Button](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/outline-btn.png)
 ```xml
 <SHAPE width="200" height="200" color="red">
     <PADDING all="50">
@@ -211,7 +211,7 @@ __*only required for Stateful buttons__
 ###### (*img. d*)
 > Icon Button
 
-![Icon Button](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/icon-btn.png)
+![Icon Button](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/icon-btn.png)
 ```xml
 <BUTTON type="icon">
     <COLUMN height="56" valign="end">
@@ -233,7 +233,7 @@ __*only required for Stateful buttons__
 ###### (*img. e*)
 > Floating Action Button
 
-![FAB Button](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/fab-btn.png)
+![FAB Button](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/fab-btn.png)
 ```xml
 <SHAPE type="box" radius="100" color="green">
     <PADDING all="22">
@@ -253,7 +253,7 @@ _WIP__
 ###### (*img. f*)
 > Toggle Flat Button
 
-![Toggle State Button](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/toggle-btn.png)
+![Toggle State Button](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/toggle-btn.png)
 ```xml
 <BUTTON state="off">
     <STATE id="on" onclick="set?state=off,show?modal=m1" type="flat" color="transparent" width="100">

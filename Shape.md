@@ -57,7 +57,7 @@ Any but will require a self-constrained layout
 <br/> 
 
 
-![Shapes on a Canvas forming a joystick](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/SHAPE.png)
+![Shapes on a Canvas forming a joystick](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/SHAPE.png)
 ###### (*img. a*)
 
 

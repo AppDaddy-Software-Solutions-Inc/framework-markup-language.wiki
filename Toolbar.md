@@ -93,7 +93,7 @@ Any but aligns best with single function interactive widgets, ie [`BUTTON`](http
 
 ###### (*img. a*)
 Here is a canvas page with a sheet button positioned at the bottom
-![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/TOOLBAR-FIGA.png)
+![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/TOOLBAR-FIGA.png)
 
 ### Other Widgets You May Find Useful
 - [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)  

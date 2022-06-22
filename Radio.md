@@ -75,7 +75,7 @@ A [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
  
 
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/RADIO-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/RADIO-figa.png)
 ###### (*img. a*)
 
 

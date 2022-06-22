@@ -55,7 +55,7 @@ An XML example showing a [`BROWSER`](https://github.com/AppDaddy-Software-Soluti
 </BROWSER>
 ```
 ###### (*fig. a*)
-![Browser Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/BROWSER-figa.png)
+![Browser Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/BROWSER-figa.png)
 ###### (*img. a*)
 
 ['BROWSER'] with added constraints. 
@@ -71,7 +71,7 @@ An XML example showing a [`BROWSER`](https://github.com/AppDaddy-Software-Soluti
 ```
 ###### (*fig. b*)
 
-![Browser Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/BROWSER-figb.png)
+![Browser Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/BROWSER-figb.png)
 ###### (*img. b*)
 <br/>
 <br/>

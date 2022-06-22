@@ -8,13 +8,16 @@ The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 
 #### Table Of Contents
 
-- [Checkbox Attributes](#checkboxattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
+- [Overview](#overview)
+    - [Table Of Contents](#table-of-contents)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Container Attributes](#container-attributes)
+- [Examples](#examples)
+        - [(*fig. a*)](#fig-a)
+        - [(*img. a*)](#img-a)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 
@@ -42,7 +45,7 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget). |
+| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget). |
 | value        | String   | null   | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | defaultvalue        | String   | null   | The default value of the widget if selection of a value is null or empty. |
 | width        | Int / %   | null   | The width of the widgets text field. |
@@ -74,9 +77,8 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
  
 
 
-![Checkbox Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/main/doc/img/CHECKBOX-figa.png)
+![Checkbox Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHECKBOX-figa.png)
 ###### (*img. a*)
-
 
 
 <br/>

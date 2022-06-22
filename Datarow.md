@@ -171,7 +171,7 @@ Image example, see [img. a](#img-a)
 ```
 
 ###### (*img. a*)
-![Datarow](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/DATAROW-FIGA.png)
+![Datarow](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/DATAROW-FIGA.png)
 
 ### Other Widgets You May Find Useful
 - [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table)

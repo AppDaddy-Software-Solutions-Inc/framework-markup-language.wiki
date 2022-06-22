@@ -31,7 +31,7 @@ The `ITEM` widget creates a menu tile in the template model of [`MENU`](https://
 
 ### Examples
 ###### View
-![Items within a Menu](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/ITEM-mobile.png)
+![Items within a Menu](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/ITEM-mobile.png)
 
 ###### Model
 ```xml

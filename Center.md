@@ -62,7 +62,7 @@ An XML example of an [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc
 ```
 ###### (*fig. a*)
 
-![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/CENTER-figa.png)
+![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/CENTER-figa.png)
 
 ###### (*img. a*)
 

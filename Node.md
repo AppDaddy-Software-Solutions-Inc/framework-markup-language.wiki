@@ -77,7 +77,7 @@ A [`NODE`] with nested subnodes, and custom icons that override the example in [
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/TREEVIEW-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/TREEVIEW-figa.png)
 
 ###### (*img. a*)
 <br/>

@@ -60,7 +60,7 @@ Any
 
 ###### (*img. a*)
 Canvas page with a sheet button positioned at the bottom, shown open/closed
-![SHEET](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/SHEET-FIGA.png)
+![SHEET](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/SHEET-FIGA.png)
 
 ### Other Widgets You May Find Useful
 - [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button) 

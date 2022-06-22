@@ -82,7 +82,7 @@ A [`DATACOLUMN`] with an [`CELL`] and a [`HEADER`] with an icon.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/DATACOLUMN-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/DATACOLUMN-figa.png)
 ###### (*img. a*)
 
 <br/>

@@ -129,7 +129,7 @@ A [`SELECT`] with hardcoded [`OPTION`] widgets, a LABEL wrapper, and an [`ICON`]
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/OPTION-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/OPTION-figa.png)
 
 ###### (*img. a*)
 <br/>
@@ -151,7 +151,7 @@ A [`CHECKBOX`] with multiple [`OPTION`] widgets.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/OPTION-figb.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/OPTION-figb.png)
 
 ###### (*img. b*)
 <br/>
@@ -174,7 +174,7 @@ A [`RADIO`] with multiple [`OPTION`] widgets.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/RADIO-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/RADIO-figa.png)
 
 ###### (*img. c*)
 <br/>
@@ -193,7 +193,7 @@ A [`SELECT`] with [`OPTION`] widgets populated by a databroker.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/OPTION-figd.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/OPTION-figd.png)
 
 ###### (*img. d*)
 <br/>

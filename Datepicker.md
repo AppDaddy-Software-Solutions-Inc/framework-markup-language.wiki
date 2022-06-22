@@ -70,7 +70,7 @@ A [`DATEPICKER`] that is opened.
 <br/>
 <br/>
 
-![Datepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/DATEPICKER-figa.png)
+![Datepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/DATEPICKER-figa.png)
 ###### (*img. a*)
 
 

@@ -65,7 +65,7 @@ An XML example of a card with [`INPUT`](https://github.com/AppDaddy-Software-Sol
 ```
 ###### (*fig. a*)
 
-![Card Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/CARD-figa.png)
+![Card Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/CARD-figa.png)
 ###### (*img. a*)
 
 Default behavior of ['CARD'](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget).
@@ -81,7 +81,7 @@ Default behavior of ['CARD'](https://github.com/AppDaddy-Software-Solutions-Inc/
 ```
 ###### (*fig. b*)
 
-![Card Example](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/CARD-figb.png)
+![Card Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/CARD-figb.png)
 ###### (*img. a*)
 
 <br/>

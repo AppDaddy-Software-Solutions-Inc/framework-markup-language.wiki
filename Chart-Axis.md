@@ -76,7 +76,7 @@ N/a
 
 ###### (*img. a*)
 Template: [(*fig. a*)](#fig-a)
-![Chart](https://github.com/AppDaddy-Software-Solutions-Inc/CORE-Wiki/blob/master/doc/img/CHART-FIGB.png)
+![Chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/CHART-FIGB.png)
 
 ### Other Widgets You May Find Useful
 - [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) 
