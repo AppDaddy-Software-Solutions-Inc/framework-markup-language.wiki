@@ -196,7 +196,7 @@ Image example, see [img. a](#img-a)
 ```
 
 ###### (*img. a*)
-![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TABLE-FIGA.gif)
+![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/TABLE-FIGA.gif)
 
 ### Other Widgets You May Find Useful
 - [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)

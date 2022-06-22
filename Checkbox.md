@@ -77,7 +77,7 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
  
 
 
-![Checkbox Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHECKBOX-figa.png)
+![Checkbox Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHECKBOX-figa.png)
 ###### (*img. a*)
 
 

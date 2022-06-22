@@ -43,7 +43,7 @@ n/a
 
 ## Examples
 
-![Alarm Example from code below](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ALARM-FIGA.png)
+![Alarm Example from code below](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/ALARM-FIGA.png)
 ###### (*img. a*)
 ```xml
 <T>

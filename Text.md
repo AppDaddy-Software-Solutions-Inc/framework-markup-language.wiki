@@ -130,7 +130,7 @@ For restrictions example see [(*fig. a*)](#fig-a)
 see [(*img. b*)](#img-a)
 
 ###### (*img. b*)
-![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TEXT-IMGA.png)
+![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/TEXT-IMGA.png)
 
 see [(*fig. b*)](#fig-b)
 

@@ -120,7 +120,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 ### Series tooltips
 
 ###### (*img. 1a*)
-![Chart with Tooltips](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG1a.png)
+![Chart with Tooltips](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG1a.png)
 
 ###### (*fig. 1a*)
 ```xml
@@ -192,7 +192,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 #### **fastline**
 
 ###### (*img. 2b*)
-![Fastline chart w/ 2 series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2a.png)
+![Fastline chart w/ 2 series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2a.png)
 
 ###### (*fig. 2a*)
 The fastline series is a type to use for chart series containing large datasets, it improves performance at the cost of interactivity and customization. A fastline chart should not contain any other attributes. 
@@ -204,7 +204,7 @@ The fastline series is a type to use for chart series containing large datasets,
 #### **bar**
 
 ###### (*img. 2b*)
-![Barchart w/ 3 series across x value](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2b.png)
+![Barchart w/ 3 series across x value](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2b.png)
 
 ###### (*fig. 2b*)
 ```xml
@@ -240,7 +240,7 @@ The fastline series is a type to use for chart series containing large datasets,
 #### **stackedbar / percentstackedbar**
 
 ###### (*img. 2c*)
-![stackedbar / percentstackedbar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2c.png)
+![stackedbar / percentstackedbar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2c.png)
 
 ###### (*fig. 2c*)
 ```xml
@@ -263,7 +263,7 @@ The fastline series is a type to use for chart series containing large datasets,
 #### **sidebar**
 
 ###### (*img. 2d*)
-![sidebar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2d.png)
+![sidebar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2d.png)
 
 ###### (*fig. 2d*)
 ```xml
@@ -280,7 +280,7 @@ Axis setup is just like every other chart, sidebar will swap them the same as it
 #### **plot**
 
 ###### (*img. 2e*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2e.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2e.png)
 
 ###### (*fig. 2e*)
 ```xml
@@ -292,7 +292,7 @@ Another good example utilizing plot in a mixed series chart can be see [here](#f
 #### **label**
 
 ###### (*img. 2f*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2f.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2f.png)
 
 ###### (*fig. 2f*)
 Plot series included in example for demonstration purposes
@@ -304,7 +304,7 @@ Plot series included in example for demonstration purposes
 #### **line**
 
 ###### (*img. 2g*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2g.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2g.png)
 
 ###### (*fig. 2g*)
 Plot series included in example for demonstration purposes
@@ -348,12 +348,12 @@ Plot series included in example for demonstration purposes
 ```
 
 ###### (*img. 2h*)
-![Area & Spline](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2h.png)
+![Area & Spline](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG2h.png)
 
 #### **pie**
 
 ###### (*img. 3a*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3a.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG3a.png)
 
 ###### (*fig. 3a*)
 ```xml
@@ -363,7 +363,7 @@ Plot series included in example for demonstration purposes
 #### **doughnut**
 
 ###### (*img. 3b*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3b.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG3b.png)
 
 ###### (*fig. 3b*)
 ```xml
@@ -373,7 +373,7 @@ Plot series included in example for demonstration purposes
 #### **explodedpie**
 
 ###### (*img. 3c*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3c.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG3c.png)
 
 ###### (*fig. 3c*)
 ```xml
@@ -383,7 +383,7 @@ Plot series included in example for demonstration purposes
 #### **explodeddoughnut**
 
 ###### (*img. 3d*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3d.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG3d.png)
 
 ###### (*fig. 3d*)
 ```xml
@@ -393,7 +393,7 @@ Plot series included in example for demonstration purposes
 #### **radialbar**
 
 ###### (*img. 3e*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3e.png)
+![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIG3e.png)
 
 ###### (*fig. 3e*)
 ```xml
@@ -404,7 +404,7 @@ Plot series included in example for demonstration purposes
 ### Chart Graphics
 
 ###### (*img. 1a*)
-![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIGA.png)
+![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIGA.png)
 
 
 ### Other Widgets You May Find Useful:
