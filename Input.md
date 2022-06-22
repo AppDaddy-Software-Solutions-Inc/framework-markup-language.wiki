@@ -119,7 +119,7 @@ The [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 ###### (*fig. a*)
 12 different inputs using an assortment of `INPUT` `attributes` to test visually and interactively how each works.  
 
-![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/INPUT-figa.png)
+![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/INPUT-figa.png)
 ###### (*img. a*)
 
 ### Other Pages You May Find Useful:

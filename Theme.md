@@ -7,7 +7,7 @@
 ```
 
 **NEW SCHEME** (blue)
-![](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/Flutter%20Theming.png)
+![](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Flutter%20Theming.png)
 
 Theme Attributes:
 

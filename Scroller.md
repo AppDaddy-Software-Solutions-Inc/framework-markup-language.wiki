@@ -77,7 +77,7 @@ A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`
 <br/>
 <br/>
 
-![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/SCROLLER-figa.png)
+![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SCROLLER-figa.png)
 ###### (*img. a*)
 
 

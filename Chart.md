@@ -153,10 +153,10 @@ Utilizing Chart's Stack we can position a 'zoom-to-full' button
 ```
 
 ###### (*img. a*)
-![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIGA.png)
+![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIGA.png)
 
 ###### (*img. b*)
-![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/CHART-FIGB.png)
+![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIGB.png)
 
 
 <!--

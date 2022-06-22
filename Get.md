@@ -85,7 +85,7 @@ A `GET` with text bound to the data packet fields(#figb).
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/main/doc/img/DATABROKER-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATABROKER-figa.png)
 ###### (*img. a*)
 
 
