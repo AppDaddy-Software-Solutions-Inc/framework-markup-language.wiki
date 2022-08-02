@@ -8,6 +8,7 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 		- [Restrictions:](#restrictions)
 		- [Children:](#children)
 - [Widget Attributes](#widget-attributes)
+- [DataPoint Selection Binding](#datapoint-selection-binding)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*fig. b*)](#fig-b)
@@ -25,13 +26,15 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
  - Ambiguity should be kept to a minimum through legends and labels
 
 #### Restrictions: 
-> Multi series graphs must be `type="cartesian"`
+> type="pie" is required for pie charts, pie charts can only have 1 series
+
+> Stacked/Grouped Bar charts only work if every series is type='bar' and the X Axis type must be category 
 
 > Series data sets must be of at least size 2 {x, y} to plot
 
-> The y axis (usually vertical) must be numeric
+> The y axis (sometimes referred to as the measure axis and usually vertical) must be numeric
 
-> Requires both a [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and a [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) child
+> Requires both an [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and a [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) child
 
 > Requires [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) child(ren)
 
@@ -46,67 +49,79 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| type | String | cartesian | can be either 'cartesian' or 'circle' chart type|✔|
-| showlegend | Boolean | true | display legend |✔|
-| legendcolor | Color | black | legend colour | |
-| legendposition | String | bottom | legend position | |
-| backgroundcolor | Color | transparent | Plot background color |✔|
-| backgroundimage | Asset | n/a | Plot background image | |
-| disablezoom | Boolean | false | prevents zooming | |
+| id | String | n/a | id of the chart |✔|
+| type | String | n/a | pie/cartesian, leave blank unless pie | |
+| showlegend | String | bottom | display legend (can be set false) top / bottom /left / right | |
+| horizontal | bool | false | Swap the orientation of the axis | |
+| animated | bool | false | animates the chart | |
 
+## DataPoint Selection Binding
+You can bind to the selected point data which updates each time a user selects a new data point by: `{mychartid.selected.mydatafieldkey}`
 
+You can also bind to the selected series id with the data field key: `series` ex: `{mychartid.selected.series}` 
 
 ## Examples
 
 Databroker for examples
 <details>
 	<summary> 
-		DB1 return dataset (click to expand)
+		DB1 DATA (click to expand)
 	</summary>
 
 	```xml
-	<DATA id="DB1" root="COORD" autoexecute="true">
-		<VALUE>
+<DATA id="DB1" autoexecute="true">
+	<VALUE>
+		<![CDATA[<SET>
 			<COORD>
-				<x>1</x> <x2>1</x2> <x3>December</x3> <y>10</y> <y2>2</y2> <y3>45</y3> 	<label>label-1</label>	<category>A</category> <color>#bcf1e2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-1</TEXT></CARD></tooltip>
+				<x>1</x> <x2>January</x2> <x3>2010-07-20 20:18:04Z</x3> <y>3</y> <y2>1</y2>	
 			</COORD>
 			<COORD>
-				<x>2</x> <x2>2</x2> <x3>January</x3> <y>3</y> <y2>6</y2> <y3>40</y3>	<label>label-2</label>	<category>A</category> <color>#ae2fbc</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-2</TEXT></CARD></tooltip>	
+				<x>2</x> <x2>February</x2> <x3>2011-07-20 20:18:04Z</x3> <y>5</y> <y2>3</y2>
 			</COORD>
 			<COORD>
-				<x>3</x> <x2>3</x2> <x3>February</x3> <y>5</y> <y2>10</y2> <y3>35</y3>	<label>label-3</label>	<category>B</category> <color>#2cebaf</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-3</TEXT></CARD></tooltip>	
+				<x>3</x> <x2>March</x2> <x3>2012-07-20 20:18:04Z</x3> <y>4</y> <y2>2</y2>
 			</COORD>
 			<COORD>
-				<x>4</x> <x2>4</x2> <x3>March</x3> <y>6</y> <y2>12</y2> <y3>30</y3> 	<label>label-4</label>	<category>B</category> <color>#afbea2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-4</TEXT></CARD></tooltip>	
+				<x>4</x> <x2>April</x2> <x3>2013-07-20 20:18:04Z</x3> <y>8</y> <y2>6</y2>
 			</COORD>
 			<COORD>
-				<x>5</x> <x2>5</x2> <x3>April</x3> <y>7</y> <y2>14</y2> <y3>35</y3> 	<label>label-5</label>	<category>C</category> <color>#cef34a</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-5</TEXT></CARD></tooltip>	
+				<x>5</x> <x2>May</x2> <x3>2014-07-20 20:18:04Z</x3> <y>7</y> <y2>9</y2>
 			</COORD>
 			<COORD>
-				<x>6</x> <x2>6</x2> <x3>May</x3> <y>9</y> <y2>18</y2> <y3>20</y3> 		<label>label-6</label>	<category>D</category> <color>#1ab21b</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-6</TEXT></CARD></tooltip>	
+				<x>6</x> <x2>June</x2> <x3>2015-07-20 20:18:04Z</x3> <y>7</y> <y2>5</y2>
 			</COORD>
 			<COORD>
-				<x>7</x> <x2>7</x2> <x3>June</x3> <y>7</y> <y2>14</y2> <y3>15</y3> 		<label>label-7</label>	<category>E</category> <color>yellow</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-7</TEXT></CARD></tooltip>	
+				<x>7</x> <x2>July</x2> <x3>2016-07-20 20:18:04Z</x3> <y>10</y> <y2>8</y2>
 			</COORD>
 			<COORD>
-				<x>8</x> <x2>8</x2> <x3>July</x3> <y>10</y> <y2>20</y2> <y3>10</y3> 	<label>label-8</label>	<category>F</category> <color>orange</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-8</TEXT></CARD></tooltip>	
+				<x>8</x> <x2>August</x2> <x3>2017-07-20 20:18:04Z</x3> <y>11</y> <y2>13</y2>
 			</COORD>
 			<COORD>
-				<x>9</x> <x2>9</x2> <x3>August</x3>	<y>13</y> <y2>26</y2> <y3>5</y3> 	<label>label-9</label>	<category>G</category> <color>red</color>		<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-9</TEXT></CARD></tooltip>	
+				<x>9</x> <x2>September</x2> <x3>2018-07-20 20:18:04Z</x3> <y>10</y> <y2>8</y2>
 			</COORD>
-		</VALUE>
-	</DATA>
+			<COORD>
+				<x>10</x> <x2>October</x2> <x3>2019-07-20 20:18:04Z</x3> <y>9</y> <y2>7</y2>
+			</COORD>
+			<COORD>
+				<x>11</x> <x2>November</x2> <x3>2020-07-20 20:18:04Z</x3> <y>11</y> <y2>9</y2>
+			</COORD>
+			<COORD>
+				<x>12</x> <x2>December</x2> <x3>2021-07-20 20:18:04Z</x3> <y>14</y> <y2>12</y2>
+			</COORD>
+		</SET>]]>
+	</VALUE>
+</DATA>
 	```
 </details>
 
 ###### (*fig. a*)
 Basic Cartesian Chart Wrapper
 ```xml
-<CHART id="graph-A" type="cartesian" showlegend="true" legendcolor="green" backgroundcolor="#cdcfd1">
-    <XAXIS ... />
-    <YAXIS ... />
-    <SERIES ... />
-    <SERIES ... />
+<CHART id="testbarchart" showlegend="bottom">
+	<XAXIS type="time" format="yyyy/MM/dd" title="Date" labelrotation="-45" fontsize="14" fontcolor="#666666" gridcolor="#3a3a3a" interval="1" />
+	<YAXIS type="numeric" title="Amount" fontsize="14" fontcolor="#666666" gridcolor="#3a3a3a" interval="2" />
+	<SERIES id="s1" name="Bar Time Series 1" type="bar" data="DB1" x="{data.x3}" y="{data.y}" color="lightblue" stroke="1" labeled="true" />
+	<SERIES id="s2" name="Bar Time Series 2" type="bar" data="DB1" x="{data.x3}" y="{data.y2}" color="blue" stroke="1" />
 </CHART>
 ```
 
