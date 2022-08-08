@@ -61,7 +61,7 @@ You can bind to the selected point data which updates each time a user selects a
 You can also bind to the selected series id with the data field key: `series` ex: `{mychartid.selected.series}` 
 
 ## Examples
-[Examples](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series#examples
+[Examples](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series#examples)
 
 ### Other Widgets You May Find Useful:
 - [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
