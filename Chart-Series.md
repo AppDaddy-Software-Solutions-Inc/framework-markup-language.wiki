@@ -112,6 +112,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 -----
 
 #### Pie Series Examples
+![Pie Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartpie.png)
 ```xml
 <CHART id="testchart" type="pie" showlegend="bottom">
 	<XAXIS type="category" title="Month" />
@@ -121,6 +122,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 ```
 -----
 #### Line Series Examples
+![Line Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartline.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
 	<XAXIS type="String" title="Month" />
