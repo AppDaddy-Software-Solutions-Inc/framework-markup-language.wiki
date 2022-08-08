@@ -10,11 +10,6 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 - [Widget Attributes](#widget-attributes)
 - [DataPoint Selection Binding](#datapoint-selection-binding)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*fig. c*)](#fig-c)
-				- [(*img. a*)](#img-a)
-				- [(*img. b*)](#img-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
