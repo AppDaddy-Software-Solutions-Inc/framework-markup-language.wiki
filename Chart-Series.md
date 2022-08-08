@@ -29,12 +29,12 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
  - Name each series so it can be clearly displayed in the legend.
 
 #### Restrictions: 
-> A pie chart type `CHART` can only have a single `SERIES` child
-> A bar chart type can only have multiple series if each series defines how to stack and/or group them together
-> The y value(s) must be a numeric data type
-> `SERIES` requires an assigned `data` attribute to reference and plot data
-> If the `XAXIS` is a type of time and there is multiple bar series, they cannot be stacked, only grouped.
-> If the `XAXIS` is a type of time and you have a bar series it is not possible to show labels.
+- A pie chart type `CHART` can only have a single `SERIES` child
+- A bar chart type can only have multiple series if each series defines how to stack and/or group them together
+- The y value(s) must be a numeric data type
+- `SERIES` requires an assigned `data` attribute to reference and plot data
+- If the `XAXIS` is a type of time and there is multiple bar series, they cannot be stacked, only grouped.
+- If the `XAXIS` is a type of time and you have a bar series it is not possible to show labels.
 
 ## Widget Attributes
 
@@ -106,7 +106,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
     </DATA>
 </details>
 
-> All figures below are shown derived from this data for consistency.
+> All figures shown below are derived from this data for consistency.
  
 
 -----
@@ -119,7 +119,6 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	<SERIES name="Pie Series 1" type="pie" data="DB1" x="{data.x2}" y="{data.y2}" label="${data.y2}" />
 </CHART>
 ```
-
 -----
 #### Line Series Examples
 ```xml
@@ -131,7 +130,6 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	<SERIES id="ls3" name="Line Series 3" type="line" data="DB1" x="{data.x2}" y="={data.y} - 1" color="={data.y} &lt; {data.y2} ? 'red' : 'white'" showline="false" radius="3.5"/>
 </CHART>
 ```
-
 -----
 #### Bar Series Examples
 
@@ -144,6 +142,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 		<SERIES id="s1" name="Bar Series 1" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y}" color="lightblue" />
 	</CHART>
 ```
+-----
 ###### Combination Bar Series
 ![Combination Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartcombination.png)
 ```xml
@@ -154,7 +153,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	<SERIES id="ls1" name="Line Series 1" type="line" data="DB1" x="={data.x} - 1" y="{data.y2}" color="red" stroke="2" showarea="true" showpoints="false" />
 </CHART>
 ```
-
+-----
 ###### Grouped Bar Series
 ![Grouped Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedbar.png)
 ```xml
@@ -165,6 +164,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	<SERIES id="s2" name="Bar Series 2" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y2}" color="blue" />
 </CHART>
 ```
+-----
 ###### Stacked Bar Series
 ![Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartstackedbar.png)
 ```xml
@@ -175,7 +175,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	<SERIES id="s2" name="Bar Series 2" stack="1" type="bar" data="DB1" x="{data.x2}" y="{data.y2}" color="blue" label="{data.y2}" labeled="true" />
 </CHART>
 ```
-
+-----
 ###### Grouped & Stacked Bar Series
 ![Grouped Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedstackedbar.png)
 ```xml
@@ -190,7 +190,6 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	<SERIES stack="2" group="4" name="Bar Series 6" type="bar" data="DB1" x="{data.x}" y="{data.y2}" color="lightgreen" stroke="1" />
 </CHART>
 ```
-
 -----
 
 
