@@ -1,83 +1,24 @@
 ## Overview  <!-- omit in toc -->
-The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) element depicts a dataset related to the [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and/or [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. The `SERIES` element is the most adjustable as it dynamically displays data within the Chart's Axes and has a variety of ways to output to the plot.
-
+The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) element depicts a dataset related to the [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and/or [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. The `SERIES` element is the most visually customizable with lots of ways to configure how each data point int he series will be displayed.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
-			- [Cartesian Series Types:](#cartesian-series-types)
-			- [Circular Series Types:](#circular-series-types)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-		- [Children:](#children)
 - [Widget Attributes](#widget-attributes)
 - [Examples](#examples)
-	- [Series tooltips](#series-tooltips)
-				- [(*img. 1a*)](#img-1a)
-				- [(*fig. 1a*)](#fig-1a)
-	- [Series types](#series-types)
-				- [(*fig. 1b*)](#fig-1b)
-		- [**fastline**](#fastline)
-				- [(*img. 2b*)](#img-2b)
-				- [(*fig. 2a*)](#fig-2a)
-		- [**bar**](#bar)
-				- [(*img. 2b*)](#img-2b-1)
-				- [(*fig. 2b*)](#fig-2b)
-		- [**stackedbar / percentstackedbar**](#stackedbar--percentstackedbar)
-				- [(*img. 2c*)](#img-2c)
-				- [(*fig. 2c*)](#fig-2c)
-		- [**sidebar**](#sidebar)
-				- [(*img. 2d*)](#img-2d)
-				- [(*fig. 2d*)](#fig-2d)
-		- [**plot**](#plot)
-				- [(*img. 2e*)](#img-2e)
-				- [(*fig. 2e*)](#fig-2e)
-		- [**label**](#label)
-				- [(*img. 2f*)](#img-2f)
-				- [(*fig. 2f*)](#fig-2f)
-		- [**line**](#line)
-				- [(*img. 2g*)](#img-2g)
-				- [(*fig. 2g*)](#fig-2g)
-		- [**Area & Spline**](#Combination)
-				- [(*img. 2h*)](#img-2h)
-				- [(*fig. 2h*)](#fig-2h)
-		- [**pie**](#pie)
-				- [(*img. 3a*)](#img-3a)
-				- [(*fig. 3a*)](#fig-3a)
-		- [**doughnut**](#doughnut)
-				- [(*img. 3b*)](#img-3b)
-				- [(*fig. 3b*)](#fig-3b)
-		- [**explodedpie**](#explodedpie)
-				- [(*img. 3c*)](#img-3c)
-				- [(*fig. 3c*)](#fig-3c)
-		- [**explodeddoughnut**](#explodeddoughnut)
-				- [(*img. 3d*)](#img-3d)
-				- [(*fig. 3d*)](#fig-3d)
-		- [**radialbar**](#radialbar)
-				- [(*img. 3e*)](#img-3e)
-				- [(*fig. 3e*)](#fig-3e)
-	- [Chart Graphics](#chart-graphics)
-				- [(*img. 1a*)](#img-1a-1)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+		- [Pie Series Examples](#pie-series-examples)
+		- [Line Series Examples](#line-series-examples)
+		- [Bar Series Examples](#bar-series-examples)
+				- [Bar Series](#bar-series)
+				- [Combination Bar Series](#combination-bar-series)
+				- [Grouped Bar Series](#grouped-bar-series)
+				- [Stacked Bar Series](#stacked-bar-series)
+				- [Grouped & Stacked Bar Series](#grouped--stacked-bar-series)
+	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) outputs a dataset plotting its X and Y data points within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. It has multiple settings to configure how it graphs the visual data for both cartesian and circle charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer.
-
-##### Cartesian Series Types: 
-- [`fastline` (*fig. 2a*)](#fig-2a)
-- [`bar` (*fig. 2b*)](#fig-2b)
-- [`stackedbar` (*fig. 2c*)](#fig-2c)
-- [`percentstackedbar` (*fig. 2c*)](#fig-2c)
-- [`sidebar` (*fig. 2d*)](#fig-2d)
-- [`plot` (*fig. 2e*)](#fig-2e)
-- [`label` (*fig. 2f*)](#fig-2f)
-- [`line` (*fig. 2g*)](#fig-2g)
-- [`area & spline` (*fig. 2h*)](#fig-2h)
-##### Circular Series Types: 
-- [`pie` (*fig. 3a*)](#fig-3a)
-- [`doughnut` (*fig. 3b*)](#fig-3b)
-- [`explodedpie` (*fig. 3c*)](#fig-3c)
-- [`explodeddoughnut` (*fig. 3d*)](#fig-3d)
-- [`radial` (*fig. 3e*)](#fig-3e)
+The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) outputs a dataset plotting its X and Y data points within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. It has multiple settings to configure how it graphs the visual data for both cartesian and pie charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer.
 
 #### Ideals:
  - Choose a series type that best displays the type of information supplied as a whole for all the series, or combine two types that show alternate data that correlates to each other. Avoid too many different series types.
@@ -88,323 +29,169 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
  - Name each series so it can be clearly displayed in the legend.
 
 #### Restrictions: 
-> A circular type `CHART` may only have a single `SERIES` child and the `SERIES` must also be one of the circular types as defined above
-> Series data sets must have a size of at least 2 {x, y} to plot from both axes
-> The y axis (usually vertical) must be numeric data
-> `SERIES` requires an assigned `databroker` attribute to reference and plot data, it should be the same as `CHART`'s
-
-#### Children:
-- `TOOLTIP` widget [(*fig. 1a*)](#fig-1a)
-
+> A pie chart type `CHART` can only have a single `SERIES` child
+> A bar chart type can only have multiple series if each series defines how to stack and/or group them together
+> The y value(s) must be a numeric data type
+> `SERIES` requires an assigned `data` attribute to reference and plot data
+> If the `XAXIS` is a type of time and there is multiple bar series, they cannot be stacked, only grouped.
+> If the `XAXIS` is a type of time and you have a bar series it is not possible to show labels.
 
 ## Widget Attributes
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| type | String | "bar" | Sets the series type [*see figures `2*` and `3*`*](#fig-2a) |✔|
-| name | String | "series#" | The display name of the series |✔|
-| databroker | String | n/a | Databroker for the series |✔|
-| x | Map | n/a | All the 'x' values to graph from a databroker's data rows |✔|
-| y | Map | n/a | All the 'y' values to graph from a databroker's data rows |✔|
-| labelled | Boolean | false | Allows a label to display on each point |✔|
-| tooltips | Boolean | false | Allows a tooltip to popup on each point |✔|
-| label | String | none | All the 'x' values to graph from a databroker's data rows | |
-| color | Color | preset | Colors a series or each point with a color databroker | |
-| size/stroke | Int | varies | Sets the size of a `plot` or `line` series | |
-| animated | Boolean | false | Enables chart animation if applicable | |
+| type | String | "bar" | Sets the series type bar/line/pie |✔|
+| id | String | n/a | The id of the series, must be unique to the chart |✔|
+| name | String | n/a | The display name of the series in the legend |✔|
+| data | String | n/a | Data for the series from a databroker |✔|
+| x | Map | n/a | Binding to 'x' values from the databroker's data rows |✔|
+| y | Map | n/a | Binding to 'y' values from the databroker's data rows |✔|
+| label | String | "" | Label for pie/bar series, can be bound to the databroker or a custom eval| |
+| color | Color | preset | Colors the series | |
+| stroke | Int | varies | Sets the size of the line on a `line` series | |
+| radius | Int | varies | Sets the size of the plot point on a `line` series | |
+| stack | String | none | Identifier for which stack the series belongs to (stacked bar only) | |
+| group | String | none | Identifier for which group the series belongs to (grouped bar only) | |
 
 
 
 ## Examples
 
-### Series tooltips
-
-###### (*img. 1a*)
-![Chart with Tooltips](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG1a.png)
-
-###### (*fig. 1a*)
-```xml
-<CHART id="testchart" type="cartesian" databroker="DB1" backgroundcolor="grey" showlegend="false" legendcolor="black">	
-	<XAXIS type="category" title="X"  fontsize="18" fontcolor="black" gridcolor="grey" />
-	<YAXIS type="numeric"  title="Y" fontsize="18" fontcolor="black" gridcolor="grey" /> 
-	<SERIES name="Line Series" type="line" databroker="DB1" x="{x}" y="{y}" color="red" />
-	<SERIES name="Line Series" type="plot" databroker="DB1" x="{x}" y="{y}" color="red" size="8" />
-	<SERIES name="Line Series" type="plot" databroker="DB1" x="{x}" y="{y}" color="white" size="6" tooltips="true">
-		<TOOLTIP>
-			<CARD height="80" width="80">
-				<COLUMN>
-					<TEXT>X: {x}</TEXT>
-					<TEXT>Y: {y}</TEXT>
-				</COLUMN>
-			</CARD>
-		</TOOLTIP>
-	</SERIES>
-</CHART> 
-```
-
-### Series types
-
-###### (*fig. 1b*)
-
 <details>
 	<summary> 
-		Fig 2* & 3* Dataset (DB1)
+		Dataset, click to expand
 	</summary>
 
-	```xml
-	<SET>
-		<DATA>
-			<x>1</x> <x2>1</x2> <x3>December</x3> <y>10</y> <y2>2</y2> <y3>45</y3> 	<label>label-1</label>	<category>A</category> <color>#bcf1e2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-1</TEXT></CARD></tooltip>
-		</DATA>
-		<DATA>
-			<x>2</x> <x2>2</x2> <x3>January</x3> <y>3</y> <y2>6</y2> <y3>40</y3>	<label>label-2</label>	<category>A</category> <color>#ae2fbc</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-2</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>3</x> <x2>3</x2> <x3>February</x3> <y>5</y> <y2>10</y2> <y3>35</y3>	<label>label-3</label>	<category>B</category> <color>#2cebaf</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-3</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>4</x> <x2>4</x2> <x3>March</x3> <y>6</y> <y2>12</y2> <y3>30</y3> 	<label>label-4</label>	<category>B</category> <color>#afbea2</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-4</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>5</x> <x2>5</x2> <x3>April</x3> <y>7</y> <y2>14</y2> <y3>35</y3> 	<label>label-5</label>	<category>C</category> <color>#cef34a</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-5</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>6</x> <x2>6</x2> <x3>May</x3> <y>9</y> <y2>18</y2> <y3>20</y3> 		<label>label-6</label>	<category>D</category> <color>#1ab21b</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-6</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>7</x> <x2>7</x2> <x3>June</x3> <y>7</y> <y2>14</y2> <y3>15</y3> 		<label>label-7</label>	<category>E</category> <color>yellow</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-7</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>8</x> <x2>8</x2> <x3>July</x3> <y>10</y> <y2>20</y2> <y3>10</y3> 	<label>label-8</label>	<category>F</category> <color>orange</color>	<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-8</TEXT></CARD></tooltip>	
-		</DATA>
-		<DATA>
-			<x>9</x> <x2>9</x2> <x3>August</x3>	<y>13</y> <y2>26</y2> <y3>5</y3> 	<label>label-9</label>	<category>G</category> <color>red</color>		<tooltip><CARD color="#EEffffff" elevation="20"><TEXT>tooltip-9</TEXT></CARD></tooltip>	
-		</DATA>
-	</SET>
-	```
+	<DATA id="DB1">
+        <VALUE>
+            <![CDATA[<SET>
+                <COORD>
+                    <x>1</x> <x2>January</x2> <x3>2010-07-20 20:18:04Z</x3> <y>3</y> <y2>1</y2>	
+                </COORD>
+                <COORD>
+                    <x>2</x> <x2>February</x2> <x3>2011-07-20 20:18:04Z</x3> <y>5</y> <y2>3</y2>
+                </COORD>
+                <COORD>
+                    <x>3</x> <x2>March</x2> <x3>2012-07-20 20:18:04Z</x3> <y>4</y> <y2>2</y2>
+                </COORD>
+                <COORD>
+                    <x>4</x> <x2>April</x2> <x3>2013-07-20 20:18:04Z</x3> <y>8</y> <y2>6</y2>
+                </COORD>
+                <COORD>
+                    <x>5</x> <x2>May</x2> <x3>2014-07-20 20:18:04Z</x3> <y>7</y> <y2>9</y2>
+                </COORD>
+                <COORD>
+                    <x>6</x> <x2>June</x2> <x3>2015-07-20 20:18:04Z</x3> <y>7</y> <y2>5</y2>
+                </COORD>
+                <COORD>
+                    <x>7</x> <x2>July</x2> <x3>2016-07-20 20:18:04Z</x3> <y>10</y> <y2>8</y2>
+                </COORD>
+                <COORD>
+                    <x>8</x> <x2>August</x2> <x3>2017-07-20 20:18:04Z</x3> <y>11</y> <y2>13</y2>
+                </COORD>
+                <COORD>
+                    <x>9</x> <x2>September</x2> <x3>2018-07-20 20:18:04Z</x3> <y>10</y> <y2>8</y2>
+                </COORD>
+                <COORD>
+                    <x>10</x> <x2>October</x2> <x3>2019-07-20 20:18:04Z</x3> <y>9</y> <y2>7</y2>
+                </COORD>
+                <COORD>
+                    <x>11</x> <x2>November</x2> <x3>2020-07-20 20:18:04Z</x3> <y>11</y> <y2>9</y2>
+                </COORD>
+                <COORD>
+                    <x>12</x> <x2>December</x2> <x3>2021-07-20 20:18:04Z</x3> <y>14</y> <y2>12</y2>
+                </COORD>
+            </SET>]]>
+        </VALUE>
+    </DATA>
 </details>
 
-> All figures below are shown using this data for consistency.
+> All figures below are shown derived from this data for consistency.
  
 
 -----
 
-#### **fastline**
-
-###### (*img. 2b*)
-![Fastline chart w/ 2 series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2a.png)
-
-###### (*fig. 2a*)
-The fastline series is a type to use for chart series containing large datasets, it improves performance at the cost of interactivity and customization. A fastline chart should not contain any other attributes. 
+#### Pie Series Examples
 ```xml
-	<SERIES name="line series 1" type="fastline" databroker="DB1" x="{x}" y="{y}" />
-	<SERIES name="line series 2" type="fastline" databroker="DB1" x="{x}" y="{y2}" />
+<CHART id="testchart" type="pie" showlegend="bottom">
+	<XAXIS type="category" title="Month" />
+	<YAXIS type="numeric" title="Amount" />
+	<SERIES name="Pie Series 1" type="pie" data="DB1" x="{data.x2}" y="{data.y2}" label="${data.y2}" />
+</CHART>
 ```
 
-#### **bar**
-
-###### (*img. 2b*)
-![Barchart w/ 3 series across x value](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2b.png)
-
-###### (*fig. 2b*)
+-----
+#### Line Series Examples
 ```xml
-<SERIES name="Car: RR1" type="bar" databroker="DB1" x="{x3}" y="{y}" color="#e8c661" tooltips="true">
-	<TOOLTIP>
-		<CARD color="#EEffffff">
-			<TEXT>
-				<![CDATA[ Car: RR1 x: {x3} y: {y} ]]>
-			</TEXT>
-		</CARD>
-	</TOOLTIP>
-</SERIES>
-<SERIES name="Car: RR2" type="bar" databroker="DB1" x="{x3}" y="{y2}" color="#e8a761" tooltips="true">
-	<TOOLTIP>
-		<CARD color="#EEffffff">
-			<TEXT>
-				<![CDATA[ Car: RR2 x: {x3} y: {y2} ]]>
-			</TEXT>
-		</CARD>
-	</TOOLTIP>
-</SERIES>
-<SERIES name="Car: RR3" type="bar" databroker="DB1" x="{x3}" y="{x}" color="#d97b68" tooltips="true">
-	<TOOLTIP>
-		<CARD color="#EEffffff">
-			<TEXT>
-				<![CDATA[ Car: RR3 x: {x3} y: {x} ]]>
-			</TEXT>
-		</CARD>
-	</TOOLTIP>
-</SERIES>
+<CHART id="examplechart" showlegend="true">
+	<XAXIS type="String" title="Month" />
+	<YAXIS type="numeric" title="Amount" />
+	<SERIES id="ls1" name="Line Series 1" type="line" data="DB1" x="{data.x2}" y="{data.y2}" color="cyan" stroke="2" showarea="true" showpoints="false" />
+	<SERIES id="ls2" name="Line Series 2" type="line" data="DB1" x="{data.x2}" y="={data.y} - 1" color="orange" stroke="4.5" radius="5"/>
+	<SERIES id="ls3" name="Line Series 3" type="line" data="DB1" x="{data.x2}" y="={data.y} - 1" color="={data.y} &lt; {data.y2} ? 'red' : 'white'" showline="false" radius="3.5"/>
+</CHART>
 ```
 
-#### **stackedbar / percentstackedbar**
+-----
+#### Bar Series Examples
 
-###### (*img. 2c*)
-![stackedbar / percentstackedbar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2c.png)
-
-###### (*fig. 2c*)
+###### Bar Series
+![Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartbar.png)
 ```xml
-<SERIES name="Medical" 				type="stackedbar" databroker="DB1" x="{x3}" y="{y}"/>
-<SERIES name="Non-Parishable Food" 	type="stackedbar" databroker="DB1" x="{x3}" y="{y2}"/>
-<SERIES name="Parishable Food" 		type="stackedbar" databroker="DB1" x="{x3}" y="{y3}"/>
-<SERIES name="Upkeep" 				type="stackedbar" databroker="DB1" x="{x3}" y="{y}"/>
-<SERIES name="Recreational" 		type="stackedbar" databroker="DB1" x="{x3}" y="{y2}"/>
-<SERIES name="Entertainment" 		type="stackedbar" databroker="DB1" x="{x3}" y="{y3}"/>
+	<CHART id="examplechart" showlegend="false">
+		<XAXIS type="time" format="yyyy/MM/dd" title="Date"/>
+		<YAXIS type="numeric" title="Amount" />
+		<SERIES id="s1" name="Bar Series 1" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y}" color="lightblue" />
+	</CHART>
 ```
+###### Combination Bar Series
+![Combination Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartcombination.png)
 ```xml
-<SERIES name="Medical" 				type="percentstackedbar" databroker="DB1" x="{x3}" y="{y}"/>
-<SERIES name="Non-Parishable Food" 	type="percentstackedbar" databroker="DB1" x="{x3}" y="{y2}"/>
-<SERIES name="Parishable Food" 		type="percentstackedbar" databroker="DB1" x="{x3}" y="{y3}"/>
-<SERIES name="Upkeep" 				type="percentstackedbar" databroker="DB1" x="{x3}" y="{y}"/>
-<SERIES name="Recreational"			type="percentstackedbar" databroker="DB1" x="{x3}" y="{y2}">
-<SERIES name="Entertainment" 		type="percentstackedbar" databroker="DB1" x="{x3}" y="{y3}"/>
-```
-
-#### **sidebar**
-
-###### (*img. 2d*)
-![sidebar](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2d.png)
-
-###### (*fig. 2d*)
-```xml
-<SERIES name="Sunscreen" type="sidebar" databroker="DB1" x="{x3}" y="{y2}" />
-<SERIES name="Tanning Oil" type="sidebar" databroker="DB1" x="{x3}" y="{y}" />
-<SERIES name="Moisturizer" type="sidebar" databroker="DB1" x="{x3}" y="{x}" />
-```
-Axis setup is just like every other chart, sidebar will swap them the same as it does with the series x / y
-```xml
-<XAXIS type="category" title="Month"  fontsize="18" fontcolor="black" gridcolor="grey"/>
-<YAXIS type="numeric"  title="Amount" fontsize="18" fontcolor="black" gridcolor="grey"/> 
+<CHART id="examplechart" showlegend="true">
+	<XAXIS type="numeric" title="Month" />
+	<YAXIS type="numeric" title="Amount" />
+	<SERIES name="Bar Series 1" type="bar" data="DB1" x="={data.x} - 1" y="{data.y}" color="cyan" stroke="1" />
+	<SERIES id="ls1" name="Line Series 1" type="line" data="DB1" x="={data.x} - 1" y="{data.y2}" color="red" stroke="2" showarea="true" showpoints="false" />
+</CHART>
 ```
 
-#### **plot**
-
-###### (*img. 2e*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2e.png)
-
-###### (*fig. 2e*)
+###### Grouped Bar Series
+![Grouped Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedbar.png)
 ```xml
-<SERIES name="DataPlot1" type="plot" databroker="DB1" x="{x2}" y="{y2}" color="#292b40" size="15.0"/>
-<SERIES name="DataPlot2" type="plot" databroker="DB1" x="{x}" y="{y3}" color="{color}" size="20.0"/>
+<CHART id="examplechart" showlegend="false">
+	<XAXIS type="time" format="yyyy/MM/dd" title="Date" labelrotation="-45" />
+	<YAXIS type="numeric" title="Amount" />
+	<SERIES id="s1" name="Bar Series 1" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y}" color="lightblue" />
+	<SERIES id="s2" name="Bar Series 2" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y2}" color="blue" />
+</CHART>
 ```
-Another good example utilizing plot in a mixed series chart can be see [here](#fig-2g)
-
-#### **label**
-
-###### (*img. 2f*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2f.png)
-
-###### (*fig. 2f*)
-Plot series included in example for demonstration purposes
+###### Stacked Bar Series
+![Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartstackedbar.png)
 ```xml
-<SERIES name="Plot 1" type="plot" databroker="DB1" x="{x}" y="{y2}" color="#292929" size="10.0" />
-<SERIES name="Label 1" type="label" databroker="DB1" x="{x}" y="{y2}" label="Y: {y2}" labelled="true" color="red" />
+<CHART id="examplechart" showlegend="true">
+	<XAXIS type="string" format="yyyy/MM/dd" title="Date" labelrotation="-45" />
+	<YAXIS type="numeric" title="Amount" />
+	<SERIES id="s1" name="Bar Series 1" stack="1" type="bar" data="DB1" x="{data.x2}" y="{data.y}" color="lightblue" label="{data.y}" labeled="true" />
+	<SERIES id="s2" name="Bar Series 2" stack="1" type="bar" data="DB1" x="{data.x2}" y="{data.y2}" color="blue" label="{data.y2}" labeled="true" />
+</CHART>
 ```
 
-#### **line**
-
-###### (*img. 2g*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2g.png)
-
-###### (*fig. 2g*)
-Plot series included in example for demonstration purposes
+###### Grouped & Stacked Bar Series
+![Grouped Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedstackedbar.png)
 ```xml
-<SERIES name="Line 1" type="line" databroker="DB1" x="{x}" y="{y}" color="red" />
-<SERIES name="Plot 1" type="plot" databroker="DB1" x="{x2}" y="{y}" color="#222222" size="5.0" />
-<SERIES name="Line 2" type="line" databroker="DB1" x="{x}" y="{y2}" color="blue" stroke="5.0" />
-<SERIES name="Plot 2 Outline" type="plot" databroker="DB1" x="{x2}" y="{y2}" color="#000000" size="10.0" />
-<SERIES name="Plot 2 Inline" type="plot" databroker="DB1" x="{x2}" y="{y2}" color="#ffffff" size="7.0" />
-```
-#### Combination
-#### **Area and Spline**
-
-###### (*fig. 2h*)
-Plot series included in example for demonstration purposes
-```xml
-            <ROW>
-                <CONTAINER width="50%" minwidth="400">
-                    <CHART id="testchart" type="cartesian" databroker="DB1" backgroundcolor="#444444" showlegend="false" legendcolor="black">
-                        <XAXIS type="category" title="Month" fontsize="16" fontcolor="#666666" gridcolor="#111111" interval="1" labelrotation="-45" />
-                        <YAXIS type="numeric" title="Amount" fontsize="16" fontcolor="#666666" gridcolor="#111111" interval="5" />
-                        <SERIES name="Area Series" type="area" databroker="DB1" x="{x3}" y="{y}" color="lightblue" stroke="1" />
-                        <SERIES name="Plot Series" type="plot" databroker="DB1" x="{x3}" y="{y}" color="blue" size="4" />
-                        <SERIES name="Spline Series" type="line" databroker="DB1" x="{x3}" y="{y2}" color="orange" />
-                        <SERIES name="Plot Series" type="plot" databroker="DB1" x="{x3}" y="{y2}" color="orange" size="8" />
-                        <SERIES name="Plot Series" type="plot" databroker="DB1" x="{x3}" y="{y2}" color="white" size="6" />
-                    </CHART> 
-                </CONTAINER>
-                <CONTAINER width="50%" minwidth="400">
-                    <CHART id="testchart" type="cartesian" databroker="DB1" backgroundcolor="#444444" showlegend="false" legendcolor="black">
-                        <XAXIS type="category" title="Month" fontsize="16" fontcolor="#666666" gridcolor="#111111" interval="1" labelrotation="-45" />
-                        <YAXIS type="numeric" title="Amount" fontsize="16" fontcolor="#666666" gridcolor="#111111" interval="5" />
-                        <SERIES name="Bar Series" type="bar" databroker="DB1" x="{x3}" y="{y}" color="lightblue" />
-                        <SERIES name="Plot Series" type="label" databroker="DB1" x="{x3}" y="{y}" color="blue" size="4" />
-                        <SERIES name="Spline Series" type="spline" databroker="DB1" x="{x3}" y="{y}" color="orange" />
-                        <SERIES name="Plot Series" type="plot" databroker="DB1" x="{x3}" y="{y}" color="orange" size="8" />
-                        <SERIES name="Plot Series" type="plot" databroker="DB1" x="{x3}" y="{y}" color="white" size="6" />
-                    </CHART> 
-                </CONTAINER>
-            </ROW>
+<CHART id="examplechart" showlegend="true">
+	<XAXIS type="category" title="Month" />
+	<YAXIS type="numeric" title="Amount" />
+	<SERIES stack="1" group="3" name="Bar Series 1" type="bar" data="DB1" x="{data.x}" y="{data.x}" color="blueaccent" stroke="1" />
+	<SERIES stack="1" group="3" name="Bar Series 2" type="bar" data="DB1" x="{data.x}" y="{data.y}" color="blue" stroke="1" />
+	<SERIES stack="1" group="3" name="Bar Series 3" type="bar" data="DB1" x="{data.x}" y="{data.y2}" color="lightblue" stroke="1" />
+	<SERIES stack="2" group="4" name="Bar Series 4" type="bar" data="DB1" x="{data.x}" y="=({data.x} - 1) * 2" color="teal" stroke="1" />
+	<SERIES stack="2" group="4" name="Bar Series 5" type="bar" data="DB1" x="{data.x}" y="={data.y} - {data.y2} + 2" color="green" stroke="1" />
+	<SERIES stack="2" group="4" name="Bar Series 6" type="bar" data="DB1" x="{data.x}" y="{data.y2}" color="lightgreen" stroke="1" />
+</CHART>
 ```
 
-###### (*img. 2h*)
-![Area & Spline](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG2h.png)
-
-#### **pie**
-
-###### (*img. 3a*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3a.png)
-
-###### (*fig. 3a*)
-```xml
-<SERIES id="pie" name="Pie" type="pie" databroker="DB1" x="{x3}" y="{y}" />
-```
-
-#### **doughnut**
-
-###### (*img. 3b*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3b.png)
-
-###### (*fig. 3b*)
-```xml
-<SERIES id="doughnut" name="Doughnut" type="doughnut" databroker="DB1" x="{x3}" y="{y}" />
-```
-
-#### **explodedpie**
-
-###### (*img. 3c*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3c.png)
-
-###### (*fig. 3c*)
-```xml
-<SERIES id="explodedpie" name="Exploded Pie" type="explodedpie" databroker="DB1" x="{x3}" y="{y}" />
-```
-
-#### **explodeddoughnut**
-
-###### (*img. 3d*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3d.png)
-
-###### (*fig. 3d*)
-```xml
-<SERIES id="explodeddoughnut" name="Exploded Doughnut" type="explodeddoughnut" databroker="DB1" x="{x3}" y="{y}" />
-```
-
-#### **radialbar**
-
-###### (*img. 3e*)
-![plot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIG3e.png)
-
-###### (*fig. 3e*)
-```xml
-<SERIES id="radialbar" name="Radial Bar" type="radialbar" databroker="DB1" x="{x3}" y="{y}" />
-```
-
-
-### Chart Graphics
-
-###### (*img. 1a*)
-![Image Example of a complete chart](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CHART-FIGA.png)
+-----
 
 
 ### Other Widgets You May Find Useful:
