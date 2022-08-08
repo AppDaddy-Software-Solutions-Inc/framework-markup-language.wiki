@@ -9,8 +9,6 @@
 		- [Children:](#children)
 - [Widget Attributes](#widget-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -33,8 +31,8 @@ n/a
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| type | String | XAXIS: category / YAXIS: numeric | numeric/category or *date/time/datetime (only for `XAXIS`) |✔|
-| format | String | n/a | ISO 8601 (only for `XAXIS` when date/time/datetime) |✔|
+| type | String | XAXIS: category / YAXIS: numeric | numeric/category or *date/time/datetime (only for `XAXIS`) | |
+| format | String | n/a | ISO 8601 (only for `XAXIS` when date/time/datetime) | |
 | labelrotation | Int | 0 | Rotate the tick labels | |
 | title | String | "" | Give the axis a title | |
 
