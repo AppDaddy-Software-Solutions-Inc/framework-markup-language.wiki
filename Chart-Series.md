@@ -125,7 +125,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 ![Line Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartline.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
-	<XAXIS type="String" title="Month" />
+	<XAXIS type="category" title="Month" />
 	<YAXIS type="numeric" title="Amount" />
 	<SERIES id="ls1" name="Line Series 1" type="line" data="DB1" x="{data.x2}" y="{data.y2}" color="cyan" stroke="2" showarea="true" showpoints="false" />
 	<SERIES id="ls2" name="Line Series 2" type="line" data="DB1" x="{data.x2}" y="={data.y} - 1" color="orange" stroke="4.5" radius="5"/>
@@ -171,7 +171,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 ![Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartstackedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
-	<XAXIS type="string" format="yyyy/MM/dd" title="Date" labelrotation="-45" />
+	<XAXIS type="category" format="yyyy/MM/dd" title="Date" labelrotation="-45" />
 	<YAXIS type="numeric" title="Amount" />
 	<SERIES id="s1" name="Bar Series 1" stack="1" type="bar" data="DB1" x="{data.x2}" y="{data.y}" color="lightblue" label="{data.y}" labeled="true" />
 	<SERIES id="s2" name="Bar Series 2" stack="1" type="bar" data="DB1" x="{data.x2}" y="{data.y2}" color="blue" label="{data.y2}" labeled="true" />
