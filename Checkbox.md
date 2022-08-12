@@ -10,6 +10,7 @@ The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
+    - [Children:](#children)
 - [Checkbox Attributes](#checkbox-attributes)
 - [Examples](#examples)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
@@ -27,7 +28,8 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 #### Restrictions:
 - If a user is intended to select no more than a single option use a [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio) or [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) widget.
 
-
+#### Children:
+`OPTION` which takes a `value` and a `label` see the [Example](#examples) for use.
 
 ## Checkbox Attributes
 | Name            | Type   | Default | Description | Req      |
