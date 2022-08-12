@@ -5,8 +5,8 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 - [Usage](#usage)
     - [Button Types](#button-types)
         - [Text](#text)
-        - [Outlined](#outlined)
         - [Elevated](#elevated)
+        - [Outlined](#outlined)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
       - [Children:](#children)
@@ -22,19 +22,13 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 
 #### Button Types
 ###### Text 
-[Text Button (*fig. a*)](#Text%20Button)
-Flat buttons are the easiest to customize and the least intrusive, they can take on any content and blend well as they are lightly stylized. 
-*Minimum Width: 88px, Minimum Height: 36px
-
-###### Outlined
-[Outlined Button (*fig. b*)](#fig-b)
-Raised buttons are indicative of a 3d button to give a clear indication they are clickable. They are great are holding most content but should only be used in clear action instances.
-eg: A login screen contains a raised button to login but the password reset and create account are flat buttons to not distract from the flow.
+[Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a `TEXT` child or directly insert text as a child. 
 
 ###### Elevated
-[Elevated Button (*fig. c*)](#fig-c)
-Outline buttons are transparent in the center letting the background through with a thin border. They are good for highlighting an action subtly with a short straightforward text child. 
-*Ensure the color has contrast with the background they are presented on.
+[Elevated](#elevated-button) buttons are indicative of a 3d button to give a strong indication they are interactable. Tip: You can style an elevated button into a traditional 'FAB' using radius.
+
+###### Outlined
+[Outlined](#outlined-button) buttons are transparent in the center letting the background through with a thin border. They are good for highlighting an action subtly with a short straightforward text child. 
 
 #### Ideals:
 - Limit the amount of buttons on each screen to as few as functionally possible. 
