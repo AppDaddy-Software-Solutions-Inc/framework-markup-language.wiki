@@ -22,7 +22,7 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 
 #### Button Types
 ###### Text 
-[Text Button (*fig. a*)](#fig-a)
+[Text Button (*fig. a*)](#Text%20Button)
 Flat buttons are the easiest to customize and the least intrusive, they can take on any content and blend well as they are lightly stylized. 
 *Minimum Width: 88px, Minimum Height: 36px
 
