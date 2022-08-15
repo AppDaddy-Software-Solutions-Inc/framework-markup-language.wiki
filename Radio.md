@@ -56,7 +56,7 @@ A [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 
 ## Examples
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/RADIO-figa.png)
+![Radio](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/radio.png)
 ```xml
 <RADIO id="radio" size="30" value="#0000FF" layout="column">
     <OPTION value="#FF0000" label="Red"/>
