@@ -7,6 +7,7 @@ The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
     - [Character Restrictions:](#character-restrictions)
     - [Children:](#children)
 - [Widget Parameters](#widget-parameters)
+- [Inline Styling Parameters](#inline-styling-parameters)
 - [Examples](#examples)
     - [Character Restrictions within a `TEXT` element string](#character-restrictions-within-a-text-element-string)
         - [(*fig. a*)](#fig-a)
@@ -26,15 +27,15 @@ You can use the `value` parameter for short text with regular alphanumeric chara
 
 #### Character Restrictions:
 
-> **"** - must be inside `TEXT` element or escaped using &quot;
+> **`"`** - must be inside `TEXT` element or encoded using `&quot;`
 
-> **'** - must be inside `TEXT` element or escaped using &apos;
+> **`'`** - must be inside `TEXT` element or encoded using `&apos;`
 
-> **&** - must be inside `TEXT` element wrapped by `CDATA`, or escaped using &amp;
+> **`&`** - must be inside `TEXT` element wrapped by `CDATA`, or encoded using `&amp;`
 
-> **<** - must be inside `TEXT` element wrapped by `CDATA`, or escaped using &lt;
+> **`<`** - must be inside `TEXT` element wrapped by `CDATA`, or encoded using `&lt;`
 
-> **\>** - must be inside `TEXT` element wrapped by `CDATA`, or escaped using &gt;
+> **`>`** - must be inside `TEXT` element wrapped by `CDATA`, or encoded using `&gt;`
 
 For restrictions example see [(*fig. a*)](#fig-a)
 
