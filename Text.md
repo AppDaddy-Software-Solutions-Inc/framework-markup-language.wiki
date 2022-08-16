@@ -13,9 +13,9 @@ The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
     - [Style and Theme Examples](#style-and-theme-examples)
 
 ## Usage
-By default `TEXT` uses the base theme and style which matches the rest of your app and is intended for outputting general text strings. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to give it its own `TEXT` element wrapper.
+By default `TEXT` uses the base theme and style which matches the rest of your app and is intended for outputting general text. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to use [inline styling](#inline-styling-parameters) or break the text into multiple customized `TEXT` element wrappers.
 
-You can use the `value` parameter for short text with regular alphanumeric characters, if you need to write a complex string with other characters wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags.
+You can use the `value` parameter for short text with regular alphanumeric characters. If you need to write a string containing [restricted characters](#character-restrictions) wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags or use the [encoded values](#character-restrictions) for the characters.
 
 #### Ideals:
  - When using different styles ensure consistency with other similar texts, if you used `h2` for a title text on the previous page then follow style with `h2` as the title text on all pages.
@@ -65,7 +65,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 | wordspace | double | 1.0 | Sets the space between words. | |
 | letterspace | double |  1.0 | Sets the space between individual characters. | |
 | lineheight | double | 1.0 | Specifies the height of each line independent of the font. | |
-| overflow | string | wrap | Specifies the overflow behavior of text: wrap, ellipses, fade ,clip. | |
+| overflow | string | wrap | Specifies the overflow behavior of text: wrap, ellipses, fade , clip. | |
 
 
 ## Inline Styling Parameters
