@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/text) element creates a text widget that displays text. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with any degree of styling and formatting set by parameters.
+The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -10,20 +10,15 @@ The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
 - [Inline Styling Parameters](#inline-styling-parameters)
 - [Examples](#examples)
     - [Character Restrictions within a `TEXT` element string](#character-restrictions-within-a-text-element-string)
-        - [(*fig. a*)](#fig-a)
-    - [Style and Theme](#style-and-theme)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. b*)](#img-b)
+    - [Style and Theme Examples](#style-and-theme-examples)
 
 ## Usage
 By default `TEXT` uses the base theme and style which matches the rest of your app and is intended for outputting general text strings. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to give it its own `TEXT` element wrapper.
 
-You can use the `value` parameter for short text with regular alphanumeric characters, if you need to write a complex string with other characters wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags. [(*fig. a*)](#fig-a)
+You can use the `value` parameter for short text with regular alphanumeric characters, if you need to write a complex string with other characters wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags.
 
 #### Ideals:
- - Avoid using `theme` emphasis purposes, it should be used primarily based on the background that your `TEXT` will be on, this ensures your text design will be consistent with the rest of your application.
- - When using different styles ensure consistency with your other usages, if you used `h2` for a title text on the previous page then follow style with `h2` as the title text on the current page.
- - Sparingly using overriding parameters (all parameter aside from style, theme and label) as they will be less fluid with the widget design and function.
+ - When using different styles ensure consistency with other similar texts, if you used `h2` for a title text on the previous page then follow style with `h2` as the title text on all pages.
 
 #### Character Restrictions:
 
@@ -37,7 +32,7 @@ You can use the `value` parameter for short text with regular alphanumeric chara
 
 > **`>`** - must be inside `TEXT` element wrapped by `CDATA`, or encoded using `&gt;`
 
-For restrictions example see [(*fig. a*)](#fig-a)
+For restrictions workaround see [(*Character Restrictions*)](#character-restrictions-within-a-text-element-string)
 
 #### Children:
 - n/a
@@ -48,8 +43,8 @@ For restrictions example see [(*fig. a*)](#fig-a)
 |---------|---------|---------|-------------|:---:|
 | label | String |  | The text string, which can also be put directly inside the element | |
 | theme | String | default | The theme of the text, default / primary / accent | |
-| style | String | bodytext2 | The style of the text, see [(*fig. b*)](#fig-b) for options | |
-| font | String | roboto | The font used for the text. Any google font can be named. | |
+| style | String | bodytext2 | The style of the text, see [(*Theming and Styling*)](#style-and-theme-examples) for options | |
+| font | String | Roboto | The font used for the text. Most [Google Fonts](https://fonts.google.com/) can be used (case sensitive) | |
 | size | int | follows theme.style | font size | |
 | color | Color | follows theme.style | font color | |
 | halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | |
@@ -86,31 +81,24 @@ For restrictions example see [(*fig. a*)](#fig-a)
 | \_value\_ | underline | Adds an underline to the segment. Color, type and size can be controlled. |
 | \_\_value\_\_ | overline | Adds an overline to the segment. Color, type and size can be controlled. |
 | \_\_\_value\_\_\_ | strikethrough | Adds a strikethrough to the segment. Color, type and size can be controlled. |
-| \:name\: | markdown emoji | adds any markdown emoji to the text. [A list can be found here.](https://www.npmjs.com/package/emoji-store?activeTab=readme) |
+| \:name\: | markdown emoji | adds any markdown emoji to the text. A list on all emojis can be found [here](https://gist.github.com/rxaviers/7360908) |
 
 ## Examples
 
+![Text Customization](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/text.png)
+
 #### Character Restrictions within a `TEXT` element string
-###### (*fig. a*)
 ```xml
 <TEXT label="All alphanumeric characters are valid, and most symbols."/>
 
 <TEXT>"Quotes", (either " or ') are only valid wrapped inside the 'TEXT' element.</TEXT>
 
 <TEXT>
-    <![CDATA[Invalid symbols: &, < and > can only be used within this special tag.]]>
-</TEXT>
-
-<TEXT>
-    <![CDATA[
-        Furthermore any text can go here unrestricted so long as it does not contain:
-        ending double closed square brackets followed immediately by a right angle bracket
-    ]]>
+    <![CDATA[Invalid symbols: &, < and > can only be used unencoded within this special tag.]]>
 </TEXT>
 ```
 
-#### Style and Theme
-###### (*fig. b*) 
+#### Style and Theme Examples
 ```xml
 <COLUMN>
     <TEXT theme="primary" style="h1">h1</TEXT>
@@ -128,10 +116,6 @@ For restrictions example see [(*fig. a*)](#fig-a)
     <ROW><TEXT>Default text beside an </TEXT><TEXT style="overline" bold="true">overline</TEXT></ROW>
 </COLUMN>
 ```
-see [(*img. b*)](#img-a)
-
-###### (*img. b*)
 ![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TEXT-IMGA.png)
 
-see [(*fig. b*)](#fig-b)
 
