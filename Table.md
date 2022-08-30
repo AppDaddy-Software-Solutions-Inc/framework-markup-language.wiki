@@ -207,72 +207,72 @@ All examples will use this dataset
 
 ###### (*Table Template*)
 ```xml
-<TABLE id="tbl" data="ppl" paged="false" scrollshadows="true" pad="none">
-	<TH> <!-- Table Header -->
-		<TD sort="name">
-			<PADDING left="4">
-				<TEXT label="Name" />
-			</PADDING>
-		</TD>
-		<TD sort="age,numeric">
-			<PADDING left="4">
-				<TEXT label="Age" />
-			</PADDING>
-		</TD>
-		<TD sort="sex">
-			<PADDING left="4">
-				<TEXT label="Gender" />
-			</PADDING>
-		</TD>
-		<TD sort="city">
-			<PADDING left="4">
-				<TEXT label="City" />
-			</PADDING>
-		</TD>
-		<TD sort="job">
-			<PADDING left="4">
-				<TEXT label="Job" />
-			</PADDING>
-		</TD>
-		<TD sort="company">
-			<PADDING left="4">
-				<TEXT label="Company" />
-			</PADDING>
-		</TD>
-	</TH>
-	<TR id="datarow" selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')"> <!-- Table Row -->
-		<TD selectedbordercolor="blue">
-			<PADDING left="4">
-				<TEXT label="{name}"/>
-			</PADDING>
-		</TD>
-		<TD selectedbordercolor="blue">
-			<PADDING left="4">
-				<TEXT label="{age}"/>
-			</PADDING>
-		</TD>
-		<TD selectedbordercolor="blue">
-			<PADDING left="4">
-				<TEXT label="{sex}"/>
-			</PADDING>
-		</TD>
-		<TD selectedbordercolor="blue">
-			<PADDING left="4">
-				<TEXT label="{city}"/>
-			</PADDING>
-		</TD>
-		<TD selectedbordercolor="blue">
-			<PADDING left="4">
-				<TEXT label="{job}"/>
-			</PADDING>
-		</TD>
-		<TD selectedbordercolor="blue">
-			<PADDING left="4">
-				<TEXT label="{company}"/>
-			</PADDING>
-		</TD>
-	</TR>
-</TABLE>
+    <TABLE id="tbl" data="ppl" paged="false" scrollshadows="true">
+        <TH> <!-- Table Header -->
+            <TD sort="name">
+                <PADDING left="4">
+                    <TEXT label="Name" />
+                </PADDING>
+            </TD>
+            <TD sort="age,numeric">
+                <PADDING left="4">
+                    <TEXT label="Age" />
+                </PADDING>
+            </TD>
+            <TD sort="sex">
+                <PADDING left="4">
+                    <TEXT label="Gender" />
+                </PADDING>
+            </TD>
+            <TD sort="city">
+                <PADDING left="4">
+                    <TEXT label="City" />
+                </PADDING>
+            </TD>
+            <TD sort="job">
+                <PADDING left="4">
+                    <TEXT label="Job" />
+                </PADDING>
+            </TD>
+            <TD sort="company">
+                <PADDING left="4">
+                    <TEXT label="Company" />
+                </PADDING>
+            </TD>
+        </TH>
+        <TR id="datarow" selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')"> <!-- Table Row -->
+            <TD selectedbordercolor="blue">
+                <PADDING left="4">
+                    <TEXT label="{data.name}"/>
+                </PADDING>
+            </TD>
+            <TD selectedbordercolor="blue">
+                <PADDING left="4">
+                    <TEXT label="{data.age}"/>
+                </PADDING>
+            </TD>
+            <TD selectedbordercolor="blue">
+                <PADDING left="4">
+                    <TEXT label="{data.sex}"/>
+                </PADDING>
+            </TD>
+            <TD selectedbordercolor="blue">
+                <PADDING left="4">
+                    <TEXT label="{data.city}"/>
+                </PADDING>
+            </TD>
+            <TD selectedbordercolor="blue">
+                <PADDING left="4">
+                    <TEXT label="{data.job}"/>
+                </PADDING>
+            </TD>
+            <TD selectedbordercolor="blue">
+                <PADDING left="4">
+                    <TEXT label="{data.company}"/>
+                </PADDING>
+            </TD>
+        </TR>
+    </TABLE>
 ```
 
 ###### (*Image Example*)
