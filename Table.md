@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) widget is a datatable that sections content in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
+The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -7,53 +7,117 @@ The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 		- [Restrictions:](#restrictions)
 		- [Parent:](#parent)
 		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
+- [`<TABLE>` Widget Attributes](#table-widget-attributes)
+	- [`<TR>` Table Row Widget Attributes](#tr-table-row-widget-attributes)
+	- [`<TH>` Table Header Widget Attributes](#th-table-header-widget-attributes)
+		- [`<TD>` Table Header Cell Widget Attributes](#td-table-header-cell-widget-attributes)
+	- [`<TF>` Table Header Widget Attributes](#tf-table-header-widget-attributes)
+		- [`<TD>` Table Row Cell Widget Attributes](#td-table-row-cell-widget-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
+				- [(*Table Template*)](#table-template)
+				- [(*Image Example*)](#image-example)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) gives a functional way to show, compare and sort large amounts of simple data points. A good example is weather data taken for a year, each data point is small, a temperature value or a short string but when put into a table it can be sorted by date, temperature high or temperature low all in the same table. If you need something for larger/non comparable data consider a [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid) which offers more layout options to suit.
+The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) gives a functional way to show, compare and sort large amounts of simple data points. 
+> A good use-case would be for weather data taken daily over the duration of a month, each data point is concise, a temperature value or a short string. In a table it can be sorted by date or temperature high-low/low-high or precipitation, etc. Easily allowing for comparison of all the days within the table.
 
 #### Ideals:
  - Use `TABLE` to display large amounts of comparable data in a compact way
+ - Try to consider other layout options for mobile as tables can be unwieldy on a small screen
+ - `TABLE` does a prebuild to determine the column widths. Each child `CELL` in the first `DATAROW` is sized based on the width of the data. It works when all children are similar in width to each other, data that varies too much should be manually sized on the `HEADER` attribute `width`
 
 #### Restrictions: 
-> `TABLE` has a limited layout style, keep in mind each child `CELL` of [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow) is sized by the largest piece of data. It requires all children to conform to each other and assimilate in size, data that varies too much should be handled before building a the widget.
+- Returning a large amounts of data will cause slowdown, freezing or crashing on non-paged tables
 
 #### Parent: 
-Any
+Any layout widget or directly as the child of the template
 
 #### Children:
-- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter)
-- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- Table Header `<TH>`
+  - Table (Header) Data `<TD>` / `<CELL>`
+- Table Row `<TR>`
+  - Table (Row) Data `<TD>` / `<CELL>`
+- Table Footer `<TF>`
+  
+- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)
+- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
+- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
+- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datafooter)
 
-## Widget Attributes
+## `<TABLE>` Widget Attributes
+
+> Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| databroker 	| Databroker| null 	| Databroker that delivers the table data | ✔ |
+| data 	| Databroker| null 	| Databroker that delivers the table data | ✔ |
 | pagesize 		| Int 		| Total row count | Rows to show per page on a paged table | |
 | paged 		| Bool 		| true 	| Create the table as paged or not | |
 | width 		| Int 		| null 	| Width of table | ✔ |
 | height 		| Int 		| null 	| Height of table | ✔ |
 | color 		| Color 	| Theme | Background color of table  | |
+| bordercolor 	| Color 	| Theme | Color of table borders | |
 | selectedcolor | Color 	| Theme | Color of selected row(s) | |
 | selectedbordercolor | Color 	| Theme | Color of border on all cells in selected row(s) | |
-| bordercolor 	| Color 	| Theme | Color of table borders | |
-| borderwidth 	| n/a 		| n/a	| * In Development | |
 | oncomplete 	| Event 	| n/a	| Event to trigger on complete | |
-| margin 		| Int 		| 24	| * In Development | |
 | pad 			| String 	| "proportionately" | Column Padding: none, first, last, evenly, proportionately | |
 | sortbuttons 	| Bool 		| true | Shows the sorting buttons on the column header | |
 | scrollbuttons | Bool 		| false | Shows the buttons to scroll the table | |
 | scrollshadows | Bool 		| false | Shows the shadows indicating scrollable area | |
 
+### `<TR>` Table Row Widget Attributes
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | String | n/a | id of the rows | |
+| visible | Bool | true | visibility of the rows | |
+| color 		| Color 	| Theme | Background color of rows  | |
+| selectedcolor | Color 	| Theme | Color of selected row(s) | |
+| bordercolor 	| Color 	| Theme | Color of row borders | |
+
+### `<TH>` Table Header Widget Attributes
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | String | n/a | id of the rows | |
+| height | int | n/a | Height of the table header | |
+| color 		| Color 	| Theme | Background color of header row  | |
+| borderwidth | int 	| 1 | Header row border width | |
+| bordercolor 	| Color 	| Theme | Color of row borders | |
+
+#### `<TD>` Table Header Cell Widget Attributes
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | String | n/a | id of the table header cell | |
+| sort | String | n/a | data fieldname tied to the Table Row Cell in the same column, to specify a data type to sort postfix a comma `,` and then a data type (`string`/`numeric`/`datetime`) [see example](#examples) | ✔* |
+| width | int | n/a | Width of the table header cell | |
+| color 		| Color 	| Theme | Background color of header cell  | |
+* \*only required if you want column sort controls to work *
+
+### `<TF>` Table Header Widget Attributes
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | String | n/a | id of the rows | |
+| visible | Bool | true | visibility of the rows | |
+| color 		| Color 	| Theme | Background color of footer row  | |
+| height | Int 	| n/a | Height of the table footer | |
+
+#### `<TD>` Table Row Cell Widget Attributes
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | String | n/a | id of the table header cell | |
+| borderwidth | int 	| 1 | Cell border width | |
+| color 		| Color 	| Theme | Background color of row cell  | |
+| bordercolor 	| Color 	| Theme | Color of cell borders | |
+| selectedcolor | Color 	| Theme | Color of selected cell | |
+| selectedbordercolor | Color 	| Theme | Color of border on the selected cell | |
+
 ## Examples
 
-All examples will use this example data from this endpoint: `api.web/users`
+All examples will use this dataset
+<details>
+	<summary> 
+		click to expand
+	</summary>
 ```xml
 <DATA id="ppl">
 	<VALUE>
@@ -144,9 +208,9 @@ All examples will use this example data from this endpoint: `api.web/users`
 	</VALUE>
 </DATA>
 ```
+</details>
 
-###### (*fig. a*)
-Image example, see [img. a](#img-a)
+###### (*Table Template*)
 ```xml
 <TABLE id="tbl" data="ppl" paged="false" scrollshadows="true" pad="none">
 	<TH> <!-- Table Header -->
@@ -155,7 +219,7 @@ Image example, see [img. a](#img-a)
 				<TEXT label="Name" />
 			</PADDING>
 		</TD>
-		<TD sort="age">
+		<TD sort="age,numeric">
 			<PADDING left="4">
 				<TEXT label="Age" />
 			</PADDING>
@@ -216,11 +280,10 @@ Image example, see [img. a](#img-a)
 </TABLE>
 ```
 
-###### (*img. a*)
-![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TABLE-FIGA.gif)
+###### (*Image Example*)
+![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/tablenonpaged.png)
 
 ### Other Widgets You May Find Useful
-- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
-- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
-- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datafooter)
-- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)
+- [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data)
+- [`GET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Get)
+
