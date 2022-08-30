@@ -39,11 +39,6 @@ Any layout widget or directly as the child of the template
 - Table Row `<TR>`
   - Table (Row) Data `<TD>` / `<CELL>`
 - Table Footer `<TF>`
-  
-- [`DATAROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datarow)
-- [`DATACOLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datacolumn)
-- [`CELL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Cell)
-- [`DATAFOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datafooter)
 
 ## `<TABLE>` Widget Attributes
 
@@ -91,7 +86,7 @@ Any layout widget or directly as the child of the template
 | sort | String | n/a | data fieldname tied to the Table Row Cell in the same column, to specify a data type to sort postfix a comma `,` and then a data type (`string`/`numeric`/`datetime`) [see example](#examples) | ✔* |
 | width | int | n/a | Width of the table header cell | |
 | color 		| Color 	| Theme | Background color of header cell  | |
-* \*only required if you want column sort controls to work *
+> **only required if you want column sort controls to work*
 
 ### `<TF>` Table Header Widget Attributes
 | Name    | Type    | Default | Description | Req |
