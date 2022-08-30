@@ -55,143 +55,164 @@ Any
 
 All examples will use this example data from this endpoint: `api.web/users`
 ```xml
-<USERS>
-	<USER>
-		<name>Bob</name>
-		<age>67</age>
-		<sex>Male</sex>
-		<city>Brockville</city>
-		<job>Linesman</job>
-		<company>Hydro One</company>
-	</USER>
-	<USER>
-		<name>Carl</name>
-		<age>43</age>
-		<sex>Male</sex>
-		<city>Prescott</city>
-		<job>Accountant</job>
-		<company>Facebook</company>
-	</USER>
-	<USER>
-		<name>Rick</name>
-		<age>84</age>
-		<sex>Male</sex>
-		<city>Ottawa</city>
-		<job>Scientist</job>
-		<company>Science Inc.</company>
-	</USER>
-	<USER>
-		<name>Lenny</name>
-		<age>34</age>
-		<sex>Male</sex>
-		<city>Springfield</city>
-		<job>Engineer</job>
-		<company>The Power Plant</company>
-	</USER>
-	<USER>
-		<name>Morty</name>
-		<age>14</age>
-		<sex>Male</sex>
-		<city>Vancouver</city>
-		<job>Student</job>
-		<company>That School There</company>
-	</USER>
-	<USER>
-		<name>Birdperson</name>
-		<age>111</age>
-		<sex>Male</sex>
-		<city>Birdville</city>
-		<job>Retired</job>
-		<company/>
-	</USER>
-	<USER>
-		<name>Beth</name>
-		<age>50</age>
-		<sex>Female</sex>
-		<city>Toronto</city>
-		<job>Massage Therapist</job>
-		<company>Namaste Physical Therapy</company>
-	</USER>
-	<USER>
-		<name>Jerry</name>
-		<age>55</age>
-		<sex>Male</sex>
-		<city>Philadelphia</city>
-		<job>Salesman</job>
-		<company>The Company</company>
-	</USER>
-	<USER>
-		<name>Anne</name>
-		<age>18</age>
-		<sex>Female</sex>
-		<city>Newark</city>
-		<job>Pilot</job>
-		<company>Air Canada</company>
-	</USER>
-	<USER>
-		<name>Mario</name>
-		<age>23</age>
-		<sex>Male</sex>
-		<city>Roma</city>
-		<job>Plumber</job>
-		<company>The Bros</company>
-	</USER>
-</USERS>
+<DATA id="ppl">
+	<VALUE>
+		<![CDATA[
+		<USERS>
+			<USER>
+				<name>Bob</name>
+				<age>67</age>
+				<sex>Male</sex>
+				<city>Brockville</city>
+				<job>Linesman</job>
+				<company>Hydro One</company>
+			</USER>
+			<USER>
+				<name>Carl</name>
+				<age>43</age>
+				<sex>Male</sex>
+				<city>Prescott</city>
+				<job>Accountant</job>
+				<company>Facebook</company>
+			</USER>
+			<USER>
+				<name>Rick</name>
+				<age>84</age>
+				<sex>Male</sex>
+				<city>Ottawa</city>
+				<job>Retired</job>
+				<company>n/a</company>
+			</USER>
+			<USER>
+				<name>Lenny</name>
+				<age>34</age>
+				<sex>Male</sex>
+				<city>Springfield</city>
+				<job>Engineer</job>
+				<company>The Power Plant</company>
+			</USER>
+			<USER>
+				<name>Morty</name>
+				<age>14</age>
+				<sex>Male</sex>
+				<city>Vancouver</city>
+				<job>Student</job>
+				<company>UBC</company>
+			</USER>
+			<USER>
+				<name>Birdperson</name>
+				<age>111</age>
+				<sex>Other</sex>
+				<city>Birdville</city>
+				<job>Retired</job>
+				<company/>
+			</USER>
+			<USER>
+				<name>Beth</name>
+				<age>50</age>
+				<sex>Female</sex>
+				<city>Toronto</city>
+				<job>Massage Therapist</job>
+				<company>Namaste Physical Therapy</company>
+			</USER>
+			<USER>
+				<name>Jerry</name>
+				<age>55</age>
+				<sex>Male</sex>
+				<city>Philadelphia</city>
+				<job>Salesman</job>
+				<company>The Company</company>
+			</USER>
+			<USER>
+				<name>Anne</name>
+				<age>18</age>
+				<sex>Female</sex>
+				<city>Newark</city>
+				<job>Pilot</job>
+				<company>Air Canada</company>
+			</USER>
+			<USER>
+				<name>Mario</name>
+				<age>23</age>
+				<sex>Male</sex>
+				<city>Roma</city>
+				<job>Plumber</job>
+				<company>The Bros</company>
+			</USER>
+		</USERS>
+		]]>
+	</VALUE>
+</DATA>
 ```
 
 ###### (*fig. a*)
 Image example, see [img. a](#img-a)
 ```xml
-<TABLE databroker="users" paged="false" scrollshadows="true" pad="none">
-	<DATAROW id="datarow"  selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')"/>
-	<DATACOLUMN sort="name" width="85">
-		<HEADER>
-			<PADDING left="4"><TEXT label="Name" /></PADDING>
-		</HEADER>
-		<CELL selectedbordercolor="blue">
-			<PADDING left="4"><TEXT label="{name}"/></PADDING>
-		</CELL>
-	</DATACOLUMN>
-	<DATACOLUMN sort="age" width="60">
-		<HEADER>
-			<PADDING left="4"><TEXT label="Age" /></PADDING>
-		</HEADER>
-		<CELL selectedbordercolor="blue">
-			<PADDING left="4"><TEXT label="{age}"/></PADDING>
-		</CELL>
-	</DATACOLUMN>
-	<DATACOLUMN sort="sex" width="80">
-		<HEADER>
-			<PADDING left="4"><TEXT label="Sex" /></PADDING>
-		</HEADER>
-		<CELL selectedbordercolor="blue">
-			<PADDING left="4"><TEXT label="{sex}"/></PADDING>
-		</CELL>
-	</DATACOLUMN>
-	<DATACOLUMN sort="city" width="100">
-		<HEADER>
-			<PADDING left="4"><TEXT label="City" /></PADDING>
-		</HEADER>
-		<CELL selectedbordercolor="blue">
-			<PADDING left="4"><TEXT label="{city}"/></PADDING>
-		</CELL>
-	</DATACOLUMN>
-	<DATACOLUMN sort="job" width="100">
-		<HEADER>
-			<PADDING left="4"><TEXT label="Job" /></PADDING>
-		</HEADER>
-		<CELL selectedbordercolor="blue">
-			<PADDING left="4"><TEXT label="{job}"/></PADDING>
-		</CELL>
-	</DATACOLUMN>
-	<DATACOLUMN sort="company" width="175">
-		<HEADER>
-			<PADDING left="4"><TEXT label="Company" /></PADDING>
-		</HEADER>
-		<CELL selectedbordercolor="blue">
-			<PADDING left="4"><TEXT label="{company}"/></PADDING>
-		</CELL>
-	</DATACOLUMN>
+<TABLE id="tbl" data="ppl" paged="false" scrollshadows="true" pad="none">
+	<TH> <!-- Table Header -->
+		<TD sort="name">
+			<PADDING left="4">
+				<TEXT label="Name" />
+			</PADDING>
+		</TD>
+		<TD sort="age">
+			<PADDING left="4">
+				<TEXT label="Age" />
+			</PADDING>
+		</TD>
+		<TD sort="sex">
+			<PADDING left="4">
+				<TEXT label="Gender" />
+			</PADDING>
+		</TD>
+		<TD sort="city">
+			<PADDING left="4">
+				<TEXT label="City" />
+			</PADDING>
+		</TD>
+		<TD sort="job">
+			<PADDING left="4">
+				<TEXT label="Job" />
+			</PADDING>
+		</TD>
+		<TD sort="company">
+			<PADDING left="4">
+				<TEXT label="Company" />
+			</PADDING>
+		</TD>
+	</TH>
+	<TR id="datarow" selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')"> <!-- Table Row -->
+		<TD selectedbordercolor="blue">
+			<PADDING left="4">
+				<TEXT label="{name}"/>
+			</PADDING>
+		</TD>
+		<TD selectedbordercolor="blue">
+			<PADDING left="4">
+				<TEXT label="{age}"/>
+			</PADDING>
+		</TD>
+		<TD selectedbordercolor="blue">
+			<PADDING left="4">
+				<TEXT label="{sex}"/>
+			</PADDING>
+		</TD>
+		<TD selectedbordercolor="blue">
+			<PADDING left="4">
+				<TEXT label="{city}"/>
+			</PADDING>
+		</TD>
+		<TD selectedbordercolor="blue">
+			<PADDING left="4">
+				<TEXT label="{job}"/>
+			</PADDING>
+		</TD>
+		<TD selectedbordercolor="blue">
+			<PADDING left="4">
+				<TEXT label="{company}"/>
+			</PADDING>
+		</TD>
+	</TR>
 </TABLE>
 ```
 
