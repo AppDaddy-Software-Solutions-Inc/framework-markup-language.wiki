@@ -22,6 +22,7 @@
 |FONT (string, google font)|
 
 *`HOME_PAGE` succeeds deprecated `DEFAULT_TEMLATE`*
+
 *`COLOR_SCHEME` succeeds deprecated `PRIMARY_COLOR`*
 
 ### Documentation you may find useful
