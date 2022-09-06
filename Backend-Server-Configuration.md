@@ -6,7 +6,7 @@
 |name|
 |:-|
 |REFRESH (bool)|
-|FML_VERSION (string, semantic versioning)|
+|FML_VERSION (string, semantic v.)|
 |MIRROR_API (string, url)|
 |LOGIN_PAGE (string, url)|
 |UNAUTHORIZED_PAGE (string, url)|
