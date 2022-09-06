@@ -11,16 +11,18 @@
 |LOGIN_PAGE (string, url)|
 |UNAUTHORIZED_PAGE (string, url)|
 |DEFAULT_PAGE (string, url)|
-|HOME_PAGE (string, url) / (deprecated) DEFAULT_TEMPLATE (string, url)|
+|HOME_PAGE (string, url)|
 |FIREBASE_API_KEY (string)|
 |FIREBASE_AUTH_DOMAIN (string)|
 |APP_ICON (string, url)|
 |APPLICATION_NAME (string)|
 |HASHKEY (string)|
 |BRIGHTNESS (string, light/dark)|
-|COLOR_SCHEME (string) / (deprecated) PRIMARY_COLOR (string)|
+|COLOR_SCHEME (string)|
 |FONT (string, google font)|
- 
+
+*`HOME_PAGE` succeeds deprecated `DEFAULT_TEMLATE`*
+*`COLOR_SCHEME` succeeds deprecated `PRIMARY_COLOR`*
 
 ### Documentation you may find useful
 
