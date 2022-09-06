@@ -4,7 +4,7 @@
 
 ## CONFIG.XML
 |name|
-|:-:|
+|:-|
 |REFRESH (bool)|
 |FML_VERSION (string, semantic versioning)|
 |MIRROR_API (string, url)|
