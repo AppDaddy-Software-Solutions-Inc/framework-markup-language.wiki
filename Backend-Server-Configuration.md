@@ -21,9 +21,9 @@
 |`COLOR_SCHEME` (string)|
 |`FONT` (string, google font)|
 
-*`HOME_PAGE` succeeds deprecated `DEFAULT_TEMLATE`*
+*`HOME_PAGE` succeeds the now deprecated `DEFAULT_TEMLATE`*
 
-*`COLOR_SCHEME` succeeds deprecated `PRIMARY_COLOR`*
+*`COLOR_SCHEME` succeeds the now deprecated `PRIMARY_COLOR`*
 
 ### Documentation you may find useful
 
