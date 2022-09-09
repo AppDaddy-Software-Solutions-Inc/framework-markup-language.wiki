@@ -1,6 +1,6 @@
 ## Overview
 
-The [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates a clickable wrapper that directs a user to a `url`.
+The [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link) widget creates a clickable wrapper around a widget. 
 
 <br/>
 
@@ -15,74 +15,63 @@ The [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+	- [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 
 
 ## Usage
--To direct the user to another page.
+- To make a widget interactable without the overhead that comes with using a `<BUTTON>`
+- Application linking to a outside software for phoning / text(sms) messaging / emailing / facetime 
+- To record less common user haptic feedback such as `doubletap`/`longpress`
 
 #### Ideals:
--When a custom navigation item is needed.
-
--When an external page is required to be opened.
+- Before using a link ensure a `<BUTTON>` would not suffice for your use-case.
 
 #### Restrictions:
--If the `url` links to an external page it will open it in a new browser tab.
-
-
-<br/>
-<br/>
+- You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id    | String   | null     | The id of the widget used for databinding. |
-| url | String  | null  | The url the image will be retrieved from. |
 | enabled | bool  | 'true'  | Whether or not you can click the link. |
-
-
-<br/>
-<br/>
+| hint | String  | null  | hint text indicating what the link will do |
+| url | String  | null  | The url the link activates on click/tap |
+| onclick | String  | null  | The event the link activates on click/tap |
+| onlongpress | String  | null  | The event the link activates on a long press |
+| ondoubletap | String  | null  | The event the link activates on a double click/tap |
 
 
 ## Examples
-<br/>
 
 ```xml
-<TEMPLATE>
-<LINK url="TABLE.xml">
-	<PADDING all="20">
-		<IMAGE opacity="0.5" fit="height" height="150" url="background.png"/>
-	</PADDING>
-</LINK>
-</TEMPLATE>
+<ROW>
+	<LINK url="mailto:info@appdaddy.co">
+		<COL halign="center" valign="center">
+			<ICON icon="email_outlined" size="30" color="grey"/>
+			<BOX height="20" width="0"/>
+			<TXT value="info@appdaddy.co" color="grey" width=""/>
+		</COL>
+	</LINK>
+	<LINK url="tel:16133406481">
+		<COL halign="center" valign="center">
+			<ICON icon="local_phone_outlined" size="30" color="grey"/>
+			<BOX height="20" width="0"/>
+			<TXT value="+1.613.340.6481" color="grey" width=""/>
+		</COL>
+	</LINK>
+	<LINK onclick="open('https://discord.gg/NEXAXmNXTZ')">
+		<COL halign="center" valign="center">
+			<IMAGE url="assets/images/Discord-Logo-White.svg" height="30" />
+			<BOX height="20" width="0"/>
+			<TXT value="appdaddy#3003" color="grey" width=""/>
+		</COL>
+	</LINK>
+</ROW>
 
 ```
-###### (*fig. a*)
-A link navigating to an internal `url`, openining the page as a part of the current stack.   
 
-<br/>
-<br/>
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/LINK-figa.png)
-###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
-
-### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
-<br/>
-<br/>
-<br/>
+### Other Widget(s) You May Find Useful:
+- [Button Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)
