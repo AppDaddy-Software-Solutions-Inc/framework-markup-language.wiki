@@ -23,7 +23,7 @@ The [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
 ## Usage
 - To make a widget interactable without the overhead that comes with using a `<BUTTON>`
 - Application linking to a outside software for phoning / text(sms) messaging / emailing / facetime 
-- To record less common user haptic feedback such as `doubletap`/`longpress`
+- To perform an event on less common user haptic feedback such as `doubletap`/`longpress`
 
 #### Ideals:
 - Before using a link ensure a `<BUTTON>` would not suffice for your use-case.
