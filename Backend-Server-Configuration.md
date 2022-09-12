@@ -3,23 +3,23 @@
 ## Getting Started / Backend Requirements
 
 ## CONFIG.XML
-|name|
-|:-|
-|`REFRESH` (bool)|
-|`FML_VERSION` (string, semantic v.)|
-|`MIRROR_API` (string, url)|
-|`LOGIN_PAGE` (string, url)|
-|`UNAUTHORIZED_PAGE` (string, url)|
-|`DEFAULT_PAGE` (string, url)|
-|`HOME_PAGE` (string, url)|
-|`FIREBASE_API_KEY` (string)|
-|`FIREBASE_AUTH_DOMAIN` (string)|
-|`APP_ICON` (string, url)|
-|`APPLICATION_NAME` (string)|
-|`HASHKEY` (string)|
-|`BRIGHTNESS` (string, light/dark)|
-|`COLOR_SCHEME` (string)|
-|`FONT` (string, google font)|
+|name|type|
+|:-|:-:|
+|`APP_ICON` | (string, url) |
+|`APPLICATION_NAME` | (string) |
+|`BRIGHTNESS` | (string, light/dark) |
+|`COLOR_SCHEME` | (string) |
+|`DEFAULT_PAGE` | (string, url) |
+|`FIREBASE_API_KEY` | (string) |
+|`FIREBASE_AUTH_DOMAIN` | (string) |
+|`FML_VERSION` | (string, semantic v.) |
+|`FONT` | (string, google font) |
+|`HASHKEY` | (string) |
+|`HOME_PAGE` | (string, url) |
+|`LOGIN_PAGE` | (string, url) |
+|`MIRROR_API` | (string, url) |
+|`REFRESH` | (bool) |
+|`UNAUTHORIZED_PAGE` | (string, url)|  
 
 *`HOME_PAGE` succeeds the now deprecated `DEFAULT_TEMLATE`*
 
