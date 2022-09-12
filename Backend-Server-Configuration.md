@@ -5,7 +5,6 @@
 ## CONFIG.XML
 |name|
 |:-|
-|`APPLICATION_NAME` (string)|
 |`REFRESH` (bool)|
 |`FML_VERSION` (string, semantic v.)|
 |`MIRROR_API` (string, url)|
