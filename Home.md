@@ -137,6 +137,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`POST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Post) Post data to an API.
 * [`SOCKET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Socket) Open a websocket to send and receive data.
 * [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/NFC) Read, write and store NFC data.
+* [`STREAM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/STREAM) Access a data stream object and it's associated state and data.
 * [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS) Listen to the device's GPS.
 * [`MQTT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/MQTT) Communicate with activeMQ.
 * [`BEACON(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Beacon)--> Communicate with and track distances of bluetooth beacons.
