@@ -72,6 +72,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`HTML`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HTML) Allows for the use of native HTML and CSS elements within the templates.
 * [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon) Insert and control the look of font based flutter icons.
 * [`IMAGE/IMG`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image) Place an image from a URL or local source.
+* [`IFRAME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Iframe) A widget that allows an iframe to be rendered. 
 * [`LIST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List) Lay items out in a list view from a protoype. 
 * [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu) A quick menu prototype for rapid UI's.
    - [`ITEM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Item)
@@ -110,6 +111,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`SCRIBBLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scribble) A canvas that can be drawn on and saves the drawing.
 * [`SCROLL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scroller) A widget that creates an endlessly scrollable area.
 * [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) A dropdown menu with multiple options. 
+* [`SWITCH`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Switch) A toggle switch that can emit multiple values based on position.
   - [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option)
 * [`SLIDER(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Slider)--> A sliding value selector within a range.
 * [`TIP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Tooltip) A wrapper that will return a small context menu when hovering or long-pressing a widget. 
@@ -122,7 +124,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
    - [`CHART AXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
    - [`CHART SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
 * [`FORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form) A wrapper that automatically handles input fields with built in error handling.
-   - [`ALARM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Alarm)
+   - [`ALARM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Alarm) A widget that allows form fields to automatically produce an error state, set text, and preform events upon triggering. This is a more powerful extension of `error`, `errortext`, and `onchange` in a `formfield` widget.
 * [`MAP`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Map) A feature packed google map that can display locations.
   - [`PIN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Location)
 * [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) A table for data display and editing.
@@ -168,8 +170,9 @@ images.
 ***
 
 ## User Defined Documents
-* [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Theme) The color and widget themes for the application.
+* [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Theme) The default color themes for widgets in the application.
 * [`CONFIG(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Config)--> The default settings file for the application.
+* [`STYLES(nf)`]<!--(https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Styles)--> The default widget attributes and alternate styles for all widgets.
 
 ## System Processes
 * [`Postmaster`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postmaster) The posting process for online and offline work.
