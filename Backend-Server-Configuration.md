@@ -32,7 +32,7 @@ FML is backend independent, with a few very basic requirements needed for integr
 
 ## config.xml
 |name|type|description|
-|:-|-:|
+|:-|-:|:-|
 |`APP_ICON` | (string, url) |  |
 |`APPLICATION_NAME` | (string) |  |
 |`BRIGHTNESS` | (string, light/dark) |  |
