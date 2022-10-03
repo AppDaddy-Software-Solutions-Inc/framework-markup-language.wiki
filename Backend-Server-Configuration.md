@@ -6,34 +6,71 @@ FML is backend independent, with a few very basic requirements needed for integr
 
 > FML Applications can be ran backendless/hybrid as a standard desktop application using the `system.dart`'s `AppConfig = AppConfig.Local` to build and with all/some of the templates included.
 
-1. Template Serving
-    Web: The web domain will serve as an automatic prefix for all template references, if you wish to serve the template files from a server other than your web server you can set up an api to dynamically serve them.
-    Mobile/Desktop: The frontend system needs a domain specified either in `system.dart`'s `defaultDomain` or by allowing user to manually enter a domain with `system.dart`'s `AppConfig = AppConfig.Varible` so it knows where to get templates. 
-
-    ex: Your application is hosted at https://fml.dev, all the templates are statically stored under your parent directory in a folder called `templates` (ensure the folder and all files have read access permissions). To open a template named `faq` call `open('templates/faq.xml')` which goes to `https://fml.dev/templates/faq.xml` 
+1. **Template Serving**
     
-2. Configuration Files
-3. API Data Serving 
-4. Web Server (Only required for a web frontend)
+    *Web*: The web domain will serve as an automatic prefix for all template references, if you wish to serve the template files from a server other than your web server you can set up an api to dynamically serve them.
+    *Mobile/Desktop*: The frontend system needs a domain specified either in `system.dart`'s `defaultDomain` or by allowing user to manually enter a domain with `system.dart`'s `AppConfig = AppConfig.Varible` so it knows where to get templates. 
+
+    ex: Your application is hosted at `https://fml.dev`, all the templates are stored under your parent directory in a folder called `templates` (ensure the folder and all files have read access permissions). To open a template named `faq` call `open('templates/faq.xml')` which goes to `https://fml.dev/templates/faq.xml` 
+    
+2. **Configuration Files**
+
+    The [`config.xml`](#config.xml) file must have read access and be placed directly in the parent directory, the FML application finds the `config.xml` with the domain setup from step 1, ensure your application knows where to point to for the backend. Once the application reads the config it is able to direct the application to the `HOME_PAGE`/`DEFAULT_PAGE` template.
+
+3. **API Setup**
+   
+    FML can call APIs with RESTful HTTP Methods and expect a 200 status code on success. If you wish to return data to a databroker such as a [`GET`](./Get) it expects the data in XML or JSON format.
+    You could also setup an API endpoint to return the templates rather than having the file stored under the service in a static folder, this can allow for templates to be hosted elsewhere or to dynamically build templates on the backend.
+
+
+
+4. **Web Server** (Only required for a web frontend)
+
+    Setup a web server and ensure the root contains the required FML web build files, FML uses the standard `index.html` which calls our JavaScript to initialize the Web Application. The index.html can be edited to change the title, favicon, meta details, splash logo and to add or modify any custom html/js/css. Caution to not remove or modify any existing scripts included in the `index.html`.
+    *If you intend to develop on localhost you will need to configure the web service response headers **allow origin** to avoid CORS errors* 
 
 
 ## config.xml
-|name|type|
+|name|type|description|
 |:-|-:|
-|`APP_ICON` | (string, url) |
-|`APPLICATION_NAME` | (string) |
-|`BRIGHTNESS` | (string, light/dark) |
-|`COLOR_SCHEME` | (string) |
-|`DEFAULT_PAGE` | (string, url) |
-|`FIREBASE_API_KEY` | (string) |
-|`FIREBASE_AUTH_DOMAIN` | (string) |
-|`FML_VERSION` | (string, semantic v.) |
-|`FONT` | (string, google font) |
-|`HASHKEY` | (string) |
-|`HOME_PAGE` | (string, url) |
-|`LOGIN_PAGE` | (string, url) |
-|`MIRROR_API` | (string, url) |
-|`REFRESH` | (bool) |
-|`UNAUTHORIZED_PAGE` | (string, url)|  
+|`APP_ICON` | (string, url) |  |
+|`APPLICATION_NAME` | (string) |  |
+|`BRIGHTNESS` | (string, light/dark) |  |
+|`COLOR_SCHEME` | (string) |  |
+|`DEFAULT_PAGE` | (string, url) | Used if `HOME_PAGE` if left blank and a direct template link is not used |
+|`FIREBASE_API_KEY` | (string) |  |
+|`FIREBASE_AUTH_DOMAIN` | (string) |  |
+|`FML_VERSION` | (string, semantic v.) |  |
+|`FONT` | (string, google font) |  |
+|`HASHKEY` | (string) |  |
+|`HOME_PAGE` | (string, url) | The first page of your application, placed on the bottom of the navigation stack even when a template is directly linked |
+|`LOGIN_PAGE` | (string, url) |  |
+|`MIRROR_API` | (string, url) |  |
+|`REFRESH` | (bool) |  |
+|`UNAUTHORIZED_PAGE` | (string, url) |  |
+
+Example config for `fml.dev`
+```xml
+<FML>
+    <CONFIG>
+        <APPLICATION_NAME   value="Flutter Markup Language" />
+        <COMPANY_NAME       value="AppDaddy" />
+        <COMPANY_LOGO       value="resources/images/logo.png" />
+        <APP_ICON	 		value="resources/images/icon.png" />
+		
+		<!-- Theme -->
+		<COLOR_SCHEME       value="lightblue" />
+		<BRIGHTNESS         value="light" /> <!-- dark/light/system/platform -->
+		<FONT               value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
+
+		<DEFAULT_PAGE       value="templates/home.xml" />
+		<HOME_PAGE          value="templates/home.xml" />
+		<LOGIN_PAGE         value="templates/login.xml"/>
+		<UNAUTHORIZED_PAGE  value="templates/404.xml"/>
+		<MIRROR_API         value="" />
+		<REFRESH            value="true"/>
+    </CONFIG>
+</FML>
+```
 
 ### Documentation you may find useful
