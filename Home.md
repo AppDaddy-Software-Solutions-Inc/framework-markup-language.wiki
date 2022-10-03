@@ -72,6 +72,7 @@ For developer specific documentation, download the codebase and [**`Visit The De
 * [`HTML`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HTML) Allows for the use of native HTML and CSS elements within the templates.
 * [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon) Insert and control the look of font based flutter icons.
 * [`IMAGE/IMG`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Image) Place an image from a URL or local source.
+* [`INCLUDE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Include) Insert a separate xml file within the current template using its url.
 * [`IFRAME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Iframe) A widget that allows an iframe to be rendered. 
 * [`LIST`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/List) Lay items out in a list view from a protoype. 
 * [`MENU`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu) A quick menu prototype for rapid UI's.
