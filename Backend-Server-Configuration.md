@@ -6,10 +6,10 @@ FML is backend independent, with a few very basic requirements needed for integr
 
 ## Table of Contents
 - [Table of Contents](#table-of-contents)
-- [Getting Started / Backend Requirements](#getting-started--backend-requirements)
-- [config.xml](#configxml)
+  - [Getting Started / Backend Requirements](#getting-started--backend-requirements)
+  - [config.xml](#configxml)
   - [Documentation you may find useful](#documentation-you-may-find-useful)
-## Getting Started / Backend Requirements
+### Getting Started / Backend Requirements
 
 1. **Template Serving**
     
@@ -35,7 +35,7 @@ FML is backend independent, with a few very basic requirements needed for integr
     *If you intend to develop on localhost you will need to configure the web service response headers **allow origin** to avoid CORS errors* 
 
 
-## config.xml
+### config.xml
 |name|type|description|
 |:-|-:|:-|
 |`APP_ICON` | (string, url) |  |
@@ -79,3 +79,4 @@ Example config for `fml.dev`
 ```
 
 ### Documentation you may find useful
+[Authentication](./Authentication.md)

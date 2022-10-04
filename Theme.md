@@ -3,12 +3,12 @@ The [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
-  - [Default Scheme (light/blue)](#default-scheme-lightblue)
-  - [Theme Event](#theme-event)
-  - [Inline Theming](#inline-theming)
-  - [Theme Attributes:](#theme-attributes)
-  - [Theme Playground Template](#theme-playground-template)
-## Usage
+- [Default Scheme (light/blue)](#default-scheme-lightblue)
+- [Theme Event](#theme-event)
+- [Inline Theming](#inline-theming)
+- [Theme Attributes:](#theme-attributes)
+- [Theme Playground Template](#theme-playground-template)
+### Usage
 
 - To set the application's default theme colorscheme open config.xml located the root directory set the `<BRIGHTNESS>` to `light`/`dark` and `<COLOR_SCHEME>` to a ['color'](./Colors.md) then the entire theme generate a colorscheme (default is light/blue).
 - To change the theme you can call the event [`theme`](#theme-event)
@@ -19,13 +19,19 @@ The [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 
 ### Theme Event
 
-`theme({brightness}, {color})`
-ex: `theme('dark', 'deeppurple')`, `<VAR id='brightness' value="light" /> theme({brightness})', '#000FFF')`
+Example usages:
+
+`theme('dark', 'deeppurple')`
+or
+```xml
+<VAR id='brightness' value="light" /> 
+<BUTTON onclick="theme({brightness})', '#000FFF')" />
+```
 
 ### Inline Theming
 
 This applies the scoped theme on a widget and its children for overriding system theming. To utilize it wrap a `THEME` widget around anything within a regular template.
-Its important to note if wrapping multiple children to include a layout widget such as `<BOX>` 
+> Its important to note if wrapping multiple children to include a layout widget such as `<BOX>` 
 
 Example:
 ```xml
@@ -73,6 +79,7 @@ brightness| "light" / "dark"
 
 <details>
   <summary>Click to expand</summary>
+  
   ```xml
   <FML>
       <VAR id="brightness" value="{THEME.brightness}" onchange="theme({brightness}, {selectedcolor})"/>
@@ -418,4 +425,5 @@ brightness| "light" / "dark"
       </DATA>
   </FML>
   ```
+
 </details>
