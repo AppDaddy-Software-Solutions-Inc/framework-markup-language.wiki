@@ -19,7 +19,7 @@
 
 
 
-*Exclusive to container, this creates a near transparent layer that blurs the layer behind. (Otherwise it produces white at 10% opacity.)
+*Special interaction with [Box](./Box), it creates a near transparent layer that blurs the layer behind (otherwise it produces white with 10% opacity).
 
 ### Hex Colors
 You can also define colors by hex value
@@ -38,3 +38,7 @@ To set opacity for a color we prefix the hex code with another value that spans 
 Here are the codes for each 10% interval.
 
 0% — `00`, 10% — `1A`, 20% — `33`, 30% — `4D`, 40% — `66`, 50% — `80`, 60% — `99`, 70% — `B3`, 80% — `CC`, 90% — `E6`, 100% — `FF`
+
+
+### Documentation you may find useful
+[Theme](./Theme)

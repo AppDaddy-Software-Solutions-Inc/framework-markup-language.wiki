@@ -8,9 +8,10 @@ The [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 - [Inline Theming](#inline-theming)
 - [Theme Attributes:](#theme-attributes)
 - [Theme Playground Template](#theme-playground-template)
+- [Documentation you may find useful](#documentation-you-may-find-useful)
 ### Usage
 
-- To set the application's default theme colorscheme open config.xml located the root directory set the `<BRIGHTNESS>` to `light`/`dark` and `<COLOR_SCHEME>` to a ['color'](./Colors.md) then the entire theme generate a colorscheme (default is light/blue).
+- To set the application's default theme colorscheme open config.xml located the root directory set the `<BRIGHTNESS>` to `light`/`dark` and `<COLOR_SCHEME>` to a [color](./Colors) then the entire theme generate a colorscheme (default is light/blue).
 - To change the theme you can call the event [`theme`](#theme-event)
 - To apply a specific color to a [theme attribute](#theme-attributes) for a subset of widgets within a template you can use [inline themeing](#inline-theming)
 ### Default Scheme (light/blue)
@@ -428,3 +429,7 @@ brightness| "light" / "dark"
   ```
 
 </details>
+
+
+### Documentation you may find useful
+[Colors](./Colors)
