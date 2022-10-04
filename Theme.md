@@ -30,6 +30,7 @@ or
 
 ### Inline Theming
 
+![](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/inlinetheme.png)
 This applies the scoped theme on a widget and its children for overriding system theming. To utilize it wrap a `THEME` widget around anything within a regular template.
 > Its important to note if wrapping multiple children to include a layout widget such as `<BOX>` 
 
