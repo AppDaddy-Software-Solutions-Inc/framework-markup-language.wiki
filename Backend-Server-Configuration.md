@@ -1,10 +1,15 @@
+## Overview  <!-- omit in toc -->
+
+FML is backend independent, with a few very basic requirements needed for integration. FML does require a backend at least once to serve template files, at which point it will cache them for uninterrupted offline capability. 
+
+> One exception to requiring a backend, FML Applications can be ran without a backend (and completely offline) as a standard desktop application using the `system.dart`'s `AppConfig = AppConfig.Local` with templates provided from a local file. A hybrid solution can also be utilized, providing local templates to a desktop application that can also call for templates from a backend across a network.
+
 ## Table of Contents
-
+- [Table of Contents](#table-of-contents)
+- [Getting Started / Backend Requirements](#getting-started--backend-requirements)
+- [config.xml](#configxml)
+  - [Documentation you may find useful](#documentation-you-may-find-useful)
 ## Getting Started / Backend Requirements
-
-FML is backend independent, with a few very basic requirements needed for integration. 
-
-> FML Applications can be ran backendless/hybrid as a standard desktop application using the `system.dart`'s `AppConfig = AppConfig.Local` to build and with all/some of the templates included.
 
 1. **Template Serving**
     

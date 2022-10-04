@@ -1,15 +1,43 @@
-## Overview
+## Overview  <!-- omit in toc -->
+The [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Theme) involves three methods to give customization and control of the application theme. A configuration setting, an event to change theme and a widget to specify a scope to selectively theme child widgets.
 
-```diff
-- Theme is primarily a color theme with very few configurations for other stylistic properties. 
-- Currently Theme is undergoing large changes that will require a new system and for that reason 
-- the current system will remain in place without updates until then.
-```
+#### Table Of Contents  <!-- omit in toc -->
+- [Usage](#usage)
+  - [Default Scheme (light/blue)](#default-scheme-lightblue)
+  - [Theme Event](#theme-event)
+  - [Inline Theming](#inline-theming)
+  - [Theme Attributes:](#theme-attributes)
+  - [Theme Playground Template](#theme-playground-template)
+## Usage
 
-**NEW SCHEME** (blue)
+- To set the application's default theme colorscheme open config.xml located the root directory set the `<BRIGHTNESS>` to `light`/`dark` and `<COLOR_SCHEME>` to a ['color'](./Colors.md) then the entire theme generate a colorscheme (default is light/blue).
+- To change the theme you can call the event [`theme`](#theme-event)
+- To apply a specific color to a [theme attribute](#theme-attributes) for a subset of widgets within a template you can use [inline themeing](#inline-theming)
+### Default Scheme (light/blue)
+
 ![](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Flutter%20Theming.png)
 
-Theme Attributes:
+### Theme Event
+
+`theme({brightness}, {color})`
+ex: `theme('dark', 'deeppurple')`, `<VAR id='brightness' value="light" /> theme({brightness})', '#000FFF')`
+
+### Inline Theming
+
+This applies the scoped theme on a widget and its children for overriding system theming. To utilize it wrap a `THEME` widget around anything within a regular template.
+Its important to note if wrapping multiple children to include a layout widget such as `<BOX>` 
+
+Example:
+```xml
+<THEME primary="#2D476F" onprimary="#FFC800" inverseprimary="#FFC800">
+  <BOX>
+    <SWITCH value="true" />
+    <BUTTON type="elevated" label="Click Me" onclick="" />
+  </BOX>
+</THEME>
+```
+
+### Theme Attributes:
 
 **`<ELEMENT />`**| `value=`  
 :------|:------
@@ -40,351 +68,354 @@ brightness| "light" / "dark"
   hintColor| Color
   errorColor| Color
 
-Global Theme Example:
-This is a global theme to apply to the entire application. To utilize it create a xml file called `THEME.xml` in the root of your web directory.
-```
-<TEMPLATE id="globaltheme">
-	<THEME>
-		<SCAFFOLDBACKGROUNDCOLOR value="#88FFA500" />
-		<ACCENTCOLOR value="#40000000" />
-		<CARDCOLOR value="#FFA500" />
-	</THEME>
-</TEMPLATE>
-```
 
+### Theme Playground Template
 
-In-line Wrapping Example:
-This applies the scoped theme on a widget and its children for specific template styling. To utilize it wrap a `THEME` widget around anything within a regular template.
-```
+<details>
+  <summary>Click to expand</summary>
+  ```xml
+  <FML>
+      <VAR id="brightness" value="{THEME.brightness}" onchange="theme({brightness}, {selectedcolor})"/>
+      <VAR id="selectedcolor" value="{THEME.colorscheme}" onchange="theme({brightness}, {selectedcolor})" />
+      <BOX height="100%" width="100%">
+          <PADDING top="10" />
+          <BOX color="{THEME.background}" border="all" borderwidth="4" layout="row" halign="around" valign="center" expand="false" width="100%">
+              <ROW valign="center" width="200" halign="around">
+                  <TEXT value="Brightness ({brightness})" />
+                  <PADDING all="4">
+                      <ICON id="brightness-icon" icon="brightness_6" size="28" color="={brightness} == 'light' ? 'amber' : 'bluegrey'"/>
+                  </PADDING>
+                  <LINK onclick="{brightness} == 'light' ? set('brightness', 'dark');animate('switch'); : set('brightness', 'light');animate('switch');">
+                      <BOX width="50" height="24" layout="stack" center="true">
+                          <POSITIONED left="0">
+                              <BOX width="50" height="20" radius="99" color="={brightness} == 'light' ? 'yellow' : '{THEME.surfacevariant}'"/>
+                          </POSITIONED>
+                          <POSITIONED id="pos" left="={brightness} == 'light' ? 26 : 0" right="={brightness} == 'light' ? 0 : 26">
+                                  <BOX width="24" height="24" radius="99" color="={brightness} == 'light' ? 'amber' : 'bluegrey'" />
+                          </POSITIONED>
+                      </BOX>
+                  </LINK>
+              </ROW>
+              <TEXT value="Theme Changer" style="h6"/>
+              <BOX expand="false" width="200">
+                  <!-- <SWITCH color="green"/> -->
+              </BOX>
+          </BOX>
 
-	<THEME>
-		<SCAFFOLDBACKGROUNDCOLOR value="#88FFA500" />
-		<ACCENTCOLOR value="#40000000" />
-		<CARDCOLOR value="#FFA500" />
-		<MENU title="Themed-Menu">
-			<ITEM title="Menu Item" subtitle="with theme" icon="build" url="menu1"/>
-		</MENU>  
-	</THEME>
+          <BOX height="10">
+          </BOX>
 
-```
+          <BOX height="={SYSTEM.screenheight} - 160" width="100%" layout="row" halign="around" padding="8,0,0,0">
+              <BOX width="25%">
+                  <LIST data="COLORS">
+                      <ITEM>
+                          <PADDING all="1">
+                              <BUTTON type="={selectedcolor} == {data.color} ? 'elevated' : 'outlined'" onclick="set('selectedcolor', {data.color})" height="26">
+                                  <BOX width="110" height="26" layout="row" valign="center" halign="between">
+                                      <BOX color="{data.color}" height="20" width="32" radius="24" />
+                                      <TEXT value="{data.color}" color="={selectedcolor} == {data.color} ? {brightness} == 'light' ? 'white' : 'black' : ''" />
+                                  </BOX>
+                              </BUTTON>
+                          </PADDING>
+                      </ITEM>
+                  </LIST>
+              </BOX>
+              <BOX width="25%">
+                  <PADDING top="20" bottom="10" left="0">
+                      <TEXT>
+                          Test Custom Theme Colors:
+                      </TEXT>
+                  </PADDING>
+                  <SELECT id="ibrightness" value="light">
+                      <OPTION label="light" value="light" />
+                      <OPTION label="dark" value="dark" />
+                  </SELECT>
+                  <INPUT id="icolor" hint="color" value="#000FFF" />
+                  <THEME primary="{icolor}">
+                      <BUTTON type="elevated" onclick="{ibrightness} == 'light' || {ibrightness} == 'dark' ? set('selectedcolor', {icolor});set('brightness', {ibrightness}); : toast('brightness must be light or dark');" label="call theme('{ibrightness}','{icolor}')"/>
+                  </THEME>
 
+              </BOX>
+              <BOX width="50%" height="100%">
+                  <PADDING all="20">
+                      <TEXT>
+                          Theme Color Scheme Bindables:
+                      </TEXT>
+                      <PADDING top="10" />
+                      <ROW wrap="true">
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.background}" radius="10" center="true">
+                                  <TEXT color="grey" value="background" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onbackground}" radius="10" center="true">
+                                  <TEXT color="grey" value="onbackground" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.shadow}" radius="10" center="true">
+                                  <TEXT color="grey" value="shadow" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.outline}" radius="10" center="true">
+                                  <TEXT color="grey" value="outline" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.surface}" radius="10" center="true">
+                                  <TEXT color="grey" value="surface" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onsurface}" radius="10" center="true">
+                                  <TEXT color="grey" value="onsurface" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.surfacevariant}" radius="10" center="true">
+                                  <TEXT color="grey" value="surfacevariant" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onsurfacevariant}" radius="10" center="true">
+                                  <TEXT color="grey" value="onsurfacevariant" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.inversesurface}" radius="10" center="true">
+                                  <TEXT color="grey" value="inversesurface" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.oninversesurface}" radius="10" center="true">
+                                  <TEXT color="grey" value="oninversesurface" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.primary}" radius="10" center="true">
+                                  <TEXT color="grey" value="primary" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onprimary}" radius="10" center="true">
+                                  <TEXT color="grey" value="onprimary" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.primarycontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="primarycontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onprimarycontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="onprimarycontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.inverseprimary}" radius="10" center="true">
+                                  <TEXT color="grey" value="inverseprimary" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.secondary}" radius="10" center="true">
+                                  <TEXT color="grey" value="secondary" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onsecondary}" radius="10" center="true">
+                                  <TEXT color="grey" value="onsecondary" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.secondarycontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="secondarycontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onsecondarycontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="onsecondarycontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.tertiarycontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="tertiarycontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.ontertiarycontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="ontertiarycontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.error}" radius="10" center="true">
+                                  <TEXT color="grey" value="error" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onerror}" radius="10" center="true">
+                                  <TEXT color="grey" value="onerror" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.errorcontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="errorcontainer" />
+                              </BOX>
+                          </PADDING>
+                          <PADDING all="2">
+                              <BOX width="140" height="40" color="{THEME.onerrorcontainer}" radius="10" center="true">
+                                  <TEXT color="grey" value="onerrorcontainer" />
+                              </BOX>
+                          </PADDING>
+                      </ROW>
+                  </PADDING>
+              </BOX>
+          </BOX>
+      </BOX>
+      
 
-
-Base Theme for reference, some fields are not adjustable, refer to the theme attributes.
-```
-  fontFamily: 'Roboto',
-  brightness: Brightness.light,
-  primaryColor: Color(0xff09073d),
-  primaryColorBrightness: Brightness.dark,
-  primaryColorLight: Color(0xffcfdcfc),
-  primaryColorDark: Color(0xff020c26),
-  accentColor: Color(0xff196bc2),
-  accentColorBrightness: Brightness.dark,
-  canvasColor: Color(0xfffafafa),
-  scaffoldBackgroundColor: Color(0xfff2f3f7),
-  bottomAppBarColor: Color(0xffffffff),
-  cardColor: Color(0xfffafbfc),
-  dividerColor: Color(0x1f000000),
-  highlightColor: Color(0x99b1d4e5),
-  splashColor: Color(0x66106def),
-  selectedRowColor: Color(0xfff5f8fd),
-  unselectedWidgetColor: Color(0x8a000000),
-  disabledColor: Color(0x61000022),
-  buttonColor: Color(0xffdfe2ed),
-  toggleableActiveColor: Color(0xff00aee6),
-  secondaryHeaderColor: Color(0xff799eb2),
-  cursorColor: Color(0xff1E88E5),
-  textSelectionColor: Color(0xaa1E88E5),
-  textSelectionHandleColor: Color(0xff1E88E5),
-  backgroundColor: Color(0xffb1d4e5),
-  dialogBackgroundColor: Color(0xffffffff),
-  indicatorColor: Color(0xff00aee6),
-  hintColor: Color(0x8a000000),
-  errorColor: Color(0xccff2222),
-  //////////////////////////////////////////////  Button Theme
-  buttonTheme: ButtonThemeData(
-    textTheme: ButtonTextTheme.normal,
-    minWidth: 88,
-    height: 36,
-    padding: EdgeInsets.only(top: 0, bottom: 0, left: 16, right: 16),
-    shape: RoundedRectangleBorder(
-      side: BorderSide(
-        color: Color(0xff000000),
-        width: 0.0,
-        style: BorderStyle.none,
-      ),
-      borderRadius: BorderRadius.all(Radius.circular(2.0)),
-    ),
-    alignedDropdown: false,
-    buttonColor: Color(0xffdfe2ed),
-    disabledColor: Color(0x61000000),
-    highlightColor: Color(0x29000000),
-    splashColor: Color(0x1f000000),
-    focusColor: Color(0x1fffffff),
-    hoverColor: Color(0x0affffff),
-    colorScheme: ColorScheme(
-      primary: Color(0xff08065c),
-      primaryVariant: Color(0xff0c0990),
-      secondary: Color(0xff1510ef),
-      secondaryVariant: Color(0xff0c0990),
-      surface: Color(0xffffffff),
-      background: Color(0xffa19ff9),
-      error: Color(0xffd32f2f),
-      onPrimary: Color(0xffffffff),
-      onSecondary: Color(0xffffffff),
-      onSurface: Color(0xff000000),
-      onBackground: Color(0xffffffff),
-      onError: Color(0xffffffff),
-      brightness: Brightness.light,
-    ),
-  ),
-  cardTheme: CardTheme(
-    color: Color(0xfffafbfc),
-    shadowColor: Color(0x8a000000),
-    elevation: 4.0,
-    shape: RoundedRectangleBorder(borderRadius: BorderRadius.all(Radius.circular(4.0)))
-  ),
-  //////////////////////////////////////////////  Text Theme
-  textTheme: TextTheme(
-    headline1: TextStyle( /*display4*/
-      color: Color(0x8a000000),
-      fontSize: 96,
-      fontWeight: FontWeight.w300,
-      fontStyle: FontStyle.normal,
-    ),
-    headline2: TextStyle( /*display3*/
-      color: Color(0x8a000000),
-      fontSize: 60,
-      fontWeight: FontWeight.w300,
-      fontStyle: FontStyle.normal,
-    ),
-    headline3: TextStyle( /*display2*/
-      color: Color(0x8a000000),
-      fontSize: 48,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline4: TextStyle( /*display1*/
-      color: Color(0x8a000000),
-      fontSize: 34,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline5: TextStyle( /*headline*/
-      color: Color(0xdd000000),
-      fontSize: 24,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline6: TextStyle( /*title*/
-      color: Color(0xdd000000),
-      fontSize: 20,
-      fontWeight: FontWeight.w600,
-      fontStyle: FontStyle.normal,
-    ),
-    subtitle1: TextStyle( /*subhead*/
-      color: Color(0xdd000000),
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    subtitle2: TextStyle(
-      color: Color(0xdd000000),
-      fontSize: 14,
-      fontWeight: FontWeight.w500,
-      fontStyle: FontStyle.normal,
-    ),
-    bodyText1: TextStyle( /*body2*/
-      color: Color(0xdd000000),
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    bodyText2: TextStyle( /*body1*/
-      color: Color(0xdd000000),
-      fontSize: 14,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    caption: TextStyle(
-      color: Color(0x8a000000),
-      fontSize: 12,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    button: TextStyle(
-      color: Color(0xdd000000),
-      fontSize: 14,
-      fontWeight: FontWeight.w500,
-      fontStyle: FontStyle.normal,
-    ),
-    overline: TextStyle(
-      color: Color(0xff000000),
-      fontSize: 10,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-  ),
-  //////////////////////////////////////////////  Primary Text Theme
-  primaryTextTheme: TextTheme(
-    headline1: TextStyle( /*display4*/
-      color: Color(0x8a050330),
-      fontSize: 96,
-      fontWeight: FontWeight.w300,
-      fontStyle: FontStyle.normal,
-    ),
-    headline2: TextStyle( /*display3*/
-      color: Color(0x8a050330),
-      fontSize: 60,
-      fontWeight: FontWeight.w300,
-      fontStyle: FontStyle.normal,
-    ),
-    headline3: TextStyle( /*display2*/
-      color: Color(0x8a050330),
-      fontSize: 48,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline4: TextStyle( /*display1*/
-      color: Color(0x8a050330),
-      fontSize: 34,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline5: TextStyle( /*headline*/
-      color: Color(0xdd050330),
-      fontSize: 24,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline6: TextStyle( /*title*/
-      color: Color(0xdd050330),
-      fontSize: 20,
-      fontWeight: FontWeight.w600,
-      fontStyle: FontStyle.normal,
-    ),
-    subtitle1: TextStyle( /*subhead*/
-      color: Color(0xdd050330),
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    subtitle2: TextStyle(
-      color: Color(0xdd050330),
-      fontSize: 14,
-      fontWeight: FontWeight.w500,
-      fontStyle: FontStyle.normal,
-    ),
-    bodyText1: TextStyle( /*body2*/
-      color: Color(0xdd050330),
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    bodyText2: TextStyle( /*body1*/
-      color: Color(0xdd050330),
-      fontSize: 14,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    caption: TextStyle(
-      color: Color(0x8a050330),
-      fontSize: 12,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    button: TextStyle(
-      color: Color(0xdd050330),
-      fontSize: 14,
-      fontWeight: FontWeight.w500,
-      fontStyle: FontStyle.normal,
-    ),
-    overline: TextStyle(
-      color: Color(0xff050330),
-      fontSize: 10,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-  ),
-  //////////////////////////////////////////////  Accent Text Theme
-  accentTextTheme: TextTheme(
-    headline1: TextStyle( /*display4*/
-      color: Color(0x8af5f5f5),
-      fontSize: 96,
-      fontWeight: FontWeight.w300,
-      fontStyle: FontStyle.normal,
-    ),
-    headline2: TextStyle( /*display3*/
-      color: Color(0x8af5f5f5),
-      fontSize: 60,
-      fontWeight: FontWeight.w300,
-      fontStyle: FontStyle.normal,
-    ),
-    headline3: TextStyle( /*display2*/
-      color: Color(0x8af5f5f5),
-      fontSize: 48,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline4: TextStyle( /*display1*/
-      color: Color(0x8af5f5f5),
-      fontSize: 34,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline5: TextStyle( /*headline*/
-      color: Color(0xddf5f5f5),
-      fontSize: 24,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    headline6: TextStyle( /*title*/
-      color: Color(0xddf5f5f5),
-      fontSize: 20,
-      fontWeight: FontWeight.w600,
-      fontStyle: FontStyle.normal,
-    ),
-    subtitle1: TextStyle( /*subhead*/
-      color: Color(0xddf5f5f5),
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    subtitle2: TextStyle(
-      color: Color(0xddf5f5f5),
-      fontSize: 14,
-      fontWeight: FontWeight.w500,
-      fontStyle: FontStyle.normal,
-    ),
-    bodyText1: TextStyle( /*body2*/
-      color: Color(0xddf5f5f5),
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    bodyText2: TextStyle( /*body1*/
-      color: Color(0xddf5f5f5),
-      fontSize: 14,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    caption: TextStyle(
-      color: Color(0x8af5f5f5),
-      fontSize: 12,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-    button: TextStyle(
-      color: Color(0xddf5f5f5),
-      fontSize: 14,
-      fontWeight: FontWeight.w500,
-      fontStyle: FontStyle.normal,
-    ),
-    overline: TextStyle(
-      color: Color(0xfff5f5f5),
-      fontSize: 10,
-      fontWeight: FontWeight.w400,
-      fontStyle: FontStyle.normal,
-    ),
-  ),
-```
+      <DATA id="COLORS" autoexecute="true">
+          <VALUE>
+              <![CDATA[<ROWS>
+                  <ROW>
+                      <color>red</color>
+                  </ROW>
+                  <ROW>
+                      <color>pink</color>
+                  </ROW>
+                  <ROW>
+                      <color>purple</color>
+                  </ROW>
+                  <ROW>
+                      <color>deeppurple</color>
+                  </ROW>
+                  <ROW>
+                      <color>indigo</color>
+                  </ROW>
+                  <ROW>
+                      <color>blue</color>
+                  </ROW>
+                  <ROW>
+                      <color>lightblue</color>
+                  </ROW>
+                  <ROW>
+                      <color>cyan</color>
+                  </ROW>
+                  <ROW>
+                      <color>teal</color>
+                  </ROW>
+                  <ROW>
+                      <color>green</color>
+                  </ROW>
+                  <ROW>
+                      <color>lightgreen</color>
+                  </ROW>
+                  <ROW>
+                      <color>lime</color>
+                  </ROW>
+                  <ROW>
+                      <color>yellow</color>
+                  </ROW>
+                  <ROW>
+                      <color>amber</color>
+                  </ROW>
+                  <ROW>
+                      <color>orange</color>
+                  </ROW>
+                  <ROW>
+                      <color>deeporange</color>
+                  </ROW>
+                  <ROW>
+                      <color>brown</color>
+                  </ROW>
+                  <ROW>
+                      <color>bluegrey</color>
+                  </ROW>
+              </ROWS>]]>
+          </VALUE>
+      </DATA>
+      <DATA id="THEMESCHEME" root="ROW" autoexecute="true">
+          <VALUE>
+              <![CDATA[<ROWS>
+                  <ROW>
+                      <themecolor>background</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onbackground</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>shadow</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>outline</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>surface</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onsurface</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>surfacevariant</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onsurfacevariant</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>inversesurface</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>oninversesurface</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>primary</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onprimary</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>primarycontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onprimarycontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>inverseprimary</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>secondary</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onsecondary</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>secondarycontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onsecondarycontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>tertiarycontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>ontertiarycontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>error</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onerror</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>errorcontainer</themecolor>
+                  </ROW>
+                  <ROW>
+                      <themecolor>onerrorcontainer</themecolor>
+                  </ROW>
+              </ROWS>]]>
+          </VALUE>
+      </DATA>
+  </FML>
+  ```
+</details>
