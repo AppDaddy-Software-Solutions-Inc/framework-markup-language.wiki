@@ -2,16 +2,16 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the [Flutter Markup Language](https://fml.dev/) wiki! Here you can find specific documentation and examples outlining the use of FML. This includes examples of each widget, guidelines and best practices to follow while building your own application with FML. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Flutter Markup Language](https://fml.dev) is leverages Google's cross platform UI framework [Flutter](https://flutter.dev/) which is written in Google's [Dart](https://dart.dev/) language. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Flutter Markup Language](https://fml.dev) leverages Google's [Dart](https://dart.dev/) language & UI framework [Flutter](https://flutter.dev/) to parse FML templates into native cross platform code. 
 
 #### FML was designed with 3 provisions for developers
-###### 1) Prototype to Application
+##### 1) Prototype to Application
 As software developers we know the importance of prototyping but the gap between a non-functional prototype, a functional prototype and a actual application is not optimal. Solutions either sacrificed capability or time, FML is specifically designed to be able to create a non-functional prototype skeleton which can be fleshed into a functional prototype by additional syntax/parameters. The simplicity of the language requires only modifications/tweaks to complete an application. One huge advantage of this is that pieces of the application can be at different prototyping stages depending on the development while still working as a whole application, this optimization offers a lot of flexibility for design, development and testing.
 
-###### 2) Truly Cross Platform with a Single Codebase
+##### 2) Truly Cross Platform with a Single Codebase
 Write once, run everywhere, FML handles the platform implementations and UI idiosyncrasies for the developer. There is built in handling for every platform/device without code duplication. Furthermore everything is overridable and can be customized from looks to functionality. 
 
-###### 3) All the Simplicity Without the Sacrifice of Power 
+##### 3) All the Simplicity Without the Sacrifice of Power 
 The syntactical sugar a markup language provides for designing user interfaces and with the functional power of data binding, logic interpretation and pre-defined events gives developers the best of both worlds. Run into a roadblock with something FML can't do? Let us know and we will make it possible. We don't believe FML should limit any application functionality, our goal is to make it faster and easier to achieve the same functionality as writing in a programming language.
 
 
@@ -29,9 +29,9 @@ For a deeper dive into functionality for developers, visit the [DevDocs](https:/
 ### Table Of Contents
 - [Overview](#overview)
     - [FML was designed with 3 provisions for developers](#fml-was-designed-with-3-provisions-for-developers)
-        - [1) Prototype to Application](#1-prototype-to-application)
-        - [2) Truly Cross Platform with a Single Codebase](#2-truly-cross-platform-with-a-single-codebase)
-        - [3) All the Simplicity Without the Sacrifice of Power](#3-all-the-simplicity-without-the-sacrifice-of-power)
+      - [1) Prototype to Application](#1-prototype-to-application)
+      - [2) Truly Cross Platform with a Single Codebase](#2-truly-cross-platform-with-a-single-codebase)
+      - [3) All the Simplicity Without the Sacrifice of Power](#3-all-the-simplicity-without-the-sacrifice-of-power)
   - [Table Of Contents](#table-of-contents)
 - [Basics](#basics)
   - [Setting Up a New Project](#setting-up-a-new-project)
