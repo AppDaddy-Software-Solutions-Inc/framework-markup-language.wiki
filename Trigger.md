@@ -6,7 +6,7 @@
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id    | String   | null     | The id of the widget used for databinding. |
-| type | String | null     | Single or Multi. Single will trigger the first true case. Multi will trigger every true case. |
+| type | String | multi     | `single` or `multi`. Single will trigger the first true case. Multi will trigger every true case. |
 
 ## Case Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -15,55 +15,41 @@
 | call | Event String | null     | A string of events that will execute once the case is true. |
 
 
-<br/>
-
-
-
 #### Table Of Contents
 
-- [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
+- [Case Attributes](#case-attributes)
+    - [Table Of Contents](#table-of-contents)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 
 
 ## Usage
--To organize multiple event strings in elif or if statement chains.
+- To organize and simplify multiple event strings in elif or if statement chains.
 
 #### Ideals:
--For handling multiple cases that can result in different groups of events.
+- For handling multiple cases that can result in different groups of events.
 
 #### Restrictions:
--The CASE events happen in order.
+- The CASE events happen in an ordered sequence.
 
 
-
-<br/>
-<br/>
-
-
-example of template usage
+Example 
 
 ```xml
 <T>
-    <DATABROKER id="db1" url="https://advantagewon.appdaddy.co/api/registration/email/flexmans@hotmail.com" 
-    onsuccess="set('txt', '200: OK')"
+    <GET id="db1" url="https://test.appdaddy.co/api/registration/email/appdaddy@appdaddy.co" 
+    onsuccess="txt.set('Success: 200 - OK')"
     onfail="trigger('t1');" />
-    <TRIGGER id="t1">
-        <CASE when="='{db1.statuscode}' == '400'" call="set('txt', '400: {db1.message}')" />
-        <CASE when="='{db1.statuscode}' != '400'" call="set('txt', '{db1.statuscode}: Unexpected error from server, please try again');" />
+    <TRIGGER id="t1" type="single">
+        <CASE when="={db1.statuscode} == 400" call="txt.set('400 Bad Request to Server: {db1.message}')" />
+        <CASE when="={db1.statuscode} == 500" call="txt.set('500 Server had an internal error: {db1.message}');" />
+        <CASE when="true" call="txt.set('{db1.statuscode}: Unknown error returned from API');" />
     </TRIGGER>
 
     <COLUMN>
-        <TEXT id="txt" value="nil" />
+        <TEXT id="txt" value="" />
     </COLUMN>
 </T>
 ```
