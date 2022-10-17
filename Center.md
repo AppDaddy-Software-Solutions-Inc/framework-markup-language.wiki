@@ -6,7 +6,7 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Center Attributes](#centerattributes)
 - [Usage](#Usage)

@@ -6,7 +6,7 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

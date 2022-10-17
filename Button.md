@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The `<BUTTON>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
     - [Button Types](#button-types)
         - [Text](#text)

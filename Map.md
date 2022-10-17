@@ -7,7 +7,7 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Map Attributes](#mapattributes)
 - [Usage](#Usage)

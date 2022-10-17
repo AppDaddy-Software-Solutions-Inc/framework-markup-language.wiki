@@ -6,7 +6,7 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

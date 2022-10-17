@@ -6,7 +6,7 @@ The [`SPAN`](./Span) widget allows TEXT widgets to concatinate together in one s
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

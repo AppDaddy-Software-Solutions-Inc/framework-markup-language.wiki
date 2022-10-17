@@ -6,7 +6,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

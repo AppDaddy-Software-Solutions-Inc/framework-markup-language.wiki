@@ -15,7 +15,7 @@
 | call | Event String | null     | A string of events that will execute once the case is true. |
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Attributes](#attributes)
 - [Case Attributes](#case-attributes)

@@ -9,7 +9,7 @@ For a more in depth description, [**`Visit The About Page`**](./About)!
 ```NOTE: This documentation is **NOT** compatible with versions older than ENGINE 1.0.0 beta - Dec 1 2021. For documentation on an older or forked versions, please refer to its respective wiki.```
 
 
-### Table Of Contents
+### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [About](./About)
     - [Table Of Contents](#table-of-contents)

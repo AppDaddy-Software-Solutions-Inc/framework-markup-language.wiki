@@ -6,7 +6,7 @@ The [`ROW`](./Row) widget returns a row with infinite width in the x direction. 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

@@ -6,7 +6,7 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

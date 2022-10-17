@@ -6,7 +6,7 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

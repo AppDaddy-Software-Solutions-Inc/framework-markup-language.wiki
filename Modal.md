@@ -2,7 +2,7 @@
 ### Overview
 The `MODAL` widget opens a overlay panel that acts as a 'call-to-action' for the user. 
 
-##### Table Of Contents
+##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [Table Of Contents](#table-of-contents)
 - [Attributes](#attributes)

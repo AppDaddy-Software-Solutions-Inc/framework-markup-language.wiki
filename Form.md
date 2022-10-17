@@ -6,7 +6,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

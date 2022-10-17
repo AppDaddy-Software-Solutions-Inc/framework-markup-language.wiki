@@ -3,7 +3,7 @@
 ### Overview
 The `ITEM` widget creates a menu tile in the template model of [`MENU`](./Menu)
 
-##### Table Of Contents
+##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [Table Of Contents](#table-of-contents)
 - [Attributes](#attributes)

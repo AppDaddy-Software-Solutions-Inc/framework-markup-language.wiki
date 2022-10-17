@@ -26,7 +26,7 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
 > NOTE: This documentation is **NOT** compatible with versions older than **FML 1.0.0 beta** released **2022-11-01**.
 
 
-### Table Of Contents
+### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [FML was designed with 3 provisions for developers](#fml-was-designed-with-3-provisions-for-developers)
       - [1. **Prototype to Application**](#1-prototype-to-application)

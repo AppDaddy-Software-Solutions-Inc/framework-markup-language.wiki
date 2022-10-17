@@ -6,7 +6,7 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

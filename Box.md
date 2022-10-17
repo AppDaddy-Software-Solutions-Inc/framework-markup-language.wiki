@@ -7,7 +7,7 @@ The `BOX` widget returns a box to hold its children. By default, the `BOX` has n
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 	- [Table Of Contents](#table-of-contents)

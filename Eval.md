@@ -6,7 +6,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

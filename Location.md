@@ -7,7 +7,7 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Location Attributes](#locationattributes)
 - [Usage](#Usage)

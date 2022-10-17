@@ -6,7 +6,7 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

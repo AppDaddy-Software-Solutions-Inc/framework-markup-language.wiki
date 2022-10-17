@@ -6,7 +6,7 @@ The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the chi
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

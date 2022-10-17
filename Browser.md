@@ -4,7 +4,7 @@
 The [`BROWSER`](./Browser) widget displays a [`url`](#url) or a .pdf in a web view window and is always at the top of the stack. The browser sizes itself based on its parent and will try to expand to the screen dimensions if not given constraints. When given constraints it will size its width to fit the constraints and become vertically scrollable while maintaining aspect ratio.
 <br/>
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Browser Attributes](#browserattributes)
 - [Usage](#Usage)

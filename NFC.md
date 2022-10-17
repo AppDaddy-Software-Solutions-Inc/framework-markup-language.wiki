@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`NFC`](./Filter) databroker is a custom Data Widget that returns nfc data that is read or written on the device. Data read by the NFC widget can be bound to, including serialized url attributes.
 
-#### Table Of Contents 
+#### Table of Contents <!-- omit in toc --> 
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

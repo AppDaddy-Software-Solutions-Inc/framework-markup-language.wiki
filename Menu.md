@@ -3,7 +3,7 @@
 ### Overview
 The `MENU` widget displays a full screen tiled menu. 
 
-##### Table Of Contents
+##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [Table Of Contents](#table-of-contents)
 - [Attributes](#attributes)

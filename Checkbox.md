@@ -3,7 +3,7 @@
 The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The [`CHECKBOX`](./Checkbox) returns its value as an array.
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
     - [Table Of Contents](#table-of-contents)

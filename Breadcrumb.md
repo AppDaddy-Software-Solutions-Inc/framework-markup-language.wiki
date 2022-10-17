@@ -5,7 +5,7 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Breadcrumb Attributes](#breadcrumbattributes)
 - [Usage](#Usage)

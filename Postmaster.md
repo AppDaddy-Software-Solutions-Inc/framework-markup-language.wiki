@@ -10,7 +10,7 @@ When a document is added to the POSTMASTER, it can be accessed via Android\data\
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

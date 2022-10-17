@@ -2,7 +2,7 @@
 The [`GPS`](./GPS) databroker is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" in the [DATABROKER] widget.
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

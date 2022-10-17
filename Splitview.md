@@ -6,7 +6,7 @@ The [`SPLITVIEW`](./Splitview) widget creates a vertical or horizontal(future) s
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

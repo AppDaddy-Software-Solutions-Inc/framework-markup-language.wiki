@@ -6,7 +6,7 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

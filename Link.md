@@ -6,7 +6,7 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

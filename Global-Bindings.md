@@ -3,7 +3,7 @@ The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are re
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

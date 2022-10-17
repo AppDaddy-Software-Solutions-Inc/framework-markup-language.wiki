@@ -6,7 +6,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

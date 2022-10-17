@@ -6,7 +6,7 @@ The [`TEMPLATE`](./Template) widget is the outermost widget that defines your pa
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

@@ -2,7 +2,7 @@
 
 The [`INPUT`](./Input) widget creates an editable text field useful in forms where can be added automatically to a [`POSTBROKER`] on `complete()` or just as a standalone bindable field.
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [Table Of Contents](#table-of-contents)
 - [Usage](#usage)

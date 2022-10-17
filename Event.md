@@ -5,7 +5,7 @@ The [`EVENT`](./Event)s are positional arguments that can be chained together an
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

@@ -6,7 +6,7 @@ The `COLUMN/COL` widget returns a column that lays its children out vertically. 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Attributes](#columnattributes)
 - [Secondary Attributes](#secondaryattributes)

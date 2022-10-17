@@ -6,7 +6,7 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)

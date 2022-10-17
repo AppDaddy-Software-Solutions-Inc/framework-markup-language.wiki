@@ -2,7 +2,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the About section of AppDaddy Software Inc.'s `Flutter Markup Language`! Here you will find an in depth overview detailing the features and uses of the `FML` package, an all-in-one solution to rapid cross-platform development!
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#Usage)
   - [Tier-1](#ideals)

@@ -22,7 +22,7 @@
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Usage](#Usage)
   - [Ideals](#ideals)

@@ -6,7 +6,7 @@ The `GET` widget grabs data packets from a REST Api's url, and creates response 
 
 
 
-#### Table Of Contents
+#### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 		- [Table Of Contents](#table-of-contents)
