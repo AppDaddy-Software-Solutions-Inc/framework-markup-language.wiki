@@ -120,8 +120,7 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 ###### (*img. a*)
 
 ### Other Pages You May Find Useful:
-- [Form Widget](./Form)
-- [Databroker Widget](./Databroker)
-- [Postbroker Widget](./Postbroker)
-- [Alarm Widget](./Alarm)
+- [`ALARM`](./Alarm)
+- [`FORM`](./Form)
+- [Databrokers](./Databrokers)
 - [Databinding Basics](./Databinding-Basics)

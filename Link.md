@@ -64,4 +64,4 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 ```
 
 ### Other Widget(s) You May Find Useful:
-- [Button Widget](./Button)
+- [Button](./Button)
