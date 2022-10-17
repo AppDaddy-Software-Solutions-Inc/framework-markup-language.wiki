@@ -44,6 +44,6 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 ```
 
 ### Other Widgets You May Find Useful:
-- [Header Widget](./Header)
-- [Footer Widget](./Footer)
+- [`HEADER`](./Header)
+- [`FOOTER`](./Footer)
 
