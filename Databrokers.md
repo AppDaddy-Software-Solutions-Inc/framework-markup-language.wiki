@@ -1,2 +1,2 @@
-[`GET`](./Get)
-[`POST`](./Post)
+- [`GET`](./Get)
+- [`POST`](./Post)
