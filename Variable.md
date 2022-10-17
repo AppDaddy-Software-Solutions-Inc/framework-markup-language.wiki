@@ -1,6 +1,6 @@
 ## Overview
 
-The [`VAR`](./Container-Widget) widget is a simple variable declaration for use during databinding. All values are interpreted as strings and parsed as lowercase when checking for an evaluation.
+The [`VAR`](./Variable) widget is a simple variable declaration for use during databinding. All values are interpreted as strings and parsed as lowercase when checking for an evaluation.
 
 <br/>
 
@@ -96,9 +96,8 @@ A [VAR] setting itself based on an incoming value and passing that value to an i
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

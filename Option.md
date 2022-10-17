@@ -1,6 +1,6 @@
 ## Overview
 
-The [`OPTION`](./Container-Widget) widget is a direct child of [`SELECT`], [`RADIO`], and [`CHECKBOX`]. It is used to populated the widgets listed above, as well as choose their internal aesthetics. [`OPTION`] can hold any number of internal widgets. 
+The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and [`CHECKBOX`]. It is used to populated the widgets listed above, as well as choose their internal aesthetics. [`OPTION`] can hold any number of internal widgets. 
 
 <br/>
 
@@ -203,9 +203,8 @@ A [`SELECT`] with [`OPTION`] widgets populated by a databroker.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

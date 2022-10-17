@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCROLL`](./Container-Widget) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
+The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
 
 <br/>
 
@@ -88,9 +88,8 @@ A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

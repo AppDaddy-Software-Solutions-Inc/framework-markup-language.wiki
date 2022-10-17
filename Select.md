@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SELECT`](./Container-Widget) widget creates a dropdown that can contain hardcoded values of [`OPTION`] or populate from a [`DATABROKER`].
+The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded values of [`OPTION`] or populate from a [`DATABROKER`].
 
 <br/>
 
@@ -123,9 +123,8 @@ A `SELECT` with hardcoded `OPTION`s that is not searchable and its width to defa
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

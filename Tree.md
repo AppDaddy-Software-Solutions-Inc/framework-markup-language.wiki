@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TREE`](./Container-Widget) widget creates a nested list of clickable [NODE] widgets. 
+The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets. 
 
 <br/>
 
@@ -107,9 +107,8 @@ A [`TREEVIEW`] with nested [`NODE`] widgets.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

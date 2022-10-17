@@ -25,7 +25,7 @@ The [`ROW`](./Row) widget returns a row with infinite width in the x direction. 
 
 
 ## Usage
-A [`ROW`](./Row-Widget) is best used to position multiple children in a horizontal orientation for layout purposes. 
+A [`ROW`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Ideals:
 - For horizontal layout and spacing of widgets.

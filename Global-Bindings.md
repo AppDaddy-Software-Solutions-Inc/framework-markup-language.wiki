@@ -1,4 +1,4 @@
-The [`GLOBAL BINDINGS`](./Container-Widget) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] and [`CLOCK.`] are used to access these bindings. 
+The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] and [`CLOCK.`] are used to access these bindings. 
 <br/>
 
 
@@ -86,9 +86,8 @@ Will return the platform the software is running on.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

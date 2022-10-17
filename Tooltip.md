@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TOOLTIP`](./Container-Widget) wraps another widget and creates a mouseover area around it. This area when hovered brings up a [`TOOLTIP`] box that is configurable with text.
+The [`TOOLTIP`](./Tooltip) wraps another widget and creates a mouseover area around it. This area when hovered brings up a [`TOOLTIP`] box that is configurable with text.
 
 <br/>
 
@@ -81,9 +81,8 @@ A multiline [`TOOLTIP`] around an [`ICON`].
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

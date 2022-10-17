@@ -1,6 +1,6 @@
 ## Overview
 
-The [`PAGE`](./Container-Widget) widget is a direct child of [`FORM`]. Within a [`FORM`] you can have multiple, vertically navigatable pages to house Form fields. 
+The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you can have multiple, vertically navigatable pages to house Form fields. 
 
 <br/>
 
@@ -99,9 +99,8 @@ A [`FORM`] with multiple [PAGE] widgets and a button that calls the second page.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

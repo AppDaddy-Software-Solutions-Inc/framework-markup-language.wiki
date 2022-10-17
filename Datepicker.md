@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATEPICKER`](./Container-Widget) widget is a specialized type of [`INPUT`] that opens a calendar style datepicker, and displays the date in an input field.
+The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that opens a calendar style datepicker, and displays the date in an input field.
 
 <br/>
 
@@ -81,9 +81,8 @@ A [`DATEPICKER`] that is opened.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

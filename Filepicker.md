@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FILEPICKER`](./Filepicker-Widget) widget displays a clickable [`BUTTON`](./Button-Widget) that opens a file-picker in WEB, or the camera gallery in MOBILE. When a file is chosen, [`FILEPICKER`](./Filepicker-Widget) encodes the file in base 64 and displays that file beside the button.
+The [`FILEPICKER`](./Filepicker) widget displays a clickable [`BUTTON`](./Button) that opens a file-picker in WEB, or the camera gallery in MOBILE. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and displays that file beside the button.
 
 <br/>
 
@@ -28,7 +28,7 @@ Anywhere the user needs to choose a file.
 - For files that can be any format including images.
 
 #### Restrictions:
-- If `Maximum` is set to 1, the file will replace the [`FILEPICKER`](./Filepicker-Widget) button.
+- If `Maximum` is set to 1, the file will replace the [`FILEPICKER`](./Filepicker) button.
 - The final file if a `Maximum` is set will always replace the filepicker button.
 - You should never bind to the value of FILEPICKER as it can crash the application if it is very large or being evaluated.
 
@@ -45,7 +45,7 @@ Anywhere the user needs to choose a file.
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker-Widget). |
+| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker). |
 | value        | String   | null   | The initial value that the widget will mark as selected, can be a list seperated by commas. |
 | post       | Bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | minimum       | Int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
@@ -92,7 +92,7 @@ Anywhere the user needs to choose a file.
 </TEMPLATE>
 ```
 
-An example of [`FILEPICKER`](./Filepicker-Widget) with 3 files tied to a postbroker.
+An example of [`FILEPICKER`](./Filepicker) with 3 files tied to a postbroker.
 ###### (*fig. a*)
 
 

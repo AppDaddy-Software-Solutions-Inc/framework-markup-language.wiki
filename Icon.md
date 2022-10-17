@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ICON`](./Container-Widget) widget creates an [`ICON`] from either the `flutter icon library`() or the [`CORE`] custom icons.
+The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon library`() or the [`CORE`] custom icons.
 
 <br/>
 
@@ -74,9 +74,8 @@ An [`ICON`] inside of a [`BUTTON`].
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

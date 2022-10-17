@@ -1,6 +1,6 @@
 ## Overview
 
-The [`RADIO`](./Radio-Widget) widget creates a list of [`OPTION`](./Option-Widget) widgets with an interactive radio selector. Only one radio `OPTION` can be selected for the `RADIO`.
+The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets with an interactive radio selector. Only one radio `OPTION` can be selected for the `RADIO`.
 
 <br/>
 
@@ -20,7 +20,7 @@ The [`RADIO`](./Radio-Widget) widget creates a list of [`OPTION`](./Option-Widge
 
 
 ## Usage
-A [`RADIO`](./Radio-Widget) is for when a user input requires a single choice from a number of options.
+A [`RADIO`](./Radio) is for when a user input requires a single choice from a number of options.
 
 #### Ideals:
 - Present the question posed to the user above the `RADIO` widget so it follows the standard Q&A order
@@ -28,7 +28,7 @@ A [`RADIO`](./Radio-Widget) is for when a user input requires a single choice fr
 
 
 #### Restrictions:
-- For more complex selections, consider using the [`SELECT`](./Select-Widget) widget.
+- For more complex selections, consider using the [`SELECT`](./Select) widget.
 - A user can only select one [`OPTION`] within the [`RADIO`] at a time.
 
 
@@ -44,7 +44,7 @@ A [`RADIO`](./Radio-Widget) is for when a user input requires a single choice fr
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker-Widget). |
+| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker). |
 | value        | String | null | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | width        | Int / %   | null   | The width of the widget. |
 | size        | Int   | null   | The size of the [`RADIO`] icon. |

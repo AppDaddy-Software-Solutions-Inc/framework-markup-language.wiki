@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TABVIEW`](./Container-Widget) widget creates a seperate [`FRAMEWORK`] that opens other pages within it and dynamically creates tabs to view these pages. The [`TABVIEW`] has a `tabbutton` that shows the items in a collapsable [`POPOVER`] if they overflow the screen, or all items if the `tabbar` attribute is false. 
+The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens other pages within it and dynamically creates tabs to view these pages. The [`TABVIEW`] has a `tabbutton` that shows the items in a collapsable [`POPOVER`] if they overflow the screen, or all items if the `tabbar` attribute is false. 
 
 <br/>
 
@@ -108,9 +108,8 @@ A [`TABVIEW`] with its [TAB] to be opened initially. The [`TABVIEW`] is nested w
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

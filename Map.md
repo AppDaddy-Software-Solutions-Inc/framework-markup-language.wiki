@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`MAP`](./Map-Widget) widget is a [`Framework Widget`](./Framework-Widgets) that displays a Google Map window. The [`MAP`](./Map-Widget) widget can be populated by a list of [`LOCATIONS`](./Locations-Widget).
+The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widget can be populated by a list of [`LOCATIONS`](./Locations).
 
 <br/>
 
@@ -27,12 +27,12 @@ The [`MAP`](./Map-Widget) widget is a [`Framework Widget`](./Framework-Widgets) 
 
 
 #### Ideals:
-- [`MAP`](./Map-Widget) should always be passed seperate [`LOCATIONS`](./Locations-Widget) files.
-- [`MAP`](./Map-Widget) can update [`LOCATIONS`](./Locations-Widget) in real time via [`DATABROKER`]().
+- [`MAP`](./Map) should always be passed seperate [`LOCATIONS`](./Locations) files.
+- [`MAP`](./Map) can update [`LOCATIONS`](./Locations) in real time via [`DATABROKER`]().
 
 #### Restrictions:
 - [`style`](#style) will always override [`maptype`](#maptype), but a [`maptype`](#maptype) can be set in the [style builder](https://mapstyle.withgoogle.com/).
-- [`MAP`](./Map-Widget) will reload [`LOCATIONS`](./Locations-Widget) when it detects a change. 
+- [`MAP`](./Map) will reload [`LOCATIONS`](./Locations) when it detects a change. 
 
 
 <br/>
@@ -84,7 +84,7 @@ The [`MAP`](./Map-Widget) widget is a [`Framework Widget`](./Framework-Widgets) 
 </MAP>
 ```
 ###### (*fig. a*)
-An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations-Widget) lists passed to the map to be displayed. Each [`DATABROKER`]() is then assigned to a [`LOCATIONS`](./Locations-Widget) template.  
+An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations) lists passed to the map to be displayed. Each [`DATABROKER`]() is then assigned to a [`LOCATIONS`](./Locations) template.  
 
 <br/>
 <br/>
@@ -123,7 +123,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 
 ```
 ###### (*fig. b*)
-An alternate template assigning a single marker to all [`LOCATIONS`](./Locations-Widget) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
+An alternate template assigning a single marker to all [`LOCATIONS`](./Locations) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
 <br/>
 <br/>
 <br/>
@@ -131,9 +131,8 @@ An alternate template assigning a single marker to all [`LOCATIONS`](./Locations
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

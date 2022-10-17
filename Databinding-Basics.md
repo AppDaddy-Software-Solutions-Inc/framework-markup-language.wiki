@@ -89,8 +89,7 @@ Using a SET EVENT to manipulate the color of a card.
 ### Other Widgets You May Find Useful:
 - [List Widget](./List)
 - [Form Widget](./Form)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

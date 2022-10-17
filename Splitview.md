@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SPLITVIEW`](./Container-Widget) widget creates a vertical or horizontal(future) split screen and sizes its split based on ratio. Its view children are housed in two [VIEW] wrappers. The split has a draggable bar that can be adjusted to the users liking.
+The [`SPLITVIEW`](./Splitview) widget creates a vertical or horizontal(future) split screen and sizes its split based on ratio. Its view children are housed in two [VIEW] wrappers. The split has a draggable bar that can be adjusted to the users liking.
 
 <br/>
 
@@ -109,9 +109,8 @@ A [`SPLITVIEW`] with an opening ratio, a TREEVIEW on the left, and a TABVIEW on 
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

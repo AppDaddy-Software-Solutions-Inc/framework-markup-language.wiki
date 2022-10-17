@@ -1,7 +1,7 @@
 
 
 ### Overview
-The `MENU` widget is a [`Framework Widget`](./Framework-Widgets) that displays a full screen tiled menu. 
+The `MENU` widget displays a full screen tiled menu. 
 
 ##### Table Of Contents
 - [Overview](#overview)
@@ -46,7 +46,7 @@ The `MENU` widget is a [`Framework Widget`](./Framework-Widgets) that displays a
 ##### Children:
 - [`HEADER`](./HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
 - [`FOOTER`](./HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
-- [`ITEM`](./Menu-Item-Widget)
+- [`ITEM`](./Menu-Item)
 
 ##### Ideals:
 * Best used when navigating between large sections/categories would be convoluted without a dedicated display menu

@@ -1,6 +1,6 @@
 ## Overview
 
-The [`PADDING`](./Container-Widget) widget is used as a final positioning tool to create an offset between itself and its parent or other widgets.
+The [`PADDING`](./Padding) widget is used as a final positioning tool to create an offset between itself and its parent or other widgets.
 
 <br/>
 
@@ -108,9 +108,8 @@ The correct use of PADDING to create an offset margin on the left while maintain
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

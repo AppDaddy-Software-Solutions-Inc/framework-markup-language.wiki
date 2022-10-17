@@ -1,6 +1,6 @@
 ## Overview
 
-The [`CENTER`](./Center-Widget) widget centers its child within its parent. If the parent has no constraints, [`CENTER`](./Center-Widget) will size itself to the first constraints found within the widget tree and center its children within those constraints.
+The [`CENTER`](./Center) widget centers its child within its parent. If the parent has no constraints, [`CENTER`](./Center) will size itself to the first constraints found within the widget tree and center its children within those constraints.
 
 <br/>
 
@@ -20,15 +20,15 @@ The [`CENTER`](./Center-Widget) widget centers its child within its parent. If t
 
 
 ## Usage
-[`CENTER`](./Center-Widget) is best used to center a single child within its parent.
+[`CENTER`](./Center) is best used to center a single child within its parent.
 
 
 #### Ideals:
 - Used with a single child inside of it, which in turn may contain multiple children.
 
 #### Restrictions:
-- If [`CENTER`](./Center-Widget) wraps multiple children, it will place those children in a stack, causing the children to overlap.
-- If there are no constraints imposed by the parent, [`CENTER`](./Center-Widget) will walk up the tree and use constraints of the closest parent, with the screen size being the highest level.
+- If [`CENTER`](./Center) wraps multiple children, it will place those children in a stack, causing the children to overlap.
+- If there are no constraints imposed by the parent, [`CENTER`](./Center) will walk up the tree and use constraints of the closest parent, with the screen size being the highest level.
 
 
 <br/>
@@ -49,7 +49,7 @@ The [`CENTER`](./Center-Widget) widget centers its child within its parent. If t
 
 <br/>
 
-An XML example of an [`ICON`](./Icon-Widget) centered with a [`CARD`](./Card-Widget).
+An XML example of an [`ICON`](./Icon) centered with a [`CARD`](./Card).
 
 ```xml
 <TEMPLATE>
@@ -74,9 +74,8 @@ An XML example of an [`ICON`](./Icon-Widget) centered with a [`CARD`](./Card-Wid
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker](./Databroker)
 <br/>
 <br/>
 <br/>

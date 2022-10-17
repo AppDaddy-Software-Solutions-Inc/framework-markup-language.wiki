@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCRIBBLE`](./Container-Widget) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be saved to a [`POSTBROKER`] as UTF8 encoded PNG images.
+The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be saved to a [`POSTBROKER`] as UTF8 encoded PNG images.
 
 <br/>
 
@@ -91,9 +91,8 @@ A [SCRIBBLE] widget with a posting body.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

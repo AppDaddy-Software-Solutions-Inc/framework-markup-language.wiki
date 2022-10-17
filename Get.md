@@ -122,9 +122,9 @@ A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] ca
 
 
 ### Other Widgets You May Find Useful:
-- [DATA Widget](./Locations-Widget)
-- [POST Widget]()
-- [TABLE Widget](./Framework-Wrapped-Widgets)
+- [DATABROKER](./Databroker)
+- [POST](./Post)
+- [TABLE](./Table)
 <br/>
 <br/>
 <br/>

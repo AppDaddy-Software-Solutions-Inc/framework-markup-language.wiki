@@ -1,6 +1,6 @@
 ## Overview
 
-The [`VIEW`](./Container-Widget) widget is a direct child of [`SPLITVIEW`] and wraps the children of each of its two views.
+The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the children of each of its two views.
 
 <br/>
 
@@ -16,7 +16,6 @@ The [`VIEW`](./Container-Widget) widget is a direct child of [`SPLITVIEW`] and w
 - [Attributes](#attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
@@ -81,9 +80,8 @@ A [`SPLITVIEW`] with its [VIEW] widgets and an opening ratio of 0.18.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

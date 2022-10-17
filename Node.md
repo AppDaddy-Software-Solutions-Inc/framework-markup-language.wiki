@@ -1,6 +1,6 @@
 ## Overview
 
-The [`NODE`](./Container-Widget) widget is a direct child of [`TREEVIEW`] or another [`NODE`]. A NODE can take any children, but some attributes will be overridden when given children that are not other [`NODE`] widgets.
+The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`]. A NODE can take any children, but some attributes will be overridden when given children that are not other [`NODE`] widgets.
 
 <br/>
 
@@ -87,9 +87,8 @@ A [`NODE`] with nested subnodes, and custom icons that override the example in [
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

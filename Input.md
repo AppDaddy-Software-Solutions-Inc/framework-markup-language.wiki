@@ -1,6 +1,6 @@
 ## Overview
 
-The [`INPUT`](./Container-Widget) widget creates an editable text field useful in forms where can be added automatically to a [`POSTBROKER`] on `complete()` or just as a standalone bindable field.
+The [`INPUT`](./Input) widget creates an editable text field useful in forms where can be added automatically to a [`POSTBROKER`] on `complete()` or just as a standalone bindable field.
 
 #### Table Of Contents
 - [Overview](#overview)

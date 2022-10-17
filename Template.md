@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TEMPLATE`](./Container-Widget) widget is the outermost widget that defines your page. The [`TEMPLATE`] places its children in a [`STACK`] by default, and can therefore use [`POSITONED`]. 
+The [`TEMPLATE`](./Template) widget is the outermost widget that defines your page. The [`TEMPLATE`] places its children in a [`STACK`] by default, and can therefore use [`POSITONED`]. 
 
 <br/>
 
@@ -92,9 +92,8 @@ A [`FRAMEWORK`] with an Onstart to open a second [`FRAMEWORK`] as a modal.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

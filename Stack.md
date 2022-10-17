@@ -1,6 +1,6 @@
 ## Overview
 
-The [`STACK`](./Container-Widget) widget creates an expanded area that stacks its children, which can be positioned with other children or with [`POSITIONED`](./Positioned).
+The [`STACK`](./Stack) widget creates an expanded area that stacks its children, which can be positioned with other children or with [`POSITIONED`](./Positioned).
 
 <br/>
 

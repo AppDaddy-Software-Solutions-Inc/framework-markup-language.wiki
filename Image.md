@@ -1,6 +1,6 @@
 ## Overview
 
-The [`IMAGE`](./Container-Widget) widget displays an image from a `url`.
+The [`IMAGE`](./Image) widget displays an image from a `url`.
 
 <br/>
 
@@ -85,9 +85,8 @@ An [`IMAGE`] with a set `height` and a `fit` that compliments it.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](./Locations-Widget)
-- [Databroker Widget]()
-- [Framework Widgets](./Framework-Wrapped-Widgets)
+- [Location](./Location)
+- [Databroker Widget](./Databroker)
 <br/>
 <br/>
 <br/>

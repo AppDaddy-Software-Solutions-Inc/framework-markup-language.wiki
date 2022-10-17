@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`LOCATIONS`](./Locations-Widget) widget is an input widget for [`MAP`](./Map-Widget) that contains one or multiple [`MAP`](./Map-Widget) markers to be displayed. A [`LOCATIONS`]() list takes a set of individual [`LOCATION`](#location) parameters to display. The [`LOCATIONS`](./Locations-Widget) data can be passed through a [`DATABROKER`]() or hard coded directly into the [`MAP`](./Map-Widget) template. 
+The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. A [`LOCATIONS`]() list takes a set of individual [`LOCATION`](#location) parameters to display. The [`LOCATIONS`](./Locations) data can be passed through a [`DATABROKER`]() or hard coded directly into the [`MAP`](./Map) template. 
 <br/> 
 <br/>
 
@@ -29,12 +29,12 @@ The [`LOCATIONS`](./Locations-Widget) widget is an input widget for [`MAP`](./Ma
 
 
 #### Ideals:
-- [`LOCATIONS`](./Locations-Widget) should be in a separate file to [`MAP`](./Map-Widget).
-- [`LOCATIONS`](./Locations-Widget) tied to a [`DATABROKER`]() will update in real time.
+- [`LOCATIONS`](./Locations) should be in a separate file to [`MAP`](./Map).
+- [`LOCATIONS`](./Locations) tied to a [`DATABROKER`]() will update in real time.
 
 
 #### Restrictions:
-- A single [`LOCATION`](#location) must still be contained within [`LOCATIONS`](./Locations-Widget).
+- A single [`LOCATION`](#location) must still be contained within [`LOCATIONS`](./Locations).
 - Both [`latitude`](#latitude) and [`longitude`](#longitude) must be valid to display a [`LOCATION`](#location).
 - A [`marker`](#marker) must be a .png file.
 - A [`marker`](#marker) image will always be the same size as the original file. 
@@ -93,7 +93,7 @@ The [`LOCATIONS`](./Locations-Widget) widget is an input widget for [`MAP`](./Ma
 </LOCATIONS>
 ```
 ###### (*Fig. a*)
-BOATS.xml [`LOCATIONS`](./Locations-Widget) list example.  
+BOATS.xml [`LOCATIONS`](./Locations) list example.  
 <br/>
 <br/>
 
@@ -117,7 +117,7 @@ BOATS.xml [`LOCATIONS`](./Locations-Widget) list example.
 ```
 ###### (*Fig. b*)
 
-An example of passing [`LOCATIONS`](./Locations-Widget) to a [`MAP`](./Map-Widget) to be displayed. Setting a [`DATABROKER`]() and assigning it to a [`LOCATION`](#location) template. The [`GPS`]() [`DATABROKER`]() is set to use *plane.png* for all [`marker`]()s, where the "boats" [DATABROKER]() is set to use the [`marker`](#marker) called in the *BOATS.xml* file.  
+An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displayed. Setting a [`DATABROKER`]() and assigning it to a [`LOCATION`](#location) template. The [`GPS`]() [`DATABROKER`]() is set to use *plane.png* for all [`marker`]()s, where the "boats" [DATABROKER]() is set to use the [`marker`](#marker) called in the *BOATS.xml* file.  
 <br/>
 <br/>
 
@@ -144,7 +144,7 @@ An example of assigning the *time* and *value* to the [`info`](#info) and [`info
 
 
 ### Other Widgets You May Find Useful:
-- [Map Widget](./Map-Widget)
+- [Map Widget](./Map)
 - [Databroker Widget]()
 <br/>
 <br/>
