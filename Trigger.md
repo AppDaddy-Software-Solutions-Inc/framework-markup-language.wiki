@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 `TRIGGER` is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of CASE. 
 
