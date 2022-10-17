@@ -44,7 +44,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single choice from a nu
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker). |
+| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [Databrokers](./Databrokers). |
 | value        | String | null | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | width        | Int / %   | null   | The width of the widget. |
 | size        | Int   | null   | The size of the [`RADIO`] icon. |
@@ -72,4 +72,4 @@ A [`RADIO`](./Radio) is for when a user input requires a single choice from a nu
 - [Checkbox](./Checkbox)
 - [Select](./Select)
 - [Form](./Form)
-- [Databroker](./Databroker)
+- [Databrokers](./Databrokers)

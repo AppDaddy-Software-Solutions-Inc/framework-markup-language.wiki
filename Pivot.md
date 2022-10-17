@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`PIVOT`](./Pivot) is a child of [`DATABROKER`](./Databroker), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
+The [`PIVOT`](./Pivot) is a child of [Databrokers](./Databrokers), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`PIVOT`](./Pivot) is a child of [`DATABROKER`](./Databroker), it is useful 
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-[`PIVOT`](./Pivot) is useful for rotating data from a [`DATABROKER`](./Databroker) such that 
+[`PIVOT`](./Pivot) is useful for rotating data from a [Databrokers](./Databrokers) such that 
 
 #### Ideals:
  - Use `PIVOT` if you have a very broad dataset or one that can't clearly output the correlations of data points you want to display. 
@@ -23,7 +23,7 @@ The [`PIVOT`](./Pivot) is a child of [`DATABROKER`](./Databroker), it is useful 
 > Currently the {total}, {count}, {average}, {min} and {max} can only be bound to the first column so referencing the column will give you the sum by default.
 
 #### Parent: 
-[`DATABROKER`](./Databroker)
+[Databrokers](./Databrokers)
 
 #### Children:
 None
@@ -232,7 +232,7 @@ All examples will use this example data from this databroker endpoint: `api.web/
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`FILTER`](./Filter)
 - [`SORT`](./Sort)

@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`CALC`](./Calc) is a child of [`DATABROKER`](./Databroker) that runs a calculation on the data that returns another data point to each row.
+The [`CALC`](./Calc) is a child of [Databrokers](./Databrokers) that runs a calculation on the data that returns another data point to each row.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -21,7 +21,7 @@ The [`CALC`](./Calc) is a child of [`DATABROKER`](./Databroker) that runs a calc
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`CALC`](./Calc)provides immense functionality on numeric data from the [`DATABROKER`](./Databroker) by running a calculation on every row and then adding it to each data set returned, expanding the useful data.
+The [`CALC`](./Calc)provides immense functionality on numeric data from the [Databrokers](./Databrokers) by running a calculation on every row and then adding it to each data set returned, expanding the useful data.
 
 #### Ideals:
  - Use the `precision` attribute on final calculations / visible values where appropriate
@@ -31,7 +31,7 @@ The [`CALC`](./Calc)provides immense functionality on numeric data from the [`DA
 > Like with all operational children of `DATABROKER`, they execute in order so you need to be aware that if you execute an operation on a data field created by a `CALC`, that it is in fact already created above. See [fig. 7](#fig-7) for a working example of this.
 
 #### Parent: 
-[`DATABROKER`](./Databroker)
+[Databrokers](./Databrokers)
 
 #### Children:
 None
@@ -352,7 +352,7 @@ Combining sequences of operations allows you to use previous `CALC`s within a la
 </details>
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`FILTER`](./Filter)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

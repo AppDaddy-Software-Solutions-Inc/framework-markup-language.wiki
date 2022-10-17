@@ -118,7 +118,7 @@ This is an example of the POST table within sql and its bindings.
 This is an example of the FORM table within sql and its bindings, as well as an included form field TITLE.
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

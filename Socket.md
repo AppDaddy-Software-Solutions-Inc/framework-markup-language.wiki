@@ -15,7 +15,7 @@ The [`SOCKET`](./Filter) Data Widget is a URL that returns Web Services data tha
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Databroker) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Databrokers) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
  - `FILTER`s should be used only if you can not modify the `DATABROKER` data structure/source, ex: 
@@ -28,7 +28,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Dat
  - The filter can only filter fields in the data using boolean expressions with comparison operators
 
 #### Parent: 
-[`DATABROKER`](./Databroker)
+[Databrokers](./Databrokers)
 
 #### Children:
 None
@@ -131,7 +131,7 @@ returns
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

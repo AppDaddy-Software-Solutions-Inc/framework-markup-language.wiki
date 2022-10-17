@@ -49,7 +49,7 @@ An example outlining a bindable uri field called '99' in the NFC data.
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

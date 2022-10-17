@@ -47,7 +47,7 @@ Any
 
 ## Widget (`ITEM`) Attributes
 
-The `ITEM` is a wrapper for children of grid. When driven from a [`DATABROKER`](./Databroker) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`CARD`](./Card) with 4px padding all around with a `COLUMN` for its children. 
+The `ITEM` is a wrapper for children of grid. When driven from a [Databrokers](./Databrokers) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`CARD`](./Card) with 4px padding all around with a `COLUMN` for its children. 
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
@@ -90,7 +90,7 @@ The `ITEM` is a wrapper for children of grid. When driven from a [`DATABROKER`](
 ![GRID w/ Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/GRID-FIGC.png)
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`BUTTON`](./Button)  
 - [`CARD`](./Card)
 - [`COLUMN`](./Column)  

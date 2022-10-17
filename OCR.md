@@ -51,7 +51,7 @@ The [`OCR`](./Filter) databroker is used to read, access, and display ocr data w
 ```
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

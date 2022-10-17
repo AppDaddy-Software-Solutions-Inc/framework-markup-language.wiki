@@ -45,7 +45,7 @@ Anywhere the user needs to choose a file.
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker). |
+| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [Databrokers](./Databrokers). |
 | value        | String   | null   | The initial value that the widget will mark as selected, can be a list seperated by commas. |
 | post       | Bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | minimum       | Int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |

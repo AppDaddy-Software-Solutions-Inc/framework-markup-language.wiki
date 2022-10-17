@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`FILTER`](./Filter) is a child of [`DATABROKER`](./Databroker) that filters the data returned by removing rows that do not match the `filter` attribute specifications.
+The [`FILTER`](./Filter) is a child of [Databrokers](./Databrokers) that filters the data returned by removing rows that do not match the `filter` attribute specifications.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`FILTER`](./Filter) is a child of [`DATABROKER`](./Databroker) that filters
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Databroker) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Databrokers) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
  - `FILTER`s should be used only if you can not modify the `DATABROKER` data structure/source, ex: 
@@ -27,7 +27,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Dat
 > The filter can only filter fields in the data using boolean expressions with comparison operators
 
 #### Parent: 
-[`DATABROKER`](./Databroker)
+[Databrokers](./Databrokers)
 
 #### Children:
 None
@@ -130,7 +130,7 @@ returns
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

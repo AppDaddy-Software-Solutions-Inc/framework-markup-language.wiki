@@ -14,7 +14,7 @@ The [`BEACON`](./Filter) databroker is a custom URL that returns bluetooth beaco
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Databroker) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Databrokers) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
  -
@@ -68,7 +68,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Dat
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](./Databroker)
+- [Databrokers](./Databrokers)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

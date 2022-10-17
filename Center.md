@@ -75,7 +75,7 @@ An XML example of an [`ICON`](./Icon) centered with a [`CARD`](./Card).
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
-- [Databroker](./Databroker)
+- [Databrokers](./Databrokers)
 <br/>
 <br/>
 <br/>

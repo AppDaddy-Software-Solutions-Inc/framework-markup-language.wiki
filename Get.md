@@ -122,7 +122,7 @@ A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] ca
 
 
 ### Other Widgets You May Find Useful:
-- [DATABROKER](./Databroker)
+- [Databrokers](./Databrokers)
 - [POST](./Post)
 - [TABLE](./Table)
 <br/>
