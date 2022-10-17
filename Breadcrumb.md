@@ -23,15 +23,15 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
 
 
 ## Usage
-Use ['BREADCRUMB'] to assist in user navigation when screen space isn't a concern.
+Use `BREADCRUMB` to assist in user navigation in deep navigation stacks when horizontal space is of no concern.
 
 #### Ideals:
-- A Direct child of ['HEADER'].
-- Optimized for web views.
+- A Direct child of [`HEADER`](./Header).
+- Optimized for web/desktop views.
 
 #### Restrictions:
-- Text does not wrap with constraints.
-- Difficult for user and size in mobile applications, consider the ['back'] action paired with a ['BUTTON'].
+- Breadcrumb text does not wrap with constraints.
+- Takes up a lot of horizontal space, consider a [`BUTTON`](./Button)'s `onclick="back()"` event for navigating in vertical layouts.
 
 
 <br/>
@@ -58,16 +58,18 @@ Use ['BREADCRUMB'] to assist in user navigation when screen space isn't a concer
 The default behavior of breadcrumb.
 
 ```xml
-<TEMPLATE>
-    <BREADCRUMB backgroundcolor="red"></BREADCRUMB>
-</TEMPLATE>
+<FMLTEMPLATE>
+    <HEADER>
+        <BREADCRUMB />
+    </HEADER>
+</FMLTEMPLATE>
 ```
 ###### (*fig. a*)
 
-![Breadcrumb Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/BREADCRUMB-figa.png)
+![Breadcrumb Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BREADCRUMB-figa.png)
 ###### (*img. a*)
 
-['BREADCRUMB'] within a parent that imposes constraints, stretching the breadcrumb
+`BREADCRUMB` within a parent that imposes constraints, stretching the breadcrumb
 ```xml
 <TEMPLATE>
     <CARD width="600" height="300" color="blue">
@@ -78,7 +80,7 @@ The default behavior of breadcrumb.
 ###### (*fig. b*)
 
 
-![BREADCRUMB Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/BREADCRUMB-figb.png)
+![BREADCRUMB Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BREADCRUMB-figb.png)
 ###### (*img. b*)
 
 
