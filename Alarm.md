@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-`ALARM` is supplementary to `FORM` for monitoring user input and enabling validation or feedback in real-time.
+`ALARM` is used in `FORM` to monitoring user input and enable validation and/or feedback in real-time.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -8,8 +8,7 @@
       - [Children:](#children)
 - [Widget Parameters](#widget-parameters)
 - [Examples](#examples)
-        - [(*img. a*)](#img-a)
-        - [(*fig. a*)](#fig-a)
+        - [Form with 3 fields checking the length of an input and for unique selections](#form-with-3-fields-checking-the-length-of-an-input-and-for-unique-selections)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
    
@@ -22,12 +21,14 @@ Use 1 alarm for each UI visual you want to display, a parent can have multiple a
 #### Restrictions: 
 Alarms (within a parent) and the parent itself must have unique ids
 Alarms can be a child of the following widgets:
-- [Form](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
-- [Input](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input)
 - [Checkbox](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox)
+- [Datepicker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datepicker)
+- [Input](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input)
 - [Radio](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio)
-- [Attachment](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment)
 - [Scribble](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scribble)
+- [Select](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select)
+- [Slider](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Slider)
+- [Switch](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Switch)
 
 ##### Children:
 n/a
@@ -43,110 +44,68 @@ n/a
 
 ## Examples
 
-![Alarm Example from code below](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ALARM-FIGA.png)
-###### (*img. a*)
+###### Form with 3 fields checking the length of an input and for unique selections 
 ```xml
-<T>
-    <HEADER height="20">
-        <BREADCRUMB backgroundcolor="#669FCFC8" color="#0C4755" height="20" />
-    </HEADER>
+<FML>
+    <FORM>
+        <PADDING all="20">
+            <BOX color="#66356974" width="318" expand="false">
+                <TEXT size="12" weight="bold">Enter your name</TEXT>
+                <INPUT id="input1" mandatory="true" enabled="true">
+                    <ALARM id="namelength">
+                        <![CDATA[=(length({input1}) < 2)]]>
+                    </ALARM>
+                </INPUT>
+                <PADDING top="10" />
+                <VAR id="length" value="=length({input1})" />
+                <CONTAINER height="20" width="300">
+                    <TEXT size="12" weight="bold" color="orange" label="You need to enter a name longer than 1 character" visible="={input1.alarm} == 'namelength'" />
+                </CONTAINER>
+            </BOX>
+            <BOX color="#66356974" expand="false">
+                <TEXT size="12" weight="bold">Choose a primary office</TEXT>
+                <SELECT id="input2" mandatory="true" enabled="true" value="Kingston" visible="{input1.alarm} != ''">
+                    <ALARM id="sameoffice" value="={input2} == {input3}"/>
+                    <OPTION></OPTION>
+                    <OPTION>London</OPTION>
+                    <OPTION>Atlanta</OPTION>
+                    <OPTION>Kingston</OPTION>
+                </SELECT>
+                <BOX height="20" width="300">
+                    <TEXT size="12" weight="bold" color="orange" label="You can't have the same primary and secondary offices" visible="={input2.alarm} == 'sameoffice')" />
+                </BOX>
+            </BOX>
+            <BOX color="#66356974" expand="false">
+                <TEXT size="12" weight="bold" visible="={input1.alarm} != ''">Choose a secondary office</TEXT>
+                <SELECT id="input3" mandatory="true" enabled="true" value="">
+                    <ALARM id="sameoffice" value="={input2} == {input3}" />
+                    <OPTION></OPTION>
+                    <OPTION>London</OPTION>
+                    <OPTION>Atlanta</OPTION>
+                    <OPTION>Kingston</OPTION>
+                </SELECT>
+                <BOX height="20" width="300">
+                    <TEXT size="12" weight="bold" color="orange" label="You can't have the same secondary and primary offices" visible="={input3.alarm} == 'sameoffice')" />
+                </BOX>
+            </BOX>
+            <BOX color="#66356974" expand="false">
+                <TEXT>input1 alarm: {input1.alarm}</TEXT>
+                <TEXT>input2 alarm: {input2.alarm}</TEXT>
+                <TEXT>input3 alarm: {input3.alarm}</TEXT>
+                <TEXT>input1 alarming: {input1.alarming}</TEXT>
+                <TEXT>input2 alarming: {input2.alarming}</TEXT>
+                <TEXT>input3 alarming: {input3.alarming}</TEXT>
+            </BOX>
+            <BOX color="#66356974" expand="false">
+                <BUTTON onclick="" label="submit">
 
-    <FORM id="form1">
-        <PAGE>
-            <SHAPE height="100%" color="#66277E8C">
-                <SHAPE width="100%" height="20%" color="#660C4755">
-                    <CARD height="70" width="318" color="#0C4755" visible="=(('{input1.alarm}' == 'namelength') || ('{input2.alarm}' == 'sameoffice') || ('{input3.alarm}' == 'sameoffice'))">
-                        <CENTER>
-                            <ROW valign="center">
-                                <ICON icon="report" color="red"></ICON>
-                                <PADDING left="6" />
-                                <TEXT align="baseline" color="red">Incomplete Field(s)</TEXT>
-                            </ROW>
-                        </CENTER>
-                    </CARD>
-                </SHAPE>
-                <SHAPE color="#66025A6C">
-                    <CENTER>
-                        <COLUMN>
-                            <PADDING all="20">
-                                <CARD color="#66356974" width="318">
-                                    <TEXT size="12" weight="bold">Enter your name</TEXT>
-                                    <INPUT id="input1" mandatory="true" enabled="true">
-                                        <ALARM id="namelength">
-                                            <![CDATA[=(length('{input1}') < 2)]]>
-                                        </ALARM>
-                                    </INPUT>
-                                    <PADDING top="10" />
-                                    <VAR id="length" value="=length('{input1}')" />
-                                    <CONTAINER height="20" width="300">
-                                        <TEXT size="12" weight="bold" color="orange" label="You need to enter a name longer than 1 character" visible="=('{input1.alarm}' == 'namelength')" />
-                                    </CONTAINER>
-                                </CARD>
-                                <CARD color="#66356974">
-                                    <TEXT size="12" weight="bold">Choose a primary office</TEXT>
-                                    <SELECT id="input2" mandatory="true" enabled="true" value="Kingston">
-                                        <ALARM id="sameoffice">
-                                            <![CDATA[eval('{input2}' == '{input3}')]]>
-                                        </ALARM>
-                                        <OPTION></OPTION>
-                                        <OPTION>London</OPTION>
-                                        <OPTION>Atlanta</OPTION>
-                                        <OPTION>Kingston</OPTION>
-                                        <VISIBLE>{eval('{input1.alarm}' != '')}</VISIBLE>
-                                    </SELECT>
-                                    <CONTAINER height="20" width="300">
-                                        <TEXT size="12" weight="bold" color="orange" label="You can't have the same primary and secondary offices" visible="=('{input2.alarm}' == 'sameoffice')" />
-                                    </CONTAINER>
-                                </CARD>
-                                <CARD color="#66356974">
-                                    <TEXT size="12" weight="bold">Choose a secondary office</TEXT>
-                                    <SELECT id="input3" mandatory="true" enabled="true" value="">
-                                        <ALARM id="sameoffice">
-                                            <![CDATA[eval('{input2}' == '{input3}')]]>
-                                        </ALARM>
-                                        <OPTION></OPTION>
-                                        <OPTION>London</OPTION>
-                                        <OPTION>Atlanta</OPTION>
-                                        <OPTION>Kingston</OPTION>
-                                        <VISIBLE>{eval('{input1.alarm}' != '')}</VISIBLE>
-                                    </SELECT>
-                                    <CONTAINER height="20" width="300">
-                                        <TEXT size="12" weight="bold" color="orange" label="You can't have the same secondary and primary offices" visible="=('{input3.alarm}' == 'sameoffice')" />
-                                    </CONTAINER>
-                                </CARD>
-                            </PADDING>
-                        </COLUMN>
-                    </CENTER>
-                </SHAPE>
-                <SHAPE width="100%" color="#660C4755">
-                    <BUTTON type="flat" id='sb'>
-                        <STATE id="lightsoff" type="flat" onenter="set('sb.state','lightson')">
-                            <PADDING all="20">
-                                <TEXT size="64" color="#3F5F68" label="Submit"/>
-                            </PADDING>
-                        </STATE>
-                        <STATE id="lightson" type="flat" onexit="set('sb.state','lightsoff')" onclick="">
-                            <PADDING all="20">
-                                <TEXT size="64" color="#9FCFC8" label="Submit"/>
-                            </PADDING>
-                        </STATE>
-                    </BUTTON>
-                </SHAPE>
-            </SHAPE>
-        </PAGE>
+                </BUTTON>
+            </BOX>
+        </PADDING>
     </FORM>
-</T>
+</FML>
 ```
-###### (*fig. a*)
-
-<!--
-A brief comment on the code / image displayed, with the figure number above for reference purposes. 
--->
 
 ### Other Widgets You May Find Useful:
 - [Form](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
-- [Input](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input)
-- [Checkbox](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox)
-- [Radio](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio)
-- [Attachment](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment)
-- [Scribble](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scribble)
+- [Eval](./Eval)
