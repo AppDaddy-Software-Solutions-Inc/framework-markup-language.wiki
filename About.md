@@ -62,7 +62,7 @@ Of course, we have to start with displaying 'Hello World'. But lets make it look
 </TEMPLATE>
 ```
 
-Lets go a lot further, but not much in terms of workload. Lets create scrollable list returned from a databroker? It's as easy as 4 widgets! The LIST, The ITEM, the TEXT, and of course, the [DATABROKER].
+Lets go a lot further, but not much in terms of workload. Lets create scrollable list returned from a databroker? It's as easy as 4 widgets! The LIST, The ITEM, the TEXT, and of course, the [Databrokers](./Databrokers).
 
 ```xml
 <TEMPLATE>

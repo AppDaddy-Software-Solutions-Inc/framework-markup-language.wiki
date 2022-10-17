@@ -136,8 +136,7 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databrokers](./Databrokers)
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -226,6 +225,5 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databrokers](./Databrokers)
 

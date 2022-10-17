@@ -60,6 +60,5 @@ A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`BOX`](./Box)
 

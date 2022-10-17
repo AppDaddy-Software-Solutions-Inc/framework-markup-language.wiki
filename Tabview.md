@@ -76,6 +76,6 @@ A [`TABVIEW`] with its [TAB] to be opened initially. The [`TABVIEW`] is nested w
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`VIEW`](./View)
+- [`SPLITVIEW`](./Splitview)
 

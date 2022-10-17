@@ -87,6 +87,6 @@ A `SELECT` with hardcoded `OPTION`s that is not searchable and its width to defa
 ###### (*img. b*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`FORM``](./Form)
+- [Databrokers](./Databrokers)
 

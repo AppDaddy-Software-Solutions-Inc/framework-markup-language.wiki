@@ -53,6 +53,5 @@ A multiline [`TOOLTIP`] around an [`ICON`].
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`ICON`](./Icon)
 

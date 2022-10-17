@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`BARCODE`](./Filter) databroker is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" in the [DATABROKER] widget, and triggered by using the fire('ID') event.
+The [`BARCODE`](./Filter) databroker is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" from one of the [Databrokers](./Databrokers), and triggered by using the fire('ID') event.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)

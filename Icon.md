@@ -45,6 +45,6 @@ An [`ICON`] inside of a [`BUTTON`].
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`BOX`](./Box)
+- [`BUTTON`](./Button)
 

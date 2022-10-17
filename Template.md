@@ -60,6 +60,5 @@ A [`FRAMEWORK`] with an Onstart to open a second [`FRAMEWORK`] as a modal.
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`BOX`](./Box)
 

@@ -80,6 +80,5 @@ An example of [`FILEPICKER`](./Filepicker) with 3 files tied to a postbroker.
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Databroker Widget](./Databroker)
-- [Databroker Widget](./Postbroker)
+- [Databrokers](./Databrokers)
 

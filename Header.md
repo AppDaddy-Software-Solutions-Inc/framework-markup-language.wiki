@@ -75,6 +75,5 @@ A HEADER with databindings to use dynamically with [`INCLUDE`].
 The [`INCLUDE`] used for *img. a*.   
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databrokers](./Databrokers)
 

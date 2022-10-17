@@ -111,5 +111,5 @@ For further explanation see, [Layout Basics](./Layout-Basics)
 
 ### Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [Column Widget](./Column)
+- [`COLUMN`](./Column)
 

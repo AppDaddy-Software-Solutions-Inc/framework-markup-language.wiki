@@ -156,6 +156,7 @@ A [`SELECT`] with [`OPTION`] widgets populated by a databroker.
 ###### (*img. d*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`SELECT`](./Select)
+- [`RADIO`](./Radio)
+- [`CHECKBOX`](./Checkbox)
 

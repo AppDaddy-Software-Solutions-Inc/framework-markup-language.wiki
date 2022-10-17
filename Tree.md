@@ -77,6 +77,6 @@ A [`TREEVIEW`] with nested [`NODE`] widgets.
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`TREEVIEW`](./Treeview)
+- [`SPLITVIEW`](./Splitview)
 

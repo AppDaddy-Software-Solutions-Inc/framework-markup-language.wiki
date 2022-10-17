@@ -103,12 +103,12 @@ returns
 ```
 
 ###### (*fig. b*) 
-[Filter a Databroker](#fig-a)
+[Filter on Databrokers](#fig-a)
 ```xml
-<DATABROKER id="db2">
+<DATA id="db2">
 	<URL><![CDATA[databroker://db1]]></URL>
 	<FILTER filter="'{CITY}' == 'Kingston'" />
-</DATABROKER>
+</DATA>
 ```
 
 returns

@@ -102,5 +102,5 @@ An alternate template assigning a single marker to all [`LOCATIONS`](./Locations
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databrokers](./Databrokers)
 

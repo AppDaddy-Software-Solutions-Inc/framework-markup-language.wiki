@@ -33,6 +33,5 @@ The [`SPAN`](./Span) widget allows TEXT widgets to concatinate together in one s
 ```
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`TEXT`](./Text)
 

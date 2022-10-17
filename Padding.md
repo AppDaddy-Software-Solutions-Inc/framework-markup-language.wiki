@@ -76,6 +76,5 @@ The correct use of PADDING to create an offset margin on the left while maintain
 ###### (*img. b*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`BOX``](./Box)
 

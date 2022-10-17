@@ -67,6 +67,6 @@ A [`FORM`] with multiple [PAGE] widgets and a button that calls the second page.
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`FORM`](./Form)
+- [`PAGER`](./Pager)
 

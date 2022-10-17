@@ -69,6 +69,5 @@ To manipulate custom behavior and data dynamically within the system.
 A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.   
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databrokers](./Databrokers)
 

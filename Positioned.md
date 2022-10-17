@@ -70,6 +70,6 @@ A link navigating to an internal `url`, openining the page as a part of the curr
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`STACK`](./Stack)
+- [`BOX`](./Box)
 

@@ -68,8 +68,8 @@ A brief comment on the code / image displayed, with the figure number above for 
 -->
 
 ### Other Widgets You May Find Useful:
-- [A Link To Associated Widget]()
-- [A Link To Associated Widget]()
+- [A Link To Associated `WIDGET`]()
+- [A Link To Associated Documentation]()
 
 ```
 

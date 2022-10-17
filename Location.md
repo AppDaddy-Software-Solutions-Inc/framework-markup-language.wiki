@@ -111,6 +111,6 @@ An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displ
 An example of assigning the *time* and *value* to the [`info`](#info) and [`infosnippet`](#infosnippet) of each [`LOCATION`](#location) in a list. 
 
 ### Other Widgets You May Find Useful:
-- [Map Widget](./Map)
-- [Databroker Widget]()
+- [`MAP`](./Map)
+- [Databrokers](./Databrokers)
 

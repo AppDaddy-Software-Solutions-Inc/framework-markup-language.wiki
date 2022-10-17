@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`OCR`] databroker is a custom URL that returns OCR data that is read on the device or via a file. It can be accessed by using the url="ocr:\\\\LocalHost?" in the [DATABROKER] widget, and triggered by using the fire('ID') event.
+The [`OCR`] databroker is a custom URL that returns OCR data that is read on the device or via a file. It can be accessed by using the url="ocr:\\\\LocalHost?" on one of the [Databrokers](./Databrokers), and triggered by using the fire('ID') event.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)

@@ -51,6 +51,7 @@ The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the chi
 A [`SPLITVIEW`] with its [VIEW] widgets and an opening ratio of 0.18.   
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`TREEVIEW`](./Treeview)
+- [`SPLITVIEW`](./Splitview)
+
 

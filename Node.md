@@ -55,6 +55,5 @@ A [`NODE`] with nested subnodes, and custom icons that override the example in [
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`TREE`](./Tree)
 

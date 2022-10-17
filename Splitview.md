@@ -80,6 +80,6 @@ A [`SPLITVIEW`] with an opening ratio, a TREEVIEW on the left, and a TABVIEW on 
 ###### (*img. a*)
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [`VIEW`](./View)
+- [Databrokers](./Databrokers)
 

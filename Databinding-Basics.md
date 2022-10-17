@@ -64,7 +64,7 @@ Two TEXT widgets reflecting their values.
 Using a SET EVENT to manipulate the color of a card.
 
 ### Other Widgets You May Find Useful:
-- [List Widget](./List)
-- [Form Widget](./Form)
-- [Databroker Widget](./Databroker)
+- [`LIST`](./List)
+- [`FORM`](./Form)
+- [Databrokers](./Databrokers)
 

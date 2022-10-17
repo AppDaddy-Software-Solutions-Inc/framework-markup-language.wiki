@@ -65,6 +65,5 @@ An XML example showing a [`BROWSER`](./Browser) widget's default behavior.
 ###### (*img. b*)
 
 ### Other Links You May Find Useful:
-- [Framework Widget]()
-- [Databroker Widget]()
+- [`Databrokers`](./Databrokers)
 
