@@ -1,6 +1,6 @@
 ## Overview
 
-The [`VAR`](./Variable) widget is a simple variable declaration for use during databinding. All values are interpreted as strings and parsed as lowercase when checking for an evaluation.
+The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable value.
 
 <br/>
 
@@ -16,24 +16,24 @@ The [`VAR`](./Variable) widget is a simple variable declaration for use during d
 - [Attributes](#attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
+				- [(*fig. a*)](#fig-a-1)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 
 
 ## Usage
--To create a mutable piece of data for custom event functions.
+- For repeated values within the template, such as a color applied to all buttons.
+- In conjunction with events to create a reactive UI.
+- As a switch to check values coming in from a databroker. 
 
 #### Ideals:
--For handling values across a template that are related or the same.
--In conjunction with events to create a reactive UI.
--As a switch to check values coming in from a databroker. 
+- Use as a mutable, bindable piece of data.
+- Use to organize important values at the top of the template
+- Use to locally scope values within widgets such as [`LIST`](./List) Items or [`TABLE`](./Table) Rows
 
 #### Restrictions:
--VARS id is always parsed as a lowercase string.
--Values are always parsed as a lowercase string when being evaluated.
--The value must never return null.
+- `VAR`
 
 
 
@@ -96,8 +96,9 @@ A [VAR] setting itself based on an incoming value and passing that value to an i
 
 
 ### Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databinding](./Databinding-Basics)
+- [`LIST`](./List)
+- [`TABLE`](./Table)
 <br/>
 <br/>
 <br/>

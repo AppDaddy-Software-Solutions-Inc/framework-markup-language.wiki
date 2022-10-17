@@ -17,12 +17,12 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-a)
-				- [(*img. b*)](#img-a)
-				- [(*fig. c*)](#fig-a)
-				- [(*img. c*)](#img-a)
-				- [(*fig. d*)](#fig-a)
-				- [(*img. d*)](#img-a)
+				- [(*fig. b*)](#fig-b)
+				- [(*img. b*)](#img-b)
+				- [(*fig. c*)](#fig-c)
+				- [(*img. c*)](#img-c)
+				- [(*fig. d*)](#fig-d)
+				- [(*img. d*)](#img-d)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
@@ -33,7 +33,7 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 
 #### Ideals:
 - Use one or multiple [OPTION] widgets as a hardcoded value populator. 
-- As a prototype to populate its parent from a [DATABROKER].
+- As a prototype to populate its parent from one of the [Databrokers](./Databrokers).
 
 #### Restrictions:
 - [`OPTION`] widgets will make their `label` attribute the `value` if no `value` is specified.

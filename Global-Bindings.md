@@ -87,7 +87,7 @@ Will return the platform the software is running on.
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
-- [Databroker Widget](./Databroker)
+- [Databrokers](./Databrokers)
 <br/>
 <br/>
 <br/>
