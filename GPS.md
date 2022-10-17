@@ -6,12 +6,8 @@ The [`GPS`](./GPS) databroker is a custom URL that returns the gps data on the d
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
+- [Properties](#properties)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage

@@ -2,7 +2,7 @@
 The [`SWITCH`](./Switch) is a really simple animated switch button that holds a true/false value.
 
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

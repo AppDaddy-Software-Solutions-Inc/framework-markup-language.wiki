@@ -9,7 +9,6 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

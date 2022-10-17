@@ -5,7 +5,6 @@ The `SPEECH` widget inputs from the microphone and determines speech into text.
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [Table Of Contents](#table-of-contents)
 - [Attributes](#attributes)
 - [Examples](#examples)
       - [View](#view)

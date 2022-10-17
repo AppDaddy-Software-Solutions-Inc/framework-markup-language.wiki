@@ -5,14 +5,13 @@ The `ITEM` widget creates a menu tile in the template model of [`MENU`](./Menu)
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [Table Of Contents](#table-of-contents)
 - [Attributes](#attributes)
 - [Examples](#examples)
-      - [View](#view)
-      - [Model](#model)
+			- [View](#view)
+			- [Model](#model)
 - [Restrictions and Caveats](#restrictions-and-caveats)
-    - [Parent:](#parent)
-    - [Child(ren):](#children)
+		- [Parent:](#parent)
+		- [Child(ren):](#children)
 
 ### Attributes
 | Name            | Type   | Req |

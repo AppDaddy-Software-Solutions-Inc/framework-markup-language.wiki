@@ -10,14 +10,16 @@ The `BOX` widget returns a box to hold its children. By default, the `BOX` has n
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-	- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
-	- [Ideals:](#ideals)
-	- [Restrictions:](#restrictions)
-- [Attributes](#box-attributes)
-	- [Data](#data)
-	- [Layout](#layout)
-        - [Decoration](#decoration)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Data Attributes](#data-attributes)
+- [Layout Attributes](#layout-attributes)
+- [Decoration Attributes](#decoration-attributes)
+				- [** `radius` can only be used with `border='all' or border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
+- [Examples](#examples)
+				- [(*a basic box with a border*)](#a-basic-box-with-a-border)
+	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 - [Examples](#examples)
 	

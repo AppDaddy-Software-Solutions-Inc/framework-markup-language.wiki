@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`SERIES`](./Chart-Series) element projects a dataset along the [`XAXIS`](./Chart-Axis) and [`YAXIS`](./Chart-Axis) within a [`CHART`](./Chart) element. The `SERIES` element(s) are very customizable with varying types for conveying data.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

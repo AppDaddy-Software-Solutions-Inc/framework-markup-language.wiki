@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

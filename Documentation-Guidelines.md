@@ -20,9 +20,9 @@ A rough template for documentation to follow.
 
 
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [Table Of Contents](#table-of-contents)
+    - [Table of Contents](#table-of-contents)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions](#restrictions)

@@ -13,17 +13,10 @@ When a document is added to the POSTMASTER, it can be accessed via Android\data\
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Databroker Attributes](#databroker-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Bindings (POST TABLE)](#bindings-post-table)
 
 <br/>
 

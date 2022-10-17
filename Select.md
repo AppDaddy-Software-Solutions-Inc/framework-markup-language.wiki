@@ -9,7 +9,6 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
@@ -17,6 +16,8 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
+				- [(*fig. b)](#fig-b)
+				- [(*img. b*)](#img-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`PIVOT`](./Pivot) is a child of [Databrokers](./Databrokers), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

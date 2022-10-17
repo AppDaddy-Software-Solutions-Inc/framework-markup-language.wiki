@@ -5,15 +5,13 @@ The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are re
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Event Types](#eventtypes)
+- [SYSTEM Types](#system-types)
+- [CLOCK Types](#clock-types)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

@@ -9,16 +9,13 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Databroker Attributes](#databroker-attributes)
+- [Attributes](#attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

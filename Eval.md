@@ -9,14 +9,17 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Operators](#operators)
+- [Functions](#functions)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
+				- [(*fig. b*)](#fig-b)
+				- [(*fig. c*)](#fig-c)
+				- [(*fig. d*)](#fig-d)
+				- [(*fig. e*)](#fig-e)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

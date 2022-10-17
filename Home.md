@@ -32,7 +32,6 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
       - [1. **Prototype to Application**](#1-prototype-to-application)
       - [2. **Truly Cross Platform with a Single Codebase**](#2-truly-cross-platform-with-a-single-codebase)
       - [3. **All the Simplicity Without the Sacrifice of Power**](#3-all-the-simplicity-without-the-sacrifice-of-power)
-  - [Table Of Contents](#table-of-contents)
 - [Basics](#basics)
   - [Setting Up a New Project](#setting-up-a-new-project)
   - [Creating Your Templates](#creating-your-templates)

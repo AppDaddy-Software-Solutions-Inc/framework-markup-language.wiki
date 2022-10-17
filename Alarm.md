@@ -4,7 +4,7 @@
 ### **NOTE**:
 `Alarm` is currently ongoing a overhaul and has been deprecated for the time being, some features may not work as described below
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)

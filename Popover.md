@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`POPOVER`](./Popover) widget allows a user to open and display a popover selection. The `POPOVER` items are like an expanded option choice and should be closely related. `POPOVER` takes two or more children placing them in a build-in button list. It is a very useful widget where space is limited and when having all the button functions accessible within 1 extra click or tap is acceptable.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Design Restrictions:](#design-restrictions)

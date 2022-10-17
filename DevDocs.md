@@ -12,7 +12,7 @@ For a more in depth description, [**`Visit The About Page`**](./About)!
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [About](./About)
-    - [Table Of Contents](#table-of-contents)
+    - [Table of Contents](#table-of-contents)
 - [Developer Basics](#basics)
     - [Flutter and Dart](#setting-up-a-new-project)
     - [View Model Structure](#creating-your-templates)

@@ -6,13 +6,17 @@ The [`BROWSER`](./Browser) widget displays a [`url`](#url) or a .pdf in a web vi
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Browser Attributes](#browserattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
+- [Overview](#overview)
+- [Usage](#usage)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Browser Attributes](#browser-attributes)
 - [Examples](#examples)
-  - [img. a](#imga)
-  - [fig. a](#figa)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
+				- [(*fig. b*)](#fig-b)
+				- [(*img. b*)](#img-b)
+	- [Other Links You May Find Useful:](#other-links-you-may-find-useful)
 
 
 

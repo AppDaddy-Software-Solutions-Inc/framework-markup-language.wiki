@@ -9,16 +9,16 @@ The `GET` widget grabs data packets from a REST Api's url, and creates response 
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Databroker Attributes](#databroker-attributes)
+- [Attributes](#attributes)
+- [Properties](#properties)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
 				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
+				- [(*fig. c*)](#fig-c)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

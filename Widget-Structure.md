@@ -16,16 +16,19 @@
 
 
 
-#### Table Of Contents
+#### Table of Contents
 
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
-  - [fig. b](#figb)
-  - [img. b](#imgb) 
+- [Overview](#overview)
+    - [Table of Contents](#table-of-contents)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes](#attributes)
+- [Examples](#examples)
+        - [(*fig. a*)](#fig-a)
+        - [(*fig. a*)](#fig-a-1)
+        - [(*fig. b*)](#fig-b)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 

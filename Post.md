@@ -9,17 +9,24 @@ The `POST` widget contains a posting URL and builds a posting body to send data 
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Databroker Attributes](#databroker-attributes)
+- [Attributes](#attributes)
+- [Properties](#properties)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
+				- [(*fig. c*)](#fig-c)
+				- [(*fig. d*)](#fig-d)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Properties](#properties-1)
+- [Examples](#examples-1)
+				- [(*fig. a*)](#fig-a-1)
+				- [(*fig. b*)](#fig-b-1)
+				- [(*fig. c*)](#fig-c-1)
+				- [(*fig. d*)](#fig-d-1)
+	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful-1)
 
 <br/>
 

@@ -3,17 +3,18 @@
 ## Overview  <!-- omit in toc -->
 The [`SHEET`](./Sheet) widget allows a user to open and display a bottom sheet. The bottom sheet can contain relevant options or adjustments to the page it is part of. `SHEET` takes one or more children placing them in a build-in self-wrapping [`ROW`](./Row). The benefit sheet brings to a page is that it can hold situational options without taking up a lot of space on a page.
 
-#### Table Of Contents  <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Design Restrictions:](#design-restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+#### Table of Contents <!-- omit in toc -->
+- [DEPRECATED](#deprecated)
+	- [Usage](#usage)
+			- [Ideals:](#ideals)
+			- [Design Restrictions:](#design-restrictions)
+			- [Parent:](#parent)
+			- [Children:](#children)
+	- [Widget Attributes](#widget-attributes)
+	- [Examples](#examples)
+					- [(*fig. a*)](#fig-a)
+					- [(*img. a*)](#img-a)
+		- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`SHEET`](./Sheet) creates a button wherever you place it and clicking the button opens the sheet from the bottom of the screen. It can be used as a prompt on page load with the attribute `open="true"` or as a optional settings menu that can be brought up and dismissed on the same page preventing the need to navigate or waste space on a page. It is a user dismissible widget so it should multiple functions and controls.

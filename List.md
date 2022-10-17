@@ -3,15 +3,15 @@
 ### Overview
 The `LIST` widget creates a single-file list of widgets that is more efficient at displaying list items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a databroker on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
-##### Table Of Contents <!-- omit in toc -->
+##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
 - [Attributes](#attributes)
 - [Examples](#examples)
-      - [View](#view)
-      - [Model](#model)
+			- [View](#view)
+			- [Model](#model)
 - [Restrictions and Caveats](#restrictions-and-caveats)
-    - [Ideals:](#ideals)
-    - [Child(ren):](#children)
+		- [Ideals:](#ideals)
+		- [Child(ren):](#children)
 
 ### Attributes
 | Name    | Type    | Default | Description | Req |

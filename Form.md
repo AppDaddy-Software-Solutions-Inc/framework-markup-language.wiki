@@ -9,14 +9,15 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
+- [Properties](#properties)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
+				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

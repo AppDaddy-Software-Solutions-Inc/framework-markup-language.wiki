@@ -7,15 +7,17 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Breadcrumb Attributes](#breadcrumbattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
-  - [fig. b](#figb)
-  - [img. b](#imgb)
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Breadcrumb Attributes](#breadcrumb-attributes)
+- [Examples](#examples)
+        - [(*fig. a*)](#fig-a)
+        - [(*img. a*)](#img-a)
+        - [(*fig. b*)](#fig-b)
+        - [(*img. b*)](#img-b)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 

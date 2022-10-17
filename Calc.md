@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`CALC`](./Calc) is a child of [Databrokers](./Databrokers) that runs a calculation on the data that returns another data point to each row.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

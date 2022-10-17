@@ -8,13 +8,15 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Center Attributes](#centerattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Center Attributes](#center-attributes)
+- [Examples](#examples)
+        - [(*fig. a*)](#fig-a)
+        - [(*img. a*)](#img-a)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 

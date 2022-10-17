@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`THEME`](./Theme) involves three methods to give customization and control of the application theme. A configuration setting, an event to change theme and a widget to specify a scope to selectively theme child widgets.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 - [Default Scheme (light/blue)](#default-scheme-lightblue)
 - [Theme Event](#theme-event)

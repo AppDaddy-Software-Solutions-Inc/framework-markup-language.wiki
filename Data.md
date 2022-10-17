@@ -1,17 +1,11 @@
 ## Overview  <!-- omit in toc -->
 The [`DATA`] databroker is a custom URL that can access the raw xml of any widgets data, including nested structures. This allows for a user to manipulate nested data as if it were its own separate broker.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`DATA`] databroker is used to apply databroker functionality to raw or nested xml.

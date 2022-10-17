@@ -9,7 +9,6 @@ The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

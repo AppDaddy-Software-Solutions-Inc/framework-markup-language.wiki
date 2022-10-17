@@ -9,7 +9,6 @@ The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

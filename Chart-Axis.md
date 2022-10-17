@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 [`AXIS`](./Chart-Axis) lets you control the view format for the x and y axis.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

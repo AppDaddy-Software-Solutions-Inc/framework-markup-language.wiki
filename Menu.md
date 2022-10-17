@@ -5,7 +5,6 @@ The `MENU` widget displays a full screen tiled menu.
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [Table Of Contents](#table-of-contents)
 - [Attributes](#attributes)
 - [Examples](#examples)
       - [View](#view)

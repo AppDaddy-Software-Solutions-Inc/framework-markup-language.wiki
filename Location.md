@@ -9,14 +9,16 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Location Attributes](#locationattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Location Attributes](#location-attributes)
 - [Examples](#examples)
-  - [fig. a](#figa)
-  - [fig. b](#figb)
-  - [fig. c](#figc)
+        - [(*Fig. a*)](#fig-a)
+        - [(*Fig. b*)](#fig-b)
+        - [(*Fig. c*)](#fig-c)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 
 

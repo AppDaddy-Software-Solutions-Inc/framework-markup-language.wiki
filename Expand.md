@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 [`EXPANDED`](./Expanded) is really useful for creating dynamic [`ROW`](./Row) or [`COLUMN`](./Column) widgets which have variable sized children expanding them to a uniform size, which allows you to create really consistent and reuseable layouts regardless of varying children widgets. 
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

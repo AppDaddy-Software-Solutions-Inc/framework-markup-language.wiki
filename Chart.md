@@ -2,7 +2,7 @@
 The [`CHART`](./Chart) framework element displays a graphical representation of a dataset. 
 
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

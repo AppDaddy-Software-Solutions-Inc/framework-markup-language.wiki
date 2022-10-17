@@ -8,14 +8,16 @@ The `COLUMN/COL` widget returns a column that lays its children out vertically. 
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Attributes](#columnattributes)
-- [Secondary Attributes](#secondaryattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Data Attributes](#data-attributes)
+- [Layout Attributes](#layout-attributes)
+- [Secondary Attributes](#secondary-attributes)
+- [Examples](#examples)
+        - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 
 <br/>

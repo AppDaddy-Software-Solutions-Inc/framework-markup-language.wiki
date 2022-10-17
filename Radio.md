@@ -9,7 +9,6 @@ The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets wit
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-    - [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)

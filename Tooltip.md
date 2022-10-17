@@ -6,18 +6,18 @@ The [`TOOLTIP`](./Tooltip) wraps another widget and creates a mouseover area aro
 
 
 
-#### Table Of Contents
+#### Table of Contents
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
+    - [Table of Contents](#table-of-contents)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+        - [(*fig. a*)](#fig-a)
+        - [(*img. a*)](#img-a)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 

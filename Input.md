@@ -4,7 +4,6 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)

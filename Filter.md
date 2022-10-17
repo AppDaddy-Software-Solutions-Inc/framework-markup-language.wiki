@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`FILTER`](./Filter) is a child of [Databrokers](./Databrokers) that filters the data returned by removing rows that do not match the `filter` attribute specifications.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)

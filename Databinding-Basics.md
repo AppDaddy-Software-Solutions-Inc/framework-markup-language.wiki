@@ -24,12 +24,14 @@
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [fig. b](#figb)
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Examples](#examples)
+        - [(*fig. b*)](#fig-b)
+        - [(*fig. b*)](#fig-b-1)
+  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>
 

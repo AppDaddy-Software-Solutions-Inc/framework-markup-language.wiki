@@ -9,7 +9,6 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-		- [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
@@ -17,6 +16,7 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
+				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 <br/>

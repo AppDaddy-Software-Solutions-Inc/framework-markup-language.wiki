@@ -1,17 +1,13 @@
 ## Overview  <!-- omit in toc -->
 The [`BARCODE`](./Filter) databroker is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" in the [DATABROKER] widget, and triggered by using the fire('ID') event.
 
-#### Table Of Contents  <!-- omit in toc -->
+#### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Bindings](#bindings)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`BARCODE`](./Filter) databroker is used to read, access, and display barcode data within a template. It uses the same `Properties` as [`DATABROKER`].

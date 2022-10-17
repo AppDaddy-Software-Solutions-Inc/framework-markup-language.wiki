@@ -17,9 +17,9 @@
 
 #### Table of Contents <!-- omit in toc -->
 
+- [Overview](#overview)
 - [Attributes](#attributes)
 - [Case Attributes](#case-attributes)
-    - [Table Of Contents](#table-of-contents)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
