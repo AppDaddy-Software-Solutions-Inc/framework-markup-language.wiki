@@ -26,13 +26,10 @@ FML is backend independent, with a few very basic requirements needed for integr
     FML can call APIs with RESTful HTTP Methods and expect a 200 status code on success. If you wish to return data to a databroker such as a [`GET`](./Get) it expects the data in XML or JSON format.
     You could also setup an API endpoint to return the templates rather than having the file stored under the service in a static folder, this can allow for templates to be hosted elsewhere or to dynamically build templates on the backend.
 
-
-
 4. **Web Server** (Only required for a web frontend)
 
     Setup a web server and ensure the root contains the required FML web build files, FML uses the standard `index.html` which calls our JavaScript to initialize the Web Application. The index.html can be edited to change the title, favicon, meta details, splash logo and to add or modify any custom html/js/css. Caution to not remove or modify any existing scripts included in the `index.html`.
     *If you intend to develop on localhost you will need to configure the web service response headers **allow origin** to avoid CORS errors* 
-
 
 ### config.xml
 |name|type|description|

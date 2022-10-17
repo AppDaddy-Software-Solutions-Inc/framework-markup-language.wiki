@@ -2,10 +2,6 @@
 
 The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that opens a calendar style datepicker, and displays the date in an input field.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 -To allow a user to pick a date using the calendar.
 
@@ -29,11 +22,6 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 
 #### Restrictions:
 -The DATEPICKER will only take yyyy-MM-dd format by default.
-
-
-<br/>
-<br/>
-
 
 ## Datepicker Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -49,12 +37,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 | Format  | String | 'yyyy-MM-dd' | The expected format of the input and output of the widget.  |
 | Width  | Int  | 100 |  The width of the input field.  |
 
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -66,22 +49,10 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 ###### (*fig. a*)
 A [`DATEPICKER`] that is opened.   
 
-<br/>
-<br/>
-
 ![Datepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

@@ -2,10 +2,6 @@
 
 The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you can have multiple, vertically navigatable pages to house Form fields. 
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,24 +14,15 @@ The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To group form fields in useable chunks for a [`FORM`].
 
 #### Ideals:
 - When a FORM has large amounts of needed data, especially in a mobile environment.
 
-
 #### Restrictions:
 - All [`FORM`] widgets must contain at least one page to house its fields.
 - [`PAGE`] widgets can be navigated throughout manually by swiping/dragging horizontally, or using the page() event.
-
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -44,16 +31,7 @@ The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you
 | Visible | String  | 'false'  | The type of form being used.| |
 | Mandatory | bool  | false  | If this page will pop an alert if its fields are not filled.| |
 
-<br/>
-<br/>
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -85,21 +63,10 @@ The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you
 ###### (*fig. a*)
 A [`FORM`] with multiple [PAGE] widgets and a button that calls the second page.   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PAGE-figa.png)
 ###### (*img. a*)
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

@@ -20,7 +20,6 @@ The [`MQTT`] databroker is used to listen to, read, and write to ActiveMQ Stream
  - A user must be connected to the network to be subscribed.
 - Body and Topic are the only automatically added bindables.
 
-
 ## Examples
 ```xml
 <DATABROKER id="DB1" url="mqtt://appdaddy.co:61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
@@ -30,14 +29,11 @@ The [`MQTT`] databroker is used to listen to, read, and write to ActiveMQ Stream
 ```
 These are two MQTT urls on a postbroker and databroker, showing how to call the widget.
 
-
-
 ```xml
 <DATABROKER id="DB1" url="mqtt://appdaddy.co:61614/chat" onsuccess="alert('warning', 'New {DB1.topic} Message', '{DB1.message}')"/> 
 ```
 
 This is an example of an alert triggered by a new message from the MQTT broker nested in MAIN.
-
 
 ```xml
 <DATABROKER id="DB1" url="mqtt://appdaddy.co:61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
@@ -79,7 +75,6 @@ This is an example of an alert triggered by a new message from the MQTT broker n
 This is an example of a live chat style template, where a user can send and receive messages to a topic.
 
 ```
-
 
 ### Other Widgets You May Find Useful
 - [Databrokers](./Databrokers)

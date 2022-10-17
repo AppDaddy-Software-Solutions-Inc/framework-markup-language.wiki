@@ -2,7 +2,6 @@
 
 The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The [`CHECKBOX`](./Checkbox) returns its value as an array.
 
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -13,9 +12,6 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
 - [Checkbox Attributes](#checkbox-attributes)
 - [Examples](#examples)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variable number of options.
@@ -46,8 +42,6 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 | post       | Bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | onchange | String | n/a | declares events to be called on change | |
 | layout | String | column | Orientation to layout the options, recommended not to use 'row' | |
-
-
 
 ## Examples
 

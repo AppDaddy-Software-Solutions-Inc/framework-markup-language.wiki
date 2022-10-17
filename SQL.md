@@ -24,12 +24,9 @@ The [`SQL`](./Filter) databroker is used to read, access, and modify a local dat
  - SQL works mainly on mobile as it saves offline when not able to connect to a network, and will attempt to automatically complete a form when connected if that form has been called to complete().
 - When a form is called to complete() and is offline, the sql widget will continue to try to post in the background until the max attempts defined in POSTMASTER is hit, at which point it will throw an error within the POSTMASTER Global Bindings.
 
-
 ## Bindings
 
 The bindings of SQL are based on the FORM bindings. SQL generates a key for every FORM saved.
-
-
 
 ## Examples
 ```xml
@@ -37,8 +34,6 @@ The bindings of SQL are based on the FORM bindings. SQL generates a key for ever
 <POSTBROKER id="delete" method="delete" url="sql://localhost?table=FORM"/>
 ```
 These are two sql urls on a postbroker and databroker, showing how to call the sql brokers tables.
-
-
 
 ```xml
 <DATABROKER id="FORMS" url="sql://localhost?table=POST">
@@ -70,7 +65,6 @@ These are two sql urls on a postbroker and databroker, showing how to call the s
 <ICON icon="delete" color=""/>
 </BUTTON>
 
-
 </ROW>
 </CONTAINER>
 </LINK>
@@ -79,7 +73,6 @@ These are two sql urls on a postbroker and databroker, showing how to call the s
 ```
 
 This is an example of the POST table within sql and its bindings.
-
 
 ```xml
 <DATABROKER id="FORMS" url="sql://localhost?table=FORM"/>
@@ -105,7 +98,6 @@ This is an example of the POST table within sql and its bindings.
 <BUTTON onclick="continue('warning','Confirm Delete');post('delete');fire('FORMS')">
 <ICON icon="delete" color=""/>
 </BUTTON>
-
 
 </ROW>
 </CONTAINER>

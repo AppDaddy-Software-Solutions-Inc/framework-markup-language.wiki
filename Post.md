@@ -2,10 +2,6 @@
 
 The `POST` widget contains a posting URL and builds a posting body to send data payloads.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -28,9 +24,6 @@ The `POST` widget contains a posting URL and builds a posting body to send data 
 				- [(*fig. d*)](#fig-d-1)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful-1)
 
-<br/>
-
-
 ## Usage
 The `POST` widget is used to automatically build a posting body within A [`FORM`] using id's, or manually inside of the framework if a `body` is specified. `POST`, like `GET`, will also create a response body that is bindable.
   
@@ -40,10 +33,6 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 
 #### Restrictions:
 - Formfield IDs will be the <tags></tags> surrounding their value when `oncomplete()` or `save()` is called.
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -59,9 +48,6 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 | onsuccess         | String/Event   | null       |  The string of events the broker will execute upon a successful query.  |
 | onfail         | String/Event   | null       |   The string of events the broker will execute upon a failed query.  |
 
-<br/>
-<br/>
-
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -70,12 +56,7 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 | statuscode      | String | null  | Returns the http status code. |
 | httpstatus      | String | null  | Returns the generic message associated with the http status code. |
 
-<br/>
-<br/>
-
 ## Examples
-
-<br/>
 
 ```xml
 <POSTBROKER id="SaveData" url="api/users/" tti="25s" body="USER"/>
@@ -91,10 +72,6 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 ###### (*fig. a*)
 An automatically built `POST` widget with a sample form that will submit oncomplete.   
 
-<br/>
-<br/>
-
-
 ```xml
 	<USER>
 		<username>Value</username>
@@ -105,9 +82,6 @@ An automatically built `POST` widget with a sample form that will submit oncompl
 ###### (*fig. b*)
 
 The datapacket the [`POSTBROKER`] will build automatically based on the example above. Value is a placeholder for the value the user enters into the [`INPUT`] widgets.
-
-<br/>
-<br/>
 
 ```xml
 <POSTBROKER id="UserSave">
@@ -121,7 +95,6 @@ The datapacket the [`POSTBROKER`] will build automatically based on the example 
 ###### (*fig. c*)
 
 A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`]. 
-
 
 ```xml
 <TABLE id="devicetable" databroker="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
@@ -162,19 +135,10 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
-
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -182,12 +146,7 @@ A large example of multiple user built [`POSTBROKER`] widgets defined in the [`D
 | statuscode      | String | null  | Returns the http status code. |
 | httpstatus      | String | null  | Returns the generic message associated with the http status code. |
 
-<br/>
-<br/>
-
 ## Examples
-
-<br/>
 
 ```xml
 <POSTBROKER id="SaveData" url="api/users/" tti="25s" body="USER"/>
@@ -203,10 +162,6 @@ A large example of multiple user built [`POSTBROKER`] widgets defined in the [`D
 ###### (*fig. a*)
 An automatically built [POSTBROKER] with a sample form that will submit oncomplete.   
 
-<br/>
-<br/>
-
-
 ```xml
 	<USER>
 		<username>Value</username>
@@ -217,9 +172,6 @@ An automatically built [POSTBROKER] with a sample form that will submit oncomple
 ###### (*fig. b*)
 
 The datapacket the [`POSTBROKER`] will build automatically based on the example above. Value is a placeholder for the value the user enters into the [`INPUT`] widgets.
-
-<br/>
-<br/>
 
 ```xml
 <POSTBROKER id="UserSave">
@@ -233,7 +185,6 @@ The datapacket the [`POSTBROKER`] will build automatically based on the example 
 ###### (*fig. c*)
 
 A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`]. 
-
 
 ```xml
 <TABLE id="devicetable" databroker="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
@@ -274,16 +225,7 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
-
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

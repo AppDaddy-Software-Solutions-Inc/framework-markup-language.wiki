@@ -2,10 +2,6 @@
 
 The [`PADDING`](./Padding) widget is used as a final positioning tool to create an offset between itself and its parent or other widgets.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
         - [(*fig. a*)](#fig-a)
         - [(*img. b*)](#img-b)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 -To create space around the edges of its child as an offset or margin after the `gross positioning` widgets have been used.
@@ -36,11 +29,6 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
 
 -For general positioning rules you can read the article `here`.
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -51,15 +39,7 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
 | top  | Int   | null     | The padded space created on the top of the widget. |
 | bottom  | Int   | null     | The padded space created on the bottom of the widget. |
 
-
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -88,27 +68,14 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
      </SHAPE>
 </TEMPLATE>
 
-
 ```
 ###### (*fig. a*)
 The correct use of PADDING to create an offset margin on the left while maintaining gross alignment of the containers children.
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PADDING-figa.png)
 ###### (*img. b*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

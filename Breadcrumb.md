@@ -1,10 +1,6 @@
 ## Overview
 
-The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrumb trail that tracks and displays the pages a user visited in order of visiting. If the [`BREADCRUMB`](./Container) widget is not given a height, it will first expand to its parents height constraint. If no constraint is given, its height will shrink to the fontSize plus default padding, while always expanding to the maximum width its parent will allow.
-<br/>
-
-
-
+The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrumb trail that sequentially displays the history of pages navigated to. 
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -19,41 +15,27 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
         - [(*img. b*)](#img-b)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
-Use `BREADCRUMB` to assist in user navigation in deep navigation stacks when horizontal space is of no concern.
+Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 
 #### Ideals:
-- A Direct child of [`HEADER`](./Header).
+- A Direct child of [`HEADER`](./Header) or placed near the top of the page.
 - Optimized for web/desktop views.
-
+- Use within navigation stacks that don't go very deep but have many options which the user may want to navigate back to specific parts of their stack.
+- Use where the navigation history may be relevant to the user.
 #### Restrictions:
-- Breadcrumb text does not wrap with constraints.
+- Breadcrumb text does not wrap.
 - Takes up a lot of horizontal space, consider a [`BUTTON`](./Button)'s `onclick="back()"` event for navigating in vertical layouts.
-
-
-<br/>
-<br/>
-
 
 ## Breadcrumb Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| height          | Int    | null    | The height of the breadcrumb bar, defaults to fit fontSize. |
+| height          | Int    | 25      | The height of the breadcrumb bar |
 | color           | String | black   | The Color of the breadcrumb text, takes hex, RGB, and color names. |
 | backgroundcolor | String | white   | The Color of the breadcrumb bar, takes hex, RGB, and color names. |
 | opacity         | Double | null    | The opacity of the breadcrumb background. |
-| fontSize        | Int    | 12      | Future Enhancement. |
-| weight          | String | regular | Future Enhancement. |
-
-<br/>
-<br/>
-
 
 ## Examples
-<br/>
 
 The default behavior of breadcrumb.
 
@@ -79,20 +61,10 @@ The default behavior of breadcrumb.
 ```
 ###### (*fig. b*)
 
-
 ![BREADCRUMB Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BREADCRUMB-figb.png)
 ###### (*img. b*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Header Widget](./Header)
 - [Footer Widget](./Footer)
-<br/>
-<br/>
-<br/>
+

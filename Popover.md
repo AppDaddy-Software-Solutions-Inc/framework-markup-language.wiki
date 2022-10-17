@@ -44,7 +44,6 @@ Any
 | icon | Icon | more_vert | Open button icon |✔|
 | color | Color | grey | Color of icon/label | |
 
-
 ## Child (`ITEM`) Widget Attributes
 
 | Name    | Type    | Default | Description | Req |

@@ -47,7 +47,7 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 | ~~capitalization~~ | String | string/text | other types: numeric, integer, boolean | | * in development
 | ~~type~~ | String | string/text | other types: numeric, integer, boolean | | * in development
 | keyboardinput | String | next | *mobile* keyboard input action (next, done, go, search, send) | |
-| keyboardtype | String | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/<br/>emailaddress/phone/streetaddress/multiline) | |
+| keyboardtype | String | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
 
 ## Style Attributes
 | Name    | Type    | Default | Description | Req |
@@ -66,8 +66,6 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 | border | String | null | "outline", "none", null | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | halign | String | start | alignment of input  (start/end/center) | |
-
-
 
 ## Examples
 

@@ -2,10 +2,6 @@
 
 The [`POSITIONED`](./Positioned) widget allows you to position any child within its parent if it is a direct descendant og  [`STACK`], [`TEMPLATE`] or [`HEADER`].
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 -To position widgets.
@@ -34,11 +27,6 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 
 -[`POSITIONED`] only works with widgets that are a direct child of [`STACK`], [`HEADER`], or [`TEMPLATE`].
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -51,14 +39,7 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 | yoffset  | String   | null     | The amount of offset on the y axis from the center. |
 | depth | String   | null     | The depth of the widget in the stack. By default it is the order rendered. |
 
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <SHAPE width="100%" color="blue" height="50">
@@ -85,22 +66,10 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 ###### (*fig. a*)
 A link navigating to an internal `url`, openining the page as a part of the current stack.   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/POSITIONED-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

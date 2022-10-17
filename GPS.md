@@ -1,7 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`GPS`](./GPS) databroker is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" in the [DATABROKER] widget.
 
-
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
@@ -19,7 +18,6 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 #### Restrictions: 
  - Only works on mobile platforms with a GPS.
 
-
 ## Properties
 | Name    | Type    | Description |
 |---------|---------|:------------:|
@@ -29,7 +27,6 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | speed  (future)  | String | The speed of the device. |
 | heading (future)    | String | The heading of the device. |
 
-
 ## Examples
 
 ```xml
@@ -38,7 +35,6 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 
 <CARD width="100%">
 <CONTAINER height="80"/>
-
 
 		<TEXT label="Location Result: {GPS.latitude} {GPS.longitude} {GPS.altitude} {GPS.heading} {GPS.speed}" color="black" size="11"/>
 		<BUTTON label="Fire GPS" onclick="fire('GPS')" color="grey"/>

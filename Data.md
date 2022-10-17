@@ -17,9 +17,6 @@ The [`DATA`] databroker is used to apply databroker functionality to raw or nest
 #### Restrictions: 
  - DATA cannot access deeper nests within itself without the use of other methods. 
 
-
-
-
 ## Examples
 ```xml
 <DATABROKER id="TEMPLATES" url="data://{DD0.TEMPLATES}" ttl="15m">
@@ -31,5 +28,4 @@ The [`DATA`] databroker is used to apply databroker functionality to raw or nest
 </SELECT>
 ```
 This DATA DATABROKER accesses the nested TEMPLATE root inside of the SELECT's chosen option. The individual rows nested within the selects option are then filtered.
-
 

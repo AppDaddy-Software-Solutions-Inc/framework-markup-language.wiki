@@ -2,10 +2,6 @@
 
 The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon library`() or the [`CORE`] custom icons.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 -To display a simple graphic for visual UI.
 
@@ -29,11 +22,6 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 
 #### Restrictions:
 -The [`ICON`] can only be monochrome and is limited to the built in library. Consider [`IMAGE`] for more detailed graphics.
-
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -45,13 +33,7 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 | Color  | String/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
 | Opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -59,22 +41,10 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 ###### (*fig. a*)
 An [`ICON`] inside of a [`BUTTON`].   
 
-<br/>
-<br/>
-
 ![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

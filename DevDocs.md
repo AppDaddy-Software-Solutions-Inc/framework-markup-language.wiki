@@ -8,7 +8,6 @@ For a more in depth description, [**`Visit The About Page`**](./About)!
 
 ```NOTE: This documentation is **NOT** compatible with versions older than ENGINE 1.0.0 beta - Dec 1 2021. For documentation on an older or forked versions, please refer to its respective wiki.```
 
-
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [About](./About)
@@ -22,12 +21,10 @@ For a more in depth description, [**`Visit The About Page`**](./About)!
    - [Data Flow](#user-interaction-widgets)
    - [Security](#data-ui-widgets)
 
-
-<br/> 
-
-***
+ 
 
 ***
 
+***
 
 ***

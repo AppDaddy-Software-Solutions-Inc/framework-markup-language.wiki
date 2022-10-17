@@ -2,10 +2,6 @@
 
 The [`TOOLTIP`](./Tooltip) wraps another widget and creates a mouseover area around it. This area when hovered brings up a [`TOOLTIP`] box that is configurable with text.
 
-<br/>
-
-
-
 #### Table of Contents
 
 - [Overview](#overview)
@@ -19,9 +15,6 @@ The [`TOOLTIP`](./Tooltip) wraps another widget and creates a mouseover area aro
         - [(*img. a*)](#img-a)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 -To display text based information about an individual element in web.
 
@@ -31,24 +24,13 @@ The [`TOOLTIP`](./Tooltip) wraps another widget and creates a mouseover area aro
 #### Restrictions:
 -[`TOOLTIP`] cannot take anything other than text, and requires in-template formatting to display line breaks. Consider using [`MODAL`] or an `alert()`/`continue()` event to display more complex or important information.
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id    | String   | null     | The id of the widget used for databinding. |
 | Label | String     | 'true'   | The text displayed in the tooltip. |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -67,22 +49,10 @@ World">
 ###### (*fig. a*)
 A multiline [`TOOLTIP`] around an [`ICON`].   
 
-<br/>
-<br/>
-
 ![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TOOLTIP-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

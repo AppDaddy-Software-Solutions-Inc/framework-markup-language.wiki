@@ -1,9 +1,6 @@
 ## Overview
 
 The [`EVENT`](./Event)s are positional arguments that can be chained together and bound to data or widgets. [`EVENT`](./Event)s are used in trigger parameters such as onclick and oncomplete, as well as being called within `[Evaluation](./Eval)` statements. When an event acts on a widget, the event is called using id.event(parameters) if it manipulates a widget, or event(parameters) if it acts within the framework as a whole.
-<br/>
-
-
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -15,9 +12,6 @@ The [`EVENT`](./Event)s are positional arguments that can be chained together an
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 To manipulate custom behavior and data dynamically within the system.
@@ -31,11 +25,6 @@ To manipulate custom behavior and data dynamically within the system.
 #### Restrictions:
 - Events need to be placed within a widgets attribute and will not fire as a standalone. 
 - Events are broadcast in order, but do not await their completion before moving to the next event. 
-
-
-<br/>
-<br/>
-
 
 ## Event Types
 | Name            | Type   | Description | Req Parameters|
@@ -67,12 +56,7 @@ To manipulate custom behavior and data dynamically within the system.
 |(F) id.scroll()  | String   | scrolls to a certain widget if within the scroll widget. | all |
 |(F) id.toggle('attribute')  | String   | Toggles the boolean value of the given attribute. | all |
 
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE id="temp1">
@@ -84,15 +68,7 @@ To manipulate custom behavior and data dynamically within the system.
 ###### (*fig. a*)
 A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.   
 
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

@@ -53,8 +53,6 @@ The [`SERIES`](./Chart-Series) outputs a dataset plotting its X and Y data point
 | stack | String | none | Identifier for which stack the series belongs to (stacked bar only) | |
 | group | String | none | Identifier for which group the series belongs to (grouped bar only) | |
 
-
-
 ## Examples
 
 <details>
@@ -193,7 +191,6 @@ The [`SERIES`](./Chart-Series) outputs a dataset plotting its X and Y data point
 </CHART>
 ```
 -----
-
 
 ### Other Widgets You May Find Useful:
 - [CHART](./Chart)

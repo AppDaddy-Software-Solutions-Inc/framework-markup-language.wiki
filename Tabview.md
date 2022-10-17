@@ -2,10 +2,6 @@
 
 The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens other pages within it and dynamically creates tabs to view these pages. The [`TABVIEW`] has a `tabbutton` that shows the items in a collapsable [`POPOVER`] if they overflow the screen, or all items if the `tabbar` attribute is false. 
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 - To define a tab based navigation area.
@@ -33,13 +26,6 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 - [`TABVIEW`] currently wont allow opening navigation within a single tab, it will open the page in a new tab within the [`TABVIEW`].
 - [`TAB`] widgets defined with [`TABVIEW`] will open automatically on startup.
 
-
-
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -48,16 +34,7 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 | tabbar  | bool   | true   | Whether or not to show the tab bar.  | . |
 | tabbutton | bool  | true | Whether or not to show the dropdown tab button.| |
 
-
-
-
-<br/>
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -94,21 +71,11 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 ```
 ###### (*fig. a*)
 A [`TABVIEW`] with its [TAB] to be opened initially. The [`TABVIEW`] is nested within a [`SPLITVIEW`] that uses a [`TREEVIEW`] for navigation. 
-<br/>
-<br/>
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TABVIEW-figa.png)
 ###### (*img. a*)
 
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

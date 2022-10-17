@@ -2,10 +2,6 @@
 
 The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `eval` statement and a return of data, or execution of other nested events. Eval is denoted by beginning an attribute string with `=`. `Eval` can use conditional operator statements within it, as well as simple checks to return true false and calculations. `Eval` has its own set of internal events that can be used to further assist operations. All event based attributes such as `onclick` are inherently Evals, so an = is not required.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -22,14 +18,10 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 				- [(*fig. e*)](#fig-e)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To evaluate an expression.
 - To create a function.
 - To return data.
-
 
 #### Ideals:
 - Multiple ternary operators in eval can be nested to provide if else expressions.
@@ -40,11 +32,6 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 - A return type should match that of the expected attribute.
 - You cannot return multiple types from a single condition (ie. event and a string).
 - Null will fail to evaluate, and in the case of a Ternary statement, default to the false case. In the case of an eval that is not ternary, the attribute will be null. This will lead to the attribute containing the eval defaulting to its null case. To handle this, we can use the null aware operator `??`.
-
-
-
-<br/>
-<br/>
 
 ## Operators
 | Name (escaped char)         | Type   | Description | 
@@ -70,7 +57,6 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | `/` | division | Divides two operands. |
 | `%` | Modulus  | Gives the remainder of two operands. |
 
-
 ## Functions
 | Name            | Type   | Description | 
 |-----------------|--------|-------------|
@@ -94,13 +80,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | cos  | n/a  | The cosine. |
 | pi  | n/a | The value pi. |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <VAR id="isred" value="true"/>
@@ -108,10 +88,6 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 ```
 ###### (*fig. a*)
 An `eval` returning a color string based on a variables value. 
-<br/>
-<br/>
-
-
 
 ```xml
 <DATAROW id="datarow" color="=mod({datarow.index}, 2)==0?#0AFF0000:#0A0000FF"/>
@@ -119,18 +95,11 @@ An `eval` returning a color string based on a variables value.
 ###### (*fig. b*)
 An `eval()` setting a [DATAROW] widgets color to alternating based on the modulus of the index. 
 
-<br/>
-<br/>
-
 ```xml
 <TEXT value="=round(123.4, 2, true))" />
 ```
 ###### (*fig. c*)
 Round and return the value 123.40. 
-
-
-<br/>
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -141,10 +110,6 @@ Round and return the value 123.40.
 ###### (*fig. d*)
 An `eval` setting the texts color to green using `contains()` if the input variable contains 'He'. 
 
-
-<br/>
-<br/>
-
 ```xml
 <TEMPLATE>
 <VAR id="inputvalue" value="HelloThereHi"/>
@@ -154,16 +119,7 @@ An `eval` setting the texts color to green using `contains()` if the input varia
 ###### (*fig. e*)
 An `eval` with a `substring()` returning the word 'There'. 
 
-
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

@@ -2,10 +2,6 @@
 
 The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and [`CHECKBOX`]. It is used to populated the widgets listed above, as well as choose their internal aesthetics. [`OPTION`] can hold any number of internal widgets. 
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -24,9 +20,6 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 				- [(*img. d*)](#img-d)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To define the internal values and UI for its parent.
 
@@ -40,12 +33,6 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 - An [`OPTION`] can be selected by default by setting its parents `value` to that of the [`OPTION`]/s you want selected by default.
 - Widgets like [`SELECT`] will add a blank [`OPTION`] by default unless disabled.
 
-
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -54,16 +41,7 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 | Label  | String   | null   | The label on the [`OPTION`]. This becomes the value if no value is specified| . |
 | Value | String  | `label` | The value the [`OPTION`] will pass.| |
 
-
-
-
-<br/>
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -125,15 +103,9 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 ###### (*fig. a*)
 A [`SELECT`] with hardcoded [`OPTION`] widgets, a LABEL wrapper, and an [`ICON`] and [`TEXT`] inside.
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/OPTION-figa.png)
 
 ###### (*img. a*)
-<br/>
-<br/>
-
 
 ```xml
 <TEMPLATE>
@@ -147,14 +119,9 @@ A [`SELECT`] with hardcoded [`OPTION`] widgets, a LABEL wrapper, and an [`ICON`]
 ###### (*fig. b*)
 A [`CHECKBOX`] with multiple [`OPTION`] widgets. 
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/OPTION-figb.png)
 
 ###### (*img. b*)
-<br/>
-<br/>
 
 ```xml
 
@@ -170,14 +137,9 @@ A [`CHECKBOX`] with multiple [`OPTION`] widgets.
 ###### (*fig. c*)
 A [`RADIO`] with multiple [`OPTION`] widgets. 
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/RADIO-figa.png)
 
 ###### (*img. c*)
-<br/>
-<br/>
 
 ```xml
 <SELECT id="fleet" databroker="fleets">
@@ -189,21 +151,11 @@ A [`RADIO`] with multiple [`OPTION`] widgets.
 ###### (*fig. d*)
 A [`SELECT`] with [`OPTION`] widgets populated by a databroker. 
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/OPTION-figd.png)
 
 ###### (*img. d*)
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

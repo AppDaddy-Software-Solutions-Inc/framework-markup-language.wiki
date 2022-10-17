@@ -2,7 +2,6 @@
 ## Overview
 
 The [`BROWSER`](./Browser) widget displays a [`url`](#url) or a .pdf in a web view window and is always at the top of the stack. The browser sizes itself based on its parent and will try to expand to the screen dimensions if not given constraints. When given constraints it will size its width to fit the constraints and become vertically scrollable while maintaining aspect ratio.
-<br/>
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -18,11 +17,6 @@ The [`BROWSER`](./Browser) widget displays a [`url`](#url) or a .pdf in a web vi
 				- [(*img. b*)](#img-b)
 	- [Other Links You May Find Useful:](#other-links-you-may-find-useful)
 
-
-
-<br/>
-
-
 ## Usage
 
 #### Ideals:
@@ -34,23 +28,15 @@ The [`BROWSER`](./Browser) widget displays a [`url`](#url) or a .pdf in a web vi
 - Users can interact with links within the [`BROWSER`](./Browser) page.
 - PDF links must contain ".pdf " to be displayed correctly. 
 
-<br/>
-<br/>
-
-
-
 ## Browser Attributes
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:---:|
 | url             | String |   null   | The String of a URL or .pdf URL to be displayed.            |  ✔  |  
-<br/> 
-<br/>
+ 
 
 ## Examples
-<br/>
 
 An XML example showing a [`BROWSER`](./Browser) widget's default behavior.
-
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -77,13 +63,8 @@ An XML example showing a [`BROWSER`](./Browser) widget's default behavior.
 
 ![Browser Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BROWSER-figb.png)
 ###### (*img. b*)
-<br/>
-<br/>
-
 
 ### Other Links You May Find Useful:
 - [Framework Widget]()
 - [Databroker Widget]()
-<br/>
-<br/>
-<br/>
+

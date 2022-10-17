@@ -76,7 +76,6 @@ brightness| "light" / "dark"
   hintColor| Color
   errorColor| Color
 
-
 ### Theme Playground Template
 
 <details>
@@ -429,7 +428,6 @@ brightness| "light" / "dark"
   ```
 
 </details>
-
 
 ### Documentation you may find useful
 [Colors](./Colors)

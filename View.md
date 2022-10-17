@@ -2,10 +2,6 @@
 
 The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the children of each of its two views.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the chi
 				- [(*fig. a*)](#fig-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To define each set of children for the [`SPLITVIEW`] widget.
 
@@ -30,28 +23,13 @@ The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the chi
 - [`SPLITVIEW`] only supports two [VIEW] widgets.
 - The VIEW widgets are processed in order when rendered. First will be top/left second will be bottom/right depending on splitviews direction.
 
-
-
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id  | String   | null   | The Id of the form used for databinding.  | . |
 | Visible | bool  | true | If the widget is visible.| |
 
-
-
-<br/>
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -72,15 +50,7 @@ The [`VIEW`](./View) widget is a direct child of [`SPLITVIEW`] and wraps the chi
 ###### (*fig. a*)
 A [`SPLITVIEW`] with its [VIEW] widgets and an opening ratio of 0.18.   
 
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

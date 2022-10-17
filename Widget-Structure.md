@@ -7,15 +7,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To create a dynamic environment, Each widget is able to modify and update its state based on user interactions, databinding, and EVENTS. These can be triggered based on user defined EVENTS, or in some cases, hardcoded functionality of widgets such as opening the camera with a tap on the CAMERA widget. Each widget inherits the attributes below from the base Widget class.
 
-
-
-
-
-
-<br/>
-
-
-
 #### Table of Contents
 
 - [Overview](#overview)
@@ -30,12 +21,8 @@
         - [(*fig. b*)](#fig-b)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 The WIDGET is used in conjunction with other widgets and its own attributes to build the UI.
-
 
 #### Ideals:
 - To define the UI of a project.
@@ -47,10 +34,6 @@ The WIDGET is used in conjunction with other widgets and its own attributes to b
 - Some widgets can only have specific parents/children in order to be displayed correctly.
 - Some attributes are not OBSERVABLES, and therefore cannot be updated dynamically.
 
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -58,16 +41,7 @@ The WIDGET is used in conjunction with other widgets and its own attributes to b
 | visible         | Bool   | true   | Sets the visibility of the widget. |
 | busy          | Bool | null   | If the widget is displaying its busy spinner. |
 
-<br/>
-<br/>
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -81,8 +55,6 @@ The WIDGET is used in conjunction with other widgets and its own attributes to b
 ###### (*fig. a*)
 
 The basic structure of widget trees. The `<WIDGET>` in this example is also considered the parent of the `<CHILD>`.
-<br/>
-<br/>
 
 ```xml
 
@@ -93,7 +65,6 @@ The basic structure of widget trees. The `<WIDGET>` in this example is also cons
 ```
 ###### (*fig. a*)
 
-
 A [CARD](./Card)  widget with multiple attributes.
 
 ```xml
@@ -102,22 +73,13 @@ A [CARD](./Card)  widget with multiple attributes.
 <TEXT color="eval(contains('{inputvalue}', 'He')?'green':'red')" label="Succeeded?"/>
 </TEMPLATE>
 
-
 ```
 ###### (*fig. b*)
 
 A databound TEXT widget that returns a color based on the users input.
 
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Container](https://github.com/x2ecom/core-client/wiki/Container)
 - [Databrokers](./Databrokers) 
 - [Template](https://github.com/x2ecom/core-client/wiki/Template)
-<br/>
-<br/>
-<br/>
+

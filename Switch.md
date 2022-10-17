@@ -1,7 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`SWITCH`](./Switch) is a really simple animated switch button that holds a true/false value.
 
-
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
@@ -21,7 +20,6 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 - Do not use a `SWITCH` where by default the value should be null
 - `SWITCH` can only have a true/false state
 
-
 ## Widget Attributes
 
 | Name    | Type    | Default | Description | Req |
@@ -30,7 +28,6 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 | value | bool | false | defaults to false if not set in template, true shows an on switch, false shows an off switch | |
 | enabled | bool | true | enables the switch to be user intractable | |
 | visible | bool | true | visibility of the switch | |
-
 
 ## Example
 ```dart
@@ -42,7 +39,6 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 Bind to the value directly by the id `sw` or do `sw.value` to determine the `SWITCH`'s current bool value.
 
 ![Off](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/switchoff.png) ![On](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/switchon.png)
-
 
 ### Other Widgets You May Find Useful:
 - [BUTTON](./Button)

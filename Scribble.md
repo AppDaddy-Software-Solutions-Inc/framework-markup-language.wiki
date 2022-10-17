@@ -2,10 +2,6 @@
 
 The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be saved to a [`POSTBROKER`] as UTF8 encoded PNG images.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as signatures on mobile.  
 #### Ideals:
@@ -29,10 +22,6 @@ The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as si
 
 #### Restrictions:
 - ['SCRIBBLE'] will save as a UTF8 string.
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -44,13 +33,7 @@ The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as si
 | mandatory       | bool   | false |   If the widget will allow the form to post if the value is null.  |
 | post            | bool | null | If the widget will post when visible="false", visible="true" or at all. |
 
-
-<br/>
-<br/>
-
 ## Examples
-
-<br/>
 
 ```xml
 <TEMPLATE mandatory="false" id="GPS" version="2" type="1" title="GPS FORM">
@@ -63,7 +46,6 @@ The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as si
 <CARD width="100%">
 <CONTAINER height="80"/>
 
-
 		<SCRIBBLE id="sign"/>
 		<BUTTON label="Post" onclick="post('post')" color="grey"/>
 
@@ -74,22 +56,10 @@ The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as si
 ###### (*fig. a*)
 A [SCRIBBLE] widget with a posting body.   
 
-<br/>
-<br/>
-
 ![Example]()
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

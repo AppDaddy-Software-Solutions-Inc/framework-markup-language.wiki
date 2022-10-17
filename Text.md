@@ -67,7 +67,6 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 | lineheight | double | 1.0 | Specifies the height of each line independent of the font. | |
 | overflow | string | wrap | Specifies the overflow behavior of text: wrap, ellipses, fade , clip. | |
 
-
 ## Inline Styling Parameters
 
 | Name    | Type    | Description |
@@ -117,5 +116,4 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 </COLUMN>
 ```
 ![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TEXT-IMGA.png)
-
 

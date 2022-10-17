@@ -2,10 +2,6 @@
 
 The [`STACK`](./Stack) widget creates an expanded area that stacks its children, which can be positioned with other children or with [`POSITIONED`](./Positioned).
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 -To create an overlay of widgets.
@@ -34,23 +27,12 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
 
 -Widgets in [`STACK`] can only be positioned with [`POSITIONED`].
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id    | String   | null     | The id of the widget used for databinding. |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <SHAPE width="100%" color="blue" height="50">
@@ -77,23 +59,11 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
 ###### (*fig. a*)
 A link navigating to an internal `url`, openining the page as a part of the current stack.   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/STACK-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Positioned Widget](./Positioned)
 - [Button Widget](./Button)
 - [Shape Widgets](./Shape)
-<br/>
-<br/>
-<br/>
+

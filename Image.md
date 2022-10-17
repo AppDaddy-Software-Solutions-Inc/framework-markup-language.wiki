@@ -2,10 +2,6 @@
 
 The [`IMAGE`](./Image) widget displays an image from a `url`.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -16,9 +12,6 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 -To display an image.
@@ -35,11 +28,6 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 
 -The [`IMAGE`] once loaded will remain in memory until the application reloads.
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -52,13 +40,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 | Fit | String  | 'cover'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
 | Interactive | Bool | false | Allows for zoom/pan/rotate gestures on mobile |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -73,18 +55,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 ###### (*fig. a*)
 An [`IMAGE`] with a set `height` and a `fit` that compliments it.   
 
-
-
-
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

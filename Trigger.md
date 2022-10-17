@@ -14,7 +14,6 @@
 | when | bool | null     | If the case is triggered, can be an eval that returns a value. |
 | call | Event String | null     | A string of events that will execute once the case is true. |
 
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -23,7 +22,6 @@
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-
 
 ## Usage
 - To organize and simplify multiple event strings in elif or if statement chains.
@@ -34,7 +32,6 @@
 
 #### Restrictions:
 - The CASE events happen in an ordered sequence.
-
 
 Example 
 

@@ -3,10 +3,6 @@
 
 The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widget can be populated by a list of [`LOCATIONS`](./Locations).
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Map Attributes](#mapattributes)
@@ -18,13 +14,7 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
   - [img. a](#imga) 
   - [fig. b](#figb)
 
-<br/>
-
-
 ## Usage
-
-
-
 
 #### Ideals:
 - [`MAP`](./Map) should always be passed seperate [`LOCATIONS`](./Locations) files.
@@ -33,11 +23,6 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 #### Restrictions:
 - [`style`](#style) will always override [`maptype`](#maptype), but a [`maptype`](#maptype) can be set in the [style builder](https://mapstyle.withgoogle.com/).
 - [`MAP`](./Map) will reload [`LOCATIONS`](./Locations) when it detects a change. 
-
-
-<br/>
-<br/>
-
 
 ## Map Attributes
 | Name            | Type   | Default | Description | Req |
@@ -51,12 +36,7 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 | latitude        | Int    | null    |   The starting latitude of the camera.  |
 | longitude       | Int    | null   |   The starting Longitude of the camera.  |
 
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -86,12 +66,8 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 ###### (*fig. a*)
 An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations) lists passed to the map to be displayed. Each [`DATABROKER`]() is then assigned to a [`LOCATIONS`](./Locations) template.  
 
-<br/>
-<br/>
-
 ![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/MAP-figa.png)
 ###### (*img. a*)
-
 
 ```xml
 <?xml version="1.0"?>
@@ -99,7 +75,6 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 <MAP id="MAP-1">
 
 <DATABROKER id="INSPECTION" url="/api/inspection/items?key={inspection_key}"/>
-
 
 <LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" databroker="INSPECTION">
 	<info>
@@ -124,15 +99,8 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 ```
 ###### (*fig. b*)
 An alternate template assigning a single marker to all [`LOCATIONS`](./Locations) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

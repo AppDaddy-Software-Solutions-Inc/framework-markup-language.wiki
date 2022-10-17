@@ -18,7 +18,6 @@ The [`OCR`](./Filter) databroker is used to read, access, and display ocr data w
 #### Restrictions: 
  - OCR can be accessed by whole document, line, or body via an index.
 
-
 ## Bindings
 
 | Name    | Type    |  Description  | 
@@ -27,9 +26,7 @@ The [`OCR`](./Filter) databroker is used to read, access, and display ocr data w
 | line  | String  | The lines of the document called by DB.line:#. |
 | Word | String  | The words of the document called by DB.word#. To fetch a word in a line, DB.word#:# |
 
-
 ## Examples
-
 
 ```xml
 <DATABROKER id="DB1" url="ocr://localhost"/>

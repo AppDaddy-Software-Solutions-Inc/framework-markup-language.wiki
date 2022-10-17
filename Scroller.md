@@ -2,10 +2,6 @@
 
 The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To allow an area to become scrollable.
 
@@ -30,11 +23,6 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 
 #### Restrictions:
 - The SCROLL Widget should only be used when needed, as it can interfere with the scrolling flow of a page. Consider more windows or a realestate friendly alternative.
-
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -46,12 +34,7 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 | halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -73,22 +56,10 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 ###### (*fig. a*)
 A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`.   
 
-<br/>
-<br/>
-
 ![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SCROLLER-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

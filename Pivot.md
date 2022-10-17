@@ -230,7 +230,6 @@ All examples will use this example data from this databroker endpoint: `api.web/
 ###### (*img. a*)
 ![Pivot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PIVOT-FIGA.png)
 
-
 ### Other Widgets You May Find Useful
 - [Databrokers](./Databrokers)
 - [`CALC`](./Calc)

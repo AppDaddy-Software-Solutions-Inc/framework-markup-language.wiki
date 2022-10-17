@@ -1,7 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`CHART`](./Chart) framework element displays a graphical representation of a dataset. 
 
-
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
@@ -38,7 +37,6 @@ The [`CHART`](./Chart) outputs a graph displaying X and Y data points in a range
 - [YAXIS](./Chart-Axis)
 - [SERIES](./Chart-Series)
 - [POSITIONED](./Positioned)
-
 
 ## Widget Attributes
 

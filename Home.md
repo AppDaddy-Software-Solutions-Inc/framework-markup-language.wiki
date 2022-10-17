@@ -14,7 +14,6 @@ Write once, run everywhere, an age old ideal but we are confident in our no comp
 ##### 3. **All the Simplicity Without the Sacrifice of Power**
 The syntactic sugar a FML provides for designing user interfaces with the functional power of data binding, logic interpretation and pre-defined events gives developers the best of both worlds. Run into a roadblock with something FML can't do? Let us know and we will make it possible. We don't believe FML should limit any application functionality, our goal is to make it faster and easier to achieve the same functionality as writing in a programming language.
 
-
 To get started using FML to build applications, visit [fml.dev](https://fml.dev/).
 
 For a functional overview of FML, visit the [About](./About) page.
@@ -24,7 +23,6 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below.
 
 > NOTE: This documentation is **NOT** compatible with versions older than **FML 1.0.0 beta** released **2022-11-01**.
-
 
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
@@ -46,8 +44,7 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
 - [System Processes](#system-processes)
 - [Versions and Changelog](#versions-and-changelog)
 
-
-<br/> 
+ 
 
 ***
 
@@ -103,8 +100,6 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
 * [`FML`](./Template) The outer wrapper of every page.
 * [`TEXT/TXT`](./Text) Format and insert text elements with built in styling.
 
-
-
 ### User Interaction Widgets
 * [`BREADCRUMB`](./Breadcrumb) Display a breadcrumb list of visited pages.
 * [`BROWSER`](./Browser) Embed a webpage and navigate within the application.
@@ -146,7 +141,6 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
   - [`TABLEHEADER/TH`](./Datacolumn)
   - [`TABLEROW/TR`](./Datarow)
 
-
 ### Data Storage and Retrieval Widgets
 * [`DATA`](./Data) Return a data set from a widgets xml structure, file, or other data widget.
 * [`GET`](./Get) A widget for returning data from a network.
@@ -170,8 +164,6 @@ images.
   - [`PIVOT`](./Pivot) Pivot data being returned.
   - [`SORT(nf)`]<!--(./Sort)--> Sort data being returned.
 
-
-
 * [`VAR`](./Variable) Create variables to store and manipulate data within tempates.
 * [`TRIGGER`](./Trigger) A case statement that can trigger events with or without with breaks. 
 
@@ -179,7 +171,6 @@ images.
 * [`Events`](./Event) The events that can be called within a template to manipulate widgets and data.
 * [`Evaluation`](./Eval) The evaluation function and its subclasses.
 * [`Global Bindings`](./Global-Bindings) The bindables that are available system wide. 
-
 
 ***
 

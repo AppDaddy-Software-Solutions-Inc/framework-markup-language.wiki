@@ -2,10 +2,6 @@
 
 The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets. 
 
-<br/>
-
-
-
 #### Table of Contents
 
 - [Overview](#overview)
@@ -19,9 +15,6 @@ The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets.
         - [(*img. a*)](#img-a)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To house a list of nodes for user navigation.
 
@@ -34,12 +27,6 @@ The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets.
 - [`TREE`], if given a widget inside of a node, will override all default attributes to null.
 - Attributes on [`TREE`], like [`TABLE`], will cascade their values down each [`NODE`] in the [`TREE`] until overridden.
 
-
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -49,16 +36,7 @@ The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets.
 | icon | String | null | The icon on each [`NODE`] if expanded == false. | |
 | color | String | true | The color of each `icon` and `expandedicon`.| |
 
-
-
-
-<br/>
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TREE icon="folder" expandedicon="folder_open" color="blue">
@@ -94,21 +72,11 @@ The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets.
 ###### (*fig. a*)
 A [`TREEVIEW`] with nested [`NODE`] widgets. 
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TREEVIEW-figa.png)
 
 ###### (*img. a*)
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

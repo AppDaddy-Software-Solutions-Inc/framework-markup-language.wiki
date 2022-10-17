@@ -1,7 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`SOCKET`](./Filter) Data Widget is a URL that returns Web Services data that is read on the device.
 
-
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
 		- [Ideals:](#ideals)
@@ -128,7 +127,6 @@ returns
 	</ROW>
 </DATA>
 ```
-
 
 ### Other Widgets You May Find Useful
 - [Databrokers](./Databrokers)

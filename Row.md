@@ -2,10 +2,6 @@
 
 The [`ROW`](./Row) widget returns a row with infinite width in the x direction. [`ROW`](./Row), like [`COLUMN`](./Column) has specialized alignment properties on its main-axis and can be sized.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -19,10 +15,6 @@ The [`ROW`](./Row) widget returns a row with infinite width in the x direction. 
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-
-<br/>
-
-
 ## Usage
 A [`ROW`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
@@ -31,10 +23,6 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for horizontal layouts.
-
-<br/>
-<br/>
-
 
 ## Row Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -49,7 +37,6 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 | shrinkwrap        | bool   | false | If true will size to children instead of parent |
 | wrap        | bool   | false | If true will size to children instead of parent |
 
-
 ## Secondary Attributes
 | Name            | Primary Attribute  | Description |
 |-----------------|-------------|:--------:|
@@ -60,14 +47,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 | around       | halign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the horizontal axis.|
 | evenly        | halign   | Places the free space evenly between the children as well as before and after the first and last child along the horizontal axis. |
 
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 For further explanation see, [Layout Basics](./Layout-Basics)
 
@@ -126,21 +106,10 @@ For further explanation see, [Layout Basics](./Layout-Basics)
 ###### (*fig. a*)
  
 
-
 ![Column Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ROW-figa.png)
 ###### (*img. a*)
-
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
 - [Column Widget](./Column)
-<br/>
-<br/>
-<br/>
+

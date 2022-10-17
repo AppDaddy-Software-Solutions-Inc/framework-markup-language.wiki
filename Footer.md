@@ -2,10 +2,6 @@
 
 The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descendant of [`FML`]. `FOOTER` will always be positioned at the bottom of the page.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To position widgets at the bottom of the page.
 
@@ -31,11 +24,6 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 - `FOOTER` will not paint if it is not a direct child of [`TEMPLATE`].
 - [`POSITIONED`] is used to position children inside of the [`FOOTER`].
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -44,17 +32,7 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 | Color | String   | grey | The color of the widgets background. |
 | height | Int   | 200 | The height of the footer. |
 
-
-
-
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -96,27 +74,14 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 	</FOOTER>
 	
 
-
-
 ```
 ###### (*fig. a*)
 A [`FOOTER`] with databindings to create pagination for an api based [`TABLE`] paginator.   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FOOTER-figa.png)
 ###### (*img. a*)
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

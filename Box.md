@@ -3,10 +3,6 @@
 
 The `BOX` widget is the most common widget used. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -23,8 +19,6 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 - [Examples](#examples)
 	
-<br/>
-
 
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
@@ -39,15 +33,10 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 - If `layout="row"` or `layout="col"`, the [`EXPAND`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/EXPAND) widget can be used as a child of `BOX`.
 - If the `BOX` widget is not given a size constraint it will grow as large as its parent, if not given a width and/or height and `expand="false"`, the widget will shrink to its largest child.
 
-
-<br/>
-<br/>
-
 ## Data Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | String   | null   | The id of the widget used for [Databinding](./Databinding-Basics). |
-
 
 ## Layout Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -66,8 +55,6 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 | valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | wrap               | bool| false | If the children will wrap in the main axis direction instead of overflow when laid out in a row or column. |
 | padd   | String Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
-
-
 
 ## Decoration Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -90,12 +77,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 ###### ** `radius` can only be used with `border='all'` or `border='none'`
 
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <FML>
@@ -106,19 +88,10 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 ```
 ###### (*a basic box with a border*)
 
-<br/>
-
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
-
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [ROW](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW)
 - [COLUMN](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN)
 - [STACK](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/STACK)
-<br/>
-<br/>
-<br/>
+

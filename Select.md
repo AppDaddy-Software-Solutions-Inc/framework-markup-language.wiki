@@ -2,10 +2,6 @@
 
 The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded values of [`OPTION`] or populate from a [`DATABROKER`].
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -20,9 +16,6 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 				- [(*img. b*)](#img-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 -To create a selectable dropdown list for a user to choose values. This list can be searchable as well as take new values if `inputenabled` and `typeahead` attributes are true.
 
@@ -32,11 +25,6 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 -When items are needed to be viewed that can only be specific values.
 
 #### Restrictions:
-
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -56,14 +44,7 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 | Databroker | String   | null     | The databroker that populates the options. |
 | Addempty  | bool   | true     | If the SELECT will add an empty value at the start of the list when pulling values from a `DATABROKER`. |
 
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -82,20 +63,12 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 
 </TEMPLATE>
 
-
 ```
 ###### (*fig. a*)
 A SELECT returning databroker values that is searchable.
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SELECT-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
 
 ```xml
 
@@ -110,22 +83,10 @@ A SELECT returning databroker values that is searchable.
 ###### (*fig. b)
 A `SELECT` with hardcoded `OPTION`s that is not searchable and its width to default.
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SELECT-figb.png)
 ###### (*img. b*)
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

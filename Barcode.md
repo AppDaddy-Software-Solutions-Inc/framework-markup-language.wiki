@@ -18,7 +18,6 @@ The [`BARCODE`](./Filter) databroker is used to read, access, and display barcod
 #### Restrictions: 
  - BARCODE only works on mobile.
 
-
 ## Bindings
 
 | Name    | Type    |  Description  | 
@@ -27,9 +26,7 @@ The [`BARCODE`](./Filter) databroker is used to read, access, and display barcod
 | format  | String  | The format of the barcode being scanned. |
 | display | String  | The display characters of the barcode. |
 
-
 ## Examples
-
 
 ```xml
 <DATABROKER id="BARCODE" url="barcode://localhost"/>

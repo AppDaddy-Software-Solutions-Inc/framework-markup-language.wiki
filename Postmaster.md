@@ -6,10 +6,6 @@ The postmaster wakes up to attempt posting every 5 minutes, on startup, when the
 
 When a document is added to the POSTMASTER, it can be accessed via Android\data\com.clienturl.core\files\POST using the hidden file explorer, and the posting body edited before it is sent out, failed, or pending.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ When a document is added to the POSTMASTER, it can be accessed via Android\data\
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
 - [Bindings (POST TABLE)](#bindings-post-table)
-
-<br/>
-
 
 ## Usage
 The [`POSTMASTER`] manages all forms being sent from a mobile device. It wakes up and attempts to post on login and subsequently every 30 minutes.
@@ -31,10 +24,6 @@ The [`POSTMASTER`] manages all forms being sent from a mobile device. It wakes u
 - POSTMASTER does not interact with save(), only complete().
 - To bind to non SYSTEM variables, the post table must be called by a DATABROKER.
 - To edit a posting body in data, ensure the SQL POST table has its attempts reset to 0 and status to 1 after editing.
-
-<br/>
-<br/>
-
 
 ## Bindings (POST TABLE)
 | Name            | Type   | Default | Description | Req      |
@@ -48,9 +37,3 @@ The [`POSTMASTER`] manages all forms being sent from a mobile device. It wakes u
 | method          | String | null   | The method used on the postbroker. |
 | info            | String | null  | The returned error if status is 1 or 3. Can be from the server or apk.  |
 
-<br/>
-<br/>
-
-
-<br/>
-<br/>

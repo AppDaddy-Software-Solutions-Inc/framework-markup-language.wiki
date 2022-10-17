@@ -2,10 +2,6 @@
 
 The [`LINK`](./Link) widget creates a clickable wrapper around a widget. 
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -15,9 +11,6 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 - [Attributes](#attributes)
 - [Examples](#examples)
 	- [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 - To make a widget interactable without the overhead that comes with using a `<BUTTON>`
@@ -30,7 +23,6 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
 
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -41,7 +33,6 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 | onclick | String  | null  | The event the link activates on click/tap |
 | onlongpress | String  | null  | The event the link activates on a long press |
 | ondoubletap | String  | null  | The event the link activates on a double click/tap |
-
 
 ## Examples
 

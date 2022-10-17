@@ -2,10 +2,6 @@
 
 The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets with an interactive radio selector. Only one radio `OPTION` can be selected for the `RADIO`.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -15,9 +11,6 @@ The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets wit
 - [Examples](#examples)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 A [`RADIO`](./Radio) is for when a user input requires a single choice from a number of options.
 
@@ -25,15 +18,9 @@ A [`RADIO`](./Radio) is for when a user input requires a single choice from a nu
 - Present the question posed to the user above the `RADIO` widget so it follows the standard Q&A order
 - In most cases `RADIO` `OPTION`s should be in a vertical column which is the default `layout`  
 
-
 #### Restrictions:
 - For more complex selections, consider using the [`SELECT`](./Select) widget.
 - A user can only select one [`OPTION`] within the [`RADIO`] at a time.
-
-
-<br/>
-<br/>
-
 
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -51,7 +38,6 @@ A [`RADIO`](./Radio) is for when a user input requires a single choice from a nu
 | post       | Bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | onchange | String | n/a | declares events to be called on change | |
 | layout | String | column | Orientation to layout the options, recommended not to use 'row' | |
-
 
 ## Examples
 

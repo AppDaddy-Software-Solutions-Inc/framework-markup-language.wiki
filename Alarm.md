@@ -36,14 +36,12 @@ Alarms can be a child of the following widgets:
 ##### Children:
 n/a
 
-
 ## Widget Parameters
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | String |   n/a  | id of the Alarm for referencing | ✔ |
 | value | String |   n/a  | Eval to trigger the alarm | ✔ |
-
 
 ## Examples
 

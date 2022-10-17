@@ -2,10 +2,6 @@
 
 The [`FILEPICKER`](./Filepicker) widget displays a clickable [`BUTTON`](./Button) that opens a file-picker in WEB, or the camera gallery in MOBILE. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and displays that file beside the button.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -17,9 +13,6 @@ The [`FILEPICKER`](./Filepicker) widget displays a clickable [`BUTTON`](./Button
         - [(*img. a*)](#img-a)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 Anywhere the user needs to choose a file.
 
@@ -30,11 +23,6 @@ Anywhere the user needs to choose a file.
 - If `Maximum` is set to 1, the file will replace the [`FILEPICKER`](./Filepicker) button.
 - The final file if a `Maximum` is set will always replace the filepicker button.
 - You should never bind to the value of FILEPICKER as it can crash the application if it is very large or being evaluated.
-
-
-<br/>
-<br/>
-
 
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -57,13 +45,7 @@ Anywhere the user needs to choose a file.
 | buttonmode | bool | false | Stops the selected file from replacing the icon thumbnail when selected. Will only work if `maximum="1"`. | |
 | isempty | bool | true | Returns true if the list is empty. | |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -94,22 +76,10 @@ Anywhere the user needs to choose a file.
 An example of [`FILEPICKER`](./Filepicker) with 3 files tied to a postbroker.
 ###### (*fig. a*)
 
-
-<br/>
-<br/>
-
 ![Filepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ATTACHMENT-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Databroker Widget](./Databroker)
 - [Databroker Widget](./Postbroker)
-<br/>
-<br/>
-<br/>
+

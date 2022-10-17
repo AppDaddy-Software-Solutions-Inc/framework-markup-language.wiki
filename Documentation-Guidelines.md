@@ -18,8 +18,6 @@
 ## Overview  <!-- omit in toc -->
 A rough template for documentation to follow.
 
-
-
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [Table of Contents](#table-of-contents)
@@ -34,13 +32,7 @@ A rough template for documentation to follow.
 
     
 
-
-
-
 ## Usage
-
-
-
 
 #### Ideals:
 <!--
@@ -54,7 +46,6 @@ A rough template for documentation to follow.
 Input `Code` Widget
 > Only Code type inputs allowed
 
-
 ## Widget Parameters
 
 | Name    | Type    | Default | Description | Req |
@@ -62,11 +53,7 @@ Input `Code` Widget
 |var name |var type | The default value of the variable | A brief description of the variables function |✔|
 | visible | Boolean |   true  |             |     |
 
-
-
 ## Examples
-
-
 
 ![Image Example of code output below](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/example.png)
 ###### (*img. a*)
@@ -80,13 +67,9 @@ Input `Code` Widget
 A brief comment on the code / image displayed, with the figure number above for reference purposes. 
 -->
 
-
-
-
 ### Other Widgets You May Find Useful:
 - [A Link To Associated Widget]()
 - [A Link To Associated Widget]()
-
 
 ```
 

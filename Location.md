@@ -2,10 +2,7 @@
 ## Overview
 
 The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. A [`LOCATIONS`]() list takes a set of individual [`LOCATION`](#location) parameters to display. The [`LOCATIONS`](./Locations) data can be passed through a [`DATABROKER`]() or hard coded directly into the [`MAP`](./Map) template. 
-<br/> 
-<br/>
-
-
+ 
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -20,20 +17,11 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
         - [(*Fig. c*)](#fig-c)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-
-
-<br/>
-
-
 ## Usage
-
-
-
 
 #### Ideals:
 - [`LOCATIONS`](./Locations) should be in a separate file to [`MAP`](./Map).
 - [`LOCATIONS`](./Locations) tied to a [`DATABROKER`]() will update in real time.
-
 
 #### Restrictions:
 - A single [`LOCATION`](#location) must still be contained within [`LOCATIONS`](./Locations).
@@ -41,13 +29,7 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 - A [`marker`](#marker) must be a .png file.
 - A [`marker`](#marker) image will always be the same size as the original file. 
 
-
-<br/>
-<br/>
-
-
 ## Location Attributes
-
 
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:---:|
@@ -60,13 +42,9 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 | visible         | Bool  | true | Sets the marker to be visible by the user on the `MAP` screen. This is set to true by default.|     |
 | databroker         | string  | null | Sets the databroker to be called for the location template|     |
 
-<br/> 
-<br/>
-
+ 
 
 ## Examples
-
-<br/>
 
 ```xml 
 <?xml version="1.0"?>
@@ -96,10 +74,6 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 ```
 ###### (*Fig. a*)
 BOATS.xml [`LOCATIONS`](./Locations) list example.  
-<br/>
-<br/>
-
-
 
 ```xml
 		<DATABROKER id ="gps" autoquery="15">
@@ -120,11 +94,6 @@ BOATS.xml [`LOCATIONS`](./Locations) list example.
 ###### (*Fig. b*)
 
 An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displayed. Setting a [`DATABROKER`]() and assigning it to a [`LOCATION`](#location) template. The [`GPS`]() [`DATABROKER`]() is set to use *plane.png* for all [`marker`]()s, where the "boats" [DATABROKER]() is set to use the [`marker`](#marker) called in the *BOATS.xml* file.  
-<br/>
-<br/>
-
-
-
 
 ```xml
 <LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" databroker="INSPECTION">
@@ -140,15 +109,8 @@ An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displ
 ###### (*Fig. c*)
 
 An example of assigning the *time* and *value* to the [`info`](#info) and [`infosnippet`](#infosnippet) of each [`LOCATION`](#location) in a list. 
-<br/>
-<br/>
-<br/>
-
 
 ### Other Widgets You May Find Useful:
 - [Map Widget](./Map)
 - [Databroker Widget]()
-<br/>
-<br/>
-<br/>
 

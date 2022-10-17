@@ -2,10 +2,6 @@
 
 The `COLUMN/COL` widget returns a column that lays its children out vertically. `COL`, like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -19,10 +15,6 @@ The `COLUMN/COL` widget returns a column that lays its children out vertically. 
         - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-
-<br/>
-
-
 ## Usage
 A `COL` is best used to position multiple children in a vertical orientation for layout purposes.
 
@@ -32,9 +24,6 @@ A `COL` is best used to position multiple children in a vertical orientation for
 
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
-
-<br/>
-<br/>
 
 ## Data Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -54,7 +43,6 @@ A `COL` is best used to position multiple children in a vertical orientation for
 | wrap        | bool   | false | If the parent will allow its children to wrap rather than overflow. |
 | pad   | String Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
 
-
 ## Secondary Attributes
 | Name            | Primary Attribute  | Description |
 |-----------------|-------------|----------|
@@ -65,14 +53,7 @@ A `COL` is best used to position multiple children in a vertical orientation for
 | around       | valign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the vertical axis.|
 | evenly        | valign   | Places the free space evenly between the children as well as before and after the first and last child along the vertical axis. |
 
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <FML>
@@ -86,19 +67,10 @@ A `COL` is best used to position multiple children in a vertical orientation for
 ```
 ###### (*a basic column with an alignment*)
 
-<br/>
-
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
-
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [BOX](./Box)
 - [ROW](./Row)
 - [STACK](./Stack)
-<br/>
-<br/>
-<br/>
+

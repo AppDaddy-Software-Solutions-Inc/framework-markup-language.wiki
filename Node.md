@@ -2,10 +2,6 @@
 
 The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`]. A NODE can take any children, but some attributes will be overridden when given children that are not other [`NODE`] widgets.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`
 				- [(*img. a*)](#img-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To define the NODES for [`TREE`] and their function.
 
@@ -31,13 +24,6 @@ The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`
 - [`NODE`] can only be a child of other [`NODE`] widget or [`TREE`].
 - [`NODE`], if it contains children besides another NODE, will set its icon and label to null and must be defined using [`TEXT`] and [`ICON`].
 - If [`NODE`] in the above case inherits an icon, but contains children, the icon will remain but the label will be null.
-
-
-
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -51,16 +37,7 @@ The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`
 | Expanded | bool  | false | The property to set to start in an expanded state.| |
 | Onclick | String/Events  | null | The [EVENT]s to be executed onclick.| |
 
-
-
-
-<br/>
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <NODE label="Charts">
@@ -73,21 +50,11 @@ The [`NODE`](./Node) widget is a direct child of [`TREEVIEW`] or another [`NODE`
 ###### (*fig. a*)
 A [`NODE`] with nested subnodes, and custom icons that override the example in [`TREE`]. 
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TREEVIEW-figa.png)
 
 ###### (*img. a*)
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

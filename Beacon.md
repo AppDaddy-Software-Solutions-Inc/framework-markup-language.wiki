@@ -21,7 +21,6 @@ The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Data
 #### Restrictions: 
  - 
 
-
 ## Properties
 
 | Name    | Type    | Default | Description | Req |
@@ -29,7 +28,6 @@ The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Data
 | filter | String | "" | Boolean expression to evaluate and filter against | ✔ |
 
 ## Examples
-
 
 ```xml
 <DATA>
@@ -62,7 +60,6 @@ The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Data
 ```
 
 ###### (*fig. a*)
-
 
 ### Other Widgets You May Find Useful
 - [Databrokers](./Databrokers)

@@ -2,10 +2,6 @@
 
 The `GET` widget grabs data packets from a REST Api's url, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -21,9 +17,6 @@ The `GET` widget grabs data packets from a REST Api's url, and creates response 
 				- [(*fig. c*)](#fig-c)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
 #### Ideals:
@@ -33,10 +26,6 @@ The `GET` widget is used to return a data package to be used and bound to within
 #### Restrictions:
 - `GET must return valid xml.
 - `GET` plans to accept json in future releases.
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -53,9 +42,6 @@ The `GET` widget is used to return a data package to be used and bound to within
 | onfail         | String/Event   | null       |   The string of events the databroker will execute upon a failed query.  |
 | showexception         | bool | 'true'       |   The option to show error code popups.  |
 
-<br/>
-<br/>
-
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -64,12 +50,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 | statuscode      | String | null  | Returns the http status code. |
 | httpstatus      | String | null  | Returns the generic message associated with the http status code. |
 
-<br/>
-<br/>
-
 ## Examples
-
-<br/>
 
 ```xml
 <GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
@@ -82,12 +63,8 @@ The `GET` widget is used to return a data package to be used and bound to within
 ###### (*fig. a*)
 A `GET` with text bound to the data packet fields(#figb).   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATABROKER-figa.png)
 ###### (*img. a*)
-
 
 ```xml
 <USERS>
@@ -103,9 +80,6 @@ A `GET` with text bound to the data packet fields(#figb).
 
 The data the `GET` is expecting.
 
-<br/>
-<br/>
-
 ```xml
 <TEXT label="{UserData.status}"/>
 <BUTTON onclick="fire('UserData')" label="Fire!"/>
@@ -114,17 +88,8 @@ The data the `GET` is expecting.
 
 A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
-
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
 - [POST](./Post)
 - [TABLE](./Table)
-<br/>
-<br/>
-<br/>
+

@@ -1,7 +1,4 @@
 The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] and [`CLOCK.`] are used to access these bindings. 
-<br/>
-
-
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -14,9 +11,6 @@ The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are re
 				- [(*fig. a*)](#fig-a)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 To access variables defined by the software.
 
@@ -28,11 +22,6 @@ To access variables defined by the software.
 #### Restrictions:
 - `USER.` are custom mapped vars and can contain whatever the developer has specified. 
 - `CLOCK.` only ticks if it is being listened for by a binding or other widget.
-
-
-<br/>
-<br/>
-
 
 ## SYSTEM Types
 | Name            | Type   | Description | 
@@ -48,7 +37,6 @@ To access variables defined by the software.
 | minute | int | Will return the minute. |
 | second | int   | Will return the second. |
 
-
 ## CLOCK Types
 | Name            | Type   | Description |
 |-----------------|--------|:-------------:|
@@ -59,33 +47,17 @@ To access variables defined by the software.
 | minute | int | Will return the number of minutes the clock has been ticking for. |
 | second | int   | Will return the number of seconds the clock has been ticking for. |
 
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
 <VAR id="test" value="{SYSTEM.platform}">
 
-
 ```
 ###### (*fig. a*)
 Will return the platform the software is running on.   
 
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databrokers](./Databrokers)
-<br/>
-<br/>
-<br/>
+

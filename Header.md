@@ -2,10 +2,6 @@
 
 The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descendant of [`TEMPLATE`]. [`HEADER`] will always be positioned at the top of the page, and contains unique attributes.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -19,9 +15,6 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 -To position widgets at the top of the page.
 
@@ -33,11 +26,6 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 
 -[`POSITIONED`] is used to position children inside of the [`HEADER`].
 
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -47,15 +35,7 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 | Minheight | Int   | Int  | The minimum height of the widget when it collapses on scroll. |
 | Maxheight | Int   | null     | The maximum height the widget will start out as. |
 
-
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <HEADER minheight="20" maxheight="eval('{title}' != '' ? '70' : '20')" color="eval('{bg}' != '' ? '{bg}' : '#020c26')">
@@ -80,40 +60,21 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 	</POSITIONED>
 </HEADER>
 
-
-
 ```
 ###### (*fig. a*)
 A HEADER with databindings to use dynamically with [`INCLUDE`].   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/HEADER-figa.png)
 ###### (*img. a*)
 
-<br/>
-<br/>
-
-
 ```xml
 	 <INCLUDE url="HEADER?title=Main Menu"/>
-
 
 ```
 ###### (*fig. b*)
 The [`INCLUDE`] used for *img. a*.   
 
-
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

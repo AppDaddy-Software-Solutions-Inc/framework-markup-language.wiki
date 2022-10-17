@@ -2,10 +2,6 @@
 
 The [`FORM`](./Form) widget wraps its children in a specialized container that allows postbrokers to interact with its children and contains unique attributes.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -20,24 +16,15 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 - To designate a postable area.
 
 #### Ideals:
 - When an template has items that need to be saved or posted to a `POSTBOKER`.
 
-
 #### Restrictions:
 - [FORM] must be called by its ID if there are multiple forms on one template.
 - The `dirty` property is set automatically when a field tied to a postbroker is edited. This can also be manipulated manually.
-
-
-<br/>
-<br/>
-
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -50,21 +37,12 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 | Onfail | String/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
 | Showexception | bool  | true  | If the system alert will pop on an exception.| |
 
-<br/>
-<br/>
-
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Dirty  | bool   | false   | If the form is marked as dirty by its fields. Can be set and observed manually by using {id.dirty}.  | . |
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -86,15 +64,8 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 ###### (*fig. a*)
 A [`FORM`] with fields and an alert when the form completes.   
 
-<br/>
-<br/>
-
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FORM-figa.png)
 ###### (*img. a*)
-
-
-<br/>
-<br/>
 
 ```xml
 <POSITIONED right="0" bottom="-5">
@@ -115,15 +86,7 @@ A [`FORM`] with fields and an alert when the form completes.
 ###### (*fig. b*)
 An example of checking and setting the `dirty` property on a form and firing the broker to refresh the data.
 
-<br/>
-<br/>
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

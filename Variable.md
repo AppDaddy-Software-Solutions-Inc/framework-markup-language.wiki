@@ -2,10 +2,6 @@
 
 The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable value.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -18,9 +14,6 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 				- [(*fig. a*)](#fig-a)
 				- [(*fig. a*)](#fig-a-1)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<br/>
-
 
 ## Usage
 - For repeated values within the template, such as a color applied to all buttons.
@@ -35,12 +28,6 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 #### Restrictions:
 - `VAR`
 
-
-
-<br/>
-<br/>
-
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -49,15 +36,7 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 | Onchange  | String | null     | A string of events that will execute AFTER the value has changed. |
 | global | bool | false | Sets if the var is accessible across all templates. |
 
-
-
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 <TEMPLATE>
@@ -67,14 +46,9 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
  </FORM>
 </TEMPLATE>
 
-
 ```
 ###### (*fig. a*)
 A [VAR] being set by a [`FORM`]s `oncomplete`, and [`ICON`] returning a color based on that value. 
-<br/>
-<br/>
-
-
 
 ```xml
 <TEMPLATE>
@@ -83,22 +57,12 @@ A [VAR] being set by a [`FORM`]s `oncomplete`, and [`ICON`] returning a color ba
 <ICON color="black" icon="{iconpick}"/>
 </TEMPLATE>
 
-
 ```
 ###### (*fig. a*)
 A [VAR] setting itself based on an incoming value and passing that value to an icon to be set. 
-
-
-<br/>
-<br/>
-<br/>
-
-
 
 ### Other Widgets You May Find Useful:
 - [Databinding](./Databinding-Basics)
 - [`LIST`](./List)
 - [`TABLE`](./Table)
-<br/>
-<br/>
-<br/>
+

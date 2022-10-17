@@ -35,8 +35,6 @@
 - From the ios folder of the flutter project run $ (if pod install fails for SWIFT compatibility follow [this](https://github.com/ko2ic/image_downloader/issues/9#issuecomment-471608482)
 > pod install
 
-
-
 - To use firebase we have to add a specific .plist to our xcode project 
  1. Download one of the below bundles if you don't have a valid one for the project and put the file in your ios/Runner directory
  2. Then drag it over our `Runner` application folder in Xcode to link it, (be sure to add to all targets) as in the image below

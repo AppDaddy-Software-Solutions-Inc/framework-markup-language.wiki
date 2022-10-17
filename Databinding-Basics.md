@@ -18,10 +18,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The connection DATABINDING creates to combine any bindable widget attributes to data is what allows real-time dynamic user interfaces to be possible from templates. Ex: Bind to a GET populating a TABLE, which has a binding on the selected row property to display more information in a FORM.
 
-<br/>
-
-
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -33,12 +29,8 @@
         - [(*fig. b*)](#fig-b-1)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-<br/>
-
-
 ## Usage
 Databinding is used to miniplate the UI and associated data.
-
 
 #### Ideals:
 - To manipulate data in conjunction with EVENTS.
@@ -49,13 +41,7 @@ Databinding is used to miniplate the UI and associated data.
 - Object ids within a scope must be unique.
 - Only bindable attributes will update state when bound to or modified (most attributes are bindable).
 
-
-<br/>
-<br/>
-
-
 ## Examples
-<br/>
 
 ```xml
 
@@ -65,10 +51,6 @@ Databinding is used to miniplate the UI and associated data.
 ###### (*fig. b*)
 
 Two TEXT widgets reflecting their values.
-
-<br/>
-<br/>
-
 
 ```xml
 <FML>
@@ -81,17 +63,8 @@ Two TEXT widgets reflecting their values.
 
 Using a SET EVENT to manipulate the color of a card.
 
-<br/>
-<br/>
-
-<br/>
-
-
-
 ### Other Widgets You May Find Useful:
 - [List Widget](./List)
 - [Form Widget](./Form)
 - [Databroker Widget](./Databroker)
-<br/>
-<br/>
-<br/>
+

@@ -17,7 +17,6 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
         - [(*Outlined Button*)](#outlined-button)
   - [Other Links You May Find Useful:](#other-links-you-may-find-useful)
 
-
 ## Usage
 
 #### Button Types
@@ -54,7 +53,6 @@ Any- build a custom button, by default children will be centered in an expandabl
 | width   | double |     | varies              | Sets a button width preventing children from expanding the button      |
 | radius  | double |     | 36              | Rounds the corners of the button                                           |
 | enabled | bool   |     | true             | Disables button onclick if set to false                                   |
-
 
 ## Examples
 
