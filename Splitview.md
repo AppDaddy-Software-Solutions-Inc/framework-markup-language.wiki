@@ -99,7 +99,7 @@ A [`SPLITVIEW`] with an opening ratio, a TREEVIEW on the left, and a TABVIEW on 
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/SPLITVIEW-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SPLITVIEW-figa.png)
 ###### (*img. a*)
 <br/>
 <br/>

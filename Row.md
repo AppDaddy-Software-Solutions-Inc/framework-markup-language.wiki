@@ -127,7 +127,7 @@ For further explanation see, [Layout Basics](./Layout-Basics)
  
 
 
-![Column Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/ROW-figa.png)
+![Column Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ROW-figa.png)
 ###### (*img. a*)
 
 

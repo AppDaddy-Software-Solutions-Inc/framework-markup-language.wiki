@@ -89,7 +89,7 @@ A [`FORM`] with fields and an alert when the form completes.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/FORM-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FORM-figa.png)
 ###### (*img. a*)
 
 

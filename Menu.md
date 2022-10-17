@@ -26,7 +26,7 @@ The `MENU` widget displays a full screen tiled menu.
 
 ### Examples
 ###### View
-![Menu w/ Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/Menu.jpg)
+![Menu w/ Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Menu.jpg)
 
 ###### Model
 ```xml

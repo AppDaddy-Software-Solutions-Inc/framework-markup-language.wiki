@@ -81,7 +81,7 @@ A [`FRAMEWORK`] with an Onstart to open a second [`FRAMEWORK`] as a modal.
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/FRAMEWORK-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FRAMEWORK-figa.png)
 ###### (*img. a*)
 
 <br/>

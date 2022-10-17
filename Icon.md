@@ -62,7 +62,7 @@ An [`ICON`] inside of a [`BUTTON`].
 <br/>
 <br/>
 
-![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/ICON-figa.png)
+![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 ###### (*img. a*)
 
 

@@ -96,7 +96,7 @@ The correct use of PADDING to create an offset margin on the left while maintain
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/PADDING-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PADDING-figa.png)
 ###### (*img. b*)
 
 

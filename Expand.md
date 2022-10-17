@@ -128,16 +128,16 @@ Visual example of using expanded to fill empty space in a row [(*img. 3*)](#img-
 
 ###### (*img. 1*)
 Template: [(*fig. 1*)](#fig-1)
-![With/Without EXPANDED](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/EXPANDED-FIG1.png)
+![With/Without EXPANDED](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/EXPANDED-FIG1.png)
 
 ###### (*img. 2*)
 Template: [(*fig. 2*)](#fig-2) displaying a 1/2/1:4 flex ratio
-![EXPANDED with flex](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/EXPANDED-FIG2.png)
+![EXPANDED with flex](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/EXPANDED-FIG2.png)
 You can compare this to the above image example [(*fig. 1*)](#fig-1) with a 1/1/1:3 flex ratio
 
 ###### (*img. 3*)
 Template: [(*fig. 3*)](#fig-3)
-![EXPANDED to fill row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/EXPANDED-FIG3.png)
+![EXPANDED to fill row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/EXPANDED-FIG3.png)
 
 ### Other Widgets You May Find Useful:
 - [`ROW`](./Row) 

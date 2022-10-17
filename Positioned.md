@@ -88,7 +88,7 @@ A link navigating to an internal `url`, openining the page as a part of the curr
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/POSITIONED-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/POSITIONED-figa.png)
 ###### (*img. a*)
 
 

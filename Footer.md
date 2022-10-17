@@ -105,7 +105,7 @@ A [`FOOTER`] with databindings to create pagination for an api based [`TABLE`] p
 <br/>
 <br/>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/FOOTER-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FOOTER-figa.png)
 ###### (*img. a*)
 
 <br/>

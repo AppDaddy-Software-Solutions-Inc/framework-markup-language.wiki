@@ -23,7 +23,7 @@ The `LIST` widget creates a single-file list of widgets that is more efficient a
 ### Examples
 ###### View
 Two lists in a `ROW`
-![List of Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/LIST-FIGA.png)
+![List of Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/LIST-FIGA.png)
 
 ###### Model
 ```xml

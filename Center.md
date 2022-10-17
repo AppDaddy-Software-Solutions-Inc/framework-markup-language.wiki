@@ -64,7 +64,7 @@ An XML example of an [`ICON`](./Icon) centered with a [`CARD`](./Card).
 ```
 ###### (*fig. a*)
 
-![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/CENTER-figa.png)
+![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CENTER-figa.png)
 
 ###### (*img. a*)
 

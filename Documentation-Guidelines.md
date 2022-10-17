@@ -68,7 +68,7 @@ Input `Code` Widget
 
 
 
-![Image Example of code output below](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/example.png)
+![Image Example of code output below](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/example.png)
 ###### (*img. a*)
 ```xml
 <CODE>
@@ -93,4 +93,4 @@ A brief comment on the code / image displayed, with the figure number above for 
 ## Images
 You can upload images to the https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/tree/master/doc/img directory 
 
-Embedding: `![Image Embed Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/example.png)` 
+Embedding: `![Image Embed Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/example.png)` 
