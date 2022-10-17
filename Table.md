@@ -16,7 +16,7 @@ The [`TABLE`](./Table) widget is a datatable that sections data in cells contain
 - [Examples](#examples)
 				- [(*Table Template*)](#table-template)
 				- [(*Image Example*)](#image-example)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+	- [Other Documentation You May Find Useful](#other-documentation-you-may-find-useful)
 
 ## Usage
 The [`TABLE`](./Table) gives a functional way to show, compare and sort large amounts of simple data points. 
@@ -279,9 +279,10 @@ All examples will use this dataset
 ###### (*Image Example*)
 ![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/tablenonpaged.png)
 
-### Other Widgets You May Find Useful
+### Other Documentation You May Find Useful
 - [Databrokers](./Databrokers)
+- 
 - [`GET`](./Get)
 - [`DATA`](./Data)
-- [`Grid`](./Grid)
+- [`GRID`](./Grid)
 
