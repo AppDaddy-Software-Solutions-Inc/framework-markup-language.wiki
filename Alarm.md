@@ -1,6 +1,9 @@
 ## Overview  <!-- omit in toc -->
 `ALARM` is used in `FORM` to monitoring user input and enable validation and/or feedback in real-time.
 
+### **NOTE**:
+`Alarm` is currently ongoing a overhaul and has been deprecated for the time being, some features may not work as described below
+
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
     - [Ideals:](#ideals)
@@ -38,8 +41,8 @@ n/a
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-|var name |var type | The default value of the variable | A brief description of the variables function |✔|
 | id | String |   n/a  | id of the Alarm for referencing | ✔ |
+| value | String |   n/a  | Eval to trigger the alarm | ✔ |
 
 
 ## Examples
