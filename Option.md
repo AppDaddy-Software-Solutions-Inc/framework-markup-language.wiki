@@ -1,6 +1,6 @@
 ## Overview
 
-The [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is a direct child of [`SELECT`], [`RADIO`], and [`CHECKBOX`]. It is used to populated the widgets listed above, as well as choose their internal aesthetics. [`OPTION`] can hold any number of internal widgets. 
+The [`OPTION`](./Container-Widget) widget is a direct child of [`SELECT`], [`RADIO`], and [`CHECKBOX`]. It is used to populated the widgets listed above, as well as choose their internal aesthetics. [`OPTION`] can hold any number of internal widgets. 
 
 <br/>
 
@@ -203,9 +203,9 @@ A [`SELECT`] with [`OPTION`] widgets populated by a databroker.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

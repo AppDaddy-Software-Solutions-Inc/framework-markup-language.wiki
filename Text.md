@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TEXT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters.
+The [`TEXT`](./text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)

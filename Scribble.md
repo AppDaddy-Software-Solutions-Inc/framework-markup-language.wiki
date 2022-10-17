@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCRIBBLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be saved to a [`POSTBROKER`] as UTF8 encoded PNG images.
+The [`SCRIBBLE`](./Container-Widget) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be saved to a [`POSTBROKER`] as UTF8 encoded PNG images.
 
 <br/>
 
@@ -91,9 +91,9 @@ A [SCRIBBLE] widget with a posting body.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

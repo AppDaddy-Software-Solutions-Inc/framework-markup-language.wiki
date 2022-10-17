@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TEMPLATE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is the outermost widget that defines your page. The [`TEMPLATE`] places its children in a [`STACK`] by default, and can therefore use [`POSITONED`]. 
+The [`TEMPLATE`](./Container-Widget) widget is the outermost widget that defines your page. The [`TEMPLATE`] places its children in a [`STACK`] by default, and can therefore use [`POSITONED`]. 
 
 <br/>
 
@@ -92,9 +92,9 @@ A [`FRAMEWORK`] with an Onstart to open a second [`FRAMEWORK`] as a modal.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

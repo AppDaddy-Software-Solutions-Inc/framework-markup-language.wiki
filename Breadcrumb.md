@@ -1,6 +1,6 @@
 ## Overview
 
-The [`BREADCRUMB`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Breadcrumb-Widget) widget returns a clickable navigation breadcrumb trail that tracks and displays the pages a user visited in order of visiting. If the [`BREADCRUMB`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is not given a height, it will first expand to its parents height constraint. If no constraint is given, its height will shrink to the fontSize plus default padding, while always expanding to the maximum width its parent will allow.
+The [`BREADCRUMB`](./Breadcrumb-Widget) widget returns a clickable navigation breadcrumb trail that tracks and displays the pages a user visited in order of visiting. If the [`BREADCRUMB`](./Container-Widget) widget is not given a height, it will first expand to its parents height constraint. If no constraint is given, its height will shrink to the fontSize plus default padding, while always expanding to the maximum width its parent will allow.
 <br/>
 
 
@@ -87,8 +87,8 @@ The default behavior of breadcrumb.
 
 
 ### Other Widgets You May Find Useful:
-- [Header Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Header)
-- [Footer Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Footer)
+- [Header Widget](./Header)
+- [Footer Widget](./Footer)
 <br/>
 <br/>
 <br/>

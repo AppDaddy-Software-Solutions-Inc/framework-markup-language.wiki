@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
+The [`TABLE`](./Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -19,7 +19,7 @@ The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`TABLE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Table) gives a functional way to show, compare and sort large amounts of simple data points. 
+The [`TABLE`](./Table) gives a functional way to show, compare and sort large amounts of simple data points. 
 > A good use-case would be for weather data taken daily over the duration of a month, each data point is concise, a temperature value or a short string. In a table it can be sorted by date or temperature high-low/low-high or precipitation, etc. Easily allowing for comparison of all the days within the table.
 
 #### Ideals:
@@ -280,6 +280,6 @@ All examples will use this dataset
 ![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/tablenonpaged.png)
 
 ### Other Widgets You May Find Useful
-- [`DATA`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Data)
-- [`GET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Get)
+- [`DATA`](./Data)
+- [`GET`](./Get)
 

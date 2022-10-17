@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
+The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -18,7 +18,7 @@ The [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`GRID`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Toolbar) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a databroker and replicate the child `ITEM` for each data row the broker returns.
+The [`GRID`](./Toolbar) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a databroker and replicate the child `ITEM` for each data row the broker returns.
 
 #### Ideals:
  - `GRID` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
@@ -47,7 +47,7 @@ Any
 
 ## Widget (`ITEM`) Attributes
 
-The `ITEM` is a wrapper for children of grid. When driven from a [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card) with 4px padding all around with a `COLUMN` for its children. 
+The `ITEM` is a wrapper for children of grid. When driven from a [`DATABROKER`](./Databroker) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`CARD`](./Card) with 4px padding all around with a `COLUMN` for its children. 
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
@@ -90,8 +90,8 @@ The `ITEM` is a wrapper for children of grid. When driven from a [`DATABROKER`](
 ![GRID w/ Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/GRID-FIGC.png)
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`BUTTON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)  
-- [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card)
-- [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)  
-- [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
+- [`DATABROKER`](./Databroker)
+- [`BUTTON`](./Button)  
+- [`CARD`](./Card)
+- [`COLUMN`](./Column)  
+- [`ROW`](./Row)

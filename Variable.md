@@ -1,6 +1,6 @@
 ## Overview
 
-The [`VAR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is a simple variable declaration for use during databinding. All values are interpreted as strings and parsed as lowercase when checking for an evaluation.
+The [`VAR`](./Container-Widget) widget is a simple variable declaration for use during databinding. All values are interpreted as strings and parsed as lowercase when checking for an evaluation.
 
 <br/>
 
@@ -96,9 +96,9 @@ A [VAR] setting itself based on an incoming value and passing that value to an i
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

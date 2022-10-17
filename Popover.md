@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Popover) widget allows a user to open and display a popover selection. The `POPOVER` items are like an expanded option choice and should be closely related. `POPOVER` takes two or more children placing them in a build-in button list. It is a very useful widget where space is limited and when having all the button functions accessible within 1 extra click or tap is acceptable.
+The [`POPOVER`](./Popover) widget allows a user to open and display a popover selection. The `POPOVER` items are like an expanded option choice and should be closely related. `POPOVER` takes two or more children placing them in a build-in button list. It is a very useful widget where space is limited and when having all the button functions accessible within 1 extra click or tap is acceptable.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -15,7 +15,7 @@ The [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Marku
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sheet) creates a button wherever you place it and clicking the button opens the popover button list from the position of the button. It can be brought up and dismissed on the same page preventing the need to overload a page with buttons. It is a user dismissible widget so it does not impede the order or flow of user interaction.
+The [`POPOVER`](./Sheet) creates a button wherever you place it and clicking the button opens the popover button list from the position of the button. It can be brought up and dismissed on the same page preventing the need to overload a page with buttons. It is a user dismissible widget so it does not impede the order or flow of user interaction.
 
 #### Ideals:
  - Children items in a popover should be considered single action buttons that can be used at all times and not based on any state
@@ -25,9 +25,9 @@ The [`POPOVER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Marku
  - Popover and its children should be conventionally labelled, simple functions
 
 #### Design Restrictions: 
-> Popover does not remain open after click or tap on an button item, consider a [`SHEET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sheet) if you need to click or tap multiple options
+> Popover does not remain open after click or tap on an button item, consider a [`SHEET`](./Sheet) if you need to click or tap multiple options
 
-> Popover does not provide text outside of the button item label, consider a [`SHEET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sheet) if the user requires more related information
+> Popover does not provide text outside of the button item label, consider a [`SHEET`](./Sheet) if the user requires more related information
 
 #### Parent: 
 Any
@@ -68,5 +68,5 @@ Here is a canvas page with a sheet button positioned at the bottom
 ![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/master/doc/img/POPOVER-FIGA.png)
 
 ### Other Widgets You May Find Useful
-- [`SHEET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sheet) 
-- [`ICON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Icon) 
+- [`SHEET`](./Sheet) 
+- [`ICON`](./Icon) 

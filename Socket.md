@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`SOCKET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) Data Widget is a URL that returns Web Services data that is read on the device.
+The [`SOCKET`](./Filter) Data Widget is a URL that returns Web Services data that is read on the device.
 
 
 #### Table Of Contents  <!-- omit in toc -->
@@ -15,7 +15,7 @@ The [`SOCKET`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) is useful for removing data from a [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Databroker) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
  - `FILTER`s should be used only if you can not modify the `DATABROKER` data structure/source, ex: 
@@ -28,7 +28,7 @@ The [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
  - The filter can only filter fields in the data using boolean expressions with comparison operators
 
 #### Parent: 
-[`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
+[`DATABROKER`](./Databroker)
 
 #### Children:
 None
@@ -131,7 +131,7 @@ returns
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

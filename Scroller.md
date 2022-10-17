@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCROLL`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
+The [`SCROLL`](./Container-Widget) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
 
 <br/>
 
@@ -88,9 +88,9 @@ A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

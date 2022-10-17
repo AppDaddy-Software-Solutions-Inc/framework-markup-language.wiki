@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`THEME`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Theme) involves three methods to give customization and control of the application theme. A configuration setting, an event to change theme and a widget to specify a scope to selectively theme child widgets.
+The [`THEME`](./Theme) involves three methods to give customization and control of the application theme. A configuration setting, an event to change theme and a widget to specify a scope to selectively theme child widgets.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)

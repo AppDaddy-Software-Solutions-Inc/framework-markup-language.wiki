@@ -1,6 +1,6 @@
 ## Overview
 
-The `COLUMN/COL` widget returns a column that lays its children out vertically. `COL`, like [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
+The `COLUMN/COL` widget returns a column that lays its children out vertically. `COL`, like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
 <br/>
 
@@ -29,7 +29,7 @@ A `COL` is best used to position multiple children in a vertical orientation for
 - To use valign your column must have a parent with a size that it can expand to.
 
 #### Restrictions:
-- The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) for horizontal layouts.
+- The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
 <br/>
 <br/>
@@ -94,9 +94,9 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 
 ### Other Widgets You May Find Useful:
-- [BOX](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box)
-- [ROW](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
-- [STACK](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack)
+- [BOX](./Box)
+- [ROW](./Row)
+- [STACK](./Stack)
 <br/>
 <br/>
 <br/>

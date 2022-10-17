@@ -9,7 +9,7 @@
 - Denote `ELEMENTS` with all uppercase and wrap with the ``` ` ``` code tag
 - Denote `attributes` with all lowercase and wrap with the ``` ` ``` code tag
 - If mentioning a widget inner link to the corresponding wiki page ex:  
-```[`Documentation`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Documentation-Guidelines)``` displays: [`Documentation`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Documentation-Guidelines)
+```[`Documentation`](./Documentation-Guidelines)``` displays: [`Documentation`](./Documentation-Guidelines)
 - add a fig. __ reference for each code block and image for referencing purposes. 
 
 ## Template

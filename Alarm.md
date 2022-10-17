@@ -24,14 +24,14 @@ Use 1 alarm for each UI visual you want to display, a parent can have multiple a
 #### Restrictions: 
 Alarms (within a parent) and the parent itself must have unique ids
 Alarms can be a child of the following widgets:
-- [Checkbox](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox)
-- [Datepicker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Datepicker)
-- [Input](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Input)
-- [Radio](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio)
-- [Scribble](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Scribble)
-- [Select](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select)
-- [Slider](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Slider)
-- [Switch](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Switch)
+- [Checkbox](./Checkbox)
+- [Datepicker](./Datepicker)
+- [Input](./Input)
+- [Radio](./Radio)
+- [Scribble](./Scribble)
+- [Select](./Select)
+- [Slider](./Slider)
+- [Switch](./Switch)
 
 ##### Children:
 n/a
@@ -110,5 +110,5 @@ n/a
 ```
 
 ### Other Widgets You May Find Useful:
-- [Form](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
+- [Form](./Form)
 - [Eval](./Eval)

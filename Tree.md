@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TREE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates a nested list of clickable [NODE] widgets. 
+The [`TREE`](./Container-Widget) widget creates a nested list of clickable [NODE] widgets. 
 
 <br/>
 
@@ -107,9 +107,9 @@ A [`TREEVIEW`] with nested [`NODE`] widgets.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

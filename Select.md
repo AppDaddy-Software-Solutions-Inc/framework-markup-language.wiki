@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates a dropdown that can contain hardcoded values of [`OPTION`] or populate from a [`DATABROKER`].
+The [`SELECT`](./Container-Widget) widget creates a dropdown that can contain hardcoded values of [`OPTION`] or populate from a [`DATABROKER`].
 
 <br/>
 
@@ -123,9 +123,9 @@ A `SELECT` with hardcoded `OPTION`s that is not searchable and its width to defa
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

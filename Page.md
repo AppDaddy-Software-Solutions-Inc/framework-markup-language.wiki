@@ -1,6 +1,6 @@
 ## Overview
 
-The [`PAGE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is a direct child of [`FORM`]. Within a [`FORM`] you can have multiple, vertically navigatable pages to house Form fields. 
+The [`PAGE`](./Container-Widget) widget is a direct child of [`FORM`]. Within a [`FORM`] you can have multiple, vertically navigatable pages to house Form fields. 
 
 <br/>
 
@@ -99,9 +99,9 @@ A [`FORM`] with multiple [PAGE] widgets and a button that calls the second page.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

@@ -1,7 +1,7 @@
 # List Widget <!-- omit in toc -->
 
 ### Overview
-The `LIST` widget creates a single-file list of widgets that is more efficient at displaying list items but offers less versatility than a [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row-Column-Widgets-XML-Attributes). A `LIST` can be built from a single `ITEM` with a databroker on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
+The `LIST` widget creates a single-file list of widgets that is more efficient at displaying list items but offers less versatility than a [`COLUMN`](./Row-Column-Widgets-XML-Attributes). A `LIST` can be built from a single `ITEM` with a databroker on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
 ##### Table Of Contents <!-- omit in toc -->
 - [Overview](#overview)
@@ -88,4 +88,4 @@ Two lists in a `ROW`
 `LIST` excels at displaying a single column of many `ITEM`s that is expected to expand far offscreen.
 
 ##### Child(ren):
-- [`CARD`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Card)
+- [`CARD`](./Card)

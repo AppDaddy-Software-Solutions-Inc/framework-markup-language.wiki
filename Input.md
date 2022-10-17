@@ -1,6 +1,6 @@
 ## Overview
 
-The [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget creates an editable text field useful in forms where can be added automatically to a [`POSTBROKER`] on `complete()` or just as a standalone bindable field.
+The [`INPUT`](./Container-Widget) widget creates an editable text field useful in forms where can be added automatically to a [`POSTBROKER`] on `complete()` or just as a standalone bindable field.
 
 #### Table Of Contents
 - [Overview](#overview)
@@ -25,7 +25,7 @@ The [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 
 #### Restrictions:
 - The to bind to or set attributes of a input you must initialize the attribute, see example fo input icon: [`<INPUT id="i1a" />`](#examples)
-- A [SELECT](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
+- A [SELECT](./Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
 
 ## Functional Attributes
 | Name    | Type    | Default | Description | Req |
@@ -123,8 +123,8 @@ The [`INPUT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 ###### (*img. a*)
 
 ### Other Pages You May Find Useful:
-- [Form Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
-- [Databroker Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [Postbroker Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Postbroker)
-- [Alarm Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Alarm)
-- [Databinding Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databinding-Basics)
+- [Form Widget](./Form)
+- [Databroker Widget](./Databroker)
+- [Postbroker Widget](./Postbroker)
+- [Alarm Widget](./Alarm)
+- [Databinding Basics](./Databinding-Basics)

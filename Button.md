@@ -38,7 +38,7 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 
 #### Restrictions: 
 - Buttons do have a minimum size that aligns with device usability standards 72px by 36px.
-- Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be interactable numerous times in quick succession use a [Link](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link)
+- Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be interactable numerous times in quick succession use a [Link](./Link)
 
 ##### Children:
 Any- build a custom button, by default children will be centered in an expandable row.
@@ -92,8 +92,8 @@ Any- build a custom button, by default children will be centered in an expandabl
 ---
 
 ### Other Links You May Find Useful:
-- [Event](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Event)
-- [Eval](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Eval)
-- [Box](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box)
-- [Text](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Text)
-- [Link](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link)
+- [Event](./Event)
+- [Eval](./Eval)
+- [Box](./Box)
+- [Text](./Text)
+- [Link](./Link)

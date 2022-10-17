@@ -14,7 +14,7 @@ The [`OCR`] databroker is a custom URL that returns OCR data that is read on the
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`OCR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is used to read, access, and display ocr data within a template. It uses the same `Properties` as [`DATABROKER`].
+The [`OCR`](./Filter) databroker is used to read, access, and display ocr data within a template. It uses the same `Properties` as [`DATABROKER`].
 
 #### Ideals:
  - To interpret a document and access its data from a device.
@@ -51,7 +51,7 @@ The [`OCR`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 ```
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

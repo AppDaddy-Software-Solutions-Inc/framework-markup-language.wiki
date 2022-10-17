@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`MQTT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is a direct link to Active MQ. This can be used to subscribe to, access and send messages to specific topics. The databroker uses all of its base widget properties and transforms such as FILTER. For more information on Active MQ and MQTT, visit https://activemq.apache.org/.
+The [`MQTT`](./Filter) databroker is a direct link to Active MQ. This can be used to subscribe to, access and send messages to specific topics. The databroker uses all of its base widget properties and transforms such as FILTER. For more information on Active MQ and MQTT, visit https://activemq.apache.org/.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -87,7 +87,7 @@ This is an example of a live chat style template, where a user can send and rece
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

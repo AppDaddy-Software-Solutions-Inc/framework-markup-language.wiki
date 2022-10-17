@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATEPICKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget is a specialized type of [`INPUT`] that opens a calendar style datepicker, and displays the date in an input field.
+The [`DATEPICKER`](./Container-Widget) widget is a specialized type of [`INPUT`] that opens a calendar style datepicker, and displays the date in an input field.
 
 <br/>
 
@@ -81,9 +81,9 @@ A [`DATEPICKER`] that is opened.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

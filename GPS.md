@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS) databroker is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" in the [DATABROKER] widget.
+The [`GPS`](./GPS) databroker is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" in the [DATABROKER] widget.
 
 
 #### Table Of Contents
@@ -15,7 +15,7 @@ The [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/GPS) is used to access device location data from within a template.
+The [`GPS`](./GPS) is used to access device location data from within a template.
 
 #### Ideals:
  - To access device location data.
@@ -54,7 +54,7 @@ The [`GPS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 An example showing how to access the GPS data and its bindables.
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

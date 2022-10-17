@@ -1,6 +1,6 @@
 ## Overview
 
-The [`POSITIONED`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget allows you to position any child within its parent if it is a direct descendant og  [`STACK`], [`TEMPLATE`] or [`HEADER`].
+The [`POSITIONED`](./Container-Widget) widget allows you to position any child within its parent if it is a direct descendant og  [`STACK`], [`TEMPLATE`] or [`HEADER`].
 
 <br/>
 
@@ -100,9 +100,9 @@ A link navigating to an internal `url`, openining the page as a part of the curr
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

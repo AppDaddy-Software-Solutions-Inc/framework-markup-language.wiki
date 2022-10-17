@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`BEACON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is a custom URL that returns bluetooth beacon data that is read on the device. It can be accessed by using the url="beacon:\\\\LocalHost?" in the [DATABROKER] widget.
+The [`BEACON`](./Filter) databroker is a custom URL that returns bluetooth beacon data that is read on the device. It can be accessed by using the url="beacon:\\\\LocalHost?" in the [DATABROKER] widget.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`BEACON`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) is useful for removing data from a [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [`DATABROKER`](./Databroker) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
  -
@@ -68,7 +68,7 @@ The [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

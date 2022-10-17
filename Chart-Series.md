@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) element projects a dataset along the [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. The `SERIES` element(s) are very customizable with varying types for conveying data.
+The [`SERIES`](./Chart-Series) element projects a dataset along the [`XAXIS`](./Chart-Axis) and [`YAXIS`](./Chart-Axis) within a [`CHART`](./Chart) element. The `SERIES` element(s) are very customizable with varying types for conveying data.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -18,7 +18,7 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) outputs a dataset plotting its X and Y data points within a [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) element. It has multiple settings to configure how it graphs the visual data for both cartesian and pie charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer. Aside from some restrictions you can use multiple `SERIES` in the same `CHART` and the `SERIES` `type` can be mixed as well, for example you could have a line series over a bar series.
+The [`SERIES`](./Chart-Series) outputs a dataset plotting its X and Y data points within a [`CHART`](./Chart) element. It has multiple settings to configure how it graphs the visual data for both cartesian and pie charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer. Aside from some restrictions you can use multiple `SERIES` in the same `CHART` and the `SERIES` `type` can be mixed as well, for example you could have a line series over a bar series.
 
 #### Ideals:
  - Choose a series type that best displays the type of information supplied as a whole for all the series, or combine two types that show alternate data that correlates to each other. Be aware of which series will work together.
@@ -196,6 +196,6 @@ The [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 
 
 ### Other Widgets You May Find Useful:
-- [CHART](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart)
-- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
-- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
+- [CHART](./Chart)
+- [XAXIS](./Chart-Axis)
+- [YAXIS](./Chart-Axis)

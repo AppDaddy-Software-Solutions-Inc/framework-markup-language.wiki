@@ -1,6 +1,6 @@
 ## Overview
 
-The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) widget creates a list of [`OPTION`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Option) widgets with one or more checkable boxes. The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) returns its value as an array.
+The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The [`CHECKBOX`](./Checkbox) returns its value as an array.
 
 
 #### Table Of Contents
@@ -19,14 +19,14 @@ The [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Mark
 
 
 ## Usage
-A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Checkbox) is for when a user input requires selecting a variable number of options.
+A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variable number of options.
 
 #### Ideals:
 - Present the question posed to the user above the `CHECKBOX` widget so it follows the standard Q&A order
 - In most cases `CHECKBOX` `OPTION`s should be in a vertical column which is the default `layout`  
 
 #### Restrictions:
-- If a user is intended to select no more than a single option use a [`RADIO`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio) or [`SELECT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select) widget.
+- If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or [`SELECT`](./Select) widget.
 
 #### Children:
 `OPTION` which takes a `value` and a `label` see the [Example](#examples) for use.
@@ -39,7 +39,7 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 | mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker). |
+| data        | String   | null   | The databroker id tied to the widgets data-bindings. See [`DATABROKER`](./Databroker). |
 | value        | List   | []   | Hold the current options slected list of the checkbox, can not be preset  |
 | width        | Int / %   | null   | The width of the widgets text field. |
 | size        | Int   | null   | The size of the checkbox options icon. |
@@ -69,7 +69,7 @@ A [`CHECKBOX`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 ---
 
 ### Other Widgets You May Find Useful:
-- [Radio](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Radio)
-- [Select](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Select)
-- [Form](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Form)
-- [Databroker](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
+- [Radio](./Radio)
+- [Select](./Select)
+- [Form](./Form)
+- [Databroker](./Databroker)

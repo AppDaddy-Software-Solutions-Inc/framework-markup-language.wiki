@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot) is a child of [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
+The [`PIVOT`](./Pivot) is a child of [`DATABROKER`](./Databroker), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-[`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot) is useful for rotating data from a [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker) such that 
+[`PIVOT`](./Pivot) is useful for rotating data from a [`DATABROKER`](./Databroker) such that 
 
 #### Ideals:
  - Use `PIVOT` if you have a very broad dataset or one that can't clearly output the correlations of data points you want to display. 
@@ -23,7 +23,7 @@ The [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 > Currently the {total}, {count}, {average}, {min} and {max} can only be bound to the first column so referencing the column will give you the sum by default.
 
 #### Parent: 
-[`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
+[`DATABROKER`](./Databroker)
 
 #### Children:
 None
@@ -232,8 +232,8 @@ All examples will use this example data from this databroker endpoint: `api.web/
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`FILTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`FILTER`](./Filter)
+- [`SORT`](./Sort)
 

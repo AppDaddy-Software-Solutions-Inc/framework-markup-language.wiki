@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is a custom Data Widget that returns nfc data that is read or written on the device. Data read by the NFC widget can be bound to, including serialized url attributes.
+The [`NFC`](./Filter) databroker is a custom Data Widget that returns nfc data that is read or written on the device. Data read by the NFC widget can be bound to, including serialized url attributes.
 
 #### Table Of Contents 
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`NFC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/NFC) is used to read, write and display NFC tag data on an NFC capable device.
+The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC capable device.
 
 #### Ideals:
  - NFC can both read and write to tags using the method= attribute.
@@ -49,7 +49,7 @@ An example outlining a bindable uri field called '99' in the NFC data.
 
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

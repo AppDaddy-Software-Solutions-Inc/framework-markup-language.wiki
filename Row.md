@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) widget returns a row with infinite width in the x direction. [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row), like [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) has specialized alignment properties on its main-axis and can be sized.
+The [`ROW`](./Row) widget returns a row with infinite width in the x direction. [`ROW`](./Row), like [`COLUMN`](./Column) has specialized alignment properties on its main-axis and can be sized.
 
 <br/>
 
@@ -8,27 +8,30 @@ The [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-La
 
 #### Table Of Contents
 
-- [Row Attributes](#rowattributes)
-- [Secondary Attributes](#secondaryattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
+- [Overview](#overview)
+		- [Table Of Contents](#table-of-contents)
+- [Usage](#usage)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Row Attributes](#row-attributes)
+- [Secondary Attributes](#secondary-attributes)
+- [Examples](#examples)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
+	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 
 <br/>
 
 
 ## Usage
-A [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Attachment-Widget) is best used to position multiple children in a horizontal orientation for layout purposes. 
+A [`ROW`](./Row-Widget) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Ideals:
 - For horizontal layout and spacing of widgets.
 
 #### Restrictions:
-- The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column) for horizontal layouts.
+- The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for horizontal layouts.
 
 <br/>
 <br/>
@@ -67,7 +70,7 @@ A [`ROW`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Lang
 ## Examples
 <br/>
 
-For further explanation see, [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Layout-Basics)
+For further explanation see, [Layout Basics](./Layout-Basics)
 
 ```xml
 
@@ -137,8 +140,8 @@ For further explanation see, [Layout Basics](https://github.com/AppDaddy-Softwar
 
 
 ### Other Widgets You May Find Useful:
-- [Layout Basics](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Layout-Basics)
-- [Column Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
+- [Layout Basics](./Layout-Basics)
+- [Column Widget](./Column)
 <br/>
 <br/>
 <br/>

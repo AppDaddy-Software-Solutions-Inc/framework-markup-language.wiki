@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`SWITCH`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Switch) is a really simple animated switch button that holds a true/false value.
+The [`SWITCH`](./Switch) is a really simple animated switch button that holds a true/false value.
 
 
 #### Table Of Contents  <!-- omit in toc -->
@@ -11,7 +11,7 @@ The [`SWITCH`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SWITCH`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Switch) displays an on/off(default) state graphical switch.
+The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 
 #### Ideals:
  - Use in scenarios were a user has the option enable/disable something, not for more ambiguous things, sometimes can be used for yes/no questions but often the graphical switch is more natural as a state setting rather than as an answer to a question.  
@@ -45,4 +45,4 @@ Bind to the value directly by the id `sw` or do `sw.value` to determine the `SWI
 
 
 ### Other Widgets You May Find Useful:
-- [BUTTON](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)
+- [BUTTON](./Button)

@@ -1,6 +1,6 @@
 ## Overview
 
-The [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Link) widget creates a clickable wrapper around a widget. 
+The [`LINK`](./Link) widget creates a clickable wrapper around a widget. 
 
 <br/>
 
@@ -74,4 +74,4 @@ The [`LINK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-L
 ```
 
 ### Other Widget(s) You May Find Useful:
-- [Button Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Button)
+- [Button Widget](./Button)

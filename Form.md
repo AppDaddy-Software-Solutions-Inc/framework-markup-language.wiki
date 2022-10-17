@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) widget wraps its children in a specialized container that allows postbrokers to interact with its children and contains unique attributes.
+The [`FORM`](./Container-Widget) widget wraps its children in a specialized container that allows postbrokers to interact with its children and contains unique attributes.
 
 <br/>
 
@@ -121,9 +121,9 @@ An example of checking and setting the `dirty` property on a form and firing the
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

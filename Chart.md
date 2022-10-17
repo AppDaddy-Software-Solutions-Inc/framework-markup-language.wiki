@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) framework element displays a graphical representation of a dataset. 
+The [`CHART`](./Chart) framework element displays a graphical representation of a dataset. 
 
 
 #### Table Of Contents  <!-- omit in toc -->
@@ -13,7 +13,7 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack) so you can place widgets on a overlay layer using [`POSITIONED`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned) wrapper from within `<CHART />` tags. [(*fig. b*)](#fig-b)
+The [`CHART`](./Chart) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](./Stack) so you can place widgets on a overlay layer using [`POSITIONED`](./Positioned) wrapper from within `<CHART />` tags. [(*fig. b*)](#fig-b)
 
 #### Ideals:
  - Choose a chart type that best displays the type of information supplied
@@ -29,15 +29,15 @@ The [`CHART`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-
 
 > The y axis (sometimes referred to as the measure axis and usually vertical) must be numeric
 
-> Requires both an [`XAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) and a [`YAXIS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis) child
+> Requires both an [`XAXIS`](./Chart-Axis) and a [`YAXIS`](./Chart-Axis) child
 
-> Requires [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series) child(ren)
+> Requires [`SERIES`](./Chart-Series) child(ren)
 
 #### Children:
-- [XAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
-- [YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
-- [SERIES](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
-- [POSITIONED](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Positioned)
+- [XAXIS](./Chart-Axis)
+- [YAXIS](./Chart-Axis)
+- [SERIES](./Chart-Series)
+- [POSITIONED](./Positioned)
 
 
 ## Widget Attributes
@@ -56,8 +56,8 @@ You can bind to the selected point data which updates each time a user selects a
 You can also bind to the selected series id with the data field key: `series` ex: `{mychartid.selected.series}` 
 
 ## Examples
-See [`SERIES`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series#examples) for examples.
+See [`SERIES`](./Chart-Series#examples) for examples.
 
 ### Other Widgets You May Find Useful:
-- [XAXIS/YAXIS](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Axis)
-- [SERIES](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Chart-Series)
+- [XAXIS/YAXIS](./Chart-Axis)
+- [SERIES](./Chart-Series)

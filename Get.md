@@ -1,6 +1,6 @@
 ## Overview
 
-The `GET` widget grabs data packets from a REST Api's url, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Transform) widgets to selectively return data from a query.
+The `GET` widget grabs data packets from a REST Api's url, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query.
 
 <br/>
 
@@ -122,9 +122,9 @@ A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] ca
 
 
 ### Other Widgets You May Find Useful:
-- [DATA Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [DATA Widget](./Locations-Widget)
 - [POST Widget]()
-- [TABLE Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [TABLE Widget](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>

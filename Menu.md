@@ -1,7 +1,7 @@
 
 
 ### Overview
-The `MENU` widget is a [`Framework Widget`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Widgets) that displays a full screen tiled menu. 
+The `MENU` widget is a [`Framework Widget`](./Framework-Widgets) that displays a full screen tiled menu. 
 
 ##### Table Of Contents
 - [Overview](#overview)
@@ -41,12 +41,12 @@ The `MENU` widget is a [`Framework Widget`](https://github.com/AppDaddy-Software
 
 ### Restrictions and Caveats 
 
-> `MENU` restricts its navigation tiles to the [`ITEM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Item-Widget) widget for responsive display.
+> `MENU` restricts its navigation tiles to the [`ITEM`](./Menu-Item-Widget) widget for responsive display.
 
 ##### Children:
-- [`HEADER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
-- [`FOOTER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
-- [`ITEM`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Menu-Item-Widget)
+- [`HEADER`](./HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
+- [`FOOTER`](./HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
+- [`ITEM`](./Menu-Item-Widget)
 
 ##### Ideals:
 * Best used when navigating between large sections/categories would be convoluted without a dedicated display menu

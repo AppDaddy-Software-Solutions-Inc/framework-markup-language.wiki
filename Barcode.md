@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" in the [DATABROKER] widget, and triggered by using the fire('ID') event.
+The [`BARCODE`](./Filter) databroker is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" in the [DATABROKER] widget, and triggered by using the fire('ID') event.
 
 #### Table Of Contents  <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Marku
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Filter) databroker is used to read, access, and display barcode data within a template. It uses the same `Properties` as [`DATABROKER`].
+The [`BARCODE`](./Filter) databroker is used to read, access, and display barcode data within a template. It uses the same `Properties` as [`DATABROKER`].
 
 #### Ideals:
  - To read a BARCODE and access and/or send its data from a mobile device.
@@ -57,7 +57,7 @@ The [`BARCODE`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Marku
 ```
 
 ### Other Widgets You May Find Useful
-- [`DATABROKER`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Databroker)
-- [`CALC`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Calc)
-- [`PIVOT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Pivot)
-- [`SORT`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Sort)
+- [`DATABROKER`](./Databroker)
+- [`CALC`](./Calc)
+- [`PIVOT`](./Pivot)
+- [`SORT`](./Sort)

@@ -1,4 +1,4 @@
-The [`GLOBAL BINDINGS`](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Container-Widget) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] and [`CLOCK.`] are used to access these bindings. 
+The [`GLOBAL BINDINGS`](./Container-Widget) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] and [`CLOCK.`] are used to access these bindings. 
 <br/>
 
 
@@ -86,9 +86,9 @@ Will return the platform the software is running on.
 
 
 ### Other Widgets You May Find Useful:
-- [Locations Widget](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Locations-Widget)
+- [Locations Widget](./Locations-Widget)
 - [Databroker Widget]()
-- [Framework Widgets](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Framework-Wrapped-Widgets)
+- [Framework Widgets](./Framework-Wrapped-Widgets)
 <br/>
 <br/>
 <br/>
