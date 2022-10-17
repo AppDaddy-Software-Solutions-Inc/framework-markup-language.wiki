@@ -1,7 +1,7 @@
 
 ## Overview
 
-The `BOX` widget returns a box to hold its children. By default, the `BOX` has no aesthetic, but can configured with a border, elevation, gradient, radius and more. The widget, by default, lays its children out in a column configuration. This can be changed using the `layout=` attribute. If the `BOX` widget is not given a constraint, it will grow as large as it can within its constraints. If given the attribute `expand="false"`, the widget will shrink to its largest child.
+The `BOX` widget is the most common widget used. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
 <br/>
 
@@ -16,7 +16,7 @@ The `BOX` widget returns a box to hold its children. By default, the `BOX` has n
 - [Data Attributes](#data-attributes)
 - [Layout Attributes](#layout-attributes)
 - [Decoration Attributes](#decoration-attributes)
-				- [** `radius` can only be used with `border='all' or border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
+				- [** `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
 - [Examples](#examples)
 				- [(*a basic box with a border*)](#a-basic-box-with-a-border)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
@@ -27,17 +27,17 @@ The `BOX` widget returns a box to hold its children. By default, the `BOX` has n
 
 
 ## Usage
-The BOX is a [`DECORATIVE WIDGET`] and a [`LAYOUT WIDGET`] used to hold multiple children in a specified layout, and to create aesthetic divisions in the UI. 
+`BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
 
 #### Ideals:
-- To hold children.
-- To create aesthetic boundaries. 
-- To add a decorative wrapper.
+- Layout children.
+- Facilitate aesthetic designs, boundaries and shapes. 
+- Add a decorative wrapper.
 
 #### Restrictions:
-- If trying to create whitespace between widgets, or around individual widgets consider the [`PAD`] widget.
-- An unbounded widget such as [`ROW`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW) or [`COL`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN) will force `BOX` to grow in the unbounded direction, even if `expand="false"`.
-- If `layout=` `"row"` or `"col"`, the [`EXPAND`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/EXPAND) widget can be used as a child of `BOX`.
+- An unbounded child widget [`ROW`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW) or [`COL`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN) will force `BOX` to grow in the unbounded direction, even if `expand="false"`.
+- If `layout="row"` or `layout="col"`, the [`EXPAND`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/EXPAND) widget can be used as a child of `BOX`.
+- If the `BOX` widget is not given a size constraint it will grow as large as its parent, if not given a width and/or height and `expand="false"`, the widget will shrink to its largest child.
 
 
 <br/>
@@ -46,7 +46,7 @@ The BOX is a [`DECORATIVE WIDGET`] and a [`LAYOUT WIDGET`] used to hold multiple
 ## Data Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | String   | null   | The id of the widget used for databinding. |
+| id              | String   | null   | The id of the widget used for [Databinding](./Databinding-Basics). |
 
 
 ## Layout Attributes
@@ -88,7 +88,7 @@ The BOX is a [`DECORATIVE WIDGET`] and a [`LAYOUT WIDGET`] used to hold multiple
 | shadowy | Color   | -4 |   The y offset of the shadow with 0 being center. Negatives will move the shadow left.   |
 | shadowcolor | Color   | grey |   The Color of the widgets shadow, takes hex, RGB, and color names.  |
 
-###### ** `radius` can only be used with `border='all' or border='none'`
+###### ** `radius` can only be used with `border='all'` or `border='none'`
 
 <br/>
 <br/>
