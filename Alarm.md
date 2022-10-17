@@ -2,7 +2,7 @@
 `ALARM` is used in `FORM` to monitoring user input and enable validation and/or feedback in real-time.
 
 ### **NOTE**:
-`Alarm` is currently ongoing a overhaul and has been deprecated for the time being, some features may not work as described below
+**`Alarm` is currently ongoing a overhaul and has been deprecated for the time being, some features may not work as described below**
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
