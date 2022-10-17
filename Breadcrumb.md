@@ -9,7 +9,7 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
     - [Restrictions:](#restrictions)
 - [Breadcrumb Attributes](#breadcrumb-attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
+        - [(*Basic Breadcrumb*)](#basic-breadcrumb)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -33,10 +33,7 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 | opacity         | Double | null    | The opacity of the breadcrumb background. |
 
 ## Examples
-
-The default behavior of breadcrumb.
-
-###### (*fig. a*)
+###### (*Basic Breadcrumb*)
 
 ```xml
 <FMLTEMPLATE>
