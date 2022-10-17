@@ -99,7 +99,7 @@ An example of [`FILEPICKER`](./Filepicker-Widget) with 3 files tied to a postbro
 <br/>
 <br/>
 
-![Filepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ATTACHMENT-figa.png)
+![Filepicker Example](./blob/main/doc/img/ATTACHMENT-figa.png)
 ###### (*img. a*)
 
 
