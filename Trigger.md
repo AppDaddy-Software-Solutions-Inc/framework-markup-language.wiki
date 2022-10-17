@@ -30,6 +30,7 @@
 
 #### Ideals:
 - For handling multiple cases that can result in different groups of events.
+- For handling single cases with many possible outcomes and would be cumbersome as an inline ternary operator evaluation.
 
 #### Restrictions:
 - The CASE events happen in an ordered sequence.
