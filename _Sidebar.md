@@ -1,3 +1,4 @@
+***
 # Widgets
 ## Layout Widgets
 * **[ANIMATE](./Animation)**
@@ -34,18 +35,17 @@
 - **[DATEPICKER/DATE/TIME/DATETIME](./Datepicker)**
 - **[DRAG/DROP](./Drag-&-Drop)**
 - **[DRAWER](./Drawer)**
-- **[DROP](./Drag-&-Drop)** 
 - **[INPUT](./Input)**
 - **[GESTURE](./Link)**
 - **[MODAL](./Modal)**
 - **[POPOVER](./Popover)**
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
-- **[SCROLL](./Scroller)**
+- **[SCROLLER/SCROLL](./Scroller)**
 - **[SELECT](./Select)**
 - **[SWITCH](./Switch)**
 - **[SLIDER](./Slider)**
-- **[TIP](./Tooltip)**
+- **[TOOLTIP/TIP](./Tooltip)**
 - **[TREEVIEW/TREE](./Tree)**
 ***
 ## Data UI Widgets
