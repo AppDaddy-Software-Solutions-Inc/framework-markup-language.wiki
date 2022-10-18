@@ -48,7 +48,10 @@
 
 ##### DATA
 ###### Example
-<details><summary>Show `DATA` Example</summary>
+<details>
+  <summary>
+    Show `DATA` Example
+  </summary>
 
   ```xml
     <DATA id="MONTHS" root="DATA">
