@@ -5,16 +5,16 @@
   - [Static Databroker](#static-databroker)
   - [Http Databrokers](#http-databrokers)
     - [Http Bindable properties](#http-bindable-properties)
-      - [DATA](#data)
-        - [Example](#example)
-      - [DELETE](#delete)
-        - [Example](#example-1)
-      - [GET](#get)
-        - [Example](#example-2)
-      - [POST](#post)
-        - [Example](#example-3)
-      - [PUT](#put)
-        - [Example](#example-4)
+    - [DATA](#data)
+      - [Example](#example)
+    - [DELETE](#delete)
+      - [Example](#example-1)
+    - [GET](#get)
+      - [Example](#example-2)
+    - [POST](#post)
+      - [Example](#example-3)
+    - [PUT](#put)
+      - [Example](#example-4)
 
 ### Base Attributes
 | Name            | Type   | Req |
@@ -46,8 +46,8 @@
 | statuscode      | Int    |
 | statusmessage   | String |
 
-##### DATA
-###### Example
+#### DATA
+##### Example
 <details markdown="1">
   <summary>
     Show <b>DATA</b> Example
@@ -99,15 +99,15 @@
   ```
 </details>
 
-##### DELETE
-###### Example
+#### DELETE
+##### Example
 
-##### GET
-###### Example
+#### GET
+##### Example
 
-##### POST
-###### Example
+#### POST
+##### Example
 
-##### PUT
+#### PUT
 
-###### Example
+##### Example
