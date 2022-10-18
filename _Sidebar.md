@@ -1,3 +1,3 @@
 # Widgets
-- Box
-- Chart
+- [`BOX`](./Box)
+- [`Chart`](./Chart)
