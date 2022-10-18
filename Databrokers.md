@@ -48,9 +48,9 @@
 
 ##### DATA
 ###### Example
-<details>
-  <summary markdown="1">
-    Show ```DATA``` Example
+<details markdown="1">
+  <summary>
+    Show `DATA` Example
   </summary>
 
   ```xml
