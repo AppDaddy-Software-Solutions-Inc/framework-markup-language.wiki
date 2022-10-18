@@ -49,7 +49,7 @@
 ##### DATA
 ###### Example
 <details>
-  <summary>
+  <summary markdown="1">
     Show ```DATA``` Example
   </summary>
 
