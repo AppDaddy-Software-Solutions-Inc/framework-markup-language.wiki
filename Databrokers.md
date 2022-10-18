@@ -2,8 +2,19 @@
 
 - [Overview](#overview)
   - [Base Attributes](#base-attributes)
-  - [Http](#http)
+  - [Static Databroker](#static-databroker)
+  - [Http Databrokers](#http-databrokers)
     - [Http Bindable properties](#http-bindable-properties)
+      - [DATA](#data)
+        - [Example](#example)
+      - [DELETE](#delete)
+        - [Example](#example-1)
+      - [GET](#get)
+        - [Example](#example-2)
+      - [POST](#post)
+        - [Example](#example-3)
+      - [PUT](#put)
+        - [Example](#example-4)
 
 ### Base Attributes
 | Name            | Type   | Req |
@@ -18,16 +29,82 @@
 | maxrecords      | Int        |     |
 | root            | String     |     |
 
-### Http
+### Static Databroker
 
-- [`DATA`](./Data)
-- [`DELETE`](./Delete)
-- [`GET`](./Get)
-- [`POST`](./Post)
-- [`PUT`](./Put)
+- [`DATA`](#data)
+  
+### Http Databrokers
+
+- [`DELETE`](#delete)
+- [`GET`](#get)
+- [`POST`](#post)
+- [`PUT`](#put)
   
 #### Http Bindable properties
 | Name            | Type   |
 |-----------------|--------|
 | statuscode      | Int    |
 | statusmessage   | String |
+
+##### DATA
+###### Example
+<details><summary>Show `DATA` Example</summary>
+
+  ```xml
+    <DATA id="MONTHS" root="DATA">
+        <VALUE>
+            <![CDATA[<SET>
+                <DATA>
+                    <month>January</month>	
+                </DATA>
+                <DATA>
+                    <month>February</month>
+                </DATA>
+                <DATA>
+                    <month>March</month>
+                </DATA>
+                <DATA>
+                    <month>April</month>
+                </DATA>
+                <DATA>
+                    <month>May</month>
+                </DATA>
+                <DATA>
+                    <month>June</month>
+                </DATA>
+                <DATA>
+                    <month>July</month>
+                </DATA>
+                <DATA>
+                    <month>August</month>
+                </DATA>
+                <DATA>
+                    <month>September</month>
+                </DATA>
+                <DATA>
+                    <month>October</month>
+                </DATA>
+                <DATA>
+                    <month>November</month>
+                </DATA>
+                <DATA>
+                    <month>December</month>
+                </DATA>
+            </SET>]]>
+        </VALUE>
+    </DATA>
+  ```
+</details>
+
+##### DELETE
+###### Example
+
+##### GET
+###### Example
+
+##### POST
+###### Example
+
+##### PUT
+
+###### Example

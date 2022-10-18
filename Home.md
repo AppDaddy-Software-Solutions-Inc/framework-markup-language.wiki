@@ -4,15 +4,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Flutter Markup Language](https://fml.dev) leverages Google's [Dart](https://dart.dev/) language & UI framework [Flutter](https://flutter.dev/) to parse FML templates into native cross platform code. 
 
-#### FML was designed with 3 provisions for developers
-##### 1. **Prototype to Application**
-As software developers we know the importance of prototyping but the gap between a non-functional prototype, a functional prototype and a actual application is not optimal. Solutions either sacrificed capability or time, FML is specifically designed to be able to create a non-functional prototype skeleton which can be fleshed into a functional prototype by additional syntax/parameters. The simplicity of the language requires only modifications/tweaks to complete an application. One huge advantage of this is that pieces of the application can be at different prototyping stages depending on the development while still working as a whole application, this optimization offers a lot of flexibility for design, development and testing.
+The [`FML`](https://fml.dev) package is a cross platform application building solution to create functional and aesthetic UI's tied together with powerful data-binding and manipulation.
 
-##### 2. **Truly Cross Platform with a Single Codebase**
-Write once, run everywhere, an age old ideal but we are confident in our no compromises approach. FML has built in all the platform implementations and UI idiosyncrasies for the developer. This promotes a more uniform application relieving the developer from being an expert on each platform and removing code duplication. Furthermore everything can be modified from looks to functionality if you wish to override the default behavior. 
+To download the pre-compiled latest release, see licensing information, and more, visit [**fml.dev**](https://fml.dev).
 
-##### 3. **All the Simplicity Without the Sacrifice of Power**
-The syntactic sugar a FML provides for designing user interfaces with the functional power of data binding, logic interpretation and pre-defined events gives developers the best of both worlds. Run into a roadblock with something FML can't do? Let us know and we will make it possible. We don't believe FML should limit any application functionality, our goal is to make it faster and easier to achieve the same functionality as writing in a programming language.
+For a more in depth description, [**`Visit The About Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/About)!
+
+For developer specific documentation, download the codebase and [**`Visit The DevDocs Page`**](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/DevDocs)!
 
 To get started using FML to build applications, visit [fml.dev](https://fml.dev/).
 
@@ -26,10 +24,6 @@ For a deeper dive into functionality for developers, visit the [DevDocs](./DevDo
 
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [FML was designed with 3 provisions for developers](#fml-was-designed-with-3-provisions-for-developers)
-      - [1. **Prototype to Application**](#1-prototype-to-application)
-      - [2. **Truly Cross Platform with a Single Codebase**](#2-truly-cross-platform-with-a-single-codebase)
-      - [3. **All the Simplicity Without the Sacrifice of Power**](#3-all-the-simplicity-without-the-sacrifice-of-power)
 - [Basics](#basics)
   - [Setting Up a New Project](#setting-up-a-new-project)
   - [Creating Your Templates](#creating-your-templates)
