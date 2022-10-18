@@ -50,7 +50,7 @@
 ###### Example
 <details markdown="1">
   <summary>
-    Show **DATA** Example
+    Show <b>DATA</b> Example
   </summary>
 
   ```xml
