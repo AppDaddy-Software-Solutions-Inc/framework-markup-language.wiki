@@ -3,9 +3,10 @@
 - [Overview](#overview)
   - [Base Attributes](#base-attributes)
   - [Static Databrokers](#static-databrokers)
-  - [Http Request Databrokers](#http-request-databrokers)
-    - [Http Bindable properties](#http-bindable-properties)
+  - [HTTP Request Databrokers](#http-request-databrokers)
+    - [HTTP Bindable properties](#http-bindable-properties)
   - [TCP Databrokers](#tcp-databrokers)
+    - [MQTT Bindable properties](#mqtt-bindable-properties)
   - [Device Databrokers](#device-databrokers)
   - [Media Detector Databrokers](#media-detector-databrokers)
 - [Brokers](#brokers)
@@ -37,22 +38,29 @@
 
 - [`DATA`](#data)
   
-### Http Request Databrokers
+### HTTP Request Databrokers
 
 - [`DELETE`](#delete)
 - [`GET`](#get)
 - [`POST`](#post)
 - [`PUT`](#put)
   
-#### Http Bindable properties
+#### HTTP Bindable properties
 | Name            | Type   |
 |-----------------|--------|
 | statuscode      | Int    |
 | statusmessage   | String |
 
 ### TCP Databrokers
+These databrokers don't fall under the HTTP Request
 - [`MQTT`](#mqtt)
 - [`SOCKET`](#socket)
+
+#### MQTT Bindable properties
+| Name   | Type   |
+|--------|--------|
+| topic  | String |
+| body   | String |
   
 ### Device Databrokers
 
