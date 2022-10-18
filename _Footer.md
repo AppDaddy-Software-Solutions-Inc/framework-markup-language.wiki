@@ -1,1 +1,1 @@
-For more information about FML please visit [fml.dev](https://fml.dev/)!
+For more information about FML visit [fml.dev](https://fml.dev/)!
