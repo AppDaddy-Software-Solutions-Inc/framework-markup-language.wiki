@@ -63,30 +63,27 @@
   - **[TABLEROW/TR](./Datarow)**
 ***
 ## Databrokers
-- **[Databrokers](./Databrokers)**
-  - **[DATA](./Data)**
-  - **[GET](./Get)**
-  - **[POST](./Post)**
-  - **[SOCKET](./Socket)**
-  - **[NFC](./NFC)**
-  - **[STREAM](./STREAM)**
-  - **[GPS](./GPS)**
-  - **[MQTT](./MQTT)**
-  - **[BEACON](./Beacon)**
-  - **[LOCAL](./SQL)**
-  - **[BIOMETRIC](./Biometrics)**
-  - **[CAMERA](./Camera)**
-    - **[DETECTOR/DETECT](./OCR)**
-  - **[FILE](./File)**
-    - **[DETECTOR/DETECT](./OCR)**
-  - **[TRANSFORM](./Transforms)**
-    - **[CALC](./Calc)**
-    - **[FILTER](./Filter)**
-    - **[PIVOT](./Pivot)**
-    - **[SORT](./Sort)**
-
-- **[VAR](./Variable)**
-- **[TRIGGER](./Trigger)**
+- **[DATA](./Databrokers#Data)**
+- **[DELETE](./Databrokers#Delete)**
+- **[GET](./Databrokers#Get)**
+- **[POST](./Databrokers#Post)**
+- **[PUT](./Databrokers#Put)**
+- **[MQTT](./Databrokers#MQTT)**
+- **[SOCKET](./Databrokers#Socket)**
+- **[CAMERA](./Databrokers#Camera)**
+- **[FILE](./Databrokers#File)**
+- **[GPS](./Databrokers#GPS)**
+- **[NFC](./Databrokers#NFC)**
+- **[BEACON](./Databrokers#Beacon)**
+- **[DETECTOR/DETECT](./Databrokers#Media-Detector-Databrokers)**
+  - **[BARCODE](./Databrokers#Barcode)**
+  - **[BIOMETRIC](./Databrokers#Biometric)**
+  - **[OCR](./Databrokers#OCR)**
+- **[TRANSFORM](./Databrokers#Transforms)**
+  - **[CALC](./Databrokers#Calc)**
+  - **[FILTER](./Databrokers#Filter)**
+  - **[PIVOT](./Databrokers#Pivot)**
+  - **[SORT](./Databrokers#Sort)**
 ***
 # Events and Bindings
 - **[Events](./Event)**
@@ -94,9 +91,8 @@
 - **[Global Bindings](./Global-Bindings)**
 ***
 # User Defined Documents
-- **[THEME](./Theme)**
-- **[CONFIG](./Config)**
-- **[STYLES](./Styles)**
+- **[Backend Server Configuration](./Backend-server-configuration)**
+- **[Theme](./Theme)**
 ***
 # System Processes
 - **[Postmaster](./Postmaster)** 

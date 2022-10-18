@@ -73,7 +73,7 @@ These databrokers don't fall under the HTTP Request
 
 - [`BARCODE`](#barcode)
 - [`BIOMETRICS`](#biometrics)
-- [`TEXT`](#text)
+- [`OCR`](#ocr)
 
 ## Brokers
 ### DATA
