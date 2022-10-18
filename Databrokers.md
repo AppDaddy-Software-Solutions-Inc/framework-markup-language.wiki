@@ -5,16 +5,17 @@
   - [Static Databroker](#static-databroker)
   - [Http Databrokers](#http-databrokers)
     - [Http Bindable properties](#http-bindable-properties)
-- [DATA](#data)
+- [Brokers](#brokers)
+  - [DATA](#data)
+    - [Template Example](#template-example)
+  - [DELETE](#delete)
     - [Example](#example)
-- [DELETE](#delete)
+  - [GET](#get)
     - [Example](#example-1)
-- [GET](#get)
+  - [POST](#post)
     - [Example](#example-2)
-- [POST](#post)
+  - [PUT](#put)
     - [Example](#example-3)
-- [PUT](#put)
-    - [Example](#example-4)
 
 ### Base Attributes
 | Name            | Type   | Req |
@@ -46,68 +47,71 @@
 | statuscode      | Int    |
 | statusmessage   | String |
 
-## DATA
-#### Example
+## Brokers
+### DATA
+`DATA` is a static databroker, its useful for quick prototyping or to hold a list of data that multiple widgets may want to access to without having to go out to an interface.
+For example we could use the static data to populate a [`SELECT`](./Select) on smaller screens and a [`GRID`](./Grid) on larger screens without having to add each piece of data to each `OPTION`/`ITEM` in the `SELECT`/`GRID` respectively.
+#### Template Example
 <details markdown="1">
   <summary>
-    Show <b>DATA</b> Example
+    Show <code>DATA</code> Example
   </summary>
 
   ```xml
-    <DATA id="MONTHS" root="DATA">
+    <DATA id="MONTHS" root="SET.OBJ">
         <VALUE>
             <![CDATA[<SET>
-                <DATA>
+                <OBJ>
                     <month>January</month>	
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>February</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>March</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>April</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>May</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>June</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>July</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>August</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>September</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>October</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>November</month>
-                </DATA>
-                <DATA>
+                </OBJ>
+                <OBJ>
                     <month>December</month>
-                </DATA>
+                </OBJ>
             </SET>]]>
         </VALUE>
     </DATA>
   ```
 </details>
 
-## DELETE
+### DELETE
 #### Example
 
-## GET
+### GET
 #### Example
 
-## POST
+### POST
 #### Example
 
-## PUT
+### PUT
 
 #### Example
