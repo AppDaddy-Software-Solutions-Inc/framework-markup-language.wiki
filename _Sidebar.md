@@ -40,16 +40,13 @@
 - **[MODAL](./Modal)**
 - **[POPOVER](./Popover)**
 - **[RADIO](./Radio)**
-  - [OPTION](./Option)**
 - **[SCRIBBLE](./Scribble)**
 - **[SCROLL](./Scroller)**
 - **[SELECT](./Select)**
 - **[SWITCH](./Switch)**
-  - [OPTION](./Option)**
 - **[SLIDER](./Slider)**
 - **[TIP](./Tooltip)**
-- **[TREE](./Tree)**
-  - **[NODE](./Node)**
+- **[TREEVIEW/TREE](./Tree)**
 ***
 ## Data UI Widgets
 - **[CALENDAR](./Calendar)**
@@ -79,9 +76,9 @@
 - **[BIOMETRIC](./Biometrics)**
 - **[CAMERA](./Camera)**
   - **[DETECTOR/DETECT](./OCR)**
-- **[FILE(nf)](./Camera)**
+- **[FILE](./File)**
   - **[DETECTOR/DETECT](./OCR)**
-- **[TRANSFORM](./Calc)**
+- **[TRANSFORM](./Transforms)**
   - **[CALC](./Calc)**
   - **[FILTER](./Filter)**
   - **[PIVOT](./Pivot)**
@@ -101,7 +98,8 @@
 - **[STYLES](./Styles)**
 ***
 # System Processes
-- **[Postmaster](./Postmaster)** The posting process for online and offline work.
+- **[Postmaster](./Postmaster)** 
 ***
 # Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
+***
