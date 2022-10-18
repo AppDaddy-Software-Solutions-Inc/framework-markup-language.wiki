@@ -2,9 +2,12 @@
 
 - [Overview](#overview)
   - [Base Attributes](#base-attributes)
-  - [Static Databroker](#static-databroker)
-  - [Http Databrokers](#http-databrokers)
+  - [Static Databrokers](#static-databrokers)
+  - [Http Request Databrokers](#http-request-databrokers)
     - [Http Bindable properties](#http-bindable-properties)
+  - [TCP Databrokers](#tcp-databrokers)
+  - [Device Databrokers](#device-databrokers)
+  - [Media Detector Databrokers](#media-detector-databrokers)
 - [Brokers](#brokers)
   - [DATA](#data)
     - [Template Example](#template-example)
@@ -18,8 +21,8 @@
     - [Example](#example-3)
 
 ### Base Attributes
-| Name            | Type   | Req |
-|-----------------|--------|:---:|
+| Name            | Type       | Req |
+|-----------------|------------|:---:|
 | type            | String     | ✔️ |
 | timetolive      | String/Int |     |
 | timetoidle      | Int        |     |
@@ -30,11 +33,11 @@
 | maxrecords      | Int        |     |
 | root            | String     |     |
 
-### Static Databroker
+### Static Databrokers
 
 - [`DATA`](#data)
   
-### Http Databrokers
+### Http Request Databrokers
 
 - [`DELETE`](#delete)
 - [`GET`](#get)
@@ -47,10 +50,27 @@
 | statuscode      | Int    |
 | statusmessage   | String |
 
+### TCP Databrokers
+- [`MQTT`](#mqtt)
+- [`SOCKET`](#socket)
+  
+### Device Databrokers
+
+- [`CAMERA`](#camera)
+- [`FILE`](#file)
+- [`GPS`](#gps)
+- [`NFC`](#nfc)
+- [`BEACON`](#beacon)
+### Media Detector Databrokers
+
+- [`BARCODE`](#barcode)
+- [`BIOMETRICS`](#biometrics)
+- [`TEXT`](#text)
+
 ## Brokers
 ### DATA
 `DATA` is a static databroker, its useful for quick prototyping or to hold a list of data that multiple widgets may want to access to without having to go out to an interface.
-For example we could use the static data to populate a [`SELECT`](./Select) on smaller screens and a [`GRID`](./Grid) on larger screens without having to add each piece of data to each `OPTION`/`ITEM` in the `SELECT`/`GRID` respectively.
+For example we could use the static data to populate a [`SELECT`](./Select) on smaller screens and a [`GRID`](./Grid) on larger screens without having to add each piece of data to both `OPTION` & `ITEM` in the `SELECT` & `GRID` respectively.
 #### Template Example
 <details markdown="1">
   <summary>
