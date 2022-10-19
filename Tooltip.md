@@ -32,6 +32,8 @@ The [`TOOLTIP`](./Tooltip) wraps widget(s) and creates a mouseover area around i
 
 ## Examples
 
+###### (*fig. a*)
+A multiline [`TOOLTIP`] around an [`ICON`].   
 ```xml
 <TEMPLATE>
     <BOX width="300" height="300">
@@ -46,11 +48,9 @@ World">
 </TEMPLATE>
 
 ```
-###### (*fig. a*)
-A multiline [`TOOLTIP`] around an [`ICON`].   
 
-![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TOOLTIP-figa.png)
 ###### (*img. a*)
+![Tooltip Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TOOLTIP-figa.png)
 
 ### Other Widgets You May Find Useful:
 - [`ICON`](./Icon)
