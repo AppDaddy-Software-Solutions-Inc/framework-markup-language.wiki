@@ -1,35 +1,9 @@
 ***
 # Widgets
-## Layout Widgets
-* **[ANIMATE](./Animation)**
-* **[BOX](./Box)**
-* **[BUSY](./Busy)**
-* **[COLUMN/COL](./Column)**
-* **[EXPAND](./Expanded)**
-* **[FOOTER](./Footer)**
-* **[GRID](./Grid)**
-* **[HEADER](./Header)**
-* **[HTML](./HTML)**
-* **[ICON](./Icon)**
-* **[IMAGE/IMG](./Image)**
-* **[INCLUDE](./Include)**
-* **[IFRAME](./Iframe)**
-* **[LIST](./List)**
-* **[MENU](./Menu)**
-* **[PADDING/PAD](./Padding)**
-* **[PAGER](./Page)**
-* **[ROW](./Row)**
-* **[SPLITVIEW](./Splitview)**
-* **[STACK](./Stack)**
-* **[POSITION/POS](./Positioned)**
-* **[SPAN](./Span)**
-* **[TABVIEW](./Tabview)**
-* **[TEMPLATE](./Template)**
-* **[TEXT/TXT](./Text)**
-***
 ## Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON/BTN](./Button)**
+- **[CALENDAR](./Calendar)**
 - **[CAMERA](./Camera)**
 - **[CHECKBOX/CHECK](./Checkbox)**
 - **[DATEPICKER/DATE/TIME/DATETIME](./Datepicker)**
@@ -37,19 +11,47 @@
 - **[DRAWER](./Drawer)**
 - **[INPUT](./Input)**
 - **[GESTURE](./Link)**
-- **[MODAL](./Modal)**
 - **[POPOVER](./Popover)**
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
-- **[SCROLLER/SCROLL](./Scroller)**
 - **[SELECT](./Select)**
 - **[SWITCH](./Switch)**
 - **[SLIDER](./Slider)**
 - **[TOOLTIP/TIP](./Tooltip)**
 - **[TREEVIEW/TREE](./Tree)**
 ***
+## Display Widgets
+* **[ANIMATE](./Animation)**
+* **[BUSY](./Busy)**
+* **[HTML](./HTML)**
+* **[ICON](./Icon)**
+* **[IMAGE/IMG](./Image)**
+* **[TEXT/TXT](./Text)**
+  * **[SPAN](./Span)**
+***
+## Layout Widgets
+* **[BOX](./Box)**
+* **[COLUMN/COL](./Column)**
+* **[EXPAND](./Expanded)**
+* **[FOOTER](./Footer)**
+* **[GRID](./Grid)**
+* **[HEADER](./Header)**
+* **[INCLUDE](./Include)**
+* **[IFRAME](./Iframe)**
+* **[LIST](./List)**
+* **[MENU](./Menu)**
+- **[MODAL](./Modal)**
+* **[PADDING/PAD](./Padding)**
+* **[PAGER](./Page)**
+* **[ROW](./Row)**
+- **[SCROLLER/SCROLL](./Scroller)**
+* **[SPLITVIEW](./Splitview)**
+* **[STACK](./Stack)**
+* **[POSITION/POS](./Positioned)**
+* **[TABVIEW](./Tabview)**
+* **[TEMPLATE](./Template)**
+***
 ## Data UI Widgets
-- **[CALENDAR](./Calendar)**
 - **[CHART](./Chart)**
    - **[CHART AXIS](./Chart-Axis)**
    - **[CHART SERIES](./Chart-Series)**
@@ -61,6 +63,8 @@
   - **[CELL](./Cell)**
   - **[TABLEHEADER/TH](./Datacolumn)**
   - **[TABLEROW/TR](./Datarow)**
+- **[GRID](./Grid)**
+- **[LIST](./List)**
 ***
 ## Databrokers
 - **[DATA](./Databrokers#Data)**
@@ -89,10 +93,13 @@
 - **[Events](./Event)**
 - **[Evaluation](./Eval)**
 - **[Global Bindings](./Global-Bindings)**
+- **[Theme](./Theme)**
 ***
 # User Defined Documents
+- **[Authentication](./Authentication)**
 - **[Backend Server Configuration](./Backend-server-configuration)**
-- **[Theme](./Theme)**
+- **[Template](./Template)**
+- **[Widget](./Widget)**
 ***
 # System Processes
 - **[Postmaster](./Postmaster)** 
