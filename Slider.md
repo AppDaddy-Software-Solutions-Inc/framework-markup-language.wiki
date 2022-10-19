@@ -41,8 +41,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 
 ## Examples
 
-###### (*fig. a*)
-A multiline [`SLIDER`] around an [`ICON`].   
+###### (*fig. a*)   
 ```xml
 <T>
     <CENTER>
