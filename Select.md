@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded values of [`OPTION`] or populate from a [`DATABROKER`].
+The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `OPTION` values or populate a single `OPTION` from a Databroker.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -11,80 +11,105 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded va
 - [Attributes](#attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b)](#fig-b)
+				- [(*fig. b*)](#fig-b)
 				- [(*img. b*)](#img-b)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
--To create a selectable dropdown list for a user to choose values. This list can be searchable as well as take new values if `inputenabled` and `typeahead` attributes are true.
+- Allows a user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too.
 
 #### Ideals:
--When items are needed that retain a specific value.
-
--When items are needed to be viewed that can only be specific values.
+- Selection of one specified value.
 
 #### Restrictions:
-
+- If populating the `SELECT` from a Databroker using `data=` ensure to have exactly one `OPTION` child with bindings matching the data 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| Mandatory   | bool  | false     | If the FORM will alarm you if this value is empty upon submission. |
-| Visible   | bool  | true     | The visibility of the widget, if this is false the form will not submit the value unless `post` is set to true. |
-| editable    | bool   | true     | if you can change the vaue of the select. |
-| enabled   | bool   | true     | If the user can interact with the select. |
-| Inputenabled    | bool   | false     | Only works if `Typeahead` is set to true. The select will act like an input and accept non option values. |
-| Value   | String   | null     | The value of the Select on startup. |
-| defaultvalue   | String   | null     | The value of the SELECT if no value is entered upon posting. |
-| Width    | Int   | null     | The width of the select. The default is the size of the largest `OPTION` |
-| Onchange   | String   | null     | The EVENT string to be executed when the SELECT is changed. |
-| Post   | bool   | null     | If the document will post. True will post even when visibility is false, false will never post, null will post when visible. |
-| Typeahead  | bool   | null     | If the widget is searchable. |
-| Databroker | String   | null     | The databroker that populates the options. |
-| Addempty  | bool   | true     | If the SELECT will add an empty value at the start of the list when pulling values from a `DATABROKER`. |
+| id    | String   | null     | The id of the widget used for databinding. | |
+| value   | String   | null     | The value of the Select on startup. |
+| defaultvalue   | String   | null     | The value of the SELECT if no value is entered upon posting. | |
+| data | String   | null     | The databroker that populates the `OPTION` | |
+| width    | Int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
+| onchange   | String   | null     | The EVENT string to be executed when the SELECT is changed. | |
+| post   | bool   | null     | If the document will post. True will post even when visibility is false, false will never post, null will post when visible. | |
+| typeahead  | bool   | null     | If the `SELECT` is searchable by typing | |
+| inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |
+| addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Databroker |
+| editable    | bool   | true     | Can the user change the value of the select. | |
+| enabled   | bool   | true     | If the user can interact with the select. | |
+| mandatory   | bool  | false     | If true  `FORM`s will alarm you if this value is empty and prevent submission. | |
+| visible   | bool  | true     | The visibility of the widget, if this is false the form will not submit the value unless `post` is set to true. | |
 
 ## Examples
-
-```xml
-<TEMPLATE>
-
-		<DATABROKER id="site" autoexecute="true">
-			<URL>
-				<![CDATA[/api/query/sites]]>
-			</URL>
-		</DATABROKER>
-
-<PADDING all="20">
-<SELECT databroker="site" typeahead="true" post="true" width="300">
-	<OPTION value="{k}" label="{v}"/>
-</SELECT>
-</PADDING>
-
-</TEMPLATE>
-
-```
 ###### (*fig. a*)
-A SELECT returning databroker values that is searchable.
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SELECT-figa.png)
-###### (*img. a*)
-
+A `SELECT` populated with hardcoded `OPTION`s
 ```xml
-
-<PADDING all="20">
-<SELECT post="true">
-	<OPTION value="1" label="YES"/>
-	<OPTION value="2" label="NO"/>
-	<OPTION value="3" label="MAYBE"/>
-</SELECT>
-</PADDING>
+<T>
+    <ROW center="true">
+        <SELECT id="pineappleonpizza">
+            <OPTION value="true" label="Yes"/>
+            <OPTION value="false" label="No"/>
+        </SELECT>
+	</ROW>
+</T>
 ```
-###### (*fig. b)
-A `SELECT` with hardcoded `OPTION`s that is not searchable and its width to default.
+###### (*fig. b*)
+A `SELECT` populated by databroker values that is searchable
+```xml
+<T>
+    <ROW center="true">
+        <SELECT id="monthselector" data="MONTHS" typeahead="true">
+            <OPTION value="{data.month}" label="{data.month}"/>
+        </SELECT>
+	</ROW>
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SELECT-figb.png)
+	<DATA id="MONTHS" root="ROWS.ROW">
+        <VALUE>
+            <![CDATA[<ROWS>
+                <ROW>
+                    <month>January</month>
+                </ROW>
+                <ROW>
+                    <month>February</month>
+                </ROW>
+                <ROW>
+                    <month>March</month>
+                </ROW>
+                <ROW>
+                    <month>April</month>
+                </ROW>
+                <ROW>
+                    <month>May</month>
+                </ROW>
+                <ROW>
+                    <month>June</month>
+                </ROW>
+                <ROW>
+                    <month>July</month>
+                </ROW>
+                <ROW>
+                    <month>August</month>
+                </ROW>
+                <ROW>
+                    <month>September</month>
+                </ROW>
+                <ROW>
+                    <month>October</month>
+                </ROW>
+                <ROW>
+                    <month>November</month>
+                </ROW>
+                <ROW>
+                    <month>December</month>
+                </ROW>
+            </ROWS>]]>
+        </VALUE>
+    </DATA>
+</T>
+```
 ###### (*img. b*)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/select.png)
 
 ### Other Widgets You May Find Useful:
 - [`FORM``](./Form)
