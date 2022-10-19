@@ -16,7 +16,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- Use the slider in cases where a user needs to select a numeric amount but a dropdown [`SELECT`](./Select) containing all relevant values would be long/unnecessary. On the other hand if there are too many values within a Silder then a value [`INPUT`](./Input) would make more sense.  
+- Use the slider in cases where a user needs to select a numeric amount but a dropdown [`SELECT`](./Select) containing all relevant values would be long/unnecessary. On the other hand if there are too many values within a Slider consider a value [`INPUT`](./Input) instead.  
 
 #### Ideals:
 - Slider is great for smaller ranges and quick adjustments
