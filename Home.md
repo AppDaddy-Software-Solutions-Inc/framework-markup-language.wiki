@@ -18,4 +18,4 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * For a deeper dive into compiling and running the engine powering Flutter Markup Language, visit the **[Developer](./Developer)**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below.
+Don't know where to start? Check out both **[fml.dev](https://fml.dev/#get-started)** & **[About](./About)** and jump right in.

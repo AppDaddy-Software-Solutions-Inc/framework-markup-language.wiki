@@ -2,6 +2,7 @@
 - 🌐[fml.dev](https://fml.dev/)
 - 🏠[Home](./Home)
 - ℹ️[About](./About)
+- ❓[FAQ](./FAQ)
 
 # Templating Guides
 - *wip*
