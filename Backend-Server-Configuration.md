@@ -49,6 +49,7 @@ FML is backend independent, with a few very basic requirements needed for integr
 |`MIRROR_API` | (string, url) |  |
 |`REFRESH` | (bool) |  |
 |`UNAUTHORIZED_PAGE` | (string, url) |  |
+|`SHOW_HOME_PAGE_ON_REFRESH` | (bool) | if false, a browser refresh displays the home page. If omitted or true, it reloads the current page being refreshed |
 
 Example config for `fml.dev`
 ```xml
@@ -57,19 +58,23 @@ Example config for `fml.dev`
         <APPLICATION_NAME   value="Flutter Markup Language" />
         <COMPANY_NAME       value="AppDaddy" />
         <COMPANY_LOGO       value="resources/images/logo.png" />
-        <APP_ICON	 		value="resources/images/icon.png" />
+        <APP_ICON	    value="resources/images/icon.png" />
 		
-		<!-- Theme -->
-		<COLOR_SCHEME       value="lightblue" />
-		<BRIGHTNESS         value="light" /> <!-- dark/light/system/platform -->
-		<FONT               value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
+	<!-- Theme -->
+	<COLOR_SCHEME       value="lightblue" />
+	<BRIGHTNESS         value="light" /> <!-- dark/light/system/platform -->
+	<FONT               value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
+ 
+        <!-- Page Defaults -->
+	<DEFAULT_PAGE       value="templates/home.xml" />
+	<HOME_PAGE          value="templates/home.xml" />
+	<LOGIN_PAGE         value="templates/login.xml"/>
+	<UNAUTHORIZED_PAGE  value="templates/404.xml"/>
+	
+        <MIRROR_API         value="" />
+	<REFRESH            value="true"/>
 
-		<DEFAULT_PAGE       value="templates/home.xml" />
-		<HOME_PAGE          value="templates/home.xml" />
-		<LOGIN_PAGE         value="templates/login.xml"/>
-		<UNAUTHORIZED_PAGE  value="templates/404.xml"/>
-		<MIRROR_API         value="" />
-		<REFRESH            value="true"/>
+        <SHOW_HOME_PAGE_ON_REFRESH value="true"/>
     </CONFIG>
 </FML>
 ```
