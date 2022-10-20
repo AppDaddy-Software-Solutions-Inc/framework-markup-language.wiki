@@ -1,4 +1,3 @@
-***
 # Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
@@ -18,7 +17,6 @@
 - **[SWITCH](./Switch)**
 - **[SLIDER](./Slider)**
 - **[TOOLTIP/TIP](./Tooltip)**
-- **[TREEVIEW/TREE](./Tree)**
 
 ### Display Widgets
 - **[ANIMATE](./Animation)**
@@ -50,6 +48,7 @@
 - **[POSITION/POS](./Positioned)**
 - **[TABVIEW](./Tabview)**
 - **[TEMPLATE](./Template)**
+- **[TREEVIEW/TREE](./Treeview)**
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
@@ -68,7 +67,6 @@
 
 ### Utility Widgets
 - **[VARIABLE/VAR](./Varible)**
-***
 # Databrokers
 - **[DATA](./Databrokers#Data)**
 - **[DELETE](./Databrokers#Delete)**
@@ -91,22 +89,17 @@
   - **[FILTER](./Databrokers#Filter)**
   - **[PIVOT](./Databrokers#Pivot)**
   - **[SORT](./Databrokers#Sort)**
-***
 # Events and Bindings
 - **[Events](./Event)**
 - **[Evaluation](./Eval)**
 - **[Global Bindings](./Global-Bindings)**
 - **[Theme](./Theme)**
-***
 # User Defined Documents
 - **[Authentication](./Authentication)**
 - **[Backend Server Configuration](./Backend-server-configuration)**
 - **[Template](./Template)**
 - **[Widget](./Widget)**
-***
 # System Processes
 - **[Postmaster](./Postmaster)** 
-***
 # Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
-***
