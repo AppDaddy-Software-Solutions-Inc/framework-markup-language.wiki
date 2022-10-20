@@ -1,7 +1,9 @@
-# Templating Guides
+# Information
 - 🌐[fml.dev](https://fml.dev/)
 - 🏠[Home](./Home)
 - ℹ️[About](./About)
+
+# Templating Guides
 - *wip*
 
 # Events and Bindings

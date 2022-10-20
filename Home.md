@@ -6,11 +6,11 @@
 
 The [`FML`](https://fml.dev) package is a cross platform application building solution to create functional and aesthetic UI's tied together with powerful data-binding and manipulation.
 
-To get started using FML to build applications, see licensing information, and more, visit **[fml.dev](https://fml.dev/)**.
+To get started using Flutter Markup Language to build your own applications, see licensing information, and more, visit **[fml.dev](https://fml.dev/#get-started)**.
 
-For a functional overview of FML, visit the **[About](./About)** page.
+For a concise overview of Flutter Markup Language, visit the **[About](./About)** page.
 
-For a deeper dive into functionality for developers, visit the **[DevDocs](./DevDocs)**.
+For a deeper dive into compiling and running the engine powering Flutter Markup Language, visit the **[Developer](./Developer)**.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  For starting up applications and how-tos, links to [The Basics](#basics), [Widgets](#widgets), [Versions and Changelogs](#versions-and-changelog), and more can be found below.
 
