@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets. 
+The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links. 
 
 #### Table of Contents
 
@@ -9,74 +9,80 @@ The [`TREE`](./Tree) widget creates a nested list of clickable [NODE] widgets.
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Treeview and Node Attributes](#treeview-and-node-attributes)
+- [Node Exclusive Attributes](#node-exclusive-attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
+  - [Treeview example inside a Splitview opening tabs within a Tabview](#treeview-example-inside-a-splitview-opening-tabs-within-a-tabview)
   - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To house a list of nodes for user navigation.
+- Treeviews are best suited for displaying, compacting and organizing many static route destinations / complex navigation paths.
 
 #### Ideals:
 - As navigation aide for the user.
-- As an informational display when simple nested titles are needed. 
+- As a nested informational panel/display. 
+- Allows for condensing maybe options as well as expanding multiple options at once, a key difference between `TREEVIEW` and a collapsible `LIST` is that a collapsed list closes the open section when opening a new section.
 
 #### Restrictions:
-- If no navigation is needed, or the elements housed are a large number, consider using nested [`LIST`] widgets.
-- [`TREE`], if given a widget inside of a node, will override all default attributes to null.
-- Attributes on [`TREE`], like [`TABLE`], will cascade their values down each [`NODE`] in the [`TREE`] until overridden.
+- `TREEVIEW` may only contain `NODE`s as direct children.
+- `NODE`s can only be a child of a `TREEVIEW` or nested in another `NODE`
+- Attributes on `TREE` will cascade their values down each `NODE` in the `TREE` unless overridden.
+- If not using nested `NODE`s in the `TREEVIEW` use a `LIST` widget instead.
+- `TREEVIEW` is only intended to provide text and/or an icon to be clicked/tapped, for more customization use a `LIST`.
 
-## Attributes
+## Treeview and Node Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | String   | null   | The Id of the form used for databinding.  | . |
-| Visible | bool  | true | If the widget is visible.| |
-| expandedicon | String | null | The icon on each [`NODE`] if expanded == true.| |
-| icon | String | null | The icon on each [`NODE`] if expanded == false. | |
+| id  | String   | null   | The Id of the form used for databinding.  | . |
+| visible | bool  | true | If the widget is visible.| |
+| expandedicon | String | null | The icon on `NODE`(s) if expanded == true.| |
+| icon | String | null | The icon on `NODE`(s) if expanded == false. | |
 | color | String | true | The color of each `icon` and `expandedicon`.| |
 
+## Node Exclusive Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| label | String | null | The label on the node | ✔️ |
+| onclick | String | null | The [Events](./event) to be executed | ✔️ |
+| expanded | bool  | false | If the widget should be initially expanded or not| |
+
 ## Examples
-
+### Treeview example inside a Splitview opening tabs within a Tabview
 ```xml
-<TREE icon="folder" expandedicon="folder_open" color="blue">
-    <NODE label="System Maintenence">
-        <NODE label="User Lists">
-            <NODE label="User List Canada" icon="supervisor_account_outlined" expanded="false" onclick="open('USER01L-TREE?title=User List')"/>
-            <NODE label="USER01L" icon="supervisor_account_outlined" expanded="false" onclick="open('user01l?title=User List')"/>
-        </NODE>
-    </NODE>
-    <NODE label="Railcars" expanded="false">
-        <NODE label="Railcar List" icon="open_in_new" expanded="false" onclick="open('GRID-RAIL-1-TREE?title=Rail List')"/>
-    </NODE>
-    <NODE label="East Chicago Management">
-        <NODE label="Pre-loads" icon="open_in_new" expanded="false" onclick=""/>
-    </NODE>		
+<T>
+    <SPLITVIEW direction="horizontal" width="230">
+        <VIEW>
+            <TREE icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
+                <NODE label="Information Components" expanded="true">
+                    <NODE label="Text Attributes" >
+                        <NODE label="Demo All Text" onclick="open('/resources/demo/demo-text.xml?title=Text')" />
+                        <NODE label="Markdown" onclick="" />
+                        <NODE label="Font" onclick="" />
+                        <NODE label="Style" onclick="" />
+                    </NODE>
+                    <NODE label="Tooltip" onclick="open('/resources/demo/demo-tooltip.xml?title=Tooltip')" />
+                </NODE>
+                <NODE label="Input Types" expanded="true">
+                    <NODE label="Input" onclick="open('/resources/demo/demo-input.xml?title=Input')" />
+                </NODE>
+            </TREE>
+        </VIEW>
 
-    <NODE label="Truck list">
-        <NODE label="Truck List" icon="open_in_new" expanded="false" onclick="open('truck11l?title=Truck List')"/>
-    </NODE>				
-
-    <NODE label="Tickets">
-        <NODE label="Create a ticket" icon="open_in_new" expanded="false" onclick="open('TICK00A_SUPPORT?title=Create ticket')"/>
-    </NODE>	
-    <NODE label="Charts">
-        <NODE label="Bar" icon="stacked_bar_chart" expanded="false" onclick="open('testchart-bar?title=Bar Chart')"/>
-        <NODE label="Line" icon="stacked_line_chart" expanded="false" onclick="open('testchart-line?title=Line Chart')"/>
-        <NODE label="Pie" icon="pie_chart" expanded="false" onclick="open('testchart-xpie?title=Pie Chart')"/>
-        <NODE label="Combination" icon="waterfall_chart" expanded="false" onclick="open('testchart-combination?title=Combo Chart')"/>
-    </NODE>	
-    
-</TREE>
+        <VIEW>
+            <CONTAINER bordercolor="black">
+                <TABVIEW id="tv" tabbutton="true" tabbar="true" />
+            </CONTAINER>
+        </VIEW>
+    </SPLITVIEW>
+</T>
 ```
-###### (*fig. a*)
-A [`TREEVIEW`] with nested [`NODE`] widgets. 
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TREEVIEW-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/treeview-tabview.png)
 
-###### (*img. a*)
+
 
 ### Other Widgets You May Find Useful:
+- [`LIST`](./List)
 - [`TREEVIEW`](./Treeview)
 - [`SPLITVIEW`](./Splitview)
 
