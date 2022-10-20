@@ -14,13 +14,13 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-When you want to have multiple pages that a user can switch between without having to navigate. This can solve a lot of problems that occurs in regular navigation, such as if a user needed to go back in a normal navigation stack they would lose the context of the page they were on- with Tabview they can select the previous tab and then go back to the one they were on without either losing their state.
+When you want to have multiple pages that a user can switch between without having to navigate. This can solve a lot of roadblocks that occur with regular navigation, such as if a user needed to go back they would lose the context of the page they were on- with Tabview they can select the previous tab and then go back to the one they were on without either losing their state.
 
 #### Ideals:
-- Works best for non-flow based navigation.
-- Too many tabs doesn't work well for portrait screened devices. 
-- Works well with [`TREEVIEW`](./Treeview) and [`SPLITVIEW`](./Splitview)
-- The open() event will trigger the window to open in the [`TABVIEW`], if a [`TABVIEW`] is present in the template and modal is false. 
+- Avoid navigation situations that are procedural, Tabview does not enforce any navigation order.
+- Too many open tabs will be hard to navigate on portrait screened devices. 
+- Works well with [`TREEVIEW`](./Treeview) and [`SPLITVIEW`](./Splitview) to create easy to use dashboards like navigation
+- The open() event will trigger the window to open in the `TABVIEW`, if a `TABVIEW` is present in the template and modal is false. 
 
 #### Restrictions:
 - `TABVIEW` overrides regular navigation and `open()` [`EVENTS`](./Event) will open the page in a new tab within the `TABVIEW`.
@@ -30,8 +30,8 @@ When you want to have multiple pages that a user can switch between without havi
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | String   | null   | The Id of the form used for databinding.  |  |
-| Visible | bool  | true | If the widget is visible.| |
+| id  | String   | null   | The Id of the form used for databinding.  |  |
+| visible | bool  | true | If the widget is visible.| |
 | tabbar  | bool   | true   | Whether or not to show the tabs and tab bar  |  |
 | tabbutton | bool  | true | Whether or not to show a dropdown of all the tabs in a collapsable popover | |
 
