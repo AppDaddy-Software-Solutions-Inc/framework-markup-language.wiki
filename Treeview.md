@@ -50,7 +50,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 ### Treeview example inside a Splitview opening tabs within a Tabview
 ```xml
 <T>
-    <SPLITVIEW direction="horizontal" width="230">
+    <SPLITVIEW width="230">
         <VIEW>
             <TREE icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
                 <NODE label="Information Components" expanded="true">

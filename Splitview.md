@@ -42,7 +42,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 
 ```xml
 <BOX width="500" height="500">
-        <SPLITVIEW direction="horizontal" ratio=".70">
+        <SPLITVIEW ratio=".70">
             <VIEW>
                 <SCROLLER>
                     <COLUMN>
