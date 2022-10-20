@@ -41,7 +41,7 @@ When you want to have multiple pages that a user can switch between without havi
 <T>
     <SPLITVIEW width="230">
         <VIEW>
-            <TREE icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
+            <TREEVIEW icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
                 <NODE label="Information Components" expanded="true">
                     <NODE label="Text Attributes" >
                         <NODE label="Demo All Text" onclick="open('/resources/demo/demo-text.xml?title=Text')" />
@@ -54,7 +54,7 @@ When you want to have multiple pages that a user can switch between without havi
                 <NODE label="Input Types" expanded="true">
                     <NODE label="Input" onclick="open('/resources/demo/demo-input.xml?title=Input')" />
                 </NODE>
-            </TREE>
+            </TREEVIEW>
         </VIEW>
 
         <VIEW>
@@ -69,6 +69,6 @@ When you want to have multiple pages that a user can switch between without havi
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/treeview-tabview.png)
 
 ## Other Widgets You May Find Useful:
-- [`VIEW`](./View)
+- [`TREEVIEW`](./Treeview)
 - [`SPLITVIEW`](./Splitview)
 

@@ -52,7 +52,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 <T>
     <SPLITVIEW width="230">
         <VIEW>
-            <TREE icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
+            <TREEVIEW icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
                 <NODE label="Information Components" expanded="true">
                     <NODE label="Text Attributes" >
                         <NODE label="Demo All Text" onclick="open('/resources/demo/demo-text.xml?title=Text')" />
@@ -65,7 +65,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
                 <NODE label="Input Types" expanded="true">
                     <NODE label="Input" onclick="open('/resources/demo/demo-input.xml?title=Input')" />
                 </NODE>
-            </TREE>
+            </TREEVIEW>
         </VIEW>
 
         <VIEW>
@@ -83,6 +83,6 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 
 ## Other Widgets You May Find Useful:
 - [`LIST`](./List)
-- [`TREEVIEW`](./Treeview)
+- [`TABVIEW`](./Tabview)
 - [`SPLITVIEW`](./Splitview)
 

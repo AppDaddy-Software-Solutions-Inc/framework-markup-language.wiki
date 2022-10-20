@@ -16,15 +16,15 @@
 - **[SELECT](./Select)**
 - **[SWITCH](./Switch)**
 - **[SLIDER](./Slider)**
-- **[TOOLTIP/TIP](./Tooltip)**
+- **[TOOLTIP](./Tooltip)**
 
 ### Display Widgets
 - **[ANIMATE](./Animation)**
 - **[BUSY](./Busy)**
 - **[HTML](./HTML)**
 - **[ICON](./Icon)**
-- **[IMAGE/IMG](./Image)**
-- **[TEXT/TXT](./Text)**
+- **[IMAGE](./Image)**
+- **[TEXT](./Text)**
   - **[SPAN](./Span)**
 
 ### Layout Widgets
@@ -42,13 +42,13 @@
 - **[PADDING/PAD](./Padding)**
 - **[PAGER](./Page)**
 - **[ROW](./Row)**
-- **[SCROLLER/SCROLL](./Scroller)**
+- **[SCROLLER](./Scroller)**
 - **[SPLITVIEW](./Splitview)**
 - **[STACK](./Stack)**
-- **[POSITION/POS](./Positioned)**
+- **[POSITION](./Positioned)**
 - **[TABVIEW](./Tabview)**
 - **[TEMPLATE](./Template)**
-- **[TREEVIEW/TREE](./Treeview)**
+- **[TREEVIEW](./Treeview)**
 
 ### Data UI Widgets
 - **[CHART](./Chart)**

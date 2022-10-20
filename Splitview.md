@@ -6,12 +6,12 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-	- [Splitview showing scrollto() event integration between views](#splitview-showing-scrollto-event-integration-between-views)
-	- [Splitview containing a Treeview and a Tabview](#splitview-containing-a-treeview-and-a-tabview)
+  - [Splitview showing scrollto() event integration between views](#splitview-showing-scrollto-event-integration-between-views)
+  - [Splitview containing a Treeview and a Tabview](#splitview-containing-a-treeview-and-a-tabview)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -160,7 +160,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
     
             <VIEW>
                 <BOX expand="true" height="90%" color="#F8FBFC">
-                    <TREE icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
+                    <TREEVIEW icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
                         <NODE label="Scroll To Event" expanded="true">
                             <NODE label="Red" onclick="scrollto('red')" />
                             <NODE label="Pink" onclick="scrollto('pink')" />
@@ -173,7 +173,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
                             <NODE label="Orange" onclick="scrollto('orange')" />
                             <NODE label="Grey" onclick="scrollto('grey')" />
                         </NODE>
-                    </TREE>
+                    </TREEVIEW>
                 </BOX>
                 <BOX height="10%" color="#313131">
                     <CENTER>
