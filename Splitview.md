@@ -15,12 +15,13 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-Splitview serves as a powerful layout tool, (given enough horizontal space exists) allows users to adjust the size of and access two views side by side. In the [Examples](#examples) below you will see just some of ways to utilize this, the most powerful of which is combining a [`TREEVIEW`] and a [`TABVIEW`] as there is a lot of built in convenience to allow them to function and interact together without any special configuration.
+Splitview serves as a powerful layout tool, (given enough horizontal space exists) allows users to adjust the size of and access two views side by side. In the [examples](#examples) below you will see just some of ways to utilize this, the most powerful of which is combining a [`TREEVIEW`] and a [`TABVIEW`] as there is a lot of built in convenience to allow them to function and interact together without any special configuration.
 
 #### Ideals:
-- When a user could utilize two related views and they benefit from having control over the size ratio between them
+- When a user could utilize two related views and they benefit from having control over the size ratio between them.
 
 #### Restrictions:
+- The direct child of a `SPLITVIEW` ***must*** be a `<VIEW>`.
 - `SPLITVIEW` only supports two `VIEWS`.
 - `VIEWS` in `SPLITVIEW` will always be resizable based on ratio of one to the other. 
 - To designate each of the two views, we must use <`VIEW`> as a direct child of `SPLITVIEW`.
