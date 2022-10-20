@@ -44,7 +44,7 @@ The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as si
 </POSTBROKER> 
 
 <CARD width="100%">
-<CONTAINER height="80"/>
+<BOX height="80"/>
 
 		<SCRIBBLE id="sign"/>
 		<BUTTON label="Post" onclick="post('post')" color="grey"/>

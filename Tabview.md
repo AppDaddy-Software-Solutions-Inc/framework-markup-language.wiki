@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens other pages within it and dynamically creates tabs to view these pages. The [`TABVIEW`] has a `tabbutton` that shows the items in a collapsable [`POPOVER`] if they overflow the screen, or all items if the `tabbar` attribute is false. 
+The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a unique `FRAMEWORK` that opens other pages *within* it instead of a new page in the navigation stack.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,70 +10,63 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
+	- [Tabview example inside a Splitview opening tabs from a Treeview](#tabview-example-inside-a-splitview-opening-tabs-from-a-treeview)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To define a tab based navigation area.
+When you want to have multiple pages that a user can switch between without having to navigate. This can solve a lot of problems that occurs in regular navigation, such as if a user needed to go back in a normal navigation stack they would lose the context of the page they were on- with Tabview they can select the previous tab and then go back to the one they were on without either losing their state.
 
 #### Ideals:
-- As a secondary window or primary window for tab based navigation.
-- Works well with [`TREEVIEW`] and [`SPLITVIEW`]
+- Works best for non-flow based navigation.
+- Too many tabs doesn't work well for portrait screened devices. 
+- Works well with [`TREEVIEW`](./Treeview) and [`SPLITVIEW`](./Splitview)
 - The open() event will trigger the window to open in the [`TABVIEW`], if a [`TABVIEW`] is present in the template and modal is false. 
 
 #### Restrictions:
-- [`TABVIEW`] currently wont allow opening navigation within a single tab, it will open the page in a new tab within the [`TABVIEW`].
-- [`TAB`] widgets defined with [`TABVIEW`] will open automatically on startup.
+- `TABVIEW` overrides regular navigation and `open()` [`EVENTS`](./Event) will open the page in a new tab within the `TABVIEW`.
+- Having a lot of tabs open will use a lot of system resources.
+
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | String   | null   | The Id of the form used for databinding.  | . |
+| Id  | String   | null   | The Id of the form used for databinding.  |  |
 | Visible | bool  | true | If the widget is visible.| |
-| tabbar  | bool   | true   | Whether or not to show the tab bar.  | . |
-| tabbutton | bool  | true | Whether or not to show the dropdown tab button.| |
+| tabbar  | bool   | true   | Whether or not to show the tabs and tab bar  |  |
+| tabbutton | bool  | true | Whether or not to show a dropdown of all the tabs in a collapsable popover | |
 
 ## Examples
-
+### Tabview example inside a Splitview opening tabs from a Treeview
 ```xml
+<T>
+    <SPLITVIEW width="230">
+        <VIEW>
+            <TREE icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
+                <NODE label="Information Components" expanded="true">
+                    <NODE label="Text Attributes" >
+                        <NODE label="Demo All Text" onclick="open('/resources/demo/demo-text.xml?title=Text')" />
+                        <NODE label="Markdown" onclick="" />
+                        <NODE label="Font" onclick="" />
+                        <NODE label="Style" onclick="" />
+                    </NODE>
+                    <NODE label="Tooltip" onclick="open('/resources/demo/demo-tooltip.xml?title=Tooltip')" />
+                </NODE>
+                <NODE label="Input Types" expanded="true">
+                    <NODE label="Input" onclick="open('/resources/demo/demo-input.xml?title=Input')" />
+                </NODE>
+            </TREE>
+        </VIEW>
 
-<SPLITVIEW direction="horizontal" ratio=".18">
-	
-	<VIEW>
-	<CARD color="white" bordercolor="black">
-	<TREEVIEW>
-		<NODE label="System Maintenence">
-		<NODE label="Users">
-		<NODE label="User List Canada" expanded="false" onclick="open('USER01L-TREE?title=User List')"/>
-		</NODE>
-		</NODE>
-		<NODE label="Railcars" expanded="false">
-		<NODE label="Railcar List" expanded="false" onclick="open('GRID-RAIL-1-TREE?title=Rail List')"/>
-		</NODE>
-		<NODE label="East Chicago Management">
-		<NODE label="Pre-loads" expanded="false" onclick=""/>
-		</NODE>	
-	</TREEVIEW>	
-		</CARD>
-	</VIEW>
-	
-	<VIEW>
-	<CARD bordercolor="black">
-		<TABVIEW>
-
-			<TAB id="splash" url="SPLASH"/>
-		</TABVIEW>		
-	</CARD>
-	</VIEW>
-	
-</SPLITVIEW>
+        <VIEW>
+            <BOX>
+                <TABVIEW id="tv" tabbutton="true" tabbar="true" />
+            </BOX>
+        </VIEW>
+    </SPLITVIEW>
+</T>
 ```
-###### (*fig. a*)
-A [`TABVIEW`] with its [TAB] to be opened initially. The [`TABVIEW`] is nested within a [`SPLITVIEW`] that uses a [`TREEVIEW`] for navigation. 
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TABVIEW-figa.png)
-###### (*img. a*)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/treeview-tabview.png)
 
 ## Other Widgets You May Find Useful:
 - [`VIEW`](./View)

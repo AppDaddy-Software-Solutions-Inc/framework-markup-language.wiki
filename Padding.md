@@ -45,7 +45,7 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
 <TEMPLATE>
     <SHAPE color="yellow">
        <PADDING left="20">
-          <CONTAINER width="300" height="300">
+          <CONBOXTAINER width="300" height="300">
 	     <ROW valign="center" halign="start">
                 <COLUMN valign="center" halign="center">
                     <EXPANDED>
@@ -63,7 +63,7 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
                     </EXPANDED>
                 </COLUMN>
 	      </ROW>
-            </CONTAINER>
+            </CONBOXTAINER>
 	</PADDING>
      </SHAPE>
 </TEMPLATE>

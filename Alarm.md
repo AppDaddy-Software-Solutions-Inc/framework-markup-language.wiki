@@ -59,9 +59,9 @@ n/a
                 </INPUT>
                 <PADDING top="10" />
                 <VAR id="length" value="=length({input1})" />
-                <CONTAINER height="20" width="300">
+                <BOX height="20" width="300">
                     <TEXT size="12" weight="bold" color="orange" label="You need to enter a name longer than 1 character" visible="={input1.alarm} == 'namelength'" />
-                </CONTAINER>
+                </BOX>
             </BOX>
             <BOX color="#66356974" expand="false">
                 <TEXT size="12" weight="bold">Choose a primary office</TEXT>

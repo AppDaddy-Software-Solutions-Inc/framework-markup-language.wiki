@@ -54,7 +54,7 @@ Any
 #### Evenly Space
 ###### (*fig. 1*)
 ```xml
-<CONTAINER height="60" width="50%">
+<BOX height="60" width="50%">
 	<ROW valign="center">
 		<EXPANDED>
 			<BUTTON onclick="save()" color="transparent">
@@ -72,7 +72,7 @@ Any
 			</TOOLTIP>
 		</EXPANDED>
 	</ROW>
-</CONTAINER>
+</BOX>
 ```
 Visual comparison of above example with and without `EXPANDED` [(*img. 1*)](#img-1)
 
@@ -80,7 +80,7 @@ Visual comparison of above example with and without `EXPANDED` [(*img. 1*)](#img
 ###### (*fig. 2*)
 `flex` works as a cumulative ratio, by default all `EXPANDED` items have a flex value of 1 and therefore each item contributes to the total flex value. In the below example the flex ratio is 1/2/1:4 we have 3 `EXPANDED` flex children, 1/2/1 and a total combined flex value of :4. This means each flex is `100% / 4 = 25%` of the parent `ROW`. Item 1 is `1 * 25% = 25%`, Item 2 is `2 * 25% = 50%` and item 3 is `1 * 25% = 25%`. Thats 25%/50%/25%:100% of the parent `ROW`.
 ```xml
-<CONTAINER height="60" width="50%">
+<BOX height="60" width="50%">
 	<ROW valign="center">
 		<EXPANDED flex="1">
 			<BUTTON onclick="save()" color="transparent">
@@ -98,7 +98,7 @@ Visual comparison of above example with and without `EXPANDED` [(*img. 1*)](#img
 			</TOOLTIP>
 		</EXPANDED>
 	</ROW>
-</CONTAINER>
+</BOX>
 ```
 Visual breakdown of above example with `flex` 1/2/1:4 [(*img. 2*)](#img-2)
 
@@ -106,7 +106,7 @@ Visual breakdown of above example with `flex` 1/2/1:4 [(*img. 2*)](#img-2)
 ###### (*fig. 3*)
 You can also utilize `EXPANDED` to fill remaining space in a row, in the below example we only wrap the `ROW` child so that it expands as much as it can, pushing the children on either side to achieve a visually similar effect to a parent `ROW` with `halign="spacebetween"`. 
 ```xml
-<CONTAINER height="60" width="50%">
+<BOX height="60" width="50%">
 	<ROW valign="center">
 		<BUTTON onclick="save()" color="transparent">
 			<TOOLTIP text="Save">
@@ -120,7 +120,7 @@ You can also utilize `EXPANDED` to fill remaining space in a row, in the below e
 			<ICON size="60" icon="cancel" color="grey"/>
 		</TOOLTIP>
 	</ROW>
-</CONTAINER>
+</BOX>
 ```
 Visual example of using expanded to fill empty space in a row [(*img. 3*)](#img-3)
 

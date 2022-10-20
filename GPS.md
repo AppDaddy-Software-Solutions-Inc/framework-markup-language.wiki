@@ -34,7 +34,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 	<DATABROKER id="GPS" url="gps://localhost"/>
 
 <CARD width="100%">
-<CONTAINER height="80"/>
+<BOX height="80"/>
 
 		<TEXT label="Location Result: {GPS.latitude} {GPS.longitude} {GPS.altitude} {GPS.heading} {GPS.speed}" color="black" size="11"/>
 		<BUTTON label="Fire GPS" onclick="fire('GPS')" color="grey"/>

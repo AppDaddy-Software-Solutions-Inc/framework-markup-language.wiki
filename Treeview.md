@@ -69,9 +69,9 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
         </VIEW>
 
         <VIEW>
-            <CONTAINER bordercolor="black">
+            <BOX>
                 <TABVIEW id="tv" tabbutton="true" tabbar="true" />
-            </CONTAINER>
+            </BOX>
         </VIEW>
     </SPLITVIEW>
 </T>

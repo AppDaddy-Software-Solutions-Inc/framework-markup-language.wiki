@@ -35,7 +35,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
 <BOX>
 
-		<CONTAINER height="80" />
+		<BOX height="80" />
 		<TEXT label="Read Result: {DB1.serial}"  color="black" size="11"/>
 		<TEXT label="Read Result: {DB1.payload}" color="black" size="11"/>
 		<TEXT label="Read Result: {DB1.99}"      color="black" size="11"/>

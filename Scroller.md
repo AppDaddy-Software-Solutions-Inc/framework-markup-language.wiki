@@ -38,7 +38,7 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 
 ```xml
 <TEMPLATE>
-<CONTAINER width="200" height="30">
+<BOX width="200" height="30">
 <SCROLLER direction="horizontal">
 	<ROW>
 		<ICON color="black" icon="save"/>
@@ -50,7 +50,7 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 		<ICON color="orange" icon="save"/>
 	</ROW>
 </SCROLLER>
-</CONTAINER>
+</BOX>
 </TEMPLATE>
 ```
 ###### (*fig. a*)

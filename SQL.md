@@ -40,7 +40,7 @@ These are two sql urls on a postbroker and databroker, showing how to call the s
 <POSTBROKER id="delete" method="delete" url="sql://localhost?table=FORM&amp;key={key}"/>
 
 <LINK onclick="open('{key}')">
-<CONTAINER height="200" width="100%">
+<BOX height="200" width="100%">
 <ROW>
 <COLUMN>
 <!--These are the bindables on postmasters-->
@@ -62,7 +62,7 @@ These are two sql urls on a postbroker and databroker, showing how to call the s
 </BUTTON>
 
 </ROW>
-</CONTAINER>
+</BOX>
 </LINK>
 </ITEM>
 </LIST>
@@ -80,7 +80,7 @@ This is an example of the POST table within sql and its bindings.
 
 <!--This is the SQL query to open by form key, key is auto-assigned when a form is saved-->
 <LINK onclick="open('{key}')">
-<CONTAINER height="50" width="100%">
+<BOX height="50" width="100%">
 <ROW>
 <COLUMN>
 <TEXT value="{title}" color="{status}==1?'red':'black'"/> <!--TITLE is an input field added to this particular form, it is not generated-->
@@ -96,7 +96,7 @@ This is an example of the POST table within sql and its bindings.
 </BUTTON>
 
 </ROW>
-</CONTAINER>
+</BOX>
 </LINK>
 </ITEM>
 </LIST>
