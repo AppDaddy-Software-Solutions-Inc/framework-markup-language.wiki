@@ -1,10 +1,10 @@
 # Widgets
 ### Interactive Widgets
-- **[BREADCRUMB](./Breadcrumb)**
-- **[BUTTON/BTN](./Button)**
+- [BREADCRUMB](./Breadcrumb)
+- **[BUTTON](./Button)**
 - **[CALENDAR](./Calendar)**
 - **[CAMERA](./Camera)**
-- **[CHECKBOX/CHECK](./Checkbox)**
+- **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER/DATE/TIME/DATETIME](./Datepicker)**
 - **[DRAG/DROP](./Drag-&-Drop)**
 - **[DRAWER](./Drawer)**
@@ -29,7 +29,7 @@
 
 ### Layout Widgets
 - **[BOX](./Box)**
-- **[COLUMN/COL](./Column)**
+- **[COLUMN](./Column)**
 - **[EXPAND](./Expanded)**
 - **[FOOTER](./Footer)**
 - **[GRID](./Grid)**
@@ -39,7 +39,7 @@
 - **[LIST](./List)**
 - **[MENU](./Menu)**
 - **[MODAL](./Modal)**
-- **[PADDING/PAD](./Padding)**
+- **[PADDING](./Padding)**
 - **[PAGER](./Page)**
 - **[ROW](./Row)**
 - **[SCROLLER](./Scroller)**
@@ -60,8 +60,8 @@
   - **[PIN](./Location)**
 - **[TABLE](./Table)**
   - **[CELL](./Cell)**
-  - **[TABLEHEADER/TH](./Datacolumn)**
-  - **[TABLEROW/TR](./Datarow)**
+  - **[TABLEHEADER](./Datacolumn)**
+  - **[TABLEROW](./Datarow)**
 - **[GRID](./Grid)**
 - **[LIST](./List)**
 
