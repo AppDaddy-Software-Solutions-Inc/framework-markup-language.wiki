@@ -52,6 +52,6 @@ World">
 ###### (*img. a*)
 ![Tooltip Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TOOLTIP-figa.png)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`ICON`](./Icon)
 

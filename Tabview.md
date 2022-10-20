@@ -75,7 +75,7 @@ A [`TABVIEW`] with its [TAB] to be opened initially. The [`TABVIEW`] is nested w
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TABVIEW-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`VIEW`](./View)
 - [`SPLITVIEW`](./Splitview)
 

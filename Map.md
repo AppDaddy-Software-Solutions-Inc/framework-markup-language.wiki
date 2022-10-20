@@ -100,7 +100,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 ###### (*fig. b*)
 An alternate template assigning a single marker to all [`LOCATIONS`](./Locations) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databrokers](./Databrokers)
 

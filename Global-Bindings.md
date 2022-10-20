@@ -57,7 +57,7 @@ To access variables defined by the software.
 ###### (*fig. a*)
 Will return the platform the software is running on.   
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Location](./Location)
 - [Databrokers](./Databrokers)
 

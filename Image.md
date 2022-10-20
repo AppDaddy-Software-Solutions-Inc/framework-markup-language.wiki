@@ -55,6 +55,6 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 ###### (*fig. a*)
 An [`IMAGE`] with a set `height` and a `fit` that compliments it.   
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
 

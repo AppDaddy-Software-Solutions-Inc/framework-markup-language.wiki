@@ -81,7 +81,7 @@ A [`FOOTER`] with databindings to create pagination for an api based [`TABLE`] p
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FOOTER-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`HEADER``](./Header)
 - [Databrokers](./Databrokers)
 

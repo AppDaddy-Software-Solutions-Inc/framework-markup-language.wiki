@@ -109,7 +109,7 @@ For further explanation see, [Layout Basics](./Layout-Basics)
 ![Column Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ROW-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
 - [`COLUMN`](./Column)
 

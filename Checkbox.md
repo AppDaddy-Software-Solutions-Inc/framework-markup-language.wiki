@@ -61,7 +61,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 
 ---
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Radio](./Radio)
 - [Select](./Select)
 - [Form](./Form)

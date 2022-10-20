@@ -59,6 +59,6 @@ A [SCRIBBLE] widget with a posting body.
 ![Example]()
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`FORM``](./Form)
 

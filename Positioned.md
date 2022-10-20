@@ -69,7 +69,7 @@ A link navigating to an internal `url`, openining the page as a part of the curr
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/POSITIONED-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`STACK`](./Stack)
 - [`BOX`](./Box)
 

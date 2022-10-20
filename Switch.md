@@ -40,5 +40,5 @@ Bind to the value directly by the id `sw` or do `sw.value` to determine the `SWI
 
 ![Off](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/switchoff.png) ![On](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/switchon.png)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [BUTTON](./Button)

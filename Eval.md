@@ -119,6 +119,6 @@ An `eval` setting the texts color to green using `contains()` if the input varia
 ###### (*fig. e*)
 An `eval` with a `substring()` returning the word 'There'. 
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
 

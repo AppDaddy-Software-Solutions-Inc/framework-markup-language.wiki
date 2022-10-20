@@ -15,14 +15,13 @@ The `POST` widget contains a posting URL and builds a posting body to send data 
 				- [(*fig. b*)](#fig-b)
 				- [(*fig. c*)](#fig-c)
 				- [(*fig. d*)](#fig-d)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 - [Properties](#properties-1)
 - [Examples](#examples-1)
 				- [(*fig. a*)](#fig-a-1)
 				- [(*fig. b*)](#fig-b-1)
 				- [(*fig. c*)](#fig-c-1)
 				- [(*fig. d*)](#fig-d-1)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful-1)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The `POST` widget is used to automatically build a posting body within A [`FORM`] using id's, or manually inside of the framework if a `body` is specified. `POST`, like `GET`, will also create a response body that is bindable.
@@ -135,8 +134,6 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
-### Other Widgets You May Find Useful:
-- [Databrokers](./Databrokers)
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -224,6 +221,6 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
 

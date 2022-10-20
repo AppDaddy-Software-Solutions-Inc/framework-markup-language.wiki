@@ -59,6 +59,6 @@ A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`
 ![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SCROLLER-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
 

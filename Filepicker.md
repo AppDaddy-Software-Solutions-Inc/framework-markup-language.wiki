@@ -79,6 +79,6 @@ An example of [`FILEPICKER`](./Filepicker) with 3 files tied to a postbroker.
 ![Filepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ATTACHMENT-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
 

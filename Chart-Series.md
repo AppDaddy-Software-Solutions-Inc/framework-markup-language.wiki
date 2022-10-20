@@ -192,7 +192,7 @@ The [`SERIES`](./Chart-Series) outputs a dataset plotting its X and Y data point
 ```
 -----
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [CHART](./Chart)
 - [XAXIS](./Chart-Axis)
 - [YAXIS](./Chart-Axis)

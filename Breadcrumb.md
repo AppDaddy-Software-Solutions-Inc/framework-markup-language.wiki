@@ -43,7 +43,7 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 </FMLTEMPLATE>
 ```
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`HEADER`](./Header)
 - [`FOOTER`](./Footer)
 

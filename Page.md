@@ -66,7 +66,7 @@ A [`FORM`] with multiple [PAGE] widgets and a button that calls the second page.
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PAGE-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
 - [`PAGER`](./Pager)
 

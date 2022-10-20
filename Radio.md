@@ -53,7 +53,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single choice from a nu
 
 ---
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Checkbox](./Checkbox)
 - [Select](./Select)
 - [Form](./Form)

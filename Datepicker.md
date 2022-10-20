@@ -52,6 +52,6 @@ A [`DATEPICKER`] that is opened.
 ![Datepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
 

@@ -86,7 +86,7 @@ A [`FORM`] with fields and an alert when the form completes.
 ###### (*fig. b*)
 An example of checking and setting the `dirty` property on a form and firing the broker to refresh the data.
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
 - [`POST`](./Post)
 - [`CHECKBOX`](./Checkbox)

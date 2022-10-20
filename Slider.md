@@ -56,7 +56,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 ###### (*img. a*)
 ![Slider Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/slider.png)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`SELECT`](./Select)
 - [`INPUT`](./Input)
 - [`VAR`](./Variable)

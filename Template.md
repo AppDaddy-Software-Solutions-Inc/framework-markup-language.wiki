@@ -59,6 +59,6 @@ A [`FRAMEWORK`] with an Onstart to open a second [`FRAMEWORK`] as a modal.
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FRAMEWORK-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
 

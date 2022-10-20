@@ -13,7 +13,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 - [Node Exclusive Attributes](#node-exclusive-attributes)
 - [Examples](#examples)
   - [Treeview example inside a Splitview opening tabs within a Tabview](#treeview-example-inside-a-splitview-opening-tabs-within-a-tabview)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - Treeviews are best suited for displaying, compacting and organizing many static route destinations / complex navigation paths.
@@ -81,7 +81,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 
 
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`LIST`](./List)
 - [`TREEVIEW`](./Treeview)
 - [`SPLITVIEW`](./Splitview)

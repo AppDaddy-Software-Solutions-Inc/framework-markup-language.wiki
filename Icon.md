@@ -44,7 +44,7 @@ An [`ICON`] inside of a [`BUTTON`].
 ![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 ###### (*img. a*)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
 - [`BUTTON`](./Button)
 

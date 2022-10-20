@@ -59,7 +59,7 @@ A `VAR` setting itself based on an incoming value and passing that value to an i
 </TMPL8>
 ```
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [Databinding](./Databinding-Basics)
 - [`Events`](./Event)
 - [`LIST`](./List)

@@ -67,7 +67,7 @@ Input `Code` Widget
 A brief comment on the code / image displayed, with the figure number above for reference purposes. 
 -->
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [A Link To Associated `WIDGET`]()
 - [A Link To Associated Documentation]()
 

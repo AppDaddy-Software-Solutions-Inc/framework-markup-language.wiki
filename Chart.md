@@ -56,6 +56,6 @@ You can also bind to the selected series id with the data field key: `series` ex
 ## Examples
 See [`SERIES`](./Chart-Series#examples) for examples.
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [XAXIS/YAXIS](./Chart-Axis)
 - [SERIES](./Chart-Series)
