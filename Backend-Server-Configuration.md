@@ -58,7 +58,7 @@ Example config for `fml.dev`
         <APPLICATION_NAME   value="Flutter Markup Language" />
         <COMPANY_NAME       value="AppDaddy" />
         <COMPANY_LOGO       value="resources/images/logo.png" />
-        <APP_ICON	 		value="resources/images/icon.png" />
+        <APP_ICON	    value="resources/images/icon.png" />
 		
 	<!-- Theme -->
 	<COLOR_SCHEME       value="lightblue" />
