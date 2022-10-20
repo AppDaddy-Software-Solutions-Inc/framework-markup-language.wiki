@@ -1,6 +1,6 @@
 ## Developer Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the [`Flutter Markup Language`](./DevDocs) Developer wiki! Here you can find specific documentation and examples outlining `Flutter Markup Language's` developer environment. If you are looking to simply use `Flutter Markup Language` to build your own application, please [**`Visit The Language Wiki`**](./Home).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the Flutter Markup Language Developer wiki! Here you can find specific documentation and examples outlining `Flutter Markup Language's` developer environment. If you are looking to simply use `Flutter Markup Language` to build your own application, please [**`Visit The Language Wiki`**](./Home).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Flutter Markup Language is kept up to date with Flutter Releases as well as converted to Dart's nullsafe language feature as of version 0.9.51, built using Flutter version 3.3.3.
 
