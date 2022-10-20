@@ -1,6 +1,6 @@
 ***
 # Widgets
-## Interactive Widgets
+### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON/BTN](./Button)**
 - **[CALENDAR](./Calendar)**
@@ -20,7 +20,7 @@
 - **[TOOLTIP/TIP](./Tooltip)**
 - **[TREEVIEW/TREE](./Tree)**
 ***
-## Display Widgets
+### Display Widgets
 * **[ANIMATE](./Animation)**
 * **[BUSY](./Busy)**
 * **[HTML](./HTML)**
@@ -29,7 +29,7 @@
 * **[TEXT/TXT](./Text)**
   * **[SPAN](./Span)**
 ***
-## Layout Widgets
+### Layout Widgets
 * **[BOX](./Box)**
 * **[COLUMN/COL](./Column)**
 * **[EXPAND](./Expanded)**
@@ -51,7 +51,7 @@
 * **[TABVIEW](./Tabview)**
 * **[TEMPLATE](./Template)**
 ***
-## Data UI Widgets
+### Data UI Widgets
 - **[CHART](./Chart)**
    - **[CHART AXIS](./Chart-Axis)**
    - **[CHART SERIES](./Chart-Series)**
@@ -66,7 +66,7 @@
 - **[GRID](./Grid)**
 - **[LIST](./List)**
 ***
-## Utility Widgets
+### Utility Widgets
 - **[VARIABLE/VAR](./Varible)**
 ***
 # Databrokers
