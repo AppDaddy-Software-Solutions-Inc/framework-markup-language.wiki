@@ -19,7 +19,7 @@ When you want to have multiple pages that a user can switch between without havi
 #### Ideals:
 - Avoid navigation situations that are procedural, Tabview does not enforce any navigation order.
 - Too many open tabs will be hard to navigate on portrait screened devices. 
-- Works well with [`TREEVIEW`](./Treeview) and [`SPLITVIEW`](./Splitview) to create easy to use dashboards like navigation
+- Works well with [`TREEVIEW`](./Treeview) and [`SPLITVIEW`](./Splitview) to create easy to use dashboards like navigation.
 - The open() event will trigger the window to open in the `TABVIEW`, if a `TABVIEW` is present in the template and modal is false. 
 
 #### Restrictions:
@@ -30,8 +30,8 @@ When you want to have multiple pages that a user can switch between without havi
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | String   | null   | The Id of the form used for databinding.  |  |
-| visible | bool  | true | If the widget is visible.| |
+| id  | String   | null   | The Id of the form used for databinding  |  |
+| visible | bool  | true | If the widget is visible | |
 | tabbar  | bool   | true   | Whether or not to show the tabs and tab bar  |  |
 | tabbutton | bool  | true | Whether or not to show a dropdown of all the tabs in a collapsable popover | |
 
