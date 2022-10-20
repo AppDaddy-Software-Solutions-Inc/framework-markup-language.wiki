@@ -19,7 +19,7 @@
 - **[SLIDER](./Slider)**
 - **[TOOLTIP/TIP](./Tooltip)**
 - **[TREEVIEW/TREE](./Tree)**
-***
+
 ### Display Widgets
 * **[ANIMATE](./Animation)**
 * **[BUSY](./Busy)**
@@ -28,7 +28,7 @@
 * **[IMAGE/IMG](./Image)**
 * **[TEXT/TXT](./Text)**
   * **[SPAN](./Span)**
-***
+
 ### Layout Widgets
 * **[BOX](./Box)**
 * **[COLUMN/COL](./Column)**
@@ -50,7 +50,7 @@
 * **[POSITION/POS](./Positioned)**
 * **[TABVIEW](./Tabview)**
 * **[TEMPLATE](./Template)**
-***
+
 ### Data UI Widgets
 - **[CHART](./Chart)**
    - **[CHART AXIS](./Chart-Axis)**
@@ -65,7 +65,7 @@
   - **[TABLEROW/TR](./Datarow)**
 - **[GRID](./Grid)**
 - **[LIST](./List)**
-***
+
 ### Utility Widgets
 - **[VARIABLE/VAR](./Varible)**
 ***
