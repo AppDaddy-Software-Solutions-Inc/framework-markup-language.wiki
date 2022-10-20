@@ -10,9 +10,9 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-		- [**Splitview showing scrollto() event integration between views**](#splitview-showing-scrollto-event-integration-between-views)
-		- [**Splitview containing a Treeview and a Tabview**](#splitview-containing-a-treeview-and-a-tabview)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+	- [**Splitview showing scrollto() event integration between views**](#splitview-showing-scrollto-event-integration-between-views)
+	- [**Splitview containing a Treeview and a Tabview**](#splitview-containing-a-treeview-and-a-tabview)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 Splitview serves as a powerful layout tool, (given enough horizontal space exists) allows users to adjust the size of and access two views side by side. In the [Examples](#examples) below you will see just some of ways to utilize this, the most powerful of which is combining a [`TREEVIEW`] and a [`TABVIEW`] as there is a lot of built in convenience to allow them to function and interact together without any special configuration.
@@ -35,7 +35,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 
 ## Examples
 
-#### **Splitview showing scrollto() event integration between views**
+### **Splitview showing scrollto() event integration between views**
 ![Splitview scrollto() Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-scrollto.gif)
 <details><summary>Show Splitview Scrolling Template</summary>
 
@@ -186,10 +186,10 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 
 </details>
 
-#### **Splitview containing a Treeview and a Tabview**
+### **Splitview containing a Treeview and a Tabview**
 ![Splitview Treeview/Tabview Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-tabview.png)
 
-### Other Widgets You May Find Useful:
+## Other Widgets You May Find Useful:
 - [`TREEVIEW`](./Treeview)
 - [`TABVIEW`](./Tabview)
 - [Databrokers](./Databrokers)
