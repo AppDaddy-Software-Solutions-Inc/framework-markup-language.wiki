@@ -1,3 +1,23 @@
+# Templating Guides
+- 🌐[fml.dev](https://fml.dev/)
+- 🏠[Home](./Home)
+- ℹ️[About](./About)
+- *wip*
+
+# Events and Bindings
+- [Events](./Event)
+- [Evaluation](./Eval)
+- [Global Bindings](./Global-Bindings)
+- [Theme](./Theme)
+# Backend Configurations
+- [Authentication](./Authentication)
+- [Backend Server Configuration](./Backend-server-configuration)
+- [Template](./Template)
+- [Widget](./Widget)
+- [Postmaster](./Postmaster)
+- [Logs](./Logs)
+# Versions and Changelog
+- [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
 # Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
@@ -89,17 +109,3 @@
   - **[FILTER](./Databrokers#Filter)**
   - **[PIVOT](./Databrokers#Pivot)**
   - **[SORT](./Databrokers#Sort)**
-# Events and Bindings
-- [Events](./Event)
-- [Evaluation](./Eval)
-- [Global Bindings](./Global-Bindings)
-- [Theme](./Theme)
-# User Defined Documents
-- [Authentication](./Authentication)
-- [Backend Server Configuration](./Backend-server-configuration)
-- [Template](./Template)
-- [Widget](./Widget)
-# System Processes
-- [Postmaster](./Postmaster)
-# Versions and Changelog
-- [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
