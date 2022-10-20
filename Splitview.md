@@ -33,9 +33,10 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 | visible | bool  | true | If the widget is visible.| |
 
 ## Examples
-<details><summary>Show Template</summary>
 
 ![Splitview scrollto() Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-scrollto.gif)
+<details><summary>Show Template</summary>
+
 ```xml
 <CONTAINER width="500" height="500">
 	<SPLITVIEW direction="horizontal" width="230" ratio=".18">
@@ -252,7 +253,8 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 	</SPLITVIEW>
 </CONTAINER>
 ```
-</summary>
+
+</details>
 
 ###### (*Splitview containing a Treeview and a Tabview*)
 ![Splitview Treeview/Tabview Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-tabview.png)
