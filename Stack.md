@@ -12,7 +12,7 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To create an overlay of widgets.

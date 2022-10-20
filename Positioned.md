@@ -12,7 +12,7 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To position widgets.

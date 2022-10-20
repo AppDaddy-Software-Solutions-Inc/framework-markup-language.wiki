@@ -12,7 +12,7 @@ The [`TEMPLATE`](./Template) widget is the outermost widget that defines your pa
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To house the internals of a single template.

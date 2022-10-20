@@ -13,7 +13,7 @@ The [`ROW`](./Row) widget returns a row with infinite width in the x direction. 
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 A [`ROW`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 

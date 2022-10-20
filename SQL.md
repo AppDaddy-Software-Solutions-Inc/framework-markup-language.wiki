@@ -5,12 +5,8 @@ The [`LOCAL`](./Filter) Data Widget is returns the locally stored database. This
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
+- [Bindings](#bindings)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage

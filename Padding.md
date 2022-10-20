@@ -12,7 +12,7 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. b*)](#img-b)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To create space around the edges of its child as an offset or margin after the `gross positioning` widgets have been used.

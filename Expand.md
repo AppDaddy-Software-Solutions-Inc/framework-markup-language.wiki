@@ -20,7 +20,7 @@
 				- [(*img. 1*)](#img-1)
 				- [(*img. 2*)](#img-2)
 				- [(*img. 3*)](#img-3)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`EXPANDED`](./Expanded) widget is used as a direct child of either [`ROW`](./Row) or [`COLUMN`](./Column) and to equalize the space children take up and to match the parent's size. 

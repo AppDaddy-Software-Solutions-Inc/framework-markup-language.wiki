@@ -15,7 +15,7 @@ The `GET` widget grabs data packets from a REST Api's url, and creates response 
 				- [(*img. a*)](#img-a)
 				- [(*fig. b*)](#fig-b)
 				- [(*fig. c*)](#fig-c)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  

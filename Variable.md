@@ -12,7 +12,7 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - For repeated values within the template, such as a color applied to all buttons.

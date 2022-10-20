@@ -15,7 +15,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 				- [** `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
 - [Examples](#examples)
 				- [(*a basic box with a border*)](#a-basic-box-with-a-border)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 - [Examples](#examples)
 	

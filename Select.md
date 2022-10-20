@@ -6,14 +6,14 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `O
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+        - [(*fig. a*)](#fig-a)
+        - [(*fig. b*)](#fig-b)
+        - [(*img. b*)](#img-b)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - Allows a user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too.

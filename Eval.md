@@ -16,7 +16,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 				- [(*fig. c*)](#fig-c)
 				- [(*fig. d*)](#fig-d)
 				- [(*fig. e*)](#fig-e)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To evaluate an expression.

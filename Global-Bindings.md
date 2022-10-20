@@ -9,7 +9,7 @@ The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are re
 - [CLOCK Types](#clock-types)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 To access variables defined by the software.

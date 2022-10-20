@@ -12,7 +12,7 @@ The [`TABVIEW`](./Tabview) widget creates a seperate [`FRAMEWORK`] that opens ot
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To define a tab based navigation area.

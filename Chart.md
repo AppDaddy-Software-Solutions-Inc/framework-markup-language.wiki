@@ -9,7 +9,7 @@ The [`CHART`](./Chart) framework element displays a graphical representation of 
 - [Widget Attributes](#widget-attributes)
 - [DataPoint Selection Binding](#datapoint-selection-binding)
 - [Examples](#examples)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`CHART`](./Chart) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](./Stack) so you can place widgets on a overlay layer using [`POSITIONED`](./Positioned) wrapper from within `<CHART />` tags. [(*fig. b*)](#fig-b)

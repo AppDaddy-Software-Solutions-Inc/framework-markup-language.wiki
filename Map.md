@@ -5,14 +5,16 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Map Attributes](#mapattributes)
-- [Usage](#Usage)
-  - [Ideals](#ideals)
-  - [Restrictions](#restrictions)
-- [Examples](#examples) 
-  - [fig. a](#figa) 
-  - [img. a](#imga) 
-  - [fig. b](#figb)
+- [Overview](#overview)
+- [Usage](#usage)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Map Attributes](#map-attributes)
+- [Examples](#examples)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
+				- [(*fig. b*)](#fig-b)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 

@@ -14,7 +14,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
 				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To designate a postable area.

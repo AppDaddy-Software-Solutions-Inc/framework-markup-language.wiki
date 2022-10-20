@@ -12,7 +12,7 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To position widgets at the bottom of the page.

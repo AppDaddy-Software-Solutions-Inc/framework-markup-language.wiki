@@ -15,7 +15,7 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
         - [(*Fig. a*)](#fig-a)
         - [(*Fig. b*)](#fig-b)
         - [(*Fig. c*)](#fig-c)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 

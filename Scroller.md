@@ -12,7 +12,7 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To allow an area to become scrollable.

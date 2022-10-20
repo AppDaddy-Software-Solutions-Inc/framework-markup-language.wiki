@@ -27,7 +27,7 @@
 - [Examples](#examples)
         - [(*fig. b*)](#fig-b)
         - [(*fig. b*)](#fig-b-1)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 Databinding is used to miniplate the UI and associated data.

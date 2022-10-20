@@ -10,7 +10,7 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
 - [Breadcrumb Attributes](#breadcrumb-attributes)
 - [Examples](#examples)
         - [(*Basic Breadcrumb*)](#basic-breadcrumb)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.

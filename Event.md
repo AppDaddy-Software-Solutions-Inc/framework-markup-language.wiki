@@ -11,7 +11,7 @@ The [`EVENT`](./Event)s are positional arguments that can be chained together an
 - [Event Types](#event-types)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 To manipulate custom behavior and data dynamically within the system.

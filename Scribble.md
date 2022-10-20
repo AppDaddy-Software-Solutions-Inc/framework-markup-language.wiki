@@ -12,7 +12,7 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as signatures on mobile.  

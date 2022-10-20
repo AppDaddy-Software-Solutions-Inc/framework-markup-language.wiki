@@ -10,7 +10,7 @@ The [`SPAN`](./Span) widget allows TEXT widgets to concatinate together in one s
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To use multiple text widgets with their individual styling as one paragraph.

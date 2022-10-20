@@ -11,7 +11,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 - [Attributes](#attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To display an image.

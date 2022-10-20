@@ -12,7 +12,7 @@ The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To group form fields in useable chunks for a [`FORM`].

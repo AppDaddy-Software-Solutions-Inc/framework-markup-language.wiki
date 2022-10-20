@@ -12,7 +12,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To allow a user to pick a date using the calendar.

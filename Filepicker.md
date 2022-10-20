@@ -11,7 +11,7 @@ The [`FILEPICKER`](./Filepicker) widget displays a clickable [`BUTTON`](./Button
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 Anywhere the user needs to choose a file.

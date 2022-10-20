@@ -13,7 +13,7 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
 				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To position widgets at the top of the page.

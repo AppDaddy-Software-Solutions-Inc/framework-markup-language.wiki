@@ -11,7 +11,7 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
     - [Children:](#children)
 - [Checkbox Attributes](#checkbox-attributes)
 - [Examples](#examples)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variable number of options.

@@ -7,7 +7,7 @@ The [`SWITCH`](./Switch) is a really simple animated switch button that holds a 
 		- [Restrictions:](#restrictions)
 - [Widget Attributes](#widget-attributes)
 - [Example](#example)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.

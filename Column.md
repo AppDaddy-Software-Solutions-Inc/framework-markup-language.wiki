@@ -13,7 +13,7 @@ The `COLUMN/COL` widget returns a column that lays its children out vertically. 
 - [Secondary Attributes](#secondary-attributes)
 - [Examples](#examples)
         - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 A `COL` is best used to position multiple children in a vertical orientation for layout purposes.

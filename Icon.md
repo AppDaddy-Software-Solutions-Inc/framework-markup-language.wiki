@@ -12,7 +12,7 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 -To display a simple graphic for visual UI.

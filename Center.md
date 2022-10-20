@@ -12,7 +12,7 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 [`CENTER`](./Center) is best used to center a single child within its parent.

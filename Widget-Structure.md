@@ -19,7 +19,7 @@
         - [(*fig. a*)](#fig-a)
         - [(*fig. a*)](#fig-a-1)
         - [(*fig. b*)](#fig-b)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The WIDGET is used in conjunction with other widgets and its own attributes to build the UI.

@@ -12,7 +12,7 @@
 - [Widget Parameters](#widget-parameters)
 - [Examples](#examples)
         - [Form with 3 fields checking the length of an input and for unique selections](#form-with-3-fields-checking-the-length-of-an-input-and-for-unique-selections)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
    
 ## Usage

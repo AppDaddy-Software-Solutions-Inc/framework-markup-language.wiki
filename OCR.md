@@ -3,11 +3,11 @@ The [`OCR`] databroker is a custom URL that returns OCR data that is read on the
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Bindings](#bindings)
 - [Examples](#examples)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`OCR`](./Filter) databroker is used to read, access, and display ocr data within a template. It uses the same `Properties` as [`DATABROKER`].

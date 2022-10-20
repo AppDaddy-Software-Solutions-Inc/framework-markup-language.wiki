@@ -18,7 +18,7 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 				- [(*img. c*)](#img-c)
 				- [(*fig. d*)](#fig-d)
 				- [(*img. d*)](#img-d)
-	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To define the internal values and UI for its parent.

@@ -9,7 +9,7 @@ The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets wit
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
 - [Examples](#examples)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 A [`RADIO`](./Radio) is for when a user input requires a single choice from a number of options.

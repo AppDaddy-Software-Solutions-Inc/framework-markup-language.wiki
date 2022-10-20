@@ -13,7 +13,7 @@ The [`TOOLTIP`](./Tooltip) wraps widget(s) and creates a mouseover area around i
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
-  - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To display text based information about an element when tapped or hovered over.
