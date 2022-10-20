@@ -49,7 +49,7 @@ FML is backend independent, with a few very basic requirements needed for integr
 |`MIRROR_API` | (string, url) |  |
 |`REFRESH` | (bool) |  |
 |`UNAUTHORIZED_PAGE` | (string, url) |  |
-|`SHOW_HOME_PAGE_ON_REFRESH` | (bool) |  | If false, a browser refresh displays the main home page. If omitted or true, it reloas the current page
+|`SHOW_HOME_PAGE_ON_REFRESH` | (bool) |  | If false, a browser refresh displays the main home page. If omitted or true, it reloas the current page |
 
 Example config for `fml.dev`
 ```xml
