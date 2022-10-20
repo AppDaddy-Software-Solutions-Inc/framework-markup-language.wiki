@@ -10,7 +10,8 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*Splitview containing a Treeview and a Tabview*)](#splitview-containing-a-treeview-and-a-tabview)
+				- [*Splitview showing scrollto() event integration between views*](#splitview-showing-scrollto-event-integration-between-views)
+				- [*Splitview containing a Treeview and a Tabview*](#splitview-containing-a-treeview-and-a-tabview)
 	- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -23,17 +24,18 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 - `SPLITVIEW` only supports two `VIEWS`.
 - `VIEWS` in `SPLITVIEW` will always be resizable based on ratio of one to the other. 
 - To designate each of the two views, we must use <`VIEW`> as a direct child of `SPLITVIEW`.
-- If using a `TABVIEW` in one of the views, `open()` events, regardless of the scope they are called in will open a new tab rather than a new page.
+- If using a `TABVIEW` in one of the views, `open()` events, regardless of the scope they are called in, will open a new tab rather than a new page framework.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id  | String   | null   | The id used for databinding | |
-| ratio | String  | 0.5 | the ratio of the first window to the second on load, 0.5 represents a 50% share of the left view, meaning our right view has a 50% share as well | |
+| ratio | String  | 0.5 | The initial ratio of left view : right view, 0.5 represents a 50% share of the left view, meaning our right view has a 50% share as well | |
 | visible | bool  | true | If the widget is visible.| |
 
 ## Examples
 
+###### *Splitview showing scrollto() event integration between views*
 ![Splitview scrollto() Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-scrollto.gif)
 <details><summary>Show Splitview Scrolling Template</summary>
 
@@ -184,7 +186,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 
 </details>
 
-###### (*Splitview containing a Treeview and a Tabview*)
+###### *Splitview containing a Treeview and a Tabview*
 ![Splitview Treeview/Tabview Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-tabview.png)
 
 ### Other Widgets You May Find Useful:
