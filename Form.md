@@ -29,12 +29,12 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | String   | null   | The Id of the form used for databinding.  | . |
-| Type | String  | 'false'  | The type of form being used.| |
+| Id  | string   | null   | The Id of the form used for databinding.  | . |
+| Type | string  | 'false'  | The type of form being used.| |
 | Mandatory | bool  | false  | If this form will pop an alert if not filled.| |
 | Gps | bool  | false  | Submits a users gps location with the form if enabled.| |
-| Oncomplete | String/Event  | null  | Shows a scrollbar over the scroller.| |
-| Onfail | String/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
+| Oncomplete | string/Event  | null  | Shows a scrollbar over the scroller.| |
+| Onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
 | Showexception | bool  | true  | If the system alert will pop on an exception.| |
 
 ## Properties

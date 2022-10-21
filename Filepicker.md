@@ -27,21 +27,21 @@ Anywhere the user needs to choose a file.
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | String     | null   | The id of the widget used for databinding. |
-| visible   | Bool     | true   | Setting the widgets visibility. |
-| mandatory      | Bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
+| id          | string     | null   | The id of the widget used for databinding. |
+| visible   | bool     | true   | Setting the widgets visibility. |
+| mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
-| enabled       | Bool  | true   | Greys out the widget, as well as setting editable to false|
-| databroker        | String   | null   | The databroker id tied to the widgets data-bindings. See [Databrokers](./Databrokers). |
-| value        | String   | null   | The initial value that the widget will mark as selected, can be a list seperated by commas. |
-| post       | Bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
-| minimum       | Int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
-| maximum      | Int   | null   | The maximum amount of files the [`FILEPICKER`] will accept. |
-| width      | Int   | 50   | The width of the tile. |
-| height  | Int   | 50   | The height of the tile. |
+| enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
+| databroker        | string   | null   | The databroker id tied to the widgets data-bindings. See [Databrokers](./Databrokers). |
+| value        | string   | null   | The initial value that the widget will mark as selected, can be a list seperated by commas. |
+| post       | bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
+| minimum       | int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
+| maximum      | int   | null   | The maximum amount of files the [`FILEPICKER`] will accept. |
+| width      | int   | 50   | The width of the tile. |
+| height  | int   | 50   | The height of the tile. |
 | icon | Icon | upload_file | Filepicker button icon |
 | color  | Color | Theme.primary | Color of the icon |
-| onchange | String | n/a | declares events to be called on change | |
+| onchange | string | n/a | declares events to be called on change | |
 | buttonmode | bool | false | Stops the selected file from replacing the icon thumbnail when selected. Will only work if `maximum="1"`. | |
 | isempty | bool | true | Returns true if the list is empty. | |
 

@@ -5,8 +5,8 @@
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| type | String | multi     | `single` or `multi`. Single will trigger the first true case. Multi will trigger every true case. |
+| Id    | string   | null     | The id of the widget used for databinding. |
+| type | string | multi     | `single` or `multi`. Single will trigger the first true case. Multi will trigger every true case. |
 
 ## Case Attributes
 | Name            | Type   | Default | Description | Req      |

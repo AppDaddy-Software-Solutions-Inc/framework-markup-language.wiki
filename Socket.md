@@ -36,7 +36,7 @@ None
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| filter | String | "" | Boolean expression to evaluate and filter against | ✔ |
+| filter | string | "" | boolean expression to evaluate and filter against | ✔ |
 
 ## Examples
 

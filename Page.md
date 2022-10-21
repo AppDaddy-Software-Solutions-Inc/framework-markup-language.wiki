@@ -27,8 +27,8 @@ The [`PAGE`](./Page) widget is a direct child of [`FORM`]. Within a [`FORM`] you
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | String   | null   | The Id of the form used for databinding.  | . |
-| Visible | String  | 'false'  | The type of form being used.| |
+| Id  | string   | null   | The Id of the form used for databinding.  | . |
+| Visible | string  | 'false'  | The type of form being used.| |
 | Mandatory | bool  | false  | If this page will pop an alert if its fields are not filled.| |
 
 ## Examples

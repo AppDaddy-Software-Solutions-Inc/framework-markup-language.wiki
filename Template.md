@@ -27,8 +27,8 @@ The [`TEMPLATE`](./Template) widget is the outermost widget that defines your pa
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | String   | null   | The Id of the form used for databinding.  | . |
-| title | String  | 'false'  | The type of form being used.| |
+| id  | string   | null   | The Id of the form used for databinding.  | . |
+| title | string  | 'false'  | The type of form being used.| |
 | version | bool  | false  | If this page will pop an alert if its fields are not filled.| |
 | onstart | bool  | false  | If this page will pop an alert if its fields are not filled.| |
 

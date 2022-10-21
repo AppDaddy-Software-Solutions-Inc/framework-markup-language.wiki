@@ -36,24 +36,24 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | String   | null   | The id of the widget used for databinding. |
-| url           | String | null   | The url the data is sent to. |
-| format     | String | xml | The format the expected data will be in. Supports `xml`, `json`. |
-| type           | String   | null   | The type of the posting document. |
-| method          | String  | null   | `post`, `put`, `email`, `unknown`. |
-| body          | String    | null   | The outer wrapper of the posting document |
-| contentType           | String   |   |   .  |
-| tti        | Int(s,m,h)   | 5s       |   The time the databrokers status will stay as anything but `idle`.  |
-| onsuccess         | String/Event   | null       |  The string of events the broker will execute upon a successful query.  |
-| onfail         | String/Event   | null       |   The string of events the broker will execute upon a failed query.  |
+| id              | string   | null   | The id of the widget used for databinding. |
+| url           | string | null   | The url the data is sent to. |
+| format     | string | xml | The format the expected data will be in. Supports `xml`, `json`. |
+| type           | string   | null   | The type of the posting document. |
+| method          | string  | null   | `post`, `put`, `email`, `unknown`. |
+| body          | string    | null   | The outer wrapper of the posting document |
+| contentType           | string   |   |   .  |
+| tti        | int(s,m,h)   | 5s       |   The time the databrokers status will stay as anything but `idle`.  |
+| onsuccess         | string/Event   | null       |  The string of events the broker will execute upon a successful query.  |
+| onfail         | string/Event   | null       |   The string of events the broker will execute upon a failed query.  |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| status          | String | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
-| statusmessage   | String | null  | Returns a status message (usually from the response on an exception ). |
-| statuscode      | String | null  | Returns the http status code. |
-| httpstatus      | String | null  | Returns the generic message associated with the http status code. |
+| status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
+| statusmessage   | string | null  | Returns a status message (usually from the response on an exception ). |
+| statuscode      | string | null  | Returns the http status code. |
+| httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
 ## Examples
 
@@ -138,9 +138,9 @@ A large example of multiple user built [`POSTBROKER`] widgets defined in the [`D
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| status          | String | `idle`  | The status of the broker, returns `error`, `success`, `idle`, or `exception`. |
-| statuscode      | String | null  | Returns the http status code. |
-| httpstatus      | String | null  | Returns the generic message associated with the http status code. |
+| status          | string | `idle`  | The status of the broker, returns `error`, `success`, `idle`, or `exception`. |
+| statuscode      | string | null  | Returns the http status code. |
+| httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
 ## Examples
 

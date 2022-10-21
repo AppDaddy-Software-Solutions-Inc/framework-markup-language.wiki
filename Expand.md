@@ -45,7 +45,7 @@ Any
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| flex | Int | 1 | Sets the flex ratio, see [(*fig. 2*)](#fig-2) | |
+| flex | int | 1 | Sets the flex ratio, see [(*fig. 2*)](#fig-2) | |
 
 ## Examples
 

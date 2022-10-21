@@ -30,14 +30,14 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| Top  | String   | null     | The number of pixels from the top of the STACK's parent. |
-| Left  | String   | null     | The number of pixels from the left of the STACK's parent. |
-| Right  | String   | null     | The number of pixels from the right of the STACK's parent. |
-| Bottom  | String   | null     | The number of pixels from the bottom of the STACK's parent. |
-| xoffset | String   | null     | The amount of offset on the x axis from the center. |
-| yoffset  | String   | null     | The amount of offset on the y axis from the center. |
-| depth | String   | null     | The depth of the widget in the stack. By default it is the order rendered. |
+| Id    | string   | null     | The id of the widget used for databinding. |
+| Top  | string   | null     | The number of pixels from the top of the STACK's parent. |
+| Left  | string   | null     | The number of pixels from the left of the STACK's parent. |
+| Right  | string   | null     | The number of pixels from the right of the STACK's parent. |
+| Bottom  | string   | null     | The number of pixels from the bottom of the STACK's parent. |
+| xoffset | string   | null     | The amount of offset on the x axis from the center. |
+| yoffset  | string   | null     | The amount of offset on the y axis from the center. |
+| depth | string   | null     | The depth of the widget in the stack. By default it is the order rendered. |
 
 ## Examples
 

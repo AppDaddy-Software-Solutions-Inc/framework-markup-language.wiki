@@ -32,9 +32,9 @@ None
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| row | String | n/a 	| Field to build rows from | ✔ |
-| column | String | n/a | Field to build columns from | ✔ |
-| field | String | n/a 	| Field to sum against rows & columns | ✔ |
+| row | string | n/a 	| Field to build rows from | ✔ |
+| column | string | n/a | Field to build columns from | ✔ |
+| field | string | n/a 	| Field to sum against rows & columns | ✔ |
 
 ## Examples
 

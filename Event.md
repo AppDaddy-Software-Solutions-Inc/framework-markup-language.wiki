@@ -31,30 +31,30 @@ To manipulate custom behavior and data dynamically within the system.
 |-----------------|--------|-------------|:--------:|
 | id.set(value, attribute)  | dynamic, attribute  | Sets the value of a widgets attribute, if blank it sets value=. | all |
 | id.save(complete)  | bool   | saves the form locally or to the api if possible. If no id is given, it will save the first form found walking up the widget tree.| 'id' |
-| id.complete()  | String   | completes a form, table, list or grid.  If no id is given, it will complete() the first widget found walking up the widget tree. | n/a |
-| export('format', raw)  | String, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
-| scroll('Direction', Pixels)  | String, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
-| back()  | String   |  pops the current page off the navigation stack  | n/a |
-| refresh()  | String   | refreshes the current page, for data refresh use `id.start()` | n/a |
+| id.complete()  | string   | completes a form, table, list or grid.  If no id is given, it will complete() the first widget found walking up the widget tree. | n/a |
+| export('format', raw)  | string, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
+| scroll('Direction', Pixels)  | string, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
+| back()  | string   |  pops the current page off the navigation stack  | n/a |
+| refresh()  | string   | refreshes the current page, for data refresh use `id.start()` | n/a |
 | id.start(Refresh)  | bool   | Querys a `DATA` type widget, if refresh is true it forces all values to be re-queried. | 'data ID' |
-| id.stop()  | String   | Stops the process of a `DATA` type widget | 'id' |
-| wait(seconds)  | String   | waits x seconds before performing the next action in sequence | 'seconds' |
-| alert(type, 'title', 'message', 'phrase1', 'phrase2')  | Strings   | pops an alert dialog, types are 'error','info','modal','success','warning','none' | 'type' |
-| toast('message', duration)  | String, int   | Toasts a message from the bottom of the screen with a duration in seconds (3 by default). | 'type' |
-| continue(type, 'title', 'message', 'phrase1', 'phrase2')  | Strings  | pops an alert dialog with y/n options that exits the event chain if 'no' is selected | 'type' |
-| open('url', 'modal', 'transition')  | String, bool, string   | opens a url as a new window or modal, with transitions if added | 'url' |
-| id.close()  | String   | closes the window with the correstponding ID. If no id is given, it will close the first closeable widget walking up the tree. | 'windowID' |
-| page('pageID/Number/Command')  | String   | Opens a page in the [`PAGE`] widget, and navigates to the specified page. Can also use 'previous', 'next', 'first', and 'last' | 'pageID/Number/Command' |
-| sound('file', 'url', 'duration(s)')  | String, string, int   | plays a sound when triggered | all |
-| id.clear()  | String   |  Clears the data from a DATA type widget.  | . |
+| id.stop()  | string   | Stops the process of a `DATA` type widget | 'id' |
+| wait(seconds)  | string   | waits x seconds before performing the next action in sequence | 'seconds' |
+| alert(type, 'title', 'message', 'phrase1', 'phrase2')  | strings   | pops an alert dialog, types are 'error','info','modal','success','warning','none' | 'type' |
+| toast('message', duration)  | string, int   | Toasts a message from the bottom of the screen with a duration in seconds (3 by default). | 'type' |
+| continue(type, 'title', 'message', 'phrase1', 'phrase2')  | strings  | pops an alert dialog with y/n options that exits the event chain if 'no' is selected | 'type' |
+| open('url', 'modal', 'transition')  | string, bool, string   | opens a url as a new window or modal, with transitions if added | 'url' |
+| id.close()  | string   | closes the window with the correstponding ID. If no id is given, it will close the first closeable widget walking up the tree. | 'windowID' |
+| page('pageID/Number/Command')  | string   | Opens a page in the [`PAGE`] widget, and navigates to the specified page. Can also use 'previous', 'next', 'first', and 'last' | 'pageID/Number/Command' |
+| sound('file', 'url', 'duration(s)')  | string, string, int   | plays a sound when triggered | all |
+| id.clear()  | string   |  Clears the data from a DATA type widget.  | . |
 | id.trigger()  || Triggers the 'TRIGGER' widget.  | . |
 | id.animate(enabled)  | bool  | Animates the widget. | all |
 | id.copy()  | bool  | Copies the value of the widget to clipboard. | all |
 |||||
-|(F) quit('id', 'value')  | String |   null   | . |
-|(F) zoom('zoom')  | String   | zooms a certain amount around the coordinate given | all |
-|(F) id.scroll()  | String   | scrolls to a certain widget if within the scroll widget. | all |
-|(F) id.toggle('attribute')  | String   | Toggles the boolean value of the given attribute. | all |
+|(F) quit('id', 'value')  | string |   null   | . |
+|(F) zoom('zoom')  | string   | zooms a certain amount around the coordinate given | all |
+|(F) id.scroll()  | string   | scrolls to a certain widget if within the scroll widget. | all |
+|(F) id.toggle('attribute')  | string   | Toggles the boolean value of the given attribute. | all |
 
 ## Examples
 

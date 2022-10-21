@@ -42,8 +42,8 @@ Any
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | databroker | URL | n/a | Data source | |
-| scrollshadows | Bool | false | Shadows to indicate scrollable | |
-| direction | String | "Vertical" | Direction of grid list | |
+| scrollshadows | bool | false | Shadows to indicate scrollable | |
+| direction | string | "Vertical" | Direction of grid list | |
 
 ## Widget (`ITEM`) Attributes
 
@@ -51,8 +51,8 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Databrokers](.
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| height | Int | n/a | Height of each `ITEM`, see [restriction](#Restrictions) |✔|
-| width | Int | n/a | Width of each `ITEM`, see [restriction](#Restrictions) |✔|
+| height | int | n/a | Height of each `ITEM`, see [restriction](#Restrictions) |✔|
+| width | int | n/a | Width of each `ITEM`, see [restriction](#Restrictions) |✔|
 
 ## Examples
 

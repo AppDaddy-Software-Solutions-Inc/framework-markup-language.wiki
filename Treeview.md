@@ -33,17 +33,17 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 ## Treeview and Node Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | String   | null   | The Id of the form used for databinding.  | . |
+| id  | string   | null   | The Id of the form used for databinding.  | . |
 | visible | bool  | true | If the widget is visible.| |
-| expandedicon | String | null | The icon on `NODE`(s) if expanded == true.| |
-| icon | String | null | The icon on `NODE`(s) if expanded == false. | |
-| color | String | true | The color of each `icon` and `expandedicon`.| |
+| expandedicon | string | null | The icon on `NODE`(s) if expanded == true.| |
+| icon | string | null | The icon on `NODE`(s) if expanded == false. | |
+| color | string | true | The color of each `icon` and `expandedicon`.| |
 
 ## Node Exclusive Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| label | String | null | The label on the node | ✔️ |
-| onclick | String | null | The [Events](./event) to be executed | ✔️ |
+| label | string | null | The label on the node | ✔️ |
+| onclick | string | null | The [Events](./event) to be executed | ✔️ |
 | expanded | bool  | false | If the widget should be initially expanded or not| |
 
 ## Examples

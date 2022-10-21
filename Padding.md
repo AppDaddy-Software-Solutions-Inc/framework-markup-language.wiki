@@ -32,12 +32,12 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| All   | Int  | null     | The padding created on all sides of the widgets child. |
-| Left   | Int  | null     | The padded space created on the left of the widget. |
-| Right   | Int   | null     | The padded space created on the right of the widget. |
-| top  | Int   | null     | The padded space created on the top of the widget. |
-| bottom  | Int   | null     | The padded space created on the bottom of the widget. |
+| Id    | string   | null     | The id of the widget used for databinding. |
+| All   | int  | null     | The padding created on all sides of the widgets child. |
+| Left   | int  | null     | The padded space created on the left of the widget. |
+| Right   | int   | null     | The padded space created on the right of the widget. |
+| top  | int   | null     | The padded space created on the top of the widget. |
+| bottom  | int   | null     | The padded space created on the bottom of the widget. |
 
 ## Examples
 

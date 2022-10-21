@@ -26,16 +26,16 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 ## Datepicker Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id   | String   | null   | The id of the widget used for databinding. |
-| Post | Bool   | Post When Visible   | Whether or not the widget will post to a postbroker. 'True' will always post even when visible="false", 'false' will never post. |
+| Id   | string   | null   | The id of the widget used for databinding. |
+| Post | bool   | Post When Visible   | Whether or not the widget will post to a postbroker. 'True' will always post even when visible="false", 'false' will never post. |
 | Mandatory | bool  | 'false'  | Pops an alarm if the field is blank when `complete()` is called. |
 | Editable  | bool  | 'true' |   Whether or not the clear button appears and you can edit the input field.  |
 | Enabled  | bool  | 'true' |   The ability to open the calendar. |
 | Alarming  | bool   | 0   |   The opacity of the widget from 0.0-1.0.  |
-| Value | String | null |  The value passed into the field. |
-| Default | String | null |   The value if `Value` is null.  |
-| Format  | String | 'yyyy-MM-dd' | The expected format of the input and output of the widget.  |
-| Width  | Int  | 100 |  The width of the input field.  |
+| Value | string | null |  The value passed into the field. |
+| Default | string | null |   The value if `Value` is null.  |
+| Format  | string | 'yyyy-MM-dd' | The expected format of the input and output of the widget.  |
+| Width  | int  | 100 |  The width of the input field.  |
 
 ## Examples
 

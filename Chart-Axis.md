@@ -31,10 +31,10 @@ n/a
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| type | String | XAXIS: category / YAXIS: numeric | numeric/category or *date/time/datetime (only for `XAXIS`) | |
-| format | String | n/a | ISO 8601 (only for `XAXIS` when date/time/datetime) | |
-| labelrotation | Int | 0 | Rotate the tick labels | |
-| title | String | "" | Give the axis a title | |
+| type | string | XAXIS: category / YAXIS: numeric | numeric/category or *date/time/datetime (only for `XAXIS`) | |
+| format | string | n/a | ISO 8601 (only for `XAXIS` when date/time/datetime) | |
+| labelrotation | int | 0 | Rotate the tick labels | |
+| title | string | "" | Give the axis a title | |
 
 ## Examples
 

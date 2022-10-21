@@ -25,7 +25,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Data
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| filter | String | "" | Boolean expression to evaluate and filter against | ✔ |
+| filter | string | "" | boolean expression to evaluate and filter against | ✔ |
 
 ## Examples
 

@@ -32,7 +32,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id        | String    | null  | The id of the widget for binding | |
+| id        | string    | null  | The id of the widget for binding | |
 | value     | num       | n/a   | The initial and current value |✔️|
 | minimum   | num       | n/a   | The minimum value the slider goes down to |✔️|
 | maximum   | num       | n/a   | The maximum value the slider goes up to |✔️|

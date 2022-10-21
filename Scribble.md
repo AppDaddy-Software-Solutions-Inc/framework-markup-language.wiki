@@ -27,7 +27,7 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | String   | null   | The id of the widget used for databinding. | ✔ |
+| id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | visible         | bool | true | If the widget is visible. |  |
 | enabled         | bool | true | If the widget is interactable. |  |
 | editable        | bool | true | If the widget is editable. |

@@ -42,9 +42,9 @@ The [`CHART`](./Chart) outputs a graph displaying X and Y data points in a range
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the chart |✔|
-| type | String | n/a | pie/cartesian, only required for pie charts | |
-| showlegend | String | bottom | display legend (can be set false) top / bottom /left / right | |
+| id | string | n/a | id of the chart |✔|
+| type | string | n/a | pie/cartesian, only required for pie charts | |
+| showlegend | string | bottom | display legend (can be set false) top / bottom /left / right | |
 | horizontal | bool | false | Swap the orientation of the axis (not for pie charts) | |
 | animated | bool | false | animates the chart | |
 

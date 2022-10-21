@@ -24,15 +24,15 @@
 ### Base Attributes
 | Name            | Type       | Req |
 |-----------------|------------|:---:|
-| type            | String     | ✔️ |
-| timetolive      | String/Int |     |
-| timetoidle      | Int        |     |
-| autoexecute     | Boolean    |     |
-| autoquery       | Boolean    |     |
+| type            | string     | ✔️ |
+| timetolive      | string/Int |     |
+| timetoidle      | int        |     |
+| autoexecute     | boolean    |     |
+| autoquery       | boolean    |     |
 | onsuccess       |Event String|     |
 | onfail          |Event String|     |
-| maxrecords      | Int        |     |
-| root            | String     |     |
+| maxrecords      | int        |     |
+| root            | string     |     |
 
 ### Static Databrokers
 
@@ -48,8 +48,8 @@
 #### HTTP Bindable properties
 | Name            | Type   |
 |-----------------|--------|
-| statuscode      | Int    |
-| statusmessage   | String |
+| statuscode      | int    |
+| statusmessage   | string |
 
 ### TCP Databrokers
 These databrokers don't fall under the HTTP Request
@@ -59,8 +59,8 @@ These databrokers don't fall under the HTTP Request
 #### MQTT Bindable properties
 | Name   | Type   |
 |--------|--------|
-| topic  | String |
-| body   | String |
+| topic  | string |
+| body   | string |
   
 ### Device Databrokers
 

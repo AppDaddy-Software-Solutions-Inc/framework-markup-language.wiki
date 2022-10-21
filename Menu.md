@@ -18,8 +18,8 @@ The `MENU` widget displays a full screen tiled menu.
 
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
-| title           | String |     |
-| databroker      | String |     |
+| title           | string |     |
+| databroker      | string |     |
 | color           | Color  |     |
 | backgroundcolor | Color  |     |
 | backgroundimage | URL    |     |

@@ -29,14 +29,14 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 ## Map Attributes
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:--------:|
-| type            | String | hybrid    | The type of map displayed:  "hybrid", "satellite", "terrain", "roadmap".            |
-| zoom            | Int    | 5.5     |     The initial zoom level of the map view: 0 - 24.       |
-| height          | Int    | max     |  The height of the map window. Default sized to fit available space.  |
-| width           | Int    | max     | The width of the map window. Default sized to fit available space.   |
-| showAllPoints   | Bool   | true    |  Choose whether or not to adjust zoom level to show all location points on the screen.   |
-| style           | String | null     |  Overrides type with a specified style sheet. Use the [style builder](https://mapstyle.withgoogle.com/) to create custom styling.  |
-| latitude        | Int    | null    |   The starting latitude of the camera.  |
-| longitude       | Int    | null   |   The starting Longitude of the camera.  |
+| type            | string | hybrid    | The type of map displayed:  "hybrid", "satellite", "terrain", "roadmap".            |
+| zoom            | int    | 5.5     |     The initial zoom level of the map view: 0 - 24.       |
+| height          | int    | max     |  The height of the map window. Default sized to fit available space.  |
+| width           | int    | max     | The width of the map window. Default sized to fit available space.   |
+| showAllPoints   | bool   | true    |  Choose whether or not to adjust zoom level to show all location points on the screen.   |
+| style           | string | null     |  Overrides type with a specified style sheet. Use the [style builder](https://mapstyle.withgoogle.com/) to create custom styling.  |
+| latitude        | int    | null    |   The starting latitude of the camera.  |
+| longitude       | int    | null   |   The starting Longitude of the camera.  |
 
 ## Examples
 

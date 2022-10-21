@@ -19,7 +19,7 @@ The `MODAL` widget opens a overlay panel that acts as a 'call-to-action' for the
 
 | Name   | Type    | Req |
 |--------|---------|:---:|
-| id     | Int     |  ✔  |
+| id     | int     |  ✔  |
 
 ### Examples
 ###### View

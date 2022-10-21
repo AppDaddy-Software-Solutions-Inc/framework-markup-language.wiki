@@ -33,13 +33,13 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:---:|
-| latitude        | Int | null |  The latitude of the coordinate. If the value is null or invalid the marker will not appear. | ✔ |
-| longitude       | Int | null | The longitude of the coordinate. If the value is null or invalid the marker will not appear. | ✔ |
-| info            | String | null | A text body string of information that appears when clicking a marker. |  |
-| infoSnippet     | String  | null | A Header 2 style string of information that appears when clicking a marker. |  |
-| label           | String   | null | (Web Only) a Text Label String that overlays the marker icon.|  |
-| marker          | String (file) | Pin_Drop.png| A file (icon) name with its extension (.png only). The default file size is rendered as the marker size. |     |
-| visible         | Bool  | true | Sets the marker to be visible by the user on the `MAP` screen. This is set to true by default.|     |
+| latitude        | int | null |  The latitude of the coordinate. If the value is null or invalid the marker will not appear. | ✔ |
+| longitude       | int | null | The longitude of the coordinate. If the value is null or invalid the marker will not appear. | ✔ |
+| info            | string | null | A text body string of information that appears when clicking a marker. |  |
+| infoSnippet     | string  | null | A Header 2 style string of information that appears when clicking a marker. |  |
+| label           | string   | null | (Web Only) a Text Label String that overlays the marker icon.|  |
+| marker          | string (file) | Pin_Drop.png| A file (icon) name with its extension (.png only). The default file size is rendered as the marker size. |     |
+| visible         | bool  | true | Sets the marker to be visible by the user on the `MAP` screen. This is set to true by default.|     |
 | databroker         | string  | null | Sets the databroker to be called for the location template|     |
 
  

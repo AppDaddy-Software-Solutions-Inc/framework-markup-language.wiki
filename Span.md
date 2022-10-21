@@ -24,7 +24,7 @@ The [`SPAN`](./Span) widget allows TEXT widgets to concatinate together in one s
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id   | String   | null   | The ID of the widget used for databinding.  | . |
+| Id   | string   | null   | The ID of the widget used for databinding.  | . |
 
 ## Examples
 

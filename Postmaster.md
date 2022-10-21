@@ -28,12 +28,12 @@ The [`POSTMASTER`] manages all forms being sent from a mobile device. It wakes u
 ## Bindings (POST TABLE)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| attempts        | Int    | 0       | The the number of attempts the postmaster has made to post a form. |
-| maxattempts     | Int    | 101     | The maximum tries the postmaster will make before setting status to 3. |
-| key             | String | automatic | The unique key assigned to the posting body. |
-| status          | Int    | null   | The status of the document. 1 is incomplete, 2 is complete, 3 is failed/error. |
-| url             | String | automatic | The url the postmaster is attempting to post to. |
-| date            | String | null   | The initial date posted. |
-| method          | String | null   | The method used on the postbroker. |
-| info            | String | null  | The returned error if status is 1 or 3. Can be from the server or apk.  |
+| attempts        | int    | 0       | The the number of attempts the postmaster has made to post a form. |
+| maxattempts     | int    | 101     | The maximum tries the postmaster will make before setting status to 3. |
+| key             | string | automatic | The unique key assigned to the posting body. |
+| status          | int    | null   | The status of the document. 1 is incomplete, 2 is complete, 3 is failed/error. |
+| url             | string | automatic | The url the postmaster is attempting to post to. |
+| date            | string | null   | The initial date posted. |
+| method          | string | null   | The method used on the postbroker. |
+| info            | string | null  | The returned error if status is 1 or 3. Can be from the server or apk.  |
 

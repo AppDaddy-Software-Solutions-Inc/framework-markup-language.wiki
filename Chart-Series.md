@@ -40,18 +40,18 @@ The [`SERIES`](./Chart-Series) outputs a dataset plotting its X and Y data point
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| type | String | "bar" | Sets the series type bar/line/pie |✔|
-| id | String | n/a | The id of the series, must be unique to the chart |✔|
-| name | String | n/a | The display name of the series in the legend |✔|
-| data | String | n/a | Data for the series from a databroker |✔|
+| type | string | "bar" | Sets the series type bar/line/pie |✔|
+| id | string | n/a | The id of the series, must be unique to the chart |✔|
+| name | string | n/a | The display name of the series in the legend |✔|
+| data | string | n/a | Data for the series from a databroker |✔|
 | x | Map | n/a | Binding to 'x' values from the databroker's data rows |✔|
 | y | Map | n/a | Binding to 'y' values from the databroker's data rows |✔|
-| label | String | "" | Label for pie/bar series, can be bound to the databroker or a custom eval| |
+| label | string | "" | Label for pie/bar series, can be bound to the databroker or a custom eval| |
 | color | Color | preset | Colors the series | |
-| stroke | Int | varies | Sets the size of the line on a `line` series | |
-| radius | Int | varies | Sets the size of the plot point on a `line` series | |
-| stack | String | none | Identifier for which stack the series belongs to (stacked bar only) | |
-| group | String | none | Identifier for which group the series belongs to (grouped bar only) | |
+| stroke | int | varies | Sets the size of the line on a `line` series | |
+| radius | int | varies | Sets the size of the plot point on a `line` series | |
+| stack | string | none | Identifier for which stack the series belongs to (stacked bar only) | |
+| group | string | none | Identifier for which group the series belongs to (grouped bar only) | |
 
 ## Examples
 

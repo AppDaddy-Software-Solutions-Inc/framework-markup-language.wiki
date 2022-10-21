@@ -21,11 +21,11 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 ## Properties
 | Name    | Type    | Description |
 |---------|---------|:------------:|
-| latitude | String | The latitude of the device. |
-| longitude| String | The longitude of the device. |
-| altitude | String | The altitude of the device. |
-| speed  (future)  | String | The speed of the device. |
-| heading (future)    | String | The heading of the device. |
+| latitude | string | The latitude of the device. |
+| longitude| string | The longitude of the device. |
+| altitude | string | The altitude of the device. |
+| speed  (future)  | string | The speed of the device. |
+| heading (future)    | string | The heading of the device. |
 
 ## Examples
 

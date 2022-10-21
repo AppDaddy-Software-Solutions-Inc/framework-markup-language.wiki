@@ -51,7 +51,7 @@ Input `Code` Widget
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 |var name |var type | The default value of the variable | A brief description of the variables function |✔|
-| visible | Boolean |   true  |             |     |
+| visible | boolean |   true  |             |     |
 
 ## Examples
 

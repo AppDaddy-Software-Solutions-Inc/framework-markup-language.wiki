@@ -27,15 +27,15 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 ## Row Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | String     | null   | The id of the widget used for databinding |
-| visible   | Bool     | true   | Setting the widgets visibility |
-| width      | Int / %  | 100%   | The width of the row |
+| id          | string     | null   | The id of the widget used for databinding |
+| visible   | bool     | true   | Setting the widgets visibility |
+| width      | int / %  | 100%   | The width of the row |
 | height       |  Int / % | Shrinks to children  |  The height of the row |
-| center             | Bool |  false | Centers on both axis |
-| halign             | String | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| valign             | String | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| expand        | bool   | true | If true will size to parent on the horizontal axis |
-| wrap        | bool   | false | If the children grow past the width of the row it will wrap them below |
+| center             | bool |  false | Centers on both axis |
+| halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
+| valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
+| expand        | bool | true | If true will size to parent on the horizontal axis |
+| wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
 
 ## Alignment Attributes
 | Name            | Primary Attribute  | Description |

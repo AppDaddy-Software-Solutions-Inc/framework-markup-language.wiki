@@ -26,12 +26,12 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `O
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | String   | null     | The id of the widget used for databinding. | |
-| value   | String   | null     | The value of the Select on startup. |
-| defaultvalue   | String   | null     | The value of the SELECT if no value is entered upon posting. | |
-| data | String   | null     | The databroker that populates the `OPTION` | |
-| width    | Int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
-| onchange   | String   | null     | The EVENT string to be executed when the SELECT is changed. | |
+| id    | string   | null     | The id of the widget used for databinding. | |
+| value   | string   | null     | The value of the Select on startup. |
+| defaultvalue   | string   | null     | The value of the SELECT if no value is entered upon posting. | |
+| data | string   | null     | The databroker that populates the `OPTION` | |
+| width    | int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
+| onchange   | string   | null     | The EVENT string to be executed when the SELECT is changed. | |
 | post   | bool   | null     | If the document will post. True will post even when visibility is false, false will never post, null will post when visible. | |
 | typeahead  | bool   | null     | If the `SELECT` is searchable by typing | |
 | inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |

@@ -27,8 +27,8 @@ The [`TOOLTIP`](./Tooltip) wraps widget(s) and creates a mouseover area around i
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | String   | null     | The id of the widget used for databinding. |
-| label | String     | 'true'   | The text displayed in the tooltip. |
+| id    | string   | null     | The id of the widget used for databinding. |
+| label | string     | 'true'   | The text displayed in the tooltip. |
 
 ## Examples
 

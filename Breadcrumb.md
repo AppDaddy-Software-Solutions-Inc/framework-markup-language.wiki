@@ -27,10 +27,10 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 ## Breadcrumb Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| height          | Int    | 25      | The height of the breadcrumb bar |
-| color           | String | black   | The Color of the breadcrumb text, takes hex, RGB, and color names. |
-| backgroundcolor | String | white   | The Color of the breadcrumb bar, takes hex, RGB, and color names. |
-| opacity         | Double | null    | The opacity of the breadcrumb background. |
+| height          | int    | 25      | The height of the breadcrumb bar |
+| color           | string | black   | The Color of the breadcrumb text, takes hex, RGB, and color names. |
+| backgroundcolor | string | white   | The Color of the breadcrumb bar, takes hex, RGB, and color names. |
+| opacity         | double | null    | The opacity of the breadcrumb background. |
 
 ## Examples
 ###### (*Basic Breadcrumb*)

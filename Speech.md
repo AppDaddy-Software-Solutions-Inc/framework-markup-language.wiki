@@ -19,9 +19,9 @@ The `SPEECH` widget inputs from the microphone and determines speech into text.
 
 | Name   | Type    | Req |
 |--------|---------|:---:|
-| id     | Int     |  ✔  |
-| ~~output~~ | Boolean |     |
-| value  | String  |  ✔  |
+| id     | int     |  ✔  |
+| ~~output~~ | boolean |     |
+| value  | string  |  ✔  |
 
 ### Examples
 ###### View

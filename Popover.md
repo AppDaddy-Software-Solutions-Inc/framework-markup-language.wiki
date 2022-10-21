@@ -40,7 +40,7 @@ Any
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | enabled | bool | true | Popover openable | |
-| label | String | "" | Open button label | |
+| label | string | "" | Open button label | |
 | icon | Icon | more_vert | Open button icon |✔|
 | color | Color | grey | Color of icon/label | |
 
@@ -49,7 +49,7 @@ Any
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | onclick | Event | n/a | Event to call on click/tap |✔|
-| label | String | "" | Item button label |✔|
+| label | string | "" | Item button label |✔|
 
 ## Examples
 

@@ -37,9 +37,9 @@ The WIDGET is used in conjunction with other widgets and its own attributes to b
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | String | null   | The id of the widget used for data-binding. |
-| visible         | Bool   | true   | Sets the visibility of the widget. |
-| busy          | Bool | null   | If the widget is displaying its busy spinner. |
+| id              | string | null   | The id of the widget used for data-binding. |
+| visible         | bool   | true   | Sets the visibility of the widget. |
+| busy          | bool | null   | If the widget is displaying its busy spinner. |
 
 ## Examples
 

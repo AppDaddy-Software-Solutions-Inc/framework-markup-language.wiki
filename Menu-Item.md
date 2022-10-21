@@ -16,15 +16,15 @@ The `ITEM` widget creates a menu tile in the template model of [`MENU`](./Menu)
 ### Attributes
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
-| title/prompt    | String |     |
-| subtitle        | String |     |
+| title/prompt    | string |     |
+| subtitle        | string |     |
 | url             | URL    | ✔️ |
 | fontsize        | double |     |
 | fontcolor       | Color  |     |
 | icon            | Icon   |     |
-| iconsize        | Double |     |
+| iconsize        | double |     |
 | iconcolor       | Color  |     |
-| iconopacity     | Double |     |
+| iconopacity     | double |     |
 | backgroundimage | URL    |     |
 | backgroundcolor | Color  |     |
 

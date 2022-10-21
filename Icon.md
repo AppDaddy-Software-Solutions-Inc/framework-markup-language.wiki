@@ -26,11 +26,11 @@ The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon li
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id   | String   | null   | The id of the widget used for databinding. |
-| Visible | Bool   | 'true'   | Whether or not the widget is visible. |
-| Icon | String  | null  | The name of the [`ICON`] that will be displayed. |
+| Id   | string   | null   | The id of the widget used for databinding. |
+| Visible | bool   | 'true'   | Whether or not the widget is visible. |
+| Icon | string  | null  | The name of the [`ICON`] that will be displayed. |
 | Size  | int/%  | '20' | The size of the widget/the sized percent of its closest sized parent. |
-| Color  | String/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
+| Color  | string/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
 | Opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
 
 ## Examples

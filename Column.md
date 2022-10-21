@@ -28,20 +28,20 @@ A `COL` is best used to position multiple children in a vertical orientation for
 ## Data Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | String     | null   | The id of the widget used for databinding. |
+| id          | string     | null   | The id of the widget used for databinding. |
 
 ## Layout Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| visible   | Bool     | true   | Setting the widgets visibility. |
-| width      | Int / %  | false   | The width of the widget. |
+| visible   | bool     | true   | Setting the widgets visibility. |
+| width      | int / %  | false   | The width of the widget. |
 | height       |  Int / % | true   |  The height of the widget. |
-| center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
-| halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| center             | bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
+| halign             | string | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| valign             | string | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | expand      | bool   | true | If false will size to children instead of parent in the main axis direction. |
 | wrap        | bool   | false | If the parent will allow its children to wrap rather than overflow. |
-| pad   | String Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
+| pad   | string Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
 
 ## Secondary Attributes
 | Name            | Primary Attribute  | Description |

@@ -66,16 +66,16 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
 | mod(value, divisor)    | double, int, int  |  Returns the modulus of the value. |
-| floor(value)  | Int  |  Returns the largest integer less than or equal to the value. |
-| ceil(value)    | Int   | Returns the largest integer greater than or equal to the value. |
+| floor(value)  | int  |  Returns the largest integer less than or equal to the value. |
+| ceil(value)    | int   | Returns the largest integer greater than or equal to the value. |
 | isNumeric(value)  | any  |  Returns true if the value is numeric. |
 | isnull(value)  | any | Returns true if the value is null. |
-| contains(value, string pattern)    | String, String   | Returns true if the value contains the string pattern. |
-| startsWith(value, string pattern)    | String, String   | Returns true if the value starts with the string pattern. |
-| endsWith(value, string pattern)    | String, String   | Returns true if the value ends with the string pattern. |
-| toLower(value)  | String  | Converts the value to lowercase. |
-| toUpper(value)  | String |   Converts the value to uppercase. |
-| toBoolean(value)  | String | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
+| contains(value, string pattern)    | string, String   | Returns true if the value contains the string pattern. |
+| startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
+| endsWith(value, string pattern)    | string, String   | Returns true if the value ends with the string pattern. |
+| toLower(value)  | string  | Converts the value to lowercase. |
+| toUpper(value)  | string |   Converts the value to uppercase. |
+| toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
 | sin  | n/a |  The sin. |
 | cos  | n/a  | The cosine. |
 | pi  | n/a | The value pi. |

@@ -44,8 +44,8 @@ Any
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | open | bool | false | Should sheet open on load |✔|
-| label | String | "" | Open button label |✔|
-| height | Int | 1/3rd of the screen height | Height of the sheet | |
+| label | string | "" | Open button label |✔|
+| height | int | 1/3rd of the screen height | Height of the sheet | |
 | icon | Icon | keyboard_arrow_up | Open button icon | |
 | color | Color | grey | Color of icon/label | |
 

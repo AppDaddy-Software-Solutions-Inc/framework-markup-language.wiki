@@ -27,10 +27,10 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| Visible  | Bool   | null     | The number of pixels from the top of the STACK's parent. |
-| Color | String   | grey | The color of the widgets background. |
-| height | Int   | 200 | The height of the footer. |
+| Id    | string   | null     | The id of the widget used for databinding. |
+| Visible  | bool   | null     | The number of pixels from the top of the STACK's parent. |
+| Color | string   | grey | The color of the widgets background. |
+| height | int   | 200 | The height of the footer. |
 
 ## Examples
 

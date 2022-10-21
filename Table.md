@@ -47,25 +47,25 @@ Any layout widget or directly as the child of the template
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data 	| Databroker| null 	| Databroker that delivers the table data | ✔ |
-| pagesize 		| Int 		| Total row count | Rows to show per page on a paged table | |
-| paged 		| Bool 		| true 	| Create the table as paged or not | |
-| width 		| Int 		| null 	| Width of table | ✔ |
-| height 		| Int 		| null 	| Height of table | ✔ |
+| pagesize 		| int 		| Total row count | Rows to show per page on a paged table | |
+| paged 		| bool 		| true 	| Create the table as paged or not | |
+| width 		| int 		| null 	| Width of table | ✔ |
+| height 		| int 		| null 	| Height of table | ✔ |
 | color 		| Color 	| Theme | Background color of table  | |
 | bordercolor 	| Color 	| Theme | Color of table borders | |
 | selectedcolor | Color 	| Theme | Color of selected row(s) | |
 | selectedbordercolor | Color 	| Theme | Color of border on all cells in selected row(s) | |
 | oncomplete 	| Event 	| n/a	| Event to trigger on complete | |
-| pad 			| String 	| "proportionately" | Column Padding: none, first, last, evenly, proportionately | |
-| sortbuttons 	| Bool 		| true | Shows the sorting buttons on the column header | |
-| scrollbuttons | Bool 		| false | Shows the buttons to scroll the table | |
-| scrollshadows | Bool 		| false | Shows the shadows indicating scrollable area | |
+| pad 			| string 	| "proportionately" | Column Padding: none, first, last, evenly, proportionately | |
+| sortbuttons 	| bool 		| true | Shows the sorting buttons on the column header | |
+| scrollbuttons | bool 		| false | Shows the buttons to scroll the table | |
+| scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
 
 ### `<TR>` Table Row Widget Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the rows | |
-| visible | Bool | true | visibility of the rows | |
+| id | string | n/a | id of the rows | |
+| visible | bool | true | visibility of the rows | |
 | color 		| Color 	| Theme | Background color of rows  | |
 | selectedcolor | Color 	| Theme | Color of selected row(s) | |
 | bordercolor 	| Color 	| Theme | Color of row borders | |
@@ -73,7 +73,7 @@ Any layout widget or directly as the child of the template
 ### `<TH>` Table Header Widget Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the rows | |
+| id | string | n/a | id of the rows | |
 | height | int | n/a | Height of the table header | |
 | color 		| Color 	| Theme | Background color of header row  | |
 | borderwidth | int 	| 1 | Header row border width | |
@@ -82,8 +82,8 @@ Any layout widget or directly as the child of the template
 #### `<TD>` Table Header Cell Widget Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the table header cell | |
-| sort | String | n/a | data fieldname tied to the Table Row Cell in the same column, to specify a data type to sort postfix a comma `,` and then a data type (`string`/`numeric`/`datetime`) [see example](#examples) | ✔* |
+| id | string | n/a | id of the table header cell | |
+| sort | string | n/a | data fieldname tied to the Table Row Cell in the same column, to specify a data type to sort postfix a comma `,` and then a data type (`string`/`numeric`/`datetime`) [see example](#examples) | ✔* |
 | width | int | n/a | Width of the table header cell | |
 | color 		| Color 	| Theme | Background color of header cell  | |
 > **only required if you want column sort controls to work*
@@ -91,15 +91,15 @@ Any layout widget or directly as the child of the template
 ### `<TF>` Table Header Widget Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the rows | |
-| visible | Bool | true | visibility of the rows | |
+| id | string | n/a | id of the rows | |
+| visible | bool | true | visibility of the rows | |
 | color 		| Color 	| Theme | Background color of footer row  | |
-| height | Int 	| n/a | Height of the table footer | |
+| height | int 	| n/a | Height of the table footer | |
 
 #### `<TD>` Table Row Cell Widget Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the table header cell | |
+| id | string | n/a | id of the table header cell | |
 | borderwidth | int 	| 1 | Cell border width | |
 | color 		| Color 	| Theme | Background color of row cell  | |
 | bordercolor 	| Color 	| Theme | Color of cell borders | |

@@ -46,9 +46,9 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
-| type    | String |  ✔  | text       | Button styles: flat / raised / outline / icon / fab                            |
+| type    | string |  ✔  | text       | Button styles: flat / raised / outline / icon / fab                            |
 | onclick  | eval/event/uri |  | n/a | onclick action(s) that happens when clicked, if null the button will be disabled |
-| label   | String | ✔ | first text child/ '' | Label acts as a default text if none is provided and as an accessibility name |
+| label   | string | ✔ | first text child/ '' | Label acts as a default text if none is provided and as an accessibility name |
 | color   | Color  |     | theme   | Base color style for the button                                                    |
 | width   | double |     | varies              | Sets a button width preventing children from expanding the button      |
 | radius  | double |     | 36              | Rounds the corners of the button                                           |

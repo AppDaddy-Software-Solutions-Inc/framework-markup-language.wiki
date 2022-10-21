@@ -29,11 +29,11 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 ## Functional Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | String | n/a | id of the input, required for referencing |✔|
-| value | String | null | The current value of the input field | |
-| default | String | n/a | A default value to give the input field if value is null | |
+| id | string | n/a | id of the input, required for referencing |✔|
+| value | string | null | The current value of the input field | |
+| default | string | n/a | A default value to give the input field if value is null | |
 | mandatory | bool | false | requires the field to be filled out in a form | |
-| onchange | String | n/a | declares events to be called on change | |
+| onchange | string | n/a | declares events to be called on change | |
 | post | bool | true | control if the field will be part of a forms posting documents | |
 
 ## Entry Attributes
@@ -41,31 +41,31 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 |---------|---------|---------|-------------|:---:|
 | enabled | bool | true | when set to false greys the field to show its disabled | |
 | editable | bool | true | allows/prevents the field being edited if a value is set | |
-| allow | String | All | regex characters to allow | |
-| deny | String | None | regex characters to block | |
-| mask | String | null | # denote any characters, 0 denotes numeric. | |
-| ~~capitalization~~ | String | string/text | other types: numeric, integer, boolean | | * in development
-| ~~type~~ | String | string/text | other types: numeric, integer, boolean | | * in development
-| keyboardinput | String | next | *mobile* keyboard input action (next, done, go, search, send) | |
-| keyboardtype | String | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
+| allow | string | All | regex characters to allow | |
+| deny | string | None | regex characters to block | |
+| mask | string | null | # denote any characters, 0 denotes numeric. | |
+| ~~capitalization~~ | string | string/text | other types: numeric, integer, boolean | | * in development
+| ~~type~~ | string | string/text | other types: numeric, integer, boolean | | * in development
+| keyboardinput | string | next | *mobile* keyboard input action (next, done, go, search, send) | |
+| keyboardtype | string | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
 
 ## Style Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| hint  | String | null | The hint text that is displayed inside the input, and above when a value is entered. | |
+| hint  | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
 | width | int | 200/width of parent | width of the input field | |
 | size | int | 16 | Input font size | |
 | bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
-| textcolor | String | Theme | Input font color  ="enabled, disabled, hint, error" | |
-| ~~style~~ | String | n/a | Input style | |
-| ~~weight~~ | Int | n/a | Input Weight | |
-| ~~lines~~ | Int | 1 | Number of lines the input can run  | |
+| textcolor | string | Theme | Input font color  ="enabled, disabled, hint, error" | |
+| ~~style~~ | string | n/a | Input style | |
+| ~~weight~~ | int | n/a | Input Weight | |
+| ~~lines~~ | int | 1 | Number of lines the input can run  | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
 | clear | bool | false | Show the clear field button | |
-| icon | String | n/a | Icon to prefix the input with | |
-| border | String | null | "outline", "none", null | |
+| icon | string | n/a | Icon to prefix the input with | |
+| border | string | null | "outline", "none", null | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
-| halign | String | start | alignment of input  (start/end/center) | |
+| halign | string | start | alignment of input  (start/end/center) | |
 
 ## Examples
 

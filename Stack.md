@@ -30,7 +30,7 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
+| Id    | string   | null     | The id of the widget used for databinding. |
 
 ## Examples
 

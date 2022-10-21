@@ -40,10 +40,10 @@ None
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| operation | String | null | Calculation to perform, see [operations](#Operation-List) | ✔ |
-| target | String | null | New data key in each row to assign the calculation to | ✔ |
-| source | String | null | Data key to perform the operation on[*](#eval-operation-note) | ✔ |
-| precision | Int | null | Round the calculation precision value from the decimal, see [fig. 4](#fig-4)| |
+| operation | string | null | Calculation to perform, see [operations](#Operation-List) | ✔ |
+| target | string | null | New data key in each row to assign the calculation to | ✔ |
+| source | string | null | Data key to perform the operation on[*](#eval-operation-note) | ✔ |
+| precision | int | null | Round the calculation precision value from the decimal, see [fig. 4](#fig-4)| |
 
 ## Operation List
 

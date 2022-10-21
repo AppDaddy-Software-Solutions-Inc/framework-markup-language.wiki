@@ -16,9 +16,9 @@ The `LIST` widget creates a single-file list of widgets that is more efficient a
 ### Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| databroker | String | n/a| Replicates the `ITEM` for each row see [example](#Model) | |
-| scrollshadows | Bool | false | Adds a shadow  | |
-| direction | String | "vertical" | Determines the direction of the list | |
+| databroker | string | n/a| Replicates the `ITEM` for each row see [example](#Model) | |
+| scrollshadows | bool | false | Adds a shadow  | |
+| direction | string | "vertical" | Determines the direction of the list | |
 
 ### Examples
 ###### View

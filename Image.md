@@ -31,14 +31,14 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| url | String  | null  | The url the image will be retrieved from. |
-| Opacity | Int | null | The opacity of the image. |
-| Width | Int/% | null | The width of the image. |
-| Height | Int/%  | null | The height of the image. |
-| Rotation| Int, +/-360°  | 0 | The rotation of the image. |
-| Fit | String  | 'cover'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
-| Interactive | Bool | false | Allows for zoom/pan/rotate gestures on mobile |
+| Id    | string   | null     | The id of the widget used for databinding. |
+| url | string  | null  | The url the image will be retrieved from. |
+| Opacity | int | null | The opacity of the image. |
+| Width | int/% | null | The width of the image. |
+| Height | int/%  | null | The height of the image. |
+| Rotation| int, +/-360°  | 0 | The rotation of the image. |
+| Fit | string  | 'cover'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
+| interactive | bool | false | Allows for zoom/pan/rotate gestures on mobile |
 
 ## Examples
 

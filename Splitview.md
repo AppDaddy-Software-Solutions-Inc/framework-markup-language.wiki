@@ -29,9 +29,9 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | String   | null   | The id used for databinding | |
+| id  | string   | null   | The id used for databinding | |
 | width | double | null | Width override ratio and sets the left view's width giving the remainder to the right view | |
-| ratio | String  | 0.5 | The initial ratio of left view : right view, 0.5 represents a 50% share of the left view, meaning our right view has a 50% share as well | |
+| ratio | string  | 0.5 | The initial ratio of left view : right view, 0.5 represents a 50% share of the left view, meaning our right view has a 50% share as well | |
 | visible | bool  | true | If the widget is visible.| |
 
 ## Examples

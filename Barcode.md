@@ -22,9 +22,9 @@ The [`BARCODE`](./Filter) databroker is used to read, access, and display barcod
 
 | Name    | Type    |  Description  | 
 |---------|---------|:-------------:|
-| barcode | String  | The value of the barcode.  |
-| format  | String  | The format of the barcode being scanned. |
-| display | String  | The display characters of the barcode. |
+| barcode | string  | The value of the barcode.  |
+| format  | string  | The format of the barcode being scanned. |
+| display | string  | The display characters of the barcode. |
 
 ## Examples
 

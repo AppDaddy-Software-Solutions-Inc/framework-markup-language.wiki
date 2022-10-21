@@ -27,7 +27,7 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 ## Center Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | String | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
+| id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
 
 ## Examples
 

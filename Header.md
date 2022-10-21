@@ -29,11 +29,11 @@ The [`HEADER`] widget is a specialized type of [`STACK`] that is a direct descen
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | String   | null     | The id of the widget used for databinding. |
-| Visible  | Bool   | null     | The number of pixels from the top of the STACK's parent. |
-| Color | String   | null     | The color of the widgets background. |
-| Minheight | Int   | Int  | The minimum height of the widget when it collapses on scroll. |
-| Maxheight | Int   | null     | The maximum height the widget will start out as. |
+| Id    | string   | null     | The id of the widget used for databinding. |
+| Visible  | bool   | null     | The number of pixels from the top of the STACK's parent. |
+| Color | string   | null     | The color of the widgets background. |
+| Minheight | int   | int  | The minimum height of the widget when it collapses on scroll. |
+| Maxheight | int   | null     | The maximum height the widget will start out as. |
 
 ## Examples
 

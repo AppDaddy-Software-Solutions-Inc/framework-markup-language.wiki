@@ -25,13 +25,13 @@ The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for it
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id   | String   | null   | The ID of the widget used for databinding.  | . |
-| layout | String   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
-| scrollbar | Bool  | null  | Shows a scrollbar over the scroller. If true, it will show all the time, if null, it will show only when scrolling and if false its hidden | |
-| onscrolltoend             | String | null | Triggers an event the first time a user scrolls to the bottom, useful for Terms and Conditions |
-| center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
-| halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| id   | string   | null   | The ID of the widget used for databinding.  | . |
+| layout | string   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
+| scrollbar | bool  | null  | Shows a scrollbar over the scroller. If true, it will show all the time, if null, it will show only when scrolling and if false its hidden | |
+| onscrolltoend             | string | null | Triggers an event the first time a user scrolls to the bottom, useful for Terms and Conditions |
+| center             | bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
+| halign             | string | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
+| valign             | string | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 
 ## Examples
 

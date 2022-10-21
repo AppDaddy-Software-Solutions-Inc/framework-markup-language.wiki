@@ -22,9 +22,9 @@ The [`OCR`](./Filter) databroker is used to read, access, and display ocr data w
 
 | Name    | Type    |  Description  | 
 |---------|---------|:-------------:|
-| body | String  | The body of the document.  |
-| line  | String  | The lines of the document called by DB.line:#. |
-| Word | String  | The words of the document called by DB.word#. To fetch a word in a line, DB.word#:# |
+| body | string  | The body of the document.  |
+| line  | string  | The lines of the document called by DB.line:#. |
+| Word | string  | The words of the document called by DB.word#. To fetch a word in a line, DB.word#:# |
 
 ## Examples
 

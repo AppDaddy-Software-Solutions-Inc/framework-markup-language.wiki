@@ -36,10 +36,10 @@ The [`OPTION`](./Option) widget is a direct child of [`SELECT`], [`RADIO`], and 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | String   | null   | The Id of the form used for databinding.  | . |
+| Id  | string   | null   | The Id of the form used for databinding.  | . |
 | Visible | bool  | true | If the widget is visible.| |
-| Label  | String   | null   | The label on the [`OPTION`]. This becomes the value if no value is specified| . |
-| Value | String  | `label` | The value the [`OPTION`] will pass.| |
+| Label  | string   | null   | The label on the [`OPTION`]. This becomes the value if no value is specified| . |
+| Value | string  | `label` | The value the [`OPTION`] will pass.| |
 
 ## Examples
 

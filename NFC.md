@@ -25,8 +25,8 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
 | Name    | Type    | Description |
 |---------|---------|:-------------:|
-| serial  | String | The serial number on the NFC tag. |
-| payload | String/URI | The contents of the NFC tag. Can be bound to. |
+| serial  | string | The serial number on the NFC tag. |
+| payload | string/URI | The contents of the NFC tag. Can be bound to. |
 
 ## Examples
 
