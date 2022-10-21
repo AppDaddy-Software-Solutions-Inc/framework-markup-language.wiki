@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be uploaded as UTF8 encoded PNG images.
+The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. `SCRIBBLE` drawings can be uploaded as UTF8 encoded PNG images.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -15,21 +15,23 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as signatures on mobile. It is also a form field so when utilized within a [`FORM`](./Form) it will automatically be put in the posting body or it can be manually passed like in the [example](#examples) below.
+The `SCRIBBLE` widget is used to provide a drawing canvas for items such as signatures on mobile. It is also a form field so when utilized within a [`FORM`](./Form) it will automatically be put in the posting body or it can be manually passed like in the [example](#examples) below.
 #### Ideals:
 - To provide a drawable area for users.
-- To gather user signatures.
+- To allow user signatures.
 
 #### Restrictions:
-- `SCRIBBLE` only saves as a UTF8 string.
+- `SCRIBBLE` only produces as a UTF8 Base64 string value.
+- `SCRIBBLE` has a set size, 300px x 230px, with 180px height for the drawable area.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | String   | null   | The id of the widget used for databinding. | ✔ |
+| visible         | bool | true | If the widget is visible. |  |
 | enabled         | bool | true | If the widget is interactable. |  |
 | editable        | bool | true | If the widget is editable. |
-| value           | utf8  | null |   The UTF8 encoded string of the .png file  |
+| value           | utf8  | null | UTF8 Base64 encoded string of the image |
 | mandatory       | bool   | false |   If the widget will allow the form to post if the value is null.  |
 | post            | bool | null | If the widget will post when visible="false", visible="true" or at all. |
 
