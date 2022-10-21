@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be saved to a [`POSTBROKER`] as UTF8 encoded PNG images.
+The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. [`SCRIBBLE`] drawings can be uploaded as UTF8 encoded PNG images.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,18 +10,18 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
+	- [Scribble with a `POST`](#scribble-with-a-post)
+	- [Scribble Signature](#scribble-signature)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as signatures on mobile.  
+The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as signatures on mobile. It is also a form field so when utilized within a [`FORM`](./Form) it will automatically be put in the posting body or it can be manually passed like in the [example](#examples) below.
 #### Ideals:
 - To provide a drawable area for users.
-- To save signatures to a database.
+- To gather user signatures.
 
 #### Restrictions:
-- ['SCRIBBLE'] will save as a UTF8 string.
+- `SCRIBBLE` only saves as a UTF8 string.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -35,30 +35,26 @@ The [`SCRIBBLE`] widget is used to provide a drawing canvas for items such as si
 
 ## Examples
 
+### Scribble with a [`POST`](./Databrokers#post)
 ```xml
-<TEMPLATE mandatory="false" id="GPS" version="2" type="1" title="GPS FORM">
-	<POSTBROKER url="fake" id="post">
-		<BODY>
-			<data>{sign.value}</data>
-		</BODY>
-</POSTBROKER> 
-
-<CARD width="100%">
-<BOX height="80"/>
-
-		<SCRIBBLE id="sign"/>
-		<BUTTON label="Post" onclick="post('post')" color="grey"/>
-
-	</CARD>
-		
-</TEMPLATE>
+<T>
+    <POST id="upload" url="https://a.website/api/agreement/signature" onsuccess="" onfail="toast('{upload.statuscode} error from API')">
+        <BODY>
+            <agreement>
+                <signature><![CDATA[data:image/png;base64,{signature}]]></signature>
+            </agreement>
+        </BODY>
+    </POST>
+    <BOX width="500" height="500" center="true">
+        <SCRIBBLE id="signature" visible="true" enabled="true" />
+        <BUTTON type="elevated" label="Agree" enabled="=!noe({signature})" onclick="upload.fire()" />
+    </BOX>
+</T>
 ```
-###### (*fig. a*)
-A [SCRIBBLE] widget with a posting body.   
-
-![Example]()
-###### (*img. a*)
+### Scribble Signature
+![Scribble Signature](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/scribble.png)
 
 ## Other Widgets You May Find Useful:
+- [Databrokers](./Databrokers)
 - [`FORM``](./Form)
 
