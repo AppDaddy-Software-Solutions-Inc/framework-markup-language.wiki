@@ -30,15 +30,116 @@
 
 ***
 
-Example of **halign** attribute on rows:
+### Examples
 
-```
-<ROW halign='start'>   <SQ>S</SQ><SQ>T</SQ><SQ>A</SQ><SQ>R</SQ><SQ>T</SQ>                     </ROW>
-<ROW halign='end'>     <SQ>E</SQ><SQ>N</SQ><SQ>D</SQ>                                         </ROW>
-<ROW halign='center'>  <SQ>C</SQ><SQ>E</SQ><SQ>N</SQ><SQ>T</SQ><SQ>E</SQ><SQ>R</SQ>           </ROW>
-<ROW halign='between'> <SQ>B</SQ><SQ>E</SQ><SQ>T</SQ><SQ>W</SQ><SQ>E</SQ><SQ>E</SQ><SQ>N</SQ> </ROW>
-<ROW halign='around'>  <SQ>A</SQ><SQ>R</SQ><SQ>O</SQ><SQ>U</SQ><SQ>N</SQ><SQ>D</SQ>           </ROW>
-<ROW halign='evenly'>  <SQ>E</SQ><SQ>V</SQ><SQ>E</SQ><SQ>N</SQ><SQ>L</SQ><SQ>Y</SQ>           </ROW>
+#### Row layout `halign` alignment:
+
+```xml
+<T>
+    <BOX layout="column">
+        <ROW halign="start">   
+            <BTN type="elevated" radius="0" onclick="" color="redaccent"><TXT>S</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="redaccent"><TXT>T</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="redaccent"><TXT>A</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="redaccent"><TXT>R</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="redaccent"><TXT>T</TXT></BTN>                     
+        </ROW>
+        <ROW halign="end">     
+            <BTN type="elevated" radius="0" onclick="" color="purpleaccent"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="purpleaccent"><TXT>N</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="purpleaccent"><TXT>D</TXT></BTN>                                         
+        </ROW>
+        <ROW halign="center">  
+            <BTN type="elevated" radius="0" onclick="" color="lightblue"><TXT>C</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="lightblue"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="lightblue"><TXT>N</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="lightblue"><TXT>T</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="lightblue"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="lightblue"><TXT>R</TXT></BTN>           
+        </ROW>
+        <ROW halign="between"> 
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>B</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>T</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>W</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="green"><TXT>N</TXT></BTN> 
+        </ROW>
+        <ROW halign="around">  
+            <BTN type="elevated" radius="0" onclick="" color="amber"><TXT>A</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="amber"><TXT>R</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="amber"><TXT>O</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="amber"><TXT>U</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="amber"><TXT>N</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="amber"><TXT>D</TXT></BTN>           
+        </ROW>
+        <ROW halign="evenly">  
+            <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>V</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>E</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>N</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>L</TXT></BTN>
+            <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>Y</TXT></BTN>           
+        </ROW>
+    </BOX>
+</T>
 ```
 
-![halign](https://i.imgur.com/JsBOqKh.png)
+![halign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row-alignment.png)
+
+#### Column layout `valign` alignment:
+
+```xml
+<T>
+    <BOX layout="row">
+        <COL valign="start">   
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="redaccent"><TXT>S</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="redaccent"><TXT>T</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="redaccent"><TXT>A</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="redaccent"><TXT>R</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="redaccent"><TXT>T</TXT></BTN>                     
+        </COL>
+        <COL valign="end">     
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="purpleaccent"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="purpleaccent"><TXT>N</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="purpleaccent"><TXT>D</TXT></BTN>                                         
+        </COL>
+        <COL valign="center">  
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="lightblue"><TXT>C</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="lightblue"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="lightblue"><TXT>N</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="lightblue"><TXT>T</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="lightblue"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="lightblue"><TXT>R</TXT></BTN>           
+        </COL>
+        <COL valign="between"> 
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>B</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>T</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>W</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="green"><TXT>N</TXT></BTN> 
+        </COL>
+        <COL valign="around">  
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="amber"><TXT>A</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="amber"><TXT>R</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="amber"><TXT>O</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="amber"><TXT>U</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="amber"><TXT>N</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="amber"><TXT>D</TXT></BTN>           
+        </COL>
+        <COL valign="evenly">  
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>V</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>E</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>N</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>L</TXT></BTN>
+            <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>Y</TXT></BTN>           
+        </COL>
+    </BOX>
+</T>
+```
+
+![valign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/column-alignment.png)

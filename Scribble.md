@@ -6,12 +6,12 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-	- [Scribble with a `POST`](#scribble-with-a-post)
-	- [Scribble Signature](#scribble-signature)
+  - [Scribble with a `POST`](#scribble-with-a-post)
+  - [Scribble Signature](#scribble-signature)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -58,5 +58,5 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 
 ## Other Widgets You May Find Useful:
 - [Databrokers](./Databrokers)
-- [`FORM``](./Form)
+- [`FORM`](./Form)
 
