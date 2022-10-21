@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children. allowing the user to access the entire childs dimensions.
+The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for its children.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,26 +10,25 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To allow an area to become scrollable.
+- If children widget(s) potentially wont fit within the parent add a scroller around the children to ensure no overflows or shrinking.
 
 #### Ideals:
-- When a child with larger realestate needs to be fit within a smaller area.
-- When a child overflows and has inaccessable items during resize.
+- When a child with larger footprint needs to be fit within a smaller area specified by the parent.
+- When a parent could shrink due to screen size/layout but you don't want to impose that constraint on the child.
 
 #### Restrictions:
-- The SCROLL Widget should only be used when needed, as it can interfere with the scrolling flow of a page. Consider more windows or a realestate friendly alternative.
+- Avoid nesting too many scrollers or the UX will be frustrating.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id   | String   | null   | The ID of the widget used for databinding.  | . |
-| Layout | String   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
-| Scrollbar | bool  | null  | Shows a scrollbar over the scroller. If true, it will show all the time, if null, it will show when scrolled.| |
+| id   | String   | null   | The ID of the widget used for databinding.  | . |
+| layout | String   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
+| scrollbar | Bool  | null  | Shows a scrollbar over the scroller. If true, it will show all the time, if null, it will show only when scrolling and if false its hidden | |
+| onscrolltoend             | String | null | Triggers an event the first time a user scrolls to the bottom, useful for Terms and Conditions |
 | center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
 | halign             | String | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | valign             | String | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
@@ -37,27 +36,18 @@ The [`SCROLLER`](./Scroller) widget creates a scrollable box around its children
 ## Examples
 
 ```xml
-<TEMPLATE>
-<BOX width="200" height="30">
-<SCROLLER direction="horizontal">
-	<ROW>
-		<ICON color="black" icon="save"/>
-		<ICON color="blue" icon="save"/>
-		<ICON color="yellow" icon="save"/>
-		<ICON color="green" icon="save"/>
-		<ICON color="grey" icon="save"/>
-		<ICON color="blue" icon="save"/>
-		<ICON color="orange" icon="save"/>
-	</ROW>
-</SCROLLER>
-</BOX>
-</TEMPLATE>
+<T>
+    <BOX width="500" height="500">
+        <SCROLL>
+            <BOX width="500" height="200" color="random" />
+            <BOX width="500" height="200" color="random" />
+            <BOX width="500" height="200" color="random" />
+            <BOX width="500" height="200" color="random" />
+            <BOX width="500" height="200" color="random" />
+        </SCROLL>
+    </BOX>
+</T>
 ```
-###### (*fig. a*)
-A [`SCROLLER`] with `ICONS` that is wrapping a `ROW` in a fixed size `CONTAINER`.   
-
-![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SCROLLER-figa.png)
-###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
