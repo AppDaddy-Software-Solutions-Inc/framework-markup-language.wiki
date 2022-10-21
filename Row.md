@@ -39,7 +39,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 
 ## Alignment Attributes
 | Name            | Primary Attribute  | Description |
-|-----------------|-------------|:--------:|
+|-----------------|-------------|:--------|
 | start              | halign, valign     | Aligns children at the start end of the axis. |
 | end   | halign, valign | Aligns children at the end of the axis. |
 | center      |halign, valign  | Aligns children in the center end of the axis. |
