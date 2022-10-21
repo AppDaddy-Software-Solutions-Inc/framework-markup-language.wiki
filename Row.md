@@ -27,11 +27,11 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 ## Row Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | String     | null   | The id of the widget used for databinding. |
-| visible   | Bool     | true   | Setting the widgets visibility. |
-| width      | Int / %  | 100%   | The width of the widget. |
-| height       |  Int / % | shrinks to children  |  The height of the widget. |
-| center             | Bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
+| id          | String     | null   | The id of the widget used for databinding |
+| visible   | Bool     | true   | Setting the widgets visibility |
+| width      | Int / %  | 100%   | The width of the row |
+| height       |  Int / % | Shrinks to children  |  The height of the row |
+| center             | Bool |  false | Centers on both axis |
 | halign             | String | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
 | valign             | String | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
 | expand        | bool   | true | If true will size to parent on the horizontal axis |
