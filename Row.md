@@ -29,12 +29,12 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding |
 | visible   | bool     | true   | Setting the widgets visibility |
-| width      | int / %  | 100%   | The width of the row |
+| width      | int / %  | null | The width of the row, overrides expand |
 | height       |  Int / % | Shrinks to children  |  The height of the row |
 | center             | bool |  false | Centers on both axis |
 | halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
 | valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| expand        | bool | true | If true will size to parent on the horizontal axis |
+| expand        | bool | true | If true will size to parent on the horizontal axis, if false shrink to children |
 | wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
 
 ## Alignment Attributes
