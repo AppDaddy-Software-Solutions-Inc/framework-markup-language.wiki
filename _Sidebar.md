@@ -48,7 +48,6 @@
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
 - **[TEXT](./Text)**
-  - **[SPAN](./Span)**
 
 ### Layout Widgets
 - **[BOX](./Box)**

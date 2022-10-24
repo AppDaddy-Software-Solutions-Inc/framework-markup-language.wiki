@@ -1,6 +1,6 @@
 ## Overview
 
-The [`STACK`](./Stack) widget creates an expanded area that stacks its children, which can be positioned with other children or with [`POSITIONED`](./Positioned).
+The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allowing you to layout children on top of each other such as [`TEXT`](./Text) over an [`IMAGE`](./Image).
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,57 +10,84 @@ The [`STACK`](./Stack) widget creates an expanded area that stacks its children,
     - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
--To create an overlay of widgets.
+To create a widget overlay layout design, see [examples](#examples) below.
 
 #### Ideals:
--When items are needed to be stacked on top of eachother.
-
--When items need small adjustments over a full screen are.
+- When widget(s) need to be overlayed on top of one another with positioning relative to the edges.
 
 #### Restrictions:
--Consider using [`ROW`] and [`COLUMN`] with [`PADDING`] for most layout scenarios that do not require overlay of widgets.
-
--Widgets in [`STACK`] can only be positioned with [`POSITIONED`].
+- Consider using `ROW` and `COLUMN` with `PADDING` for most layout scenarios that do not require overlay of widgets.
+- Widgets in `STACK` can only be positioned with `POSITIONED` or `CENTER`.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id    | string   | null     | The id of the widget used for databinding. |
+| visible   | bool     | true   | Setting the widgets visibility. |
+| width      | int / %  | false   | The width of the stack. |
+| height       |  Int / % | true   |  The height of the stack. |
 
 ## Examples
+In the below example `STACK` is used to create a custom header which is `POSITIONED` on top of a scrollable profile page prototype. `STACK` is also used to layer widgets over top of the profile picture.
 
 ```xml
-<SHAPE width="100%" color="blue" height="50">
+<T>
     <STACK>
-        <POSITIONED bottom="0.0" right="25.0">
-            <TOOLTIP text ="refresh page">
-                <BUTTON onclick="fire('ITEM')" color="transparent">
-                    <ICON color="black" icon="refresh" size="25"/>
+        <SCROLLER>
+            <BOX height="50" width="100%" /> <!-- Add header height as scroller child -->
+            <BOX layout="row" color="#DEC396" width="100%" expand="false">
+                <STACK height="256" width="256">
+                    <BOX expand="false" radius="256">
+                        <IMAGE url="resources/images/doge.png" width="256" height="256" rotation="180" />
+                    </BOX>
+                    <POS top="20" right="20">
+                        <BOX color="green" radius="10" width="10" height="10" elevation="1" shadowx="0" shadowy="0" shadowcolor="lightgreen"/>
+                    </POS>
+                    <POS top="40" right="40">
+                        <BOX color="blur" radius="20" expand="false">
+                            <ICON icon="edit"/>
+                        </BOX>
+                    </POS>
+                </STACK>
+                <PAD all="20" />
+                <COL>
+                    <TEXT value="Username" size="56" />
+                    <TEXT value="Title" size="32"/>
+                </COL>
+            </BOX>
+            <BOX height="300" color="#F9F9F9">
+                <TEXT value="About Section"/>
+            </BOX>
+            <BOX height="200" color="#F1EFEE">
+                <TEXT value="Likes and Groups"/>
+            </BOX>
+            <BOX height="300" color="#F9F9F9">
+                <TEXT value="Friends Section"/>
+            </BOX>
+            <BOX height="1000" color="#F1EFEE">
+                <TEXT value="Posts Section"/>
+            </BOX>
+        </SCROLLER>
+        <POS top="0">
+            <BOX height="50" width="100%" layout="row" halign="between" valign="center" color="#E9DACA">
+                <BUTTON onclick="back()" color="black">
+                    <ICON icon="keyboard_arrow_left" />
                 </BUTTON>
-            </TOOLTIP>
-        </POSITIONED>
-
-        <POSITIONED bottom="0.0" right="100.0">
-            <TOOLTIP text ="delete qualifier">
-                <BUTTON onclick="complete('TABLE');" enabled='{TABLE.dirty}'>
-                    <ICON icon="delete" color="eval('{TABLE.dirty}'=='true'?'red':'grey')"/>
-                </BUTTON>
-            </TOOLTIP>
-        </POSITIONED>
+                <TEXT label="Custom Header" size="24" />
+                <POPOVER icon="account_circle" label="Profile">
+                    <ITEM label="View" onclick="" />
+                    <ITEM label="Edit" onclick="" />
+                    <ITEM label="Logout" onclick="" />
+                </POPOVER>
+            </BOX>
+        </POS>
     </STACK>
-</SHAPE>
-
+</T>
 ```
-###### (*fig. a*)
-A link navigating to an internal `url`, openining the page as a part of the current stack.   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/STACK-figa.png)
-###### (*img. a*)
+![Stack Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/stack.png)
 
 ## Other Widgets You May Find Useful:
 - [`POSITIONED`](./Positioned)
