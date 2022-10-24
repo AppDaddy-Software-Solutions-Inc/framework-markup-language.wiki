@@ -43,12 +43,67 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 
 ![Radio](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/radio.png)
 ```xml
-<RADIO id="radio" size="30" value="#0000FF" layout="column">
+<RADIO id="radio" size="30" value="#0000FF">
     <OPTION value="#FF0000" label="Red"/>
     <OPTION value="#0000FF" label="Blue"/>
     <OPTION value="#00FF00" label="Green"/>
     <OPTION value="#000000" label="Black"/>
 </RADIO>
+```
+
+
+A `RADIO` populated by a [`DATA`](./Databrokers#Data) databroker
+```xml
+<T>
+    <COL center="true">
+        <RADIO id="monthradio" data="MONTHS" size="30">
+            <OPTION value="{data.month}" label="{data.month}"/>
+        </RADIO>
+	</COL>
+
+	<DATA id="MONTHS" root="ROWS.ROW">
+        <VALUE>
+            <![CDATA[<ROWS>
+                <ROW>
+                    <month>January</month>
+                </ROW>
+                <ROW>
+                    <month>February</month>
+                </ROW>
+                <ROW>
+                    <month>March</month>
+                </ROW>
+                <ROW>
+                    <month>April</month>
+                </ROW>
+                <ROW>
+                    <month>May</month>
+                </ROW>
+                <ROW>
+                    <month>June</month>
+                </ROW>
+                <ROW>
+                    <month>July</month>
+                </ROW>
+                <ROW>
+                    <month>August</month>
+                </ROW>
+                <ROW>
+                    <month>September</month>
+                </ROW>
+                <ROW>
+                    <month>October</month>
+                </ROW>
+                <ROW>
+                    <month>November</month>
+                </ROW>
+                <ROW>
+                    <month>December</month>
+                </ROW>
+            </ROWS>]]>
+        </VALUE>
+    </DATA>
+</T>
 ```
 
 ## Other Widgets You May Find Useful:

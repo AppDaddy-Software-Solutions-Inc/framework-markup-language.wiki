@@ -1,6 +1,6 @@
 ## Overview
 
-The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The [`CHECKBOX`](./Checkbox) returns its value as an array.
+The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The `CHECKBOX` returns its value(s) as a list.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -21,7 +21,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 - In most cases `CHECKBOX` `OPTION`s should be in a vertical column which is the default `layout`  
 
 #### Restrictions:
-- If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or [`SELECT`](./Select) widget.
+- If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or the [`SELECT`](./Select) widget
 
 #### Children:
 `OPTION` which takes a `value` and a `label` see the [Example](#examples) for use.
@@ -35,7 +35,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
 | data        | string   | null   | The databroker id tied to the widgets data-bindings. See [Databrokers](./Databrokers). |
-| value        | List   | []   | Hold the current options slected list of the checkbox, can not be preset  |
+| value        | List   | []   | Hold the current options selected list of the checkbox, can not be preset  |
 | width        | int / %   | null   | The width of the widgets text field. |
 | size        | int   | null   | The size of the checkbox options icon. |
 | color        | string   | null   | The color of the checkbox options icon |
@@ -59,10 +59,64 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 </COL>
 ```
 
+A `CHECKBOX` populated by a [`DATA`](./Databrokers#Data) databroker
+```xml
+<T>
+    <COL center="true">
+        <CHECKBOX id="monthcheckbox" data="MONTHS" size="30">
+            <OPTION value="{data.month}" label="{data.month}"/>
+        </CHECKBOX>
+	</COL>
+
+	<DATA id="MONTHS" root="ROWS.ROW">
+        <VALUE>
+            <![CDATA[<ROWS>
+                <ROW>
+                    <month>January</month>
+                </ROW>
+                <ROW>
+                    <month>February</month>
+                </ROW>
+                <ROW>
+                    <month>March</month>
+                </ROW>
+                <ROW>
+                    <month>April</month>
+                </ROW>
+                <ROW>
+                    <month>May</month>
+                </ROW>
+                <ROW>
+                    <month>June</month>
+                </ROW>
+                <ROW>
+                    <month>July</month>
+                </ROW>
+                <ROW>
+                    <month>August</month>
+                </ROW>
+                <ROW>
+                    <month>September</month>
+                </ROW>
+                <ROW>
+                    <month>October</month>
+                </ROW>
+                <ROW>
+                    <month>November</month>
+                </ROW>
+                <ROW>
+                    <month>December</month>
+                </ROW>
+            </ROWS>]]>
+        </VALUE>
+    </DATA>
+</T>
+```
+
 ---
 
 ## Other Widgets You May Find Useful:
-- [Radio](./Radio)
-- [Select](./Select)
-- [Form](./Form)
+- [RADIO](./Radio)
+- [SELECT](./Select)
+- [FORM](./Form)
 - [Databrokers](./Databrokers)

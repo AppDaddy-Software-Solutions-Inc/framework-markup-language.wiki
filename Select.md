@@ -55,7 +55,7 @@ A `SELECT` populated with hardcoded `OPTION`s
 </T>
 ```
 ###### (*fig. b*)
-A `SELECT` populated by databroker values that is searchable
+A `SELECT` populated by [`DATA`](./Databrokers#Data) databroker that is searchable
 ```xml
 <T>
     <ROW center="true">
