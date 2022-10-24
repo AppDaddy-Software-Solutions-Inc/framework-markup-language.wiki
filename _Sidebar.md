@@ -67,7 +67,6 @@
 - **[SCROLLER](./Scroller)**
 - **[SPLITVIEW](./Splitview)**
 - **[STACK](./Stack)**
-- **[POSITION](./Positioned)**
 - **[TABVIEW](./Tabview)**
 - **[TEMPLATE](./Template)**
 - **[TREEVIEW](./Treeview)**
