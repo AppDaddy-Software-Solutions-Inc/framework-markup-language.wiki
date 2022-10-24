@@ -30,7 +30,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 | id          | string     | null   | The id of the widget used for databinding |
 | visible   | bool     | true   | Setting the widgets visibility |
 | width      | int / %  | null | The width of the row, overrides expand |
-| height       |  Int / % | match children  |  The height of the row |
+| height       |  Int / % | match children  | The height of the row |
 | center             | bool |  false | Centers on both axis |
 | halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
 | valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
