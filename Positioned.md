@@ -15,7 +15,7 @@ The [`POSITIONED`](./Positioned) widget allows you to position any child within 
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
--To position widgets.
+To position widgets a distance from the edge(s) of a `STACK`.
 
 #### Ideals:
 -When items are needed to be stacked on top of eachother.

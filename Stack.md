@@ -8,7 +8,9 @@ The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allo
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+  - [Attributes](#attributes)
+- [Positioned](#positioned)
+  - [Attributes](#attributes-1)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -22,14 +24,31 @@ To create a widget overlay layout design, see [examples](#examples) below.
 - Consider using `ROW` and `COLUMN` with `PADDING` for most layout scenarios that do not require overlay of widgets.
 - Widgets in `STACK` can only be positioned with `POSITIONED` or `CENTER`.
 
-## Attributes
+### Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | Id    | string   | null     | The id of the widget used for databinding. |
 | visible   | bool     | true   | Setting the widgets visibility. |
-| width      | int / %  | false   | The width of the stack. |
-| height       |  Int / % | true   |  The height of the stack. |
+| width      | int / %  | 100% | The width of the stack. |
+| height       |  Int / % | 100% |  The height of the stack. |
 
+
+## Positioned
+`POSITIONED`/`POS` Positions widgets a distance from the edge(s) of a `STACK` or offset from the center, can also be used to dictate a `depth` depth to manually describe the order of layers within the parent `STACK`.  
+
+### Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| id    | string   | null     | The id of the widget used for databinding. |
+| top  | string   | null     | The number of pixels from the top of the `STACK` |
+| left  | string   | null     | The number of pixels from the left of the `STACK` |
+| right  | string   | null     | The number of pixels from the right of the `STACK` |
+| bottom  | string   | null     | The number of pixels from the bottom of the `STACK` |
+| xoffset | string   | null     | The amount of offset on the x axis from the center of the `STACK` |
+| yoffset  | string   | null     | The amount of offset on the y axis from the center of the `STACK` |
+| depth | string   | null     | Override the render order of the widget in the stack. |
+
+> a `depth="2"` will render before a `depth="3"` regardless of the order in the template effectively layering the widget with `depth="3"` overtop.
 ## Examples
 In the below example `STACK` is used to create a custom header which is `POSITIONED` on top of a scrollable profile page prototype. `STACK` is also used to layer widgets over top of the profile picture.
 
