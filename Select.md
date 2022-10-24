@@ -113,5 +113,8 @@ A `SELECT` populated by databroker values that is searchable
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
+- [`INPUT`](./Input)
+- [`CHECKBOX`](./Checkbox)
+- [`RADIO`](./Radio)
 - [Databrokers](./Databrokers)
 
