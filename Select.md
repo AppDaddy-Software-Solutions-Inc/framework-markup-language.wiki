@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `OPTION` values or populate a single `OPTION` from a Databroker.
+The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `OPTION`[./Option] values. 
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -16,7 +16,7 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `O
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- Allows a user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too.
+Allows a user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded `OPTION`s ([fig-a](#fig-a)) or populated by a databroker ([fig-b](#fig-b))
 
 #### Ideals:
 - Selection of one specified value.
