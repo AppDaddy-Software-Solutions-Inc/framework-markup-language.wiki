@@ -35,16 +35,16 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| enabled | bool | true | Popover openable | |
+| enabled | bool | true | Popover interactable | |
 | label | string | "" | Open button label | |
-| icon | Icon | more_vert | Open button icon |✔|
-| color | Color | grey | Color of icon/label | |
+| icon | icon | more_vert | Open button icon |✔|
+| color | color | grey | Color of icon/label | |
 
 ## Child (`ITEM`) Widget Attributes
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| onclick | Event | n/a | Event to call on click/tap |✔|
+| onclick | event | n/a | Event to call on click/tap |✔|
 | label | string | "" | Item button label |✔|
 
 ## Examples
