@@ -28,6 +28,8 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
+| width      | int / %  | 100% | The width of the scribble, must be set to an int to output a constant image size. | ✔ |
+| height       |  Int / % | 100% |  The height of the scribble, must be set to an int to output a constant image size. | ✔ |
 | visible         | bool | true | If the widget is visible. |  |
 | enabled         | bool | true | If the widget is interactable. |  |
 | editable        | bool | true | If the widget is editable. |
