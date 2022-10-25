@@ -62,7 +62,7 @@
 - **[MENU](./Menu)**
 - **[MODAL](./Modal)**
 - **[PADDING](./Padding)**
-- **[PAGER](./Page)**
+- **[PAGER](./Pager)**
 - **[ROW](./Row)**
 - **[SCROLLER](./Scroller)**
 - **[SPLITVIEW](./Splitview)**
