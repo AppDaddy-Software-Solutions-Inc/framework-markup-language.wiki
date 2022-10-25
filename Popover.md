@@ -51,18 +51,28 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 
 ###### (*fig. a*)
 ```xml
-<POPOVER color="blue" icon="save">
-	<ITEM label="Save" onclick="save()" />
-	<ITEM label="Save As" onclick="saveAs()" />
-	<ITEM label="Export" onclick="export()" />
-</POPOVER>
+<T>
+    <BOX layout="column" valign="between" halign="end" height="400" width="400">
+        <BOX height="350" width="1000" color="#F8FAFB">
+            <INPUT value="" lines="5" width="400"/>
+            <SCRIBBLE id="s" height="200" width="400" />
+        </BOX>
+        <ROW valign="center" halign="end" width="400">
+            <POPOVER enabled="=!noe({s.value})" color="=noe({s.value}) ? black : blue" icon="save" label="Save">
+                <ITEM label="Save to Cache" onclick=""></ITEM>
+                <ITEM label="Save to Cloud" onclick=""></ITEM>
+                <ITEM label="Save to Disk" onclick=""></ITEM>
+            </POPOVER>
+        </ROW>
+    </BOX>
+</T>
 ```
 
 ###### (*img. a*)
 Here is a canvas page with a sheet button positioned at the bottom
-![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/POPOVER-FIGA.png)
+![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/popover.png)
 
 ### Other Widgets You May Find Useful
 - [`BUTTON`](./Button) 
-- [`MODEL`](./Modal) 
+- [`MODAL`](./Modal) 
 - [`ICON`](./Icon) 
