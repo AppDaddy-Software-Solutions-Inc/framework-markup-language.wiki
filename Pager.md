@@ -101,7 +101,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 </T>
 ```
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/pager.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/pager.gif)
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
