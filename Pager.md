@@ -12,8 +12,6 @@ The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the u
 - [Bindables](#bindables)
 - [Children](#children)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -43,14 +41,67 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 
 ## Examples
 
-###### (*fig. a*)
-A [`FORM`] with multiple [PAGE] widgets and a button that calls the second page.   
 ```xml
-
+<T>
+    <BOX color="white" />
+    <PAGER id="p1" pager="true">
+        <PAGE>
+            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#E2ACC6,#FDCC98">
+                <TEXT style="h1">
+                    Page 1
+                </TEXT> 
+            </BOX>
+        </PAGE>
+        <PAGE>
+            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#FDCC98,#FC6C81">
+                <TEXT style="h1">
+                    Page 2
+                </TEXT>  
+            </BOX>
+        </PAGE>
+        <PAGE>
+            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#FC6C81,#D168B1">
+                <TEXT style="h1">
+                    Page 3
+                </TEXT> 
+            </BOX>
+        </PAGE>
+        <PAGE>
+            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#D168B1,#5E2AD4">
+                <TEXT style="h1">
+                    Page 4
+                </TEXT> 
+            </BOX>
+        </PAGE>
+    </PAGER>
+    <POS bottom="25">
+        <BOX halign="center" layout="row" expand="false" width="100%" color="#F0EEF4">
+            <TOOLTIP label="First Page"><BUTTON label="«" onclick="page('first')" /></TOOLTIP>
+            <TOOLTIP label="Previous Page"><BUTTON label="‹" onclick="page('previous')" /></TOOLTIP>
+            <BOX expand="false">
+                <TEXT width="100">
+                    Current Page: {p1.currentpage}
+                </TEXT> 
+                <BOX layout="row" expand="false">
+                    <TEXT value="Go to: " />
+                    <PADDING left="5" />
+                    <LINK onclick="page(1)"><TEXT color="blue" value="_1_" /></LINK>
+                    <PADDING left="5" />
+                    <LINK onclick="page(2)"><TEXT color="blue" value="_2_" /></LINK>
+                    <PADDING left="5" />
+                    <LINK onclick="page(3)"><TEXT color="blue" value="_3_" /></LINK>
+                    <PADDING left="5" />
+                    <LINK onclick="page(4)"><TEXT color="blue" value="_4_" /></LINK>
+                </BOX>
+            </BOX>
+            <TOOLTIP label="Next Page"><BUTTON label="›" onclick="page('next')" /></TOOLTIP>
+            <TOOLTIP label="Last Page"><BUTTON label="»" onclick="page('last')" /></TOOLTIP>
+        </BOX>
+    </POS>
+</T>
 ```
 
-###### (*img. a*)
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PAGE-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/pager.png)
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
