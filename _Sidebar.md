@@ -47,6 +47,7 @@
 - **[HTML](./HTML)**
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
+- **[MODAL](./Modal)**
 - **[TEXT](./Text)**
 
 ### Layout Widgets
@@ -60,7 +61,6 @@
 - **[IFRAME](./Iframe)**
 - **[LIST](./List)**
 - **[MENU](./Menu)**
-- **[MODAL](./Modal)**
 - **[PADDING](./Padding)**
 - **[PAGER](./Pager)**
 - **[ROW](./Row)**

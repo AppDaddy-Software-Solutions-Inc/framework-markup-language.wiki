@@ -1,62 +1,62 @@
 
 ### Overview
-The `MODAL` widget opens a overlay panel that acts as a 'call-to-action' for the user. 
+The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and closed. 
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
 - [Attributes](#attributes)
-- [Examples](#examples)
-      - [View](#view)
-      - [Template](#template)
   - [Usage](#usage)
-- [Restrictions and Caveats](#restrictions-and-caveats)
-    - [Parent:](#parent)
-    - [Children:](#children)
     - [Ideals:](#ideals)
-- [Use Case](#use-case)
+- [Restrictions](#restrictions)
+- [Examples](#examples)
+      - [Template](#template)
 
 ### Attributes
 
 | Name   | Type    | Req |
 |--------|---------|:---:|
 | id     | int     |  ✔  |
+| title  | string  |     |
+| width  | int / % |     |
+| height | int / % |     |
 
-### Examples
-###### View
-![Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/mdoal.png)
-
-###### Template
-```xml
-<GRID>
-	<MODAL id='m1'>
-		<TEXT>Do you wish to Quit?</TEXT>
-		<BUTTON title='Yes' action="quit"/>
-	</MODAL>
-```
-```xml
-		<BUTTON action='show?modal=m1' title='open' color='orange' type='raised'/>
-```
-```xml
-</GRID>
-```
 
 #### Usage
-Put your `MODAL` model with an `id` attribute as a direct child of a `Framework` parent widget then in any ancestor you can show the `MODAL` overlay by calling the action `show?modal=<model_id_here>`
+Generally we discourage using modals, there are some negative UX tropes associated but there are real cases where it is a great option, below in the [example](#examples) we demonstrate where a user may need to agree to a policy before continuing. 
+So weighing the options:
+- Going to a new page to agree is more disruptive especially if the user may have already been interacting with the current page
+- Initially hiding then showing a large policy inline using `visible` or a collapsed list will be confusingly out of place 
+- **Opening a modal overlay before allowing submission so the user knows they will be returned after and everything they are submitting is still visible**
 
-### Restrictions and Caveats 
-
-> The `MODAL` element must be a child of a `Framework` widget but can be opened lower in the ancestor tree
-
-##### Parent:
-`Framework` children widgets 
-(Browser / Canvas / Chart / Form / Grid / List / Map / Menu)
-
-##### Children:
-Any
 
 ##### Ideals:
-* Best usage is when you need to provoke a 'call-to-action' from the user as it overlays the view.
-* Avoid interrupting the flow of the app with a modal if you could create the same view inline
+- Modals serve as a *call to action* for the user, they shouldn't be used as alerts or informational panels in most cases
+- Avoid interrupting the flow of an app with a modal if the same view inline would work just as well
+### Restrictions
+- Ensure the `MODAL` is a direct child of the template
 
-### Use Case
-* When prompting for a crucial input from the user to continue
+### Examples
+###### Template
+```xml
+<T>
+    <CENTER>
+        <BOX color="#F0F0F0" width="370" height="120" center="true" radius="8">
+            <PADDING all="10" halign="end" valign="center" >
+                <BUTTON id="policybtn" visible="true" label="Please view and accept our policy to submit" onclick="m1.open()"/>
+                <BUTTON id="submitbtn" enabled="false" label="Submit" onclick=""/>
+            </PADDING>
+        </BOX>
+    </CENTER>
+    
+    <MODAL id="m1" title="Policy" width="300" height="200" color="orange">
+        <BOX valign="around" halign="center">
+            <TEXT id="policy">Some Policy</TEXT>
+            <ROW halign="around">
+                <BUTTON label="Cancel" onclick="m1.close()"/>
+                <BUTTON label="Agree" onclick="m1.close();policybtn.set(false, visible);submitbtn.set(true, enabled);"/>
+            </ROW>
+        </BOX>
+    </MODAL>
+</T>
+```
+![Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/modal.gif)
