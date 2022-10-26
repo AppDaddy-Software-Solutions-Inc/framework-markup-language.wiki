@@ -1,4 +1,3 @@
-<iframe src="https://www.w3schools.com" title="W3Schools Free Online Web Tutorials"></iframe>
 ## Overview  <!-- omit in toc -->
 The `<BUTTON>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
 
