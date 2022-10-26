@@ -37,6 +37,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 
 ### Restrictions
 - `MENU` may only have `ITEM` children.
+- Opening an internal template with the relative url will add it to the [Navigation](./Navigation) stack but a full url will open in your device browser. 
 
 ### Examples
 
