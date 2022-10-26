@@ -1,6 +1,6 @@
 ## Overview
 
-The [`PADDING`](./Padding) widget is used as a final positioning tool to create an offset between itself and its parent or other widgets.
+The [`PADDING`](./Padding) widget is used as a positioning tool to create an offset between itself and its parent/siblings.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,71 +10,46 @@ The [`PADDING`](./Padding) widget is used as a final positioning tool to create 
     - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
--To create space around the edges of its child as an offset or margin after the `gross positioning` widgets have been used.
+To create space around or within widgets and reduce crowding
 
 #### Ideals:
--when widgets are close together or close to borders and cannot be repositioned to the desired accuracy with the primary `layout widgets`.
+- `PADDING` is really useful to add more whitespace where widgets are crowded
+- `PADDING` should be used to fine tune layouts and is supplemental to the more structured layout widgets
 
 #### Restrictions:
--Padding should be used as a final fine offsetting tool as it can vary slightly from screen to screen.
-
--For gross positioning and alignment consider using [ROW] or [COLUMN] with alignment attributes, [CENTER], [POSITIONED], [CONTAINER] or [EXPANDED].
-
--Will only take one child as its child. Multiple children will be padded in a [COLUMN].
-
--For general positioning rules you can read the article `here`.
+- Wrapping multiple children will layout within a `COLUMN` and pad around that column.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | string   | null     | The id of the widget used for databinding. |
-| All   | int  | null     | The padding created on all sides of the widgets child. |
-| Left   | int  | null     | The padded space created on the left of the widget. |
-| Right   | int   | null     | The padded space created on the right of the widget. |
+| id    | string   | null     | The id of the widget used for databinding. |
+| all   | int  | null     | The padding created on all sides of the widgets child. |
+| left   | int  | null     | The padded space created on the left of the widget. |
+| right   | int   | null     | The padded space created on the right of the widget. |
 | top  | int   | null     | The padded space created on the top of the widget. |
 | bottom  | int   | null     | The padded space created on the bottom of the widget. |
 
 ## Examples
 
 ```xml
-<TEMPLATE>
-    <SHAPE color="yellow">
-       <PADDING left="20">
-          <CONBOXTAINER width="300" height="300">
-	     <ROW valign="center" halign="start">
-                <COLUMN valign="center" halign="center">
-                    <EXPANDED>
-                        <ICON icon="save" color="red"/>
-                    </EXPANDED>
-                    <EXPANDED>
-                        <BUTTON >
-			<ICON icon="save" color="green"/>
-			</BUTTON>
-                    </EXPANDED>
-                    <EXPANDED>
-                        <BUTTON >
-			<ICON icon="save" color="blue"/>
-			</BUTTON>
-                    </EXPANDED>
-                </COLUMN>
-	      </ROW>
-            </CONBOXTAINER>
-	</PADDING>
-     </SHAPE>
-</TEMPLATE>
-
+<T>
+    <CENTER>
+        <BOX color="amber" expand="false">
+            <PADDING left="10" right="40" top="20" bottom="80">
+                <BOX color="black" width="400" height="400" />
+            </PADDING>
+        </BOX>
+    </CENTER>
+</T>
 ```
-###### (*fig. a*)
-The correct use of PADDING to create an offset margin on the left while maintaining gross alignment of the containers children.
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PADDING-figa.png)
-###### (*img. b*)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/padding.png)
 
 ## Other Widgets You May Find Useful:
-- [`BOX``](./Box)
+- [`BOX`](./Box)
+- [`COLUMN`](./Column)
+- [`ROW`](./Row)
 

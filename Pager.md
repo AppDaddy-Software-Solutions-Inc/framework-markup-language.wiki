@@ -46,28 +46,28 @@ Pages are really nice for separating sections in a intuitive and definitive way,
     <BOX color="white" />
     <PAGER id="p1" pager="true">
         <PAGE>
-            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#E2ACC6,#FDCC98">
+            <BOX layout="column" valign="center" halign="center" color="#E2ACC6,#FDCC98">
                 <TEXT style="h1">
                     Page 1
                 </TEXT> 
             </BOX>
         </PAGE>
         <PAGE>
-            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#FDCC98,#FC6C81">
+            <BOX layout="column" valign="center" halign="center" color="#FDCC98,#FC6C81">
                 <TEXT style="h1">
                     Page 2
                 </TEXT>  
             </BOX>
         </PAGE>
         <PAGE>
-            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#FC6C81,#D168B1">
+            <BOX layout="column" valign="center" halign="center" color="#FC6C81,#D168B1">
                 <TEXT style="h1">
                     Page 3
                 </TEXT> 
             </BOX>
         </PAGE>
         <PAGE>
-            <BOX layout="column" valign="center" halign="center" height="400" width="400" color="#D168B1,#5E2AD4">
+            <BOX layout="column" valign="center" halign="center" color="#D168B1,#5E2AD4">
                 <TEXT style="h1">
                     Page 4
                 </TEXT> 
