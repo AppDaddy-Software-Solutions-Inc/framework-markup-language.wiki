@@ -1,55 +1,57 @@
 
 
 ### Overview
-The `MENU` widget displays a full screen tiled menu. 
+The `MENU` widget displays a responsive full screen tiled menu. 
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-- [Attributes](#attributes)
+- [Menu Attributes](#menu-attributes)
+- [Item Attributes](#item-attributes)
+- [Usage](#usage)
+- [Ideals:](#ideals)
+- [Restrictions](#restrictions)
 - [Examples](#examples)
-      - [View](#view)
-      - [Model](#model)
-- [Restrictions and Caveats](#restrictions-and-caveats)
-    - [Children:](#children)
-    - [Ideals:](#ideals)
-- [Use Case](#use-case)
 
-### Attributes
+### Menu Attributes
 
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
 | title           | string |     |
-| databroker      | string |     |
+| data            | string |     |
 | color           | Color  |     |
-| backgroundcolor | Color  |     |
-| backgroundimage | URL    |     |
+
+### Item Attributes
+
+| Name            | Type   | Req |
+|-----------------|--------|:---:|
+| url             | URL    | ✔️ |
+| title           | string |     |
+| subtitle        | string |     |
+| icon            | icon   |     |
+
+### Usage
+You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate through a single `ITEM`, binding the values from a [Databroker](./Databrokers.) assigned to `MENU`s `data=` attribute.
+
+### Ideals:
+- Use a `MENU` when you want to easily build a dedicated way to navigate to various unrelated sections of the application, often `MENU` is utilized right at the beginning of an application or within a modal that the user opens when they wish to navigate elsewhere.
+
+### Restrictions
+- `MENU` may only have `ITEM` children.
 
 ### Examples
-###### View
-![Menu w/ Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Menu.jpg)
 
-###### Model
+![Menu w/ Hardcoded Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/menu.png)
+
 ```xml
-    <MENU>
-		<INCLUDE url="TEST-HEADER" />
-		<INCLUDE url="TEST-FOOTER"/>
-        <ITEM title="Form Test"         subtitle="Braydens Test" 		    icon="build" 		url="FORM?template=FORM-1"/>
-        <ITEM title="Form Test"         subtitle="Jeff's Test" 	         	icon="build" 		url="FORM?template=FORM-TEST1"/>
+<T>
+    <!-- Image Background -->
+    <!-- <IMAGE url="/resources/images/menu-bg.png" height="100%"/> -->
+    <MENU color="transparent">
+        <ITEM title="Edit" subtitle="Menu" icon="build" url="main.xml"/>
+        <ITEM title="Settings" subtitle="Menu" icon="settings" url="main.xml"/>
+        <ITEM title="Google" subtitle="Link" icon="insert_link" url="https://google.com"/>
     </MENU> 
+</T>
 ```
 
-### Restrictions and Caveats 
-
-> `MENU` restricts its navigation tiles to the [`ITEM`](./Menu-Item-Widget) widget for responsive display.
-
-##### Children:
-- [`HEADER`](./HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
-- [`FOOTER`](./HEADER-&-FOOTER-XML-Template-(inc.-Breadcrumb-&-Toolbar))
-- [`ITEM`](./Menu-Item)
-
-##### Ideals:
-* Best used when navigating between large sections/categories would be convoluted without a dedicated display menu
-
-### Use Case
-* Use a `MENU` when you want the user to know all the choices they have for navigating
 
