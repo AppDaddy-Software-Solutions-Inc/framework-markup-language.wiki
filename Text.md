@@ -118,6 +118,8 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 </COLUMN>
 ```
 
+![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TEXT-IMGA.png)
+
 #### Theme and Style within a SPAN
 ```xml
 <FML>
@@ -135,5 +137,5 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 </FML>
 ```
 
-![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TEXT-IMGA.png)
+![Image Example of SPAN](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SPAN-figa.png)
 
