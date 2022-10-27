@@ -54,7 +54,7 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 ```
 ###### (*fig. a*)
 
-![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BUSY-figa.png)
+![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/busy.gif)
 
 ###### (*img. a*)
 
