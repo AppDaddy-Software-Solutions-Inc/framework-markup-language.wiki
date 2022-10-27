@@ -193,5 +193,5 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 ## Other Widgets You May Find Useful:
 - [`TREEVIEW`](./Treeview)
 - [`TABVIEW`](./Tabview)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 

@@ -1,7 +1,7 @@
 # List Widget <!-- omit in toc -->
 
 ### Overview
-The `LIST` widget creates a single-file list of widgets that is more efficient at displaying list items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a databroker on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
+The `LIST` widget creates a single-file list of widgets that is more efficient at displaying list items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a Datasource on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
@@ -16,7 +16,7 @@ The `LIST` widget creates a single-file list of widgets that is more efficient a
 ### Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| databroker | string | n/a| Replicates the `ITEM` for each row see [example](#Model) | |
+| Datasource | string | n/a| Replicates the `ITEM` for each row see [example](#Model) | |
 | scrollshadows | bool | false | Adds a shadow  | |
 | direction | string | "vertical" | Determines the direction of the list | |
 
@@ -29,7 +29,7 @@ Two lists in a `ROW`
 ```xml
 <ROW>
 	<CARD height="600" width="340" padding="0">
-		<LIST databroker="DB1">
+		<LIST Datasource="DB1">
 			<ITEM>
 				<CARD>
 					<COLUMN align="left">

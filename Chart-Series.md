@@ -43,10 +43,10 @@ The [`SERIES`](./Chart-Series) outputs a dataset plotting its X and Y data point
 | type | string | "bar" | Sets the series type bar/line/pie |✔|
 | id | string | n/a | The id of the series, must be unique to the chart |✔|
 | name | string | n/a | The display name of the series in the legend |✔|
-| data | string | n/a | Data for the series from a databroker |✔|
-| x | Map | n/a | Binding to 'x' values from the databroker's data rows |✔|
-| y | Map | n/a | Binding to 'y' values from the databroker's data rows |✔|
-| label | string | "" | Label for pie/bar series, can be bound to the databroker or a custom eval| |
+| data | string | n/a | Data for the series from a Datasource |✔|
+| x | Map | n/a | Binding to 'x' values from the Datasource's data rows |✔|
+| y | Map | n/a | Binding to 'y' values from the Datasource's data rows |✔|
+| label | string | "" | Label for pie/bar series, can be bound to the Datasource or a custom eval| |
 | color | Color | preset | Colors the series | |
 | stroke | int | varies | Sets the size of the line on a `line` series | |
 | radius | int | varies | Sets the size of the plot point on a `line` series | |

@@ -16,26 +16,26 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `O
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-Allows a user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded `OPTION`s ([fig-a](#fig-a)) or populated by a databroker ([fig-b](#fig-b))
+Allows a user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded `OPTION`s ([fig-a](#fig-a)) or populated by a Datasource ([fig-b](#fig-b))
 
 #### Ideals:
 - Selection of one specified value.
 
 #### Restrictions:
-- If populating the `SELECT` from a Databroker using `data=` ensure to have exactly one `OPTION` child with bindings matching the data 
+- If populating the `SELECT` from a Datasource using `data=` ensure to have exactly one `OPTION` child with bindings matching the data 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id    | string   | null     | The id of the widget used for databinding. | |
 | value   | string   | null     | The value of the Select on startup. |
 | defaultvalue   | string   | null     | The value of the SELECT if no value is entered upon posting. | |
-| data | string   | null     | The databroker that populates the `OPTION` | |
+| data | string   | null     | The Datasource that populates the `OPTION` | |
 | width    | int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
 | onchange   | string   | null     | The EVENT string to be executed when the SELECT is changed. | |
 | post   | bool   | null     | If the document will post. True will post even when visibility is false, false will never post, null will post when visible. | |
 | typeahead  | bool   | null     | If the `SELECT` is searchable by typing | |
 | inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |
-| addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Databroker |
+| addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Datasource |
 | editable    | bool   | true     | Can the user change the value of the select. | |
 | enabled   | bool   | true     | If the user can interact with the select. | |
 | mandatory   | bool  | false     | If true  `FORM`s will alarm you if this value is empty and prevent submission. | |
@@ -55,7 +55,7 @@ A `SELECT` populated with hardcoded `OPTION`s
 </T>
 ```
 ###### (*fig. b*)
-A `SELECT` populated by [`DATA`](./Databrokers#Data) databroker that is searchable
+A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
 ```xml
 <T>
     <ROW center="true">
@@ -116,5 +116,5 @@ A `SELECT` populated by [`DATA`](./Databrokers#Data) databroker that is searchab
 - [`INPUT`](./Input)
 - [`CHECKBOX`](./Checkbox)
 - [`RADIO`](./Radio)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 

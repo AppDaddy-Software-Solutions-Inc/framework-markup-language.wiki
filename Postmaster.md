@@ -24,7 +24,7 @@ The [`POSTMASTER`] manages all forms being sent from a mobile device. It wakes u
 #### Restrictions:
 - POSTMASTER is not a widget, but a bindable interface that interacts with the POSTBROKER.
 - POSTMASTER does not interact with save(), only complete().
-- To bind to non SYSTEM variables, the post table must be called by a DATABROKER.
+- To bind to non SYSTEM variables, the post table must be called by a Datasource.
 - To edit a posting body in data, ensure the SQL POST table has its attempts reset to 0 and status to 1 after editing.
 
 ## Bindings (POST TABLE)

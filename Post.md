@@ -43,7 +43,7 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 | method          | string  | null   | `post`, `put`, `email`, `unknown`. |
 | body          | string    | null   | The outer wrapper of the posting document |
 | contentType           | string   |   |   .  |
-| tti        | int(s,m,h)   | 5s       |   The time the databrokers status will stay as anything but `idle`.  |
+| tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 | onsuccess         | string/Event   | null       |  The string of events the broker will execute upon a successful query.  |
 | onfail         | string/Event   | null       |   The string of events the broker will execute upon a failed query.  |
 
@@ -96,7 +96,7 @@ The datapacket the [`POSTBROKER`] will build automatically based on the example 
 A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`]. 
 
 ```xml
-<TABLE id="devicetable" databroker="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
+<TABLE id="devicetable" Datasource="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
 	<DATAROW>
 		<POSTBROKER id="save" url="/api/execute/DeviceUpdate">
 			<BODY>
@@ -183,7 +183,7 @@ The datapacket the [`POSTBROKER`] will build automatically based on the example 
 A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`]. 
 
 ```xml
-<TABLE id="devicetable" databroker="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
+<TABLE id="devicetable" Datasource="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
 	<DATAROW>
 		<POSTBROKER id="save" url="/api/execute/DeviceUpdate">
 			<BODY>
@@ -222,5 +222,5 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
 ## Other Widgets You May Find Useful:
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 

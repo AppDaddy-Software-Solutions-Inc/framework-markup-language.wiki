@@ -89,12 +89,12 @@
 ### Utility Widgets
 - **[VARIABLE/VAR](./Variable)**
 # Datasources
-- **[Overview](./Databrokers#Overview)**
-- **[TRANSFORM](./Databrokers#Transforms)**
-  - **[CALC](./Databrokers#Calc)**
-  - **[FILTER](./Databrokers#Filter)**
-  - **[PIVOT](./Databrokers#Pivot)**
-  - **[SORT](./Databrokers#Sort)**
+- **[Overview](./Datasources#Overview)**
+- **[TRANSFORM](./Datasources#Transforms)**
+  - **[CALC](./Datasources#Calc)**
+  - **[FILTER](./Datasources#Filter)**
+  - **[PIVOT](./Datasources#Pivot)**
+  - **[SORT](./Datasources#Sort)**
 ### Static Datasources
 - **[DATA](./Data)**
 ### HTTP Datasources

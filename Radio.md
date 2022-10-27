@@ -30,7 +30,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 | mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
-| data        | string   | null   | The databroker to populate the `OPTION`s with. See [Databrokers](./Databrokers). |
+| data        | string   | null   | The Datasource to populate the `OPTION`s with. See [Datasources](./Datasources). |
 | value        | string | null | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | width        | int / %   | null   | The width of the widget. |
 | size        | int   | null   | The size of the [`RADIO`] icon. |
@@ -52,7 +52,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 ```
 
 
-A `RADIO` populated by a [`DATA`](./Databrokers#Data) databroker
+A `RADIO` populated by a [`DATA`](./Datasources#Data) Datasource
 ```xml
 <T>
     <COL center="true">
@@ -110,4 +110,4 @@ A `RADIO` populated by a [`DATA`](./Databrokers#Data) databroker
 - [Checkbox](./Checkbox)
 - [Select](./Select)
 - [Form](./Form)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)

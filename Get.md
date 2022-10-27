@@ -36,10 +36,10 @@ The `GET` widget is used to return a data package to be used and bound to within
 | root          | string   | transparent    |   The root tag that the broker will look in for your xml fields. This can be a nested field  |
 | autoexecute         | bool   | true      |   If the widget will fire when initially opening the template page.  |
 | autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
-| ttl         | int(s,m,h)   | 0s       |   The time that the databrokers data will be held in the cache. Saves requery and data.  |
-| tti        | int(s,m,h)   | 5s       |   The time the databrokers status will stay as anything but `idle`.  |
-| onsuccess         | string/Event   | null       |  The string of events the databroker will execute upon a successful query.  |
-| onfail         | string/Event   | null       |   The string of events the databroker will execute upon a failed query.  |
+| ttl         | int(s,m,h)   | 0s       |   The time that the Datasources data will be held in the cache. Saves requery and data.  |
+| tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
+| onsuccess         | string/Event   | null       |  The string of events the Datasource will execute upon a successful query.  |
+| onfail         | string/Event   | null       |   The string of events the Datasource will execute upon a failed query.  |
 | showexception         | bool | 'true'       |   The option to show error code popups.  |
 
 ## Properties
@@ -63,7 +63,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 ###### (*fig. a*)
 A `GET` with text bound to the data packet fields(#figb).   
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATABROKER-figa.png)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Datasource-figa.png)
 ###### (*img. a*)
 
 ```xml
@@ -89,7 +89,7 @@ The data the `GET` is expecting.
 A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
 ## Other Widgets You May Find Useful:
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [POST](./Post)
 - [TABLE](./Table)
 

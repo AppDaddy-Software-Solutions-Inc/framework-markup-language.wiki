@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`OCR`] databroker is a custom URL that returns OCR data that is read on the device or via a file. It can be accessed by using the url="ocr:\\\\LocalHost?" on one of the [Databrokers](./Databrokers), and triggered by using the fire('ID') event.
+The [`OCR`] Datasource is a custom URL that returns OCR data that is read on the device or via a file. It can be accessed by using the url="ocr:\\\\LocalHost?" on one of the [Datasources](./Datasources), and triggered by using the fire('ID') event.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -10,7 +10,7 @@ The [`OCR`] databroker is a custom URL that returns OCR data that is read on the
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`OCR`](./Filter) databroker is used to read, access, and display ocr data within a template. It uses the same `Properties` as [`DATABROKER`].
+The [`OCR`](./Filter) Datasource is used to read, access, and display ocr data within a template. It uses the same `Properties` as [`Datasource`].
 
 #### Ideals:
  - To interpret a document and access its data from a device.
@@ -29,7 +29,7 @@ The [`OCR`](./Filter) databroker is used to read, access, and display ocr data w
 ## Examples
 
 ```xml
-<DATABROKER id="DB1" url="ocr://localhost"/>
+<Datasource id="DB1" url="ocr://localhost"/>
 
 <CARD width="100%">
 
@@ -44,7 +44,7 @@ The [`OCR`](./Filter) databroker is used to read, access, and display ocr data w
 ```
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

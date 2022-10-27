@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`BARCODE`](./Filter) databroker is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" from one of the [Databrokers](./Databrokers), and triggered by using the fire('ID') event.
+The [`BARCODE`](./Filter) Datasource is a custom URL that returns barcode data that is read on the device. It can be accessed by using the url="barcode:\\\\LocalHost?" from one of the [Datasources](./Datasources), and triggered by using the fire('ID') event.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -10,7 +10,7 @@ The [`BARCODE`](./Filter) databroker is a custom URL that returns barcode data t
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`BARCODE`](./Filter) databroker is used to read, access, and display barcode data within a template. It uses the same `Properties` as [`DATABROKER`].
+The [`BARCODE`](./Filter) Datasource is used to read, access, and display barcode data within a template. It uses the same `Properties` as [`Datasource`].
 
 #### Ideals:
  - To read a BARCODE and access and/or send its data from a mobile device.
@@ -29,7 +29,7 @@ The [`BARCODE`](./Filter) databroker is used to read, access, and display barcod
 ## Examples
 
 ```xml
-<DATABROKER id="BARCODE" url="barcode://localhost"/>
+<Datasource id="BARCODE" url="barcode://localhost"/>
 <FORM>
     <CARD padding="15">
         <COLUMN>     
@@ -50,7 +50,7 @@ The [`BARCODE`](./Filter) databroker is used to read, access, and display barcod
 ```
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

@@ -122,5 +122,5 @@ The [`INPUT`](./Input) widget creates an editable text field useful in forms whe
 ### Other Pages You May Find Useful:
 - [`ALARM`](./Alarm)
 - [`FORM`](./Form)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [Databinding Basics](./Databinding-Basics)

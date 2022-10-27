@@ -17,7 +17,7 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 ## Usage
 - For repeated values within the template, such as a color applied to all buttons.
 - In conjunction with events to create a reactive UI.
-- As a switch to check values coming in from a databroker. 
+- As a switch to check values coming in from a Datasource. 
 
 #### Ideals:
 - Use as a mutable, bindable piece of data.

@@ -30,7 +30,7 @@ The `MENU` widget displays a responsive full screen tiled menu.
 | icon            | icon   |     |
 
 ### Usage
-You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate through a single `ITEM`, binding the values from a [Databroker](./Databrokers.) assigned to `MENU`s `data=` attribute.
+You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate through a single `ITEM`, binding the values from a [Datasource](./Datasources.) assigned to `MENU`s `data=` attribute.
 
 ### Ideals:
 - Use a `MENU` when you want to easily build a dedicated way to navigate to various unrelated sections of the application, often `MENU` is utilized right at the beginning of an application or within a modal that the user opens when they wish to navigate elsewhere.

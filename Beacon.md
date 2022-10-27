@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`BEACON`](./Filter) databroker is a custom URL that returns bluetooth beacon data that is read on the device. It can be accessed by using the url="beacon:\\\\LocalHost?" from one of the [Databrokers](./Databrokers).
+The [`BEACON`](./Filter) Datasource is a custom URL that returns bluetooth beacon data that is read on the device. It can be accessed by using the url="beacon:\\\\LocalHost?" from one of the [Datasources](./Datasources).
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -11,7 +11,7 @@ The [`BEACON`](./Filter) databroker is a custom URL that returns bluetooth beaco
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Databrokers) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [Datasources](./Datasources) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
  -
@@ -62,7 +62,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Data
 ###### (*fig. a*)
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

@@ -23,7 +23,7 @@ FML is backend independent, with a few very basic requirements needed for integr
 
 3. **API Setup**
    
-    FML can call APIs with RESTful HTTP Methods and expect a 200 status code on success. If you wish to return data to a databroker such as a [`GET`](./Get) it expects the data in XML or JSON format.
+    FML can call APIs with RESTful HTTP Methods and expect a 200 status code on success. If you wish to return data to a Datasource such as a [`GET`](./Get) it expects the data in XML or JSON format.
     You could also setup an API endpoint to return the templates rather than having the file stored under the service in a static folder, this can allow for templates to be hosted elsewhere or to dynamically build templates on the backend.
 
 4. **Web Server** (Only required for a web frontend)

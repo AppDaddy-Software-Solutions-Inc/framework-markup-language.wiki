@@ -32,7 +32,7 @@ The `FML` package is built on 3 fundamental tiers that address a gap in function
 
 ### Tier 2: Databinding, Manipulation, and The Reactive Framework
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; One of the most powerful aspects of `Flutter Markup Language` is **its ability to manipulate and bind to all data sources.** Data sources can include any [Widget's]() attribute, property, returned data from a [Databrokers](./Databrokers), and custom defined data using [VARs](./Var), [evals](./Eval), and [events](./Event). [Databinding](./Databinding-Basics)  is a simple solution allowing two way flow of data. Bindings use a defined [scope]() to access and broadcast data defined by [widgets](), to then bind or notify other widgets of changes. This ease-of-use system can define, retrieve, evaluate, and manipulate its bound data using CORE-Langs [event](./Event) driven methods and [evaluation](./Eval) function in both upstream and downstream bindings.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; One of the most powerful aspects of `Flutter Markup Language` is **its ability to manipulate and bind to all data sources.** Data sources can include any [Widget's]() attribute, property, returned data from a [Datasources](./Datasources), and custom defined data using [VARs](./Var), [evals](./Eval), and [events](./Event). [Databinding](./Databinding-Basics)  is a simple solution allowing two way flow of data. Bindings use a defined [scope]() to access and broadcast data defined by [widgets](), to then bind or notify other widgets of changes. This ease-of-use system can define, retrieve, evaluate, and manipulate its bound data using CORE-Langs [event](./Event) driven methods and [evaluation](./Eval) function in both upstream and downstream bindings.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The system central to FML's reactive UI and live data manipulation is FML's event driven system. Events are trigger-based, and execute in the order in which they are defined. Events such as [set()](./Event) can set any attribute to a users choice when it is triggered. **This can allow for manipulation such as changing the color of a button when clicked, sizing a widget based on an interaction, or altering data to be saved vis [POSTBROKER](./Postbroker).** Other events like [alert()](./Event) allow for custom alerts to be shown to a user based on a triggers such as incoming data, invalid fields, user interactions and more. In all there are over 24 [EVENTS](./Event) that serve a multitude of common and case-specific scenarios, encompassing nearly every situation a user could run into. For a full list of events, please visit the [EVENT](./Event) page.
 
@@ -40,11 +40,11 @@ The `FML` package is built on 3 fundamental tiers that address a gap in function
 
 ### Tier 3: Data Display, Brokers, and Data UI Widgets
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The final tier that `Flutter Markup Language` is built on is the display of complex data sources in only a few lines of `FML`. Returned data and Posted data in `FML` are defined by the [Databrokers](./Databrokers) and [Postbroker](./Postbroker) widgets. **These sources can function both online or offline, allowing data to persist and save regardless of connectivity.** The [Databrokers](./Databrokers) widget returns data from an input source. **These sources include both network, local and hardware data such as: [API's: http(s)](./Databrokers), [MQTT](./MQTT), [GPS](./GPS), [NFC](./NFC), [BIOMETRICS](./BIOMETRICS), [SQL](./SQL), [BARCODES](./BARCODE), [BEACONS](./BEACON) and more!** Retrieving and utilizing these sources can be done in a single line of code `<DATABROKER id="my_id" url="MY URL HERE"/>` and interpreted in multiple formats, the default being xml. To further extend [Databrokers](./Databrokers), operations can be performed on incoming data sets before they are bound such as [FILTER](./Filter), [PIVOT](./Pivot), [SORT](./Sort), and [CALC](./Calc). The [Databrokers](./Databrokers) will then listen to its source, updating as the data changes in real time!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The final tier that `Flutter Markup Language` is built on is the display of complex data sources in only a few lines of `FML`. Returned data and Posted data in `FML` are defined by the [Datasources](./Datasources) and [Postbroker](./Postbroker) widgets. **These sources can function both online or offline, allowing data to persist and save regardless of connectivity.** The [Datasources](./Datasources) widget returns data from an input source. **These sources include both network, local and hardware data such as: [API's: http(s)](./Datasources), [MQTT](./MQTT), [GPS](./GPS), [NFC](./NFC), [BIOMETRICS](./BIOMETRICS), [SQL](./SQL), [BARCODES](./BARCODE), [BEACONS](./BEACON) and more!** Retrieving and utilizing these sources can be done in a single line of code `<Datasource id="my_id" url="MY URL HERE"/>` and interpreted in multiple formats, the default being xml. To further extend [Datasources](./Datasources), operations can be performed on incoming data sets before they are bound such as [FILTER](./Filter), [PIVOT](./Pivot), [SORT](./Sort), and [CALC](./Calc). The [Datasources](./Datasources) will then listen to its source, updating as the data changes in real time!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[Databrokers](./Databrokers) data can also be dynamically displayed using our interactive [Data UI]() widgets such as [CHART](./Chart), [TABLE](./Table), and [LIST](./List).** These specialized widgets will allow for a user to define a prototype "[widget]()" such as an [ITEM](./Item) for a [LIST](./List), or [DATACOLUMN](./datacolumn) for a [TABLE](./Table). This item can then be bound to the field name, and will iterate through every row of data until the widget has been populated to the users specifications. For example a paged datatable with 1000 rows can be produced in 15 lines of `Flutter Markup Lanuage`, while maintaining its ability to sort, resize, interact, display, and update data to the user. This is the power and efficiency `Flutter Markup Lanuage` brings and it works for all devices and platforms from a single template!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[Datasources](./Datasources) data can also be dynamically displayed using our interactive [Data UI]() widgets such as [CHART](./Chart), [TABLE](./Table), and [LIST](./List).** These specialized widgets will allow for a user to define a prototype "[widget]()" such as an [ITEM](./Item) for a [LIST](./List), or [DATACOLUMN](./datacolumn) for a [TABLE](./Table). This item can then be bound to the field name, and will iterate through every row of data until the widget has been populated to the users specifications. For example a paged datatable with 1000 rows can be produced in 15 lines of `Flutter Markup Lanuage`, while maintaining its ability to sort, resize, interact, display, and update data to the user. This is the power and efficiency `Flutter Markup Lanuage` brings and it works for all devices and platforms from a single template!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conversely for saving data, we use the [POSTBROKER](./Postbroker) widget as easily as we use the [Databrokers](./Databrokers). The [POSTBROKER](./Postbroker) will automatically create a posting body based on [FORMFIELD](./Form) widgets within a [FORM](./Form). These widgets can also be used to populate a form from a [Databrokers](./Databrokers) for both editing and displaying in the same page! **[POSTBROKER](./Postbroker) widgets can build a posting body automatically using `.json` or `.xml` format, as well as building user-defined posting bodies for complex interactions between fields and multiple brokers.** The body can be built and form saved using all-encompassing events such as `onclick="complete()"`, or more targeted events such as `post()`. When a device is offline, [Postbrokers](./Postbroker) can save data locally with little to no extra work!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conversely for saving data, we use the [POSTBROKER](./Postbroker) widget as easily as we use the [Datasources](./Datasources). The [POSTBROKER](./Postbroker) will automatically create a posting body based on [FORMFIELD](./Form) widgets within a [FORM](./Form). These widgets can also be used to populate a form from a [Datasources](./Datasources) for both editing and displaying in the same page! **[POSTBROKER](./Postbroker) widgets can build a posting body automatically using `.json` or `.xml` format, as well as building user-defined posting bodies for complex interactions between fields and multiple brokers.** The body can be built and form saved using all-encompassing events such as `onclick="complete()"`, or more targeted events such as `post()`. When a device is offline, [Postbrokers](./Postbroker) can save data locally with little to no extra work!
 
 *****
 
@@ -62,12 +62,12 @@ Of course, we have to start with displaying 'Hello World'. But lets make it look
 </TEMPLATE>
 ```
 
-Lets go a lot further, but not much in terms of workload. Lets create scrollable list returned from a databroker? It's as easy as 4 widgets! The LIST, The ITEM, the TEXT, and of course, the [Databrokers](./Databrokers).
+Lets go a lot further, but not much in terms of workload. Lets create scrollable list returned from a Datasource? It's as easy as 4 widgets! The LIST, The ITEM, the TEXT, and of course, the [Datasources](./Datasources).
 
 ```xml
 <TEMPLATE>
-<DATABROKER id="data" url=""/>
-  <LIST databroker ="data">
+<Datasource id="data" url=""/>
+  <LIST Datasource ="data">
     <ITEM/>
         <TEXT value="{country}" size="15" color="blue"/>
     <ITEM/>
@@ -81,8 +81,8 @@ Now lets say we want to make sure Canada is always red, we just have to add an i
 ```xml
 
 <TEMPLATE>
-<DATABROKER id="data" url=""/>
-  <LIST databroker ="data">
+<Datasource id="data" url=""/>
+  <LIST Datasource ="data">
     <ITEM/>
         <ICON icon="globe" visible="eval('{country}'=='Canada')">
         <TEXT value="{country}" size="15" color="eval('{country}'=='Canada'?'red':'blue')"/>
@@ -96,8 +96,8 @@ Now we can make this example interactive, taking the user to the page that each 
 
 ```xml
 <TEMPLATE>
-<DATABROKER id="data" url=""/>
-  <LIST databroker ="data">
+<Datasource id="data" url=""/>
+  <LIST Datasource ="data">
     <ITEM/>
       <LINK onclick="open('mycountryurl/{country}', 'true')">      
         <ICON icon="globe" visible="eval('{country}'=='Canada')">        

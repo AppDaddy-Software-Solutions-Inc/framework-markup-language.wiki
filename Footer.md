@@ -83,5 +83,5 @@ A [`FOOTER`] with databindings to create pagination for an api based [`TABLE`] p
 
 ## Other Widgets You May Find Useful:
 - [`HEADER``](./Header)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 

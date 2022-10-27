@@ -2,13 +2,13 @@
 
 - [Overview](#overview)
   - [Base Attributes](#base-attributes)
-  - [Static Databrokers](#static-databrokers)
-  - [HTTP Request Databrokers](#http-request-databrokers)
+  - [Static Datasources](#static-datasources)
+  - [HTTP Request Datasources](#http-request-datasources)
     - [HTTP Bindable properties](#http-bindable-properties)
-  - [TCP Databrokers](#tcp-databrokers)
+  - [TCP Datasources](#tcp-datasources)
     - [MQTT Bindable properties](#mqtt-bindable-properties)
-  - [Device Databrokers](#device-databrokers)
-  - [Media Detector Databrokers](#media-detector-databrokers)
+  - [Device Datasources](#device-datasources)
+  - [Media Detector Datasources](#media-detector-datasources)
 - [Brokers](#brokers)
   - [DATA](#data)
     - [Template Example](#template-example)
@@ -34,11 +34,11 @@
 | maxrecords      | int        |     |
 | root            | string     |     |
 
-### Static Databrokers
+### Static Datasources
 
 - [`DATA`](#data)
   
-### HTTP Request Databrokers
+### HTTP Request Datasources
 
 - [`DELETE`](#delete)
 - [`GET`](#get)
@@ -51,8 +51,8 @@
 | statuscode      | int    |
 | statusmessage   | string |
 
-### TCP Databrokers
-These databrokers don't fall under the HTTP Request
+### TCP Datasources
+These Datasources don't fall under the HTTP Request
 - [`MQTT`](#mqtt)
 - [`SOCKET`](#socket)
 
@@ -62,14 +62,14 @@ These databrokers don't fall under the HTTP Request
 | topic  | string |
 | body   | string |
   
-### Device Databrokers
+### Device Datasources
 
 - [`CAMERA`](#camera)
 - [`FILE`](#file)
 - [`GPS`](#gps)
 - [`NFC`](#nfc)
 - [`BEACON`](#beacon)
-### Media Detector Databrokers
+### Media Detector Datasources
 
 - [`BARCODE`](#barcode)
 - [`BIOMETRICS`](#biometrics)
@@ -77,7 +77,7 @@ These databrokers don't fall under the HTTP Request
 
 ## Brokers
 ### DATA
-`DATA` is a static databroker, its useful for quick prototyping or to hold a list of data that multiple widgets may want to access to without having to go out to an interface.
+`DATA` is a static Datasource, its useful for quick prototyping or to hold a list of data that multiple widgets may want to access to without having to go out to an interface.
 For example we could use the static data to populate a [`SELECT`](./Select) on smaller screens and a [`GRID`](./Grid) on larger screens without having to add each piece of data to both `OPTION` & `ITEM` in the `SELECT` & `GRID` respectively.
 #### Template Example
 <details markdown="1">

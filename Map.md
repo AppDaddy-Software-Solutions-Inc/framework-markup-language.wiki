@@ -20,7 +20,7 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 
 #### Ideals:
 - [`MAP`](./Map) should always be passed seperate [`LOCATIONS`](./Locations) files.
-- [`MAP`](./Map) can update [`LOCATIONS`](./Locations) in real time via [`DATABROKER`]().
+- [`MAP`](./Map) can update [`LOCATIONS`](./Locations) in real time via [`Datasource`]().
 
 #### Restrictions:
 - [`style`](#style) will always override [`maptype`](#maptype), but a [`maptype`](#maptype) can be set in the [style builder](https://mapstyle.withgoogle.com/).
@@ -43,15 +43,15 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <MAP id="MAP-1" version="1.00" >
-		<DATABROKER id ="gps" autoquery="15">
+		<Datasource id ="gps" autoquery="15">
 			<url><![CDATA[gps://localhost]]></url>
-		</DATABROKER>
-		<DATABROKER id="boats" autoquery="15"> 
+		</Datasource>
+		<Datasource id="boats" autoquery="15"> 
             <url><![CDATA[http://test.6ezq.com/templates/BOATS.xml]]></url>
-		</DATABROKER>
-		<DATABROKER id="planes" autoquery="30">
+		</Datasource>
+		<Datasource id="planes" autoquery="30">
             <url><![CDATA[http://test.6ezq.com/templates/PLANES.xml]]></url>
-		</DATABROKER>
+		</Datasource>
 		
 		<ZOOM>{planes.zoom}</ZOOM>
 		<MAPTYPE>terrain</MAPTYPE>
@@ -60,13 +60,13 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 		<LATITUDE>{planes.latitude}</LATITUDE>
 		<LONGITUDE>{planes.longitude}</LONGITUDE>
 		
-		<LOCATION databroker="planes" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
-		<LOCATION databroker="boats" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
-		<LOCATION databroker="gps" latitude="{latitude}" longitude="{longitude}" marker="plane.png" label="myWebLocation" info="My Location" infoSnippet="position: {latitude}, {longitude}"/>
+		<LOCATION Datasource="planes" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
+		<LOCATION Datasource="boats" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
+		<LOCATION Datasource="gps" latitude="{latitude}" longitude="{longitude}" marker="plane.png" label="myWebLocation" info="My Location" infoSnippet="position: {latitude}, {longitude}"/>
 </MAP>
 ```
 ###### (*fig. a*)
-An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations) lists passed to the map to be displayed. Each [`DATABROKER`]() is then assigned to a [`LOCATIONS`](./Locations) template.  
+An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations) lists passed to the map to be displayed. Each [`Datasource`]() is then assigned to a [`LOCATIONS`](./Locations) template.  
 
 ![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/MAP-figa.png)
 ###### (*img. a*)
@@ -76,9 +76,9 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 
 <MAP id="MAP-1">
 
-<DATABROKER id="INSPECTION" url="/api/inspection/items?key={inspection_key}"/>
+<Datasource id="INSPECTION" url="/api/inspection/items?key={inspection_key}"/>
 
-<LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" databroker="INSPECTION">
+<LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" Datasource="INSPECTION">
 	<info>
 	<![CDATA[<B>question</B>: {value}]]>
 	</info>
@@ -100,9 +100,9 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 
 ```
 ###### (*fig. b*)
-An alternate template assigning a single marker to all [`LOCATIONS`](./Locations) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`DATABROKER`]().
+An alternate template assigning a single marker to all [`LOCATIONS`](./Locations) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`Datasource`]().
 
 ## Other Widgets You May Find Useful:
 - [Location](./Location)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 

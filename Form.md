@@ -46,7 +46,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 
 ```xml
 
-<FORM id="form" oncomplete="alert('info','Save Success')" databroker="user" showexception="false">
+<FORM id="form" oncomplete="alert('info','Save Success')" Datasource="user" showexception="false">
 	<POSTBROKER id="save" url="/api/user/update" type="1" root="USER" showexception="false"/>	
 		<PAGE>
 				<PADDING all="20">
@@ -87,7 +87,7 @@ A [`FORM`] with fields and an alert when the form completes.
 An example of checking and setting the `dirty` property on a form and firing the broker to refresh the data.
 
 ## Other Widgets You May Find Useful:
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`POST`](./Post)
 - [`CHECKBOX`](./Checkbox)
 - [`DATEPICKER`](./Datepicker)

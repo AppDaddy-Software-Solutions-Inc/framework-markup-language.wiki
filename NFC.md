@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`NFC`](./Filter) databroker is a custom Data Widget that returns nfc data that is read or written on the device. Data read by the NFC widget can be bound to, including serialized url attributes.
+The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data that is read or written on the device. Data read by the NFC widget can be bound to, including serialized url attributes.
 
 #### Table of Contents <!-- omit in toc --> 
 - [Usage](#usage)
@@ -44,7 +44,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 An example outlining a bindable uri field called '99' in the NFC data.
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

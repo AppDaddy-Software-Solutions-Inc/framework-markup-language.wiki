@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`GPS`](./GPS) databroker is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" one one of the [Databrokers](./Databrokers).
+The [`GPS`](./GPS) Datasource is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" one one of the [Datasources](./Datasources).
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -31,7 +31,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 
 ```xml
 <TEMPLATE mandatory="false" id="GPS" version="2" type="1" title="GPS FORM">
-	<DATABROKER id="GPS" url="gps://localhost"/>
+	<Datasource id="GPS" url="gps://localhost"/>
 
 <CARD width="100%">
 <BOX height="80"/>
@@ -46,7 +46,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 An example showing how to access the GPS data and its bindables.
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

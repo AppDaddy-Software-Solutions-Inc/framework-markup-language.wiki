@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. A [`LOCATIONS`]() list takes a set of individual [`LOCATION`](#location) parameters to display. The [`LOCATIONS`](./Locations) data can be passed through a [`DATABROKER`]() or hard coded directly into the [`MAP`](./Map) template. 
+The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. A [`LOCATIONS`]() list takes a set of individual [`LOCATION`](#location) parameters to display. The [`LOCATIONS`](./Locations) data can be passed through a [`Datasource`]() or hard coded directly into the [`MAP`](./Map) template. 
  
 
 #### Table of Contents <!-- omit in toc -->
@@ -21,7 +21,7 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 
 #### Ideals:
 - [`LOCATIONS`](./Locations) should be in a separate file to [`MAP`](./Map).
-- [`LOCATIONS`](./Locations) tied to a [`DATABROKER`]() will update in real time.
+- [`LOCATIONS`](./Locations) tied to a [`Datasource`]() will update in real time.
 
 #### Restrictions:
 - A single [`LOCATION`](#location) must still be contained within [`LOCATIONS`](./Locations).
@@ -40,7 +40,7 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 | label           | string   | null | (Web Only) a Text Label String that overlays the marker icon.|  |
 | marker          | string (file) | Pin_Drop.png| A file (icon) name with its extension (.png only). The default file size is rendered as the marker size. |     |
 | visible         | bool  | true | Sets the marker to be visible by the user on the `MAP` screen. This is set to true by default.|     |
-| databroker         | string  | null | Sets the databroker to be called for the location template|     |
+| Datasource         | string  | null | Sets the Datasource to be called for the location template|     |
 
  
 
@@ -76,27 +76,27 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 BOATS.xml [`LOCATIONS`](./Locations) list example.  
 
 ```xml
-		<DATABROKER id ="gps" autoquery="15">
+		<Datasource id ="gps" autoquery="15">
 			<url><![CDATA[gps://localhost]]></url>
-		</DATABROKER>
-		<DATABROKER id="boats" autoquery="15"> 
+		</Datasource>
+		<Datasource id="boats" autoquery="15"> 
             <url><![CDATA[http://test.6ezq.com/templates/BOATS.xml]]></url>
-		</DATABROKER>  
+		</Datasource>  
     
-          //setting the databroker to a template file.
+          //setting the Datasource to a template file.
 
-	<LOCATION databroker="gps" latitude="{latitude}" longitude="{longitude}" marker="plane.png" label="myWebLocation" info="My Location" infoSnippet="position: {latitude}, {longitude}"/>
+	<LOCATION Datasource="gps" latitude="{latitude}" longitude="{longitude}" marker="plane.png" label="myWebLocation" info="My Location" infoSnippet="position: {latitude}, {longitude}"/>
 
-	<LOCATION databroker="boats" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
+	<LOCATION Datasource="boats" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
 
-        //assigning the databroker to a LOCATION template
+        //assigning the Datasource to a LOCATION template
 ```
 ###### (*Fig. b*)
 
-An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displayed. Setting a [`DATABROKER`]() and assigning it to a [`LOCATION`](#location) template. The [`GPS`]() [`DATABROKER`]() is set to use *plane.png* for all [`marker`]()s, where the "boats" [DATABROKER]() is set to use the [`marker`](#marker) called in the *BOATS.xml* file.  
+An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displayed. Setting a [`Datasource`]() and assigning it to a [`LOCATION`](#location) template. The [`GPS`]() [`Datasource`]() is set to use *plane.png* for all [`marker`]()s, where the "boats" [Datasource]() is set to use the [`marker`](#marker) called in the *BOATS.xml* file.  
 
 ```xml
-<LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" databroker="INSPECTION">
+<LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" Datasource="INSPECTION">
 	<info>
 	<![CDATA[<B>question</B>: {value}]]>
 	</info>
@@ -112,5 +112,5 @@ An example of assigning the *time* and *value* to the [`info`](#info) and [`info
 
 ## Other Widgets You May Find Useful:
 - [`MAP`](./Map)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 

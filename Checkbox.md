@@ -34,7 +34,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 | mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
-| data        | string   | null   | The databroker id tied to the widgets data-bindings. See [Databrokers](./Databrokers). |
+| data        | string   | null   | The Datasource id tied to the widgets data-bindings. See [Datasources](./Datasources). |
 | value        | List   | []   | Hold the current options selected list of the checkbox, can not be preset  |
 | width        | int / %   | null   | The width of the widgets text field. |
 | size        | int   | null   | The size of the checkbox options icon. |
@@ -59,7 +59,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 </COL>
 ```
 
-A `CHECKBOX` populated by a [`DATA`](./Databrokers#Data) databroker
+A `CHECKBOX` populated by a [`DATA`](./Datasources#Data) Datasource
 ```xml
 <T>
     <COL center="true">
@@ -119,4 +119,4 @@ A `CHECKBOX` populated by a [`DATA`](./Databrokers#Data) databroker
 - [RADIO](./Radio)
 - [SELECT](./Select)
 - [FORM](./Form)
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)

@@ -38,16 +38,16 @@ The [`TEMPLATE`](./Template) widget is the outermost widget that defines your pa
 
 <TEMPLATE onstart="open('searchuser','true')">
 
-    <DATABROKER id="users" autoexecute="false">
+    <Datasource id="users" autoexecute="false">
 		<URL>
 			<![CDATA[/api/query/users]]>
 		</URL>
-	</DATABROKER>
+	</Datasource>
 	
     <HEADER minheight="100" maxheight="150">
     ...
     </HEADER>
-    <TABLE databroker="users" paged="true" scrollbuttons="true" pad="evenly">
+    <TABLE Datasource="users" paged="true" scrollbuttons="true" pad="evenly">
     ...
     </TABLE>
 </TEMPLATE>

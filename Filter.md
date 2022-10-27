@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`FILTER`](./Filter) is a child of [Databrokers](./Databrokers) that filters the data returned by removing rows that do not match the `filter` attribute specifications.
+The [`FILTER`](./Filter) is a child of [Datasources](./Datasources) that filters the data returned by removing rows that do not match the `filter` attribute specifications.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,20 +14,20 @@ The [`FILTER`](./Filter) is a child of [Databrokers](./Databrokers) that filters
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [Databrokers](./Databrokers) that is not useful or is hindering what you are integrating the data into.
+The [`FILTER`](./Filter) is useful for removing data from a [Datasources](./Datasources) that is not useful or is hindering what you are integrating the data into.
 
 #### Ideals:
- - `FILTER`s should be used only if you can not modify the `DATABROKER` data structure/source, ex: 
+ - `FILTER`s should be used only if you can not modify the `Datasource` data structure/source, ex: 
  getting data from an API, if you have modification access it is more efficient to modify the API for your call in most cases.
 
- - `FILTER` is useful for limiting external `DATABROKER` calls, ex: 
- An API returns a large set of data back. All of it is needed for a function of the page but one of the functions only needs a subset of that data. Rather than making another large API call instead create a `DATABROKER` from the former and filter out the data needed for this function. 
+ - `FILTER` is useful for limiting external `Datasource` calls, ex: 
+ An API returns a large set of data back. All of it is needed for a function of the page but one of the functions only needs a subset of that data. Rather than making another large API call instead create a `Datasource` from the former and filter out the data needed for this function. 
 
 #### Restrictions: 
 > The filter can only filter fields in the data using boolean expressions with comparison operators
 
 #### Parent: 
-[Databrokers](./Databrokers)
+[Datasources](./Datasources)
 
 #### Children:
 None
@@ -74,10 +74,10 @@ All examples will use this example data from this endpoint: `api.web/data`
 ###### (*fig. a*)
 [Filter API Call](#Examples)
 ```xml
-<DATABROKER id="db1">
+<Datasource id="db1">
 	<URL><![CDATA[api.web/data]]></URL>
 	<FILTER filter="'{COUNTRY}' == 'Canada'" />
-</DATABROKER>
+</Datasource>
 ```
 
 returns
@@ -103,10 +103,10 @@ returns
 ```
 
 ###### (*fig. b*) 
-[Filter on Databrokers](#fig-a)
+[Filter on Datasources](#fig-a)
 ```xml
 <DATA id="db2">
-	<URL><![CDATA[databroker://db1]]></URL>
+	<URL><![CDATA[Datasource://db1]]></URL>
 	<FILTER filter="'{CITY}' == 'Kingston'" />
 </DATA>
 ```
@@ -129,7 +129,7 @@ returns
 ```
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

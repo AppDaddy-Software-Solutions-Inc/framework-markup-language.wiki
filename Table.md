@@ -46,7 +46,7 @@ Any layout widget or directly as the child of the template
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data 	| Databroker| null 	| Databroker that delivers the table data | ✔ |
+| data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
 | pagesize 		| int 		| Total row count | Rows to show per page on a paged table | |
 | paged 		| bool 		| true 	| Create the table as paged or not | |
 | width 		| int 		| null 	| Width of table | ✔ |
@@ -280,7 +280,7 @@ All examples will use this dataset
 ![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/tablenonpaged.png)
 
 ### Other Documentation You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
   
 - [`GET`](./Get)
 - [`DATA`](./Data)

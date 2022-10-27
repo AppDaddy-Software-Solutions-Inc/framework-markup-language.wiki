@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`CALC`](./Calc) is a child of [Databrokers](./Databrokers) that runs a calculation on the data that returns another data point to each row.
+The [`CALC`](./Calc) is a child of [Datasources](./Datasources) that runs a calculation on the data that returns another data point to each row.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -21,17 +21,17 @@ The [`CALC`](./Calc) is a child of [Databrokers](./Databrokers) that runs a calc
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`CALC`](./Calc)provides immense functionality on numeric data from the [Databrokers](./Databrokers) by running a calculation on every row and then adding it to each data set returned, expanding the useful data.
+The [`CALC`](./Calc)provides immense functionality on numeric data from the [Datasources](./Datasources) by running a calculation on every row and then adding it to each data set returned, expanding the useful data.
 
 #### Ideals:
  - Use the `precision` attribute on final calculations / visible values where appropriate
  - For calculations involving order of operations it is best practice to include brackets ( ) regardless of necessity.
 
 #### Restrictions: 
-> Like with all operational children of `DATABROKER`, they execute in order so you need to be aware that if you execute an operation on a data field created by a `CALC`, that it is in fact already created above. See [fig. 7](#fig-7) for a working example of this.
+> Like with all operational children of `Datasource`, they execute in order so you need to be aware that if you execute an operation on a data field created by a `CALC`, that it is in fact already created above. See [fig. 7](#fig-7) for a working example of this.
 
 #### Parent: 
-[Databrokers](./Databrokers)
+[Datasources](./Datasources)
 
 #### Children:
 None
@@ -85,13 +85,13 @@ All examples will use this example data from this endpoint: `api.web/cities/near
 
 `sum`
 ```xml
-<DATABROKER id="DB1" autoexecute="false">
+<Datasource id="DB1" autoexecute="false">
 	<URL><![CDATA[api.web/cities/nearby]]></URL>
 	<CALC target="TOTAL" source="POPULATION" operation="sum"/>
-</DATABROKER>
+</Datasource>
 ```
 
-<details><summary>Show fig. 1 `DATABROKER`</summary>
+<details><summary>Show fig. 1 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -122,13 +122,13 @@ All examples will use this example data from this endpoint: `api.web/cities/near
 
 `avg`
 ```xml
-<DATABROKER id="DB1" autoexecute="false">
+<Datasource id="DB1" autoexecute="false">
 	<URL><![CDATA[api.web/cities/nearby]]></URL>
 	<CALC target="AVERAGEPOP" source="POPULATION" operation="avg"/>
-</DATABROKER>
+</Datasource>
 ```
 
-<details><summary>Show fig. 2 `DATABROKER`</summary>
+<details><summary>Show fig. 2 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -159,13 +159,13 @@ All examples will use this example data from this endpoint: `api.web/cities/near
 
 `min`
 ```xml
-<DATABROKER id="DB1" autoexecute="false">
+<Datasource id="DB1" autoexecute="false">
 	<URL><![CDATA[api.web/cities/nearby]]></URL>
 	<CALC target="LOWESTPOP" source="POPULATION" operation="min"/>
-</DATABROKER>
+</Datasource>
 ```
 
-<details><summary>Show fig. 3 `DATABROKER`</summary>
+<details><summary>Show fig. 3 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -196,13 +196,13 @@ All examples will use this example data from this endpoint: `api.web/cities/near
 
 `max`
 ```xml
-<DATABROKER id="DB1" autoexecute="false">
+<Datasource id="DB1" autoexecute="false">
 	<URL><![CDATA[api.web/cities/nearby]]></URL>
 	<CALC target="HIGHESTPOP" source="POPULATION" operation="max" precision="-6"/>
-</DATABROKER>
+</Datasource>
 ```
 *note the -6 precision rounds like so 2930000 -> 2.930000 -> 3 -> 3000000
-<details><summary>Show fig. 4 `DATABROKER`</summary>
+<details><summary>Show fig. 4 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -233,13 +233,13 @@ All examples will use this example data from this endpoint: `api.web/cities/near
 Everyone datarow that contains a <POPULATION /> field will be counted
 `count`
 ```xml
-<DATABROKER id="DB1" autoexecute="false">
+<Datasource id="DB1" autoexecute="false">
 	<URL><![CDATA[api.web/cities/nearby]]></URL>
 	<CALC target="ROWCOUNT" source="POPULATION" operation="count"/>
-</DATABROKER>
+</Datasource>
 ```
 
-<details><summary>Show fig. 5 `DATABROKER`</summary>
+<details><summary>Show fig. 5 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -270,13 +270,13 @@ Everyone datarow that contains a <POPULATION /> field will be counted
 
 `eval`
 ```xml
-<DATABROKER id="fig6" autoexecute="false">
+<Datasource id="fig6" autoexecute="false">
 	<URL><![CDATA[api.web/cities/nearby]]></URL>
 	<CALC target="GROWTH_20PERCENT" source="{POPULATION} * 1.2" operation="EVAL" />
-</DATABROKER>
+</Datasource>
 ```
 
-<details><summary>Show fig. 6 `DATABROKER`</summary>
+<details><summary>Show fig. 6 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -304,18 +304,18 @@ Everyone datarow that contains a <POPULATION /> field will be counted
 </details>
 
 ###### (*fig. 7*) 
-Using `DATABROKER id="fig6"` [fig. 6](#fig-6) as the starting point for `DATABROKER id="fig7"`, we will expand upon those datarows using sequenced operations.
+Using `Datasource id="fig6"` [fig. 6](#fig-6) as the starting point for `Datasource id="fig7"`, we will expand upon those datarows using sequenced operations.
 Combining sequences of operations allows you to use previous `CALC`s within a later operation as shown below.
 ```xml
-<DATABROKER id="fig7" autoexecute="false">
-	<URL><![CDATA[databroker://fig6]]></URL>
+<Datasource id="fig7" autoexecute="false">
+	<URL><![CDATA[Datasource://fig6]]></URL>
 	<CALC target="GROWTH_20PERCENT_W_INFLUX" source="{GROWTH_20PERCENT} + 135500" operation="EVAL" />
 	<CALC target="GROWTH_PERCENTAGE_INC_INFLUX" source="(({GROWTH_20PERCENT_W_INFLUX} / {POPULATION}) - 1) * 100" operation="EVAL" precision="2" />
 	<CALC target="AVERAGE_PERCENTAGE_GROWTH_INC_INFLUX" source="GROWTH_PERCENTAGE_INC_INFLUX" operation="avg" precision="0"/>
-</DATABROKER>
+</Datasource>
 ```
 
-<details><summary>Show fig. 7 `DATABROKER`</summary>
+<details><summary>Show fig. 7 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -352,7 +352,7 @@ Combining sequences of operations allows you to use previous `CALC`s within a la
 </details>
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`FILTER`](./Filter)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)

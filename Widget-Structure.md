@@ -80,6 +80,6 @@ A databound TEXT widget that returns a color based on the users input.
 
 ## Other Widgets You May Find Useful:
 - [Container](https://github.com/x2ecom/core-client/wiki/Container)
-- [Databrokers](./Databrokers) 
+- [Datasources](./Datasources) 
 - [Template](https://github.com/x2ecom/core-client/wiki/Template)
 

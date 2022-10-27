@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`PIVOT`](./Pivot) is a child of [Databrokers](./Databrokers), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
+The [`PIVOT`](./Pivot) is a child of [Datasources](./Datasources), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,7 +14,7 @@ The [`PIVOT`](./Pivot) is a child of [Databrokers](./Databrokers), it is useful 
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-[`PIVOT`](./Pivot) is useful for rotating data from a [Databrokers](./Databrokers) such that 
+[`PIVOT`](./Pivot) is useful for rotating data from a [Datasources](./Datasources) such that 
 
 #### Ideals:
  - Use `PIVOT` if you have a very broad dataset or one that can't clearly output the correlations of data points you want to display. 
@@ -23,7 +23,7 @@ The [`PIVOT`](./Pivot) is a child of [Databrokers](./Databrokers), it is useful 
 > Currently the {total}, {count}, {average}, {min} and {max} can only be bound to the first column so referencing the column will give you the sum by default.
 
 #### Parent: 
-[Databrokers](./Databrokers)
+[Datasources](./Datasources)
 
 #### Children:
 None
@@ -38,7 +38,7 @@ None
 
 ## Examples
 
-All examples will use this example data from this databroker endpoint: `api.web/fastfood`
+All examples will use this example data from this Datasource endpoint: `api.web/fastfood`
 <DETAILS>
 	<SUMMARY> Show pre-pivot dataset </SUMMARY>
 
@@ -177,10 +177,10 @@ All examples will use this example data from this databroker endpoint: `api.web/
 ###### (*fig. a*)
 
 ```xml
-<DATABROKER id="fastfood" url="api.web/data/fastfood" autoexecute="true">
+<Datasource id="fastfood" url="api.web/data/fastfood" autoexecute="true">
 	<PIVOT row="DATE" column="RESTAURANT" field="AMOUNT" />
-</DATABROKER>
-<TABLE databroker="fastfood" paged="false">
+</Datasource>
+<TABLE Datasource="fastfood" paged="false">
 	<DATAROW id="datarow" height="35" selectedcolor="#EFFFEF" color="#FFF0F0" bordercolor="orange"/>
 	<DATACOLUMN sort="DATE" width="100">
 		<HEADER><TEXT label="Date" /></HEADER>
@@ -231,7 +231,7 @@ All examples will use this example data from this databroker endpoint: `api.web/
 ![Pivot](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/PIVOT-FIGA.png)
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`FILTER`](./Filter)
 - [`SORT`](./Sort)

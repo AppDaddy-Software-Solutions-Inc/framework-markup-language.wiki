@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`LOCAL`](./Filter) Data Widget is returns the locally stored database. This can then be accessed, bound to, and modified using both DATABROKER, POSTBROKER and other bindings. On mobile, sql utilises autosave="true" on the form, as well as the save() event to the FORM table. Documents can be filtered and bound to by any form field element using FILTER, evals, etc. The POSTMASTER bindings notify the user of background attempts for offline and online saving. For more information on HIVE package visit https://docs.hivedb.dev/.
+The [`LOCAL`](./Filter) Data Widget is returns the locally stored database. This can then be accessed, bound to, and modified using both Datasource, POSTBROKER and other bindings. On mobile, sql utilises autosave="true" on the form, as well as the save() event to the FORM table. Documents can be filtered and bound to by any form field element using FILTER, evals, etc. The POSTMASTER bindings notify the user of background attempts for offline and online saving. For more information on HIVE package visit https://docs.hivedb.dev/.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -10,7 +10,7 @@ The [`LOCAL`](./Filter) Data Widget is returns the locally stored database. This
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`SQL`](./Filter) databroker is used to read, access, and modify a local database within a template. It uses the same `Properties` as [`DATABROKER`]. There are currently two accessible tables, FORMS, which stores the forms saved and completed, and POST, which stores ONLY completed forms, and all data about the postmaster including the forms body.
+The [`SQL`](./Filter) Datasource is used to read, access, and modify a local database within a template. It uses the same `Properties` as [`Datasource`]. There are currently two accessible tables, FORMS, which stores the forms saved and completed, and POST, which stores ONLY completed forms, and all data about the postmaster including the forms body.
 
 #### Ideals:
  - To manipulate locally stored files, especially offline forms.
@@ -26,15 +26,15 @@ The bindings of SQL are based on the FORM bindings. SQL generates a key for ever
 
 ## Examples
 ```xml
-<DATABROKER id="FORMS" url="sql://localhost?table=POST">
+<Datasource id="FORMS" url="sql://localhost?table=POST">
 <POSTBROKER id="delete" method="delete" url="sql://localhost?table=FORM"/>
 ```
-These are two sql urls on a postbroker and databroker, showing how to call the sql brokers tables.
+These are two sql urls on a postbroker and Datasource, showing how to call the sql brokers tables.
 
 ```xml
-<DATABROKER id="FORMS" url="sql://localhost?table=POST">
-</DATABROKER>
-<LIST databroker="FORMS">
+<Datasource id="FORMS" url="sql://localhost?table=POST">
+</Datasource>
+<LIST Datasource="FORMS">
 <ITEM>
 <!--This is the SQL query to delete by key-->
 <POSTBROKER id="delete" method="delete" url="sql://localhost?table=FORM&amp;key={key}"/>
@@ -71,9 +71,9 @@ These are two sql urls on a postbroker and databroker, showing how to call the s
 This is an example of the POST table within sql and its bindings.
 
 ```xml
-<DATABROKER id="FORMS" url="sql://localhost?table=FORM"/>
+<Datasource id="FORMS" url="sql://localhost?table=FORM"/>
 
-<LIST databroker="FORMS">
+<LIST Datasource="FORMS">
 <ITEM>
 <!--We call the delete method with the form key when deleting-->
 <POSTBROKER id="delete" method="delete" url="sql://localhost?table=FORM&amp;key={key}"/>
@@ -106,7 +106,7 @@ This is an example of the POST table within sql and its bindings.
 This is an example of the FORM table within sql and its bindings, as well as an included form field TITLE.
 
 ### Other Widgets You May Find Useful
-- [Databrokers](./Databrokers)
+- [Datasources](./Datasources)
 - [`CALC`](./Calc)
 - [`PIVOT`](./Pivot)
 - [`SORT`](./Sort)
