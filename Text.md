@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`TEXT`](./text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters.
+The [`TEXT`](./text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the `TEXT` element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters. To mix differing styles within the same run of text, each `TEXT` widget can be concatenated together using `SPAN`.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -16,6 +16,8 @@ The [`TEXT`](./text) element creates a text widget that displays stylized charac
 By default `TEXT` uses the base theme and style which matches the rest of your app and is intended for outputting general text. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to use [inline styling](#inline-styling-parameters) or break the text into multiple customized `TEXT` element wrappers.
 
 You can use the `value` parameter for short text with regular alphanumeric characters. If you need to write a string containing [restricted characters](#character-restrictions) wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags or use the [encoded values](#character-restrictions) for the characters.
+
+If multiple `TEXT` styles, colors, or sizes are required within the same body, `SPAN` can be used as the parent to multiple `TEXT` widgets. 
 
 #### Ideals:
  - When using different styles ensure consistency with other similar texts, if you used `h2` for a title text on the previous page then follow style with `h2` as the title text on all pages.
@@ -37,10 +39,10 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 #### Children:
 - n/a
 
-## Widget Parameters
+## Text Widget Parameters
 
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
+| Name    | Type    | Default | Description | Req | Span |
+|---------|---------|---------|-------------|-----|:----:|
 | label/value | string |  | The text string, which can also be put directly inside the element | |
 | theme | string | default | The theme of the text, default / primary / accent | |
 | style | string | bodytext2 | The style of the text, see [(*Theming and Styling*)](#style-and-theme-examples) for options | |
