@@ -17,7 +17,7 @@ By default `TEXT` uses the base theme and style which matches the rest of your a
 
 You can use the `value` parameter for short text with regular alphanumeric characters. If you need to write a string containing [restricted characters](#character-restrictions) wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags or use the [encoded values](#character-restrictions) for the characters.
 
-If multiple `TEXT` styles, colors, or sizes are required within the same body, `SPAN` can be used as the parent to multiple `TEXT` widgets. 
+If multiple `TEXT` styles, colors, or sizes are required within the same body, `SPAN` can be used as the parent to multiple `TEXT` widgets. `SPAN`'s attributes will override the default attributes on the individual `TEXT` widgets if not set. The alignment attributes of `TEXT` will be ignored when within a `SPAN`, allowing the `SPAN` to align all of its `TEXT` children using its own attribute.
 
 #### Ideals:
  - When using different styles ensure consistency with other similar texts, if you used `h2` for a title text on the previous page then follow style with `h2` as the title text on all pages.
