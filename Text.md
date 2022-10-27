@@ -120,17 +120,19 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 
 #### Theme and Style within a SPAN
 ```xml
-<SPAN>
-    <TEXT theme="primary" style="h1">h1</TEXT>
-    <TEXT theme="default" style="h2">h2</TEXT>
-    <TEXT style="h3">h3</TEXT>
-    <TEXT style="h4">h4</TEXT>
-    <TEXT style="h5">h5</TEXT>
-    <TEXT style="h6">h6 or headline#</TEXT>
-    <TEXT style="caption">caption</TEXT>
-    <TEXT style="bodytext1">bodytext1/body1/b1</TEXT>
-    <TEXT style="bodytext2">bodytext2/body2/b2</TEXT>
-</SPAN>
+<FML>
+    <SPAN>
+        <TEXT theme="primary" style="h1">h1</TEXT>
+        <TEXT theme="default" color="red" style="h2">h2</TEXT>
+        <TEXT style="h3">h3</TEXT>
+        <TEXT style="h4">h4</TEXT>
+        <TEXT style="h5">h5</TEXT>
+        <TEXT style="h6" color="blue">h6 or headline#</TEXT>
+        <TEXT style="caption">caption</TEXT>
+        <TEXT style="bodytext1">bodytext1/body1/b1</TEXT>
+        <TEXT style="bodytext2">bodytext2/body2/b2</TEXT>
+    </SPAN>
+</FML>
 ```
 
 ![Image Example of text style and theme](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/TEXT-IMGA.png)
