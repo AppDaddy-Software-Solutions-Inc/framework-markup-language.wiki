@@ -1,1 +1,1 @@
-*Flutter Markup Language is a product of [AppDaddy Solutions Inc](https://appdaddy.co) - to get started using FML visit [fml.dev](https://fml.dev/)*
+*Flutter Markup Language is a Fair-Source and publicly available community product of [AppDaddy Solutions Inc](https://appdaddy.co) - to get started using FML visit [fml.dev](https://fml.dev/)*
