@@ -1,5 +1,7 @@
 ## Overview
 
+<GET>
+
 The `GET` widget grabs data packets from a REST Api's url, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query.
 
 #### Table of Contents <!-- omit in toc -->
