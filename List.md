@@ -39,44 +39,44 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
 ```xml
 <T>
     <COLUMN>
-        <CONTAINER color="#B7D1DA" expand="false" width="100%">
+        <BOX color="#B7D1DA" expand="false" width="100%">
             <CENTER>
                 <PADDING all="20">
                     <TEXT style="h6" value="A dynamic list for when you have a long list of items." />
                     <TEXT style="h6" value="Dynamic lists only load items when they are needed on the screen." />
                 </PADDING>
             </CENTER>
-        </CONTAINER>
+        </BOX>
         <EXPANDED>
-            <CONTAINER>
+            <BOX>
                 <LIST collapsed="false">
                     <ITEM>
-                        <CONTAINER color="brown,blur" start="left" end="right" width="100%" height="20%" center="true">
+                        <BOX color="brown,blur" start="left" end="right" width="100%" height="20%" center="true">
                             <TEXT value="Brown"/>
-                        </CONTAINER>
+                        </BOX>
                     </ITEM>
                     <ITEM>
-                        <CONTAINER color="black,blur" start="left" end="right" width="100%" height="20%" center="true">
+                        <BOX color="black,blur" start="left" end="right" width="100%" height="20%" center="true">
                             <TEXT value="Black"/>
-                        </CONTAINER>
+                        </BOX>
                     </ITEM>
                     <ITEM>
-                        <CONTAINER color="bluegrey,blur" start="left" end="right" width="100%" height="20%" center="true">
+                        <BOX color="bluegrey,blur" start="left" end="right" width="100%" height="20%" center="true">
                             <TEXT value="Bluegrey"/>
-                        </CONTAINER>
+                        </BOX>
                     </ITEM>
                     <ITEM>
-                        <CONTAINER color="grey,blur" start="left" end="right" width="100%" height="20%" center="true">
+                        <BOX color="grey,blur" start="left" end="right" width="100%" height="20%" center="true">
                             <TEXT value="Grey"/>
-                        </CONTAINER>
+                        </BOX>
                     </ITEM>
                     <ITEM>
-                        <CONTAINER color="white,blur" start="left" end="right" width="100%" height="20%" center="true">
+                        <BOX color="white,blur" start="left" end="right" width="100%" height="20%" center="true">
                             <TEXT value="White"/>
-                        </CONTAINER>
+                        </BOX>
                     </ITEM>
                 </LIST>
-            </CONTAINER>
+            </BOX>
         </EXPANDED>
     </COLUMN>
 </T>
