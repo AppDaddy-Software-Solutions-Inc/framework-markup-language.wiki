@@ -53,43 +53,11 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 ## Examples
 
 ```xml
-<GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
-
-<TEXT label="{UserData.username}"/>
-<TEXT label="{UserData.age}"/>
-<TEXT label="{UserData.gender}"/>
-
+<DELETE id="DeleteUser" url="api/users/delete?key={key}"/>
 ```
-###### (*fig. a*)
-A `GET` with text bound to the data packet fields(#figb).   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Datasource-figa.png)
-###### (*img. a*)
-
-```xml
-<USERS>
-	<USER>
-		<username>TheOlajos</username>
-		<age>27</age>
-		<gender>Male</gender>
-		<occupation>Wizard</occupation>
-	</USER>
-</USERS>
-```
-###### (*fig. b*)
-
-The data the `GET` is expecting.
-
-```xml
-<TEXT label="{UserData.status}"/>
-<BUTTON onclick="fire('UserData')" label="Fire!"/>
-```
-###### (*fig. c*)
-
-A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
-- [POST](./Post)
-- [TABLE](./Table)
+- [GET](./GET)
+- [PUT](./PUT)
+- [POST](./POST)
 
