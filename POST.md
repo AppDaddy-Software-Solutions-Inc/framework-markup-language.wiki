@@ -69,7 +69,7 @@ The following posting body is sent to api/users.
 
 ###### (*example 2*)
 
-This example demonstrates a single POST within a form.
+This example demonstrates a single post tied to a form.
 
 ```xml
 <POST id="P1" url="api/users/" root="ROOT">
@@ -94,7 +94,7 @@ When the form is completed, the following posting body is submitted to /api/user
 
 ###### (*example 3*)
 
-This example demonstrates a 2 POST's within a single form. In this case, the second POST P2, has a custom body.
+This example demonstrates a 2 posts tied to a single form. Post P1 has the uses the form default posting body and post P2 has a custom body.
 
 ```xml
 <POST id="P1" url="http://someothersite.com/api/users/" root="USER">
@@ -122,9 +122,7 @@ When the form is completed, the following posting body is submitted to http://so
  <gender>male<gender>
 </USER>
 ```
-
 and the following body is sent to api/users.
-
 ```xml
 <PERSON username="Joe Test" age="20" male="true"/>
 ```
