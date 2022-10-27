@@ -38,7 +38,7 @@ When you want to have multiple pages that a user can switch between without havi
 ## Examples
 ### Tabview example inside a Splitview opening tabs from a Treeview
 ```xml
-<T>
+<FML>
     <SPLITVIEW width="230">
         <VIEW>
             <TREEVIEW icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
@@ -63,7 +63,7 @@ When you want to have multiple pages that a user can switch between without havi
             </BOX>
         </VIEW>
     </SPLITVIEW>
-</T>
+</FML>
 ```
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/treeview-tabview.png)

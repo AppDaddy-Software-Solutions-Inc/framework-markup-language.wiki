@@ -53,7 +53,7 @@ To create a widget overlay layout design, see [examples](#examples) below.
 In the below example `STACK` is used to create a custom header which is `POSITIONED` on top of a scrollable profile page prototype. `STACK` is also used to layer widgets over top of the profile picture.
 
 ```xml
-<T>
+<FML>
     <STACK>
         <SCROLLER>
             <BOX height="50" width="100%" /> <!-- Add header height as scroller child -->
@@ -104,7 +104,7 @@ In the below example `STACK` is used to create a custom header which is `POSITIO
             </BOX>
         </POS>
     </STACK>
-</T>
+</FML>
 ```
 ![Stack Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/stack.png)
 

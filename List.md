@@ -37,7 +37,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
 ### Examples
 ###### List
 ```xml
-<T>
+<FML>
     <COLUMN>
         <BOX color="#B7D1DA" expand="false" width="100%">
             <CENTER>
@@ -79,13 +79,13 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
             </BOX>
         </EXPANDED>
     </COLUMN>
-</T>
+</FML>
 ```
 ![Dynamic List](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/list.png)
 
 ###### Collapsed List
 ```xml
-<T>
+<FML>
     <COLUMN>
         <BOX color="#B7D1DA" center="true" expand="false" width="100%">
             <PADDING all="20">
@@ -112,7 +112,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
             </LIST>
         </EXPANDED>
     </COLUMN>
-</T>
+</FML>
 ```
 ![Collapsed List](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/list-collapsed.png)
 

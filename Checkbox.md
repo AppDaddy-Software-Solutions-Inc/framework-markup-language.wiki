@@ -61,7 +61,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 
 A `CHECKBOX` populated by a [`DATA`](./Datasources#Data) Datasource
 ```xml
-<T>
+<FML>
     <COL center="true">
         <CHECKBOX id="monthcheckbox" data="MONTHS" size="30">
             <OPTION value="{data.month}" label="{data.month}"/>
@@ -110,7 +110,7 @@ A `CHECKBOX` populated by a [`DATA`](./Datasources#Data) Datasource
             </ROWS>]]>
         </VALUE>
     </DATA>
-</T>
+</FML>
 ```
 
 ---

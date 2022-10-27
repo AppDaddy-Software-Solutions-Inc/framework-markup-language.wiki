@@ -54,7 +54,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 
 A `RADIO` populated by a [`DATA`](./Datasources#Data) Datasource
 ```xml
-<T>
+<FML>
     <COL center="true">
         <RADIO id="monthradio" data="MONTHS" size="30">
             <OPTION value="{data.month}" label="{data.month}"/>
@@ -103,7 +103,7 @@ A `RADIO` populated by a [`DATA`](./Datasources#Data) Datasource
             </ROWS>]]>
         </VALUE>
     </DATA>
-</T>
+</FML>
 ```
 
 ## Other Widgets You May Find Useful:

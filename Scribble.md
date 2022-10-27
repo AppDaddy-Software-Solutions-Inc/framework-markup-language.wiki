@@ -40,7 +40,7 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 
 ### Scribble with a [`POST`](./Datasources#post)
 ```xml
-<T>
+<FML>
     <POST id="upload" url="https://a.website/api/agreement/signature" onsuccess="" onfail="toast('{upload.statuscode} error from API')">
         <BODY>
             <agreement>
@@ -52,7 +52,7 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
         <SCRIBBLE id="signature" visible="true" enabled="true" />
         <BUTTON type="elevated" label="Agree" enabled="=!noe({signature})" onclick="upload.fire()" />
     </BOX>
-</T>
+</FML>
 ```
 ### Scribble Signature
 ![Scribble Signature](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/scribble.png)

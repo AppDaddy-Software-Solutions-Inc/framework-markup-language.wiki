@@ -36,7 +36,7 @@ The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for it
 ## Examples
 
 ```xml
-<T>
+<FML>
     <BOX width="500" height="500">
         <SCROLL>
             <BOX width="500" height="200" color="random" />
@@ -46,7 +46,7 @@ The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for it
             <BOX width="500" height="200" color="random" />
         </SCROLL>
     </BOX>
-</T>
+</FML>
 ```
 
 ## Other Widgets You May Find Useful:

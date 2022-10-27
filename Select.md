@@ -45,19 +45,19 @@ Allows a user to select from a list of values, this list can be searchable with 
 ###### (*fig. a*)
 A `SELECT` populated with hardcoded `OPTION`s
 ```xml
-<T>
+<FML>
     <ROW center="true">
         <SELECT id="pineappleonpizza">
             <OPTION value="true" label="Yes"/>
             <OPTION value="false" label="No"/>
         </SELECT>
 	</ROW>
-</T>
+</FML>
 ```
 ###### (*fig. b*)
 A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
 ```xml
-<T>
+<FML>
     <ROW center="true">
         <SELECT id="monthselector" data="MONTHS" typeahead="true">
             <OPTION value="{data.month}" label="{data.month}"/>
@@ -106,7 +106,7 @@ A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchab
             </ROWS>]]>
         </VALUE>
     </DATA>
-</T>
+</FML>
 ```
 ###### (*img. b*)
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/select.png)

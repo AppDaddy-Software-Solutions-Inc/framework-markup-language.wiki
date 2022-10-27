@@ -42,7 +42,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 ## Examples
 
 ```xml
-<T>
+<FML>
     <BOX color="white" />
     <PAGER id="p1" pager="true">
         <PAGE>
@@ -98,7 +98,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
             <TOOLTIP label="Last Page"><BUTTON label="»" onclick="page('last')" /></TOOLTIP>
         </BOX>
     </POS>
-</T>
+</FML>
 ```
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/pager.gif)

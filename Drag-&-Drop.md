@@ -1,7 +1,7 @@
 tbd...
 
 ```
-<T>
+<FML>
     <VAR id="dragtarget" value="" />
     <VAR id="droptarget" value="" />
     <VAR id="tempvalue" value="" />
@@ -58,6 +58,6 @@ tbd...
             </COLUMN>
         </ROW>
     </COLUMN>
-</T>
+</FML>
 
 ```

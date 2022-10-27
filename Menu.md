@@ -44,7 +44,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 ![Menu w/ Hardcoded Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/menu.png)
 
 ```xml
-<T>
+<FML>
     <!-- Image Background -->
     <!-- <IMAGE url="/resources/images/menu-bg.png" height="100%"/> -->
     <MENU color="transparent">
@@ -52,7 +52,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
         <ITEM title="Settings" subtitle="Menu" icon="settings" url="main.xml"/>
         <ITEM title="Google" subtitle="Link" icon="insert_link" url="https://google.com"/>
     </MENU> 
-</T>
+</FML>
 ```
 
 

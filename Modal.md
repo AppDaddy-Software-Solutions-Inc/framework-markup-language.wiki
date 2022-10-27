@@ -38,7 +38,7 @@ So weighing the options:
 ### Examples
 ###### Template
 ```xml
-<T>
+<FML>
     <CENTER>
         <BOX color="#F0F0F0" width="370" height="120" center="true" radius="8">
             <PADDING all="10" halign="end" valign="center" >
@@ -57,6 +57,6 @@ So weighing the options:
             </ROW>
         </BOX>
     </MODAL>
-</T>
+</FML>
 ```
 ![Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/modal.gif)

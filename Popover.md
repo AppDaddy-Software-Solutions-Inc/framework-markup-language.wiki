@@ -51,7 +51,7 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 
 ###### (*fig. a*)
 ```xml
-<T>
+<FML>
     <BOX layout="column" valign="between" halign="end" height="400" width="400">
         <BOX height="350" width="1000" color="#F8FAFB">
             <INPUT value="" lines="5" width="400"/>
@@ -65,7 +65,7 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
             </POPOVER>
         </ROW>
     </BOX>
-</T>
+</FML>
 ```
 
 ###### (*img. a*)

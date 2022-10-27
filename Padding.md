@@ -35,7 +35,7 @@ To create space around or within widgets and reduce crowding
 ## Examples
 
 ```xml
-<T>
+<FML>
     <CENTER>
         <BOX color="amber" expand="false">
             <PADDING left="10" right="40" top="20" bottom="80">
@@ -43,7 +43,7 @@ To create space around or within widgets and reduce crowding
             </PADDING>
         </BOX>
     </CENTER>
-</T>
+</FML>
 ```
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/padding.png)

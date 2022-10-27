@@ -49,7 +49,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 ## Examples
 ### Treeview example inside a Splitview opening tabs within a Tabview
 ```xml
-<T>
+<FML>
     <SPLITVIEW width="230">
         <VIEW>
             <TREEVIEW icon="keyboard_arrow_right" expandedicon="keyboard_arrow_down">
@@ -74,7 +74,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
             </BOX>
         </VIEW>
     </SPLITVIEW>
-</T>
+</FML>
 ```
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/treeview-tabview.png)

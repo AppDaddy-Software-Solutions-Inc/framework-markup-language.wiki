@@ -36,7 +36,7 @@
 Example 
 
 ```xml
-<T>
+<FML>
     <GET id="db1" url="https://test.appdaddy.co/api/registration/email/appdaddy@appdaddy.co" 
     onsuccess="txt.set('Success: 200 - OK')"
     onfail="trigger('t1');" />
@@ -49,5 +49,5 @@ Example
     <COLUMN>
         <TEXT id="txt" value="" />
     </COLUMN>
-</T>
+</FML>
 ```

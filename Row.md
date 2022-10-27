@@ -52,7 +52,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 
 ### Row example
 ```xml
-<T>
+<FML>
     <BOX layout="column" width="100%" color="#EEEEEE">
         <ROW halign="between" valign="center">
             <BUTTON onclick="back()" label="Go Back" color="black">
@@ -65,7 +65,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
             </ROW>
         </ROW>
     </BOX>
-</T>
+</FML>
 ```
 ![Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row.png)
 
@@ -74,7 +74,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 *When `wrap="true"` the row tries to put as much as it can in the row then creates wraps below doing the same, only the last wrap will follow alignment, the rest will just align to the start of the main axis*
 
 ```xml
-<T>
+<FML>
     <BOX layout="column" height="100" width="500" color="bluegrey">
         <ROW halign="evenly" wrap="true">
             <BOX width="100" height="28" color="amber" center="true">
@@ -107,7 +107,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
             <ICON icon="waving_hand" color="orange" />
         </ROW>
     </BOX>
-</T>
+</FML>
 ```
 ![Wrapping Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row-wrap.png)
 

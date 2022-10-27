@@ -35,7 +35,7 @@
 #### Row layout `halign` alignment:
 
 ```xml
-<T>
+<FML>
     <BOX layout="column">
         <ROW halign="start">   
             <BTN type="elevated" radius="0" onclick="" color="redaccent"><TXT>S</TXT></BTN>
@@ -83,7 +83,7 @@
             <BTN type="elevated" radius="0" onclick="" color="deeporange"><TXT>Y</TXT></BTN>           
         </ROW>
     </BOX>
-</T>
+</FML>
 ```
 
 ![halign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row-alignment.png)
@@ -91,7 +91,7 @@
 #### Column layout `valign` alignment:
 
 ```xml
-<T>
+<FML>
     <BOX layout="row">
         <COL valign="start">   
             <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="redaccent"><TXT>S</TXT></BTN>
@@ -139,7 +139,7 @@
             <BTN height="100" width="100" type="elevated" radius="0" onclick="" color="deeporange"><TXT>Y</TXT></BTN>           
         </COL>
     </BOX>
-</T>
+</FML>
 ```
 
 ![valign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/column-alignment.png)

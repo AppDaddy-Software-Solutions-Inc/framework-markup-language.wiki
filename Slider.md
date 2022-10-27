@@ -43,13 +43,13 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 
 ###### (*fig. a*)   
 ```xml
-<T>
+<FML>
     <CENTER>
         <SLIDER id="s1" color="blue" minimum="1" maximum="4" value="2" width="300" divisions="3"/>
         <SLIDER id="s2" color="cyan" minimum="0" maximum="100" value="100" width="300"/>
         <SLIDER id="s3" color="teal" minimum="0" maximum="100" value="20,60" width="300" range="true"/>
     </CENTER>
-</T>
+</FML>
 
 ```
 
