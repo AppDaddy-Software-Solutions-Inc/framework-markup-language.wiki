@@ -76,8 +76,8 @@ The following snioppet demonstrates a static `DATA` element used to store inform
   <OPTION value="{DATA.monthno}" label="{DATA.month}"/>
 </SELECT>
 
-<TEXT test="Month 1 in datasource {MONTH.id} is {MONTHS.DATA.month:0}/>
-<TEXT test="Month 2 in datasource {MONTH.id} is {MONTHS.DATA.month:1}/>
+<TEXT text="Month 1 in datasource {MONTH.id} is {MONTHS.DATA.month:0}/>
+<TEXT text="Month 2 in datasource {MONTH.id} is {MONTHS.DATA.month:1}/>
 
 ```
 
