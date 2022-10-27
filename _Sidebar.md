@@ -18,15 +18,14 @@
 - [Events](./Event)
 - [Evaluation](./Eval)
 
-# Backend Configurations
+# Configurations
 - [Authentication](./Authentication)
 - [Backend Server Configuration](./Backend-server-configuration)
 - [Template](./Template)
 - [Post Master Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Logs](./Logs)
-# Versions and Changelog
-- [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
+
 # Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
@@ -94,6 +93,7 @@
 
 ### Utility Widgets
 - **[VARIABLE/VAR](./Variable)**
+
 # Datasources
 - **[Overview](./Datasources#Overview)**
 - **[TRANSFORM](./Datasources#Transforms)**
@@ -122,3 +122,6 @@
 - **[BARCODE](./Barcode)**
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
+
+# Versions and Changelog
+- [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
