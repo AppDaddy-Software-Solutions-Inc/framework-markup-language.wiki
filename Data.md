@@ -1,12 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`DATA`] Datasource is a custom URL that can access the raw xml of any widgets data, including nested structures. This allows for a user to manipulate nested data as if it were its own separate broker.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Examples](#examples)
-
 ## Usage
 The [`DATA`] Datasource is used to apply Datasource functionality to raw or nested xml.
 
