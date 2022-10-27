@@ -19,13 +19,13 @@ The `DELETE` datasource widget grabs data packets from a REST Api, and creates r
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
+The `DELETE` widget is used to send an HTTP DELETE message to the specified url. DATES calls can return data that can be bound using curly braces {}.  
+
 #### Ideals:
-- To return bindable data to drive the the template.
-- To populate populable widgets like [LIST] or [SELECT].
+- To execute and HTTP Delete on a remote URL.
 
 #### Restrictions:
-- `GET` must return valid xml or json.
+- Data returned from a `DELETE` call must be valid xml or json.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
