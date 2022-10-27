@@ -1,45 +1,48 @@
 ## Overview
 
-The [`ICON`](./Icon) widget creates an [`ICON`] from either the `flutter icon library`() or the [`CORE`] custom icons.
-
+The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes](#data-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
--To display a simple graphic for visual UI.
+-To display a simple graphic Icon for visual UI.
 
 #### Ideals:
 -When a simple image is needed to convey data or a function.
 
 #### Restrictions:
--The [`ICON`] can only be monochrome and is limited to the built in library. Consider [`IMAGE`] for more detailed graphics.
+-The [`ICON`](./Icon) can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id   | string   | null   | The id of the widget used for databinding. |
-| Visible | bool   | 'true'   | Whether or not the widget is visible. |
-| Icon | string  | null  | The name of the [`ICON`] that will be displayed. |
-| Size  | int/%  | '20' | The size of the widget/the sized percent of its closest sized parent. |
-| Color  | string/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
-| Opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
+| id   | string   | null   | The id of the widget used for databinding. |
+| visible | bool   | 'true'   | Whether or not the widget is visible. |
+| icon | string  | null  | The name of the [`ICON`] that will be displayed. |
+| size  | int/%  | '20' | The size of the widget/the sized percent of its closest sized parent. |
+| color  | string/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
+| opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
 
 ## Examples
 
 ```xml
-
+<FML>
+<CENTER>
+    <BUTTON onclick="toast('Make me Do something')">
+        <ICON icon="save" color="blue"/>
+    </BUTTON>
+</CENTER>
+</FML>
 ```
 ###### (*fig. a*)
-An [`ICON`] inside of a [`BUTTON`].   
+An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).   
 
 ![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 ###### (*img. a*)
