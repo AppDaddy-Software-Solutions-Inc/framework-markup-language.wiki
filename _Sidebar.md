@@ -10,7 +10,7 @@
 - [Logs](./Logs)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Data Binding
-- [Databinding-Basics](./Databinding-Basics)
+- [Overview](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
 - [Dot Notation](./DotNotation)
 - [System Vaiables](./DotNotation#SystemVariables)
