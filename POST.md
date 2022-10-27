@@ -69,15 +69,15 @@ The following posting body is sent to api/users.
 
 ###### (*example 2*)
 
+This example demonstrates a single POST within a form.
+
 ```xml
-<FORM post="F1"/>
+<POST id="P1" url="api/users/" root="ROOT">
 
- <POST id="P1" url="api/users/" root="ROOT">
-
+<FORM post="F1" post="P1"/>
  <INPUT id="username"/>
  <INPUT id="age"/>
  <INPUT id="gender"/>
-
 </FORM>
 
 <BUTTON onclick="F1.complete()" label="Save the Form!"/>
@@ -94,27 +94,36 @@ When the form is completed, the following posting body is submitted to /api/user
 
 ###### (*example 3*)
 
-This example demonstrates a POST within a form. In this case, the POST BODY tag is defined.
+This example demonstrates a 2 POST's within a single form. In this case, the second POST P2, has a custom body.
 
 ```xml
-<FORM post="F1"/>
-
- <POST id="P1" url="api/users/">
+<POST id="P1" url="http://someothersite.com/api/users/" root="USER">
+<POST id="P2" url="api/users/">
    <BODY>
      <PERSON username="{username}" age="{username}" male="=({gender} = 'm' ? true : false)"/>
    </BODY>
- </POST>
- 
+</POST>
+
+<FORM post="P1,P2"/>
  <INPUT id="username"/>
  <INPUT id="age"/>
  <INPUT id="gender"/>
-
 </FORM>
 
 <BUTTON onclick="F1.complete()" label="Save the Form!"/>
 ```
 
-When the form is completed, the following posting body is submitted to /api/users.
+When the form is completed, the following posting body is submitted to http://someothersite.com/api/users/.
+
+```xml
+<USER>
+ <username>Joe Test<username>
+ <age>20<age>
+ <gender>male<gender>
+</USER>
+```
+
+and the following body is sent to api/users.
 
 ```xml
 <PERSON username="Joe Test" age="20" male="true"/>
