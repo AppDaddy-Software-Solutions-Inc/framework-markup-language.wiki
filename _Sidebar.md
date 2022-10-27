@@ -1,10 +1,7 @@
-# Information
-- 🌐[fml.dev](https://fml.dev/)
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Visit [fml.dev](https://fml.dev/)
+
 - 🏠[Home](./Home)
 - ❓[FAQ](./FAQ)
-
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) FML
-![logo](https://fml.dev/assets/images/logo-25x25.png) Visit [fml.dev](https://fml.dev/)
 - [Overview](./About)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Configurations
