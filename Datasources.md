@@ -22,17 +22,17 @@
     - [Example](#example-3)
 
 ### Base Attributes
-| Name            | Type       | Req |
-|-----------------|------------|:---:|
-| type            | string     | ✔️ |
-| timetolive      | string/Int |     |
-| timetoidle      | int        |     |
-| autoexecute     | boolean    |     |
-| autoquery       | boolean    |     |
-| onsuccess       |Event String|     |
-| onfail          |Event String|     |
-| maxrecords      | int        |     |
-| root            | string     |     |
+| Name            | Type       | Description       | Req |
+|-----------------|------------|------------|:---:|
+| type            | string     | Datasource type     | ✔️ |
+| ttl             | string/Int | time to live |     |
+| tti             | int        | time to idle        |     |
+| autoexecute     | boolean    | call source on template open    |     |
+| autoquery       | boolean    | call source on timer    |     |
+| onsuccess       |Event String|Event to execute when successful|     |
+| onfail          |Event String|Event to execute when not successful|     |
+| maxrecords      | int        | results count to return        |     |
+| root            | string     | narrow the results down to a scoped level|     |
 
 ### Static Datasources
 
