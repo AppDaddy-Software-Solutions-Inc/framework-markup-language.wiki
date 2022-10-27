@@ -43,6 +43,9 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 
 | Name    | Type    | Default | Description | Req | Span |
 |---------|---------|---------|-------------|-----|:----:|
+| id              | string   | null   | The id of the widget used for [Databinding](./Databinding-Basics). | x |
+| visible          | bool | true | If the widget is visible on the screen. | x |
+| width           | int / %    | null   | The width of the widget. | x |
 | label/value | string |  | The text string, which can also be put directly inside the element | | |
 | theme | string | default | The theme of the text, default / primary / accent | | |
 | style | string | bodytext2 | The style of the text, see [(*Theming and Styling*)](#style-and-theme-examples) for options | | |
