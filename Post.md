@@ -41,11 +41,9 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 <POSTBROKER id="SaveData" url="api/users/" tti="25s" body="USER"/>
 <BUTTON onclick="complete('saveform')" label="Save Form!"/>
 <FORM id="saveform">
-	<PAGE>
-<INPUT id="username"/>
-<INPUT id="age"/>
-<INPUT id="gender"/>
-	</PAGE>
+    <INPUT id="username"/>
+    <INPUT id="age"/>
+    <INPUT id="gender"/>
 </FORM>
 ```
 ###### (*fig. a*)
