@@ -53,6 +53,7 @@
 
 ### Layout Widgets
 - **[BOX](./Box)**
+- **[CENTER](./Center)**
 - **[COLUMN](./Column)**
 - **[EXPAND](./Expanded)**
 - **[FOOTER](./Footer)**
