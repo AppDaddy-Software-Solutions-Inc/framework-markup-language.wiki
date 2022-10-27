@@ -65,7 +65,7 @@ The following posting body is sent to api/users.
  <age>20<age>
  <gender>male<gender>
 </USER>
-
+```
 
 ###### (*example 2*)
 
