@@ -71,7 +71,7 @@ Graphic result of different `fit` attribute values
     </BOX>
 </FML>
 ```
-![Image Rotation](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/image-rotation.gif)
+![Image Rotation](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/image-rotate.gif)
 
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
