@@ -1,6 +1,6 @@
 ## Overview
 
-The `COLUMN/COL` widget returns a column that lays its children out vertically. `COL`, like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
+The `COLUMN/COL`(./Colun) widget returns a column that lays its children out vertically. `COL`(./Column), like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -21,6 +21,7 @@ A `COL` is best used to position multiple children in a vertical orientation for
 #### Ideals:
 - For vertical layout and spacing of widgets.
 - To use valign your column must have a parent with a size that it can expand to.
+- You can use the `EXPAND`(./Expand) widget to allow unsized children to fill any remaining space in the column.
 
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
