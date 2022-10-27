@@ -89,7 +89,7 @@ The data the `GET` is expecting.
 A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
-- [POST](./Post)
-- [TABLE](./Table)
+- [DELETE](./DELETE)
+- [PUT](./PUT)
+- [POST](./POST)
 
