@@ -12,18 +12,18 @@
 - [Janitor Service](./Janitor)
 - [Logs](./Logs)
 
-# Data Binding
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Data Binding
 - [Databinding-Basics](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
 - [Dot Notation](./DotNotation)
 - [System Vaiables](./DotNotation#SystemVariables)
 - [Themes](./Theme)
 
-# Events
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Events
 - [Events](./Event)
 - [Evaluation](./Eval)
 
-# Widgets
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
@@ -91,7 +91,7 @@
 ### Utility Widgets
 - **[VARIABLE/VAR](./Variable)**
 
-# Datasources
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Datasources
 - **[Overview](./Datasources#Overview)**
 - **[TRANSFORM](./Datasources#Transforms)**
   - **[CALC](./Datasources#Calc)**
@@ -120,5 +120,5 @@
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
 
-# Versions and Changelog
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
