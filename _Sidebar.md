@@ -7,13 +7,17 @@
 # Templating Guides
 - *wip*
 
-# Events and Bindings
-- [Events](./Event)
-- [Evaluation](./Eval)
+# Data Binding
 - [Databinding-Basics](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
-- [Databinding-Basics](./Databinding-Basics)
-- [Theme](./Theme)
+- [Dot Notation](./DotNotation)
+- [System Vaiables](./DotNotation#SystemVariables)
+- [Themes](./Theme)
+
+# Events
+- [Events](./Event)
+- [Evaluation](./Eval)
+
 # Backend Configurations
 - [Authentication](./Authentication)
 - [Backend Server Configuration](./Backend-server-configuration)
