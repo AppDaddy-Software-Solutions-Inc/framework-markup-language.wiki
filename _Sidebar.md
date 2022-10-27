@@ -16,8 +16,8 @@
 - [Authentication](./Authentication)
 - [Backend Server Configuration](./Backend-server-configuration)
 - [Template](./Template)
-- [Postmaster](./Postmaster)
-- [Janitor](./Janitor)
+- [The Post Master Service](./Postmaster)
+- [The Janitor Service](./Janitor)
 - [Logs](./Logs)
 # Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
