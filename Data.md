@@ -75,6 +75,10 @@ The following snioppet demonstrates a static `DATA` element used to store inform
 <SELECT id="S1" datasource="MONTHS">
   <OPTION value="{DATA.monthno}" label="{DATA.month}"/>
 </SELECT>
+
+<TEXT test="Month 1 in datasource {MONTH.id} is {MONTHS.DATA.month:0}/>
+<TEXT test="Month 2 in datasource {MONTH.id} is {MONTHS.DATA.month:1}/>
+
 ```
 
 This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's chosen option. The individual rows nested within the selects option are then filtered.
