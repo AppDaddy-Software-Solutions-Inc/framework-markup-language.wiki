@@ -10,7 +10,9 @@
 # Events and Bindings
 - [Events](./Event)
 - [Evaluation](./Eval)
+- [Databinding-Basics](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
+- [Databinding-Basics](./Databinding-Basics)
 - [Theme](./Theme)
 # Backend Configurations
 - [Authentication](./Authentication)
