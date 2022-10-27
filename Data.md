@@ -14,9 +14,9 @@ The [`DATA`] Datasource is used to apply Datasource functionality to raw or nest
 
 ## Examples
 ```xml
-<Datasource id="TEMPLATES" url="data://{DD0.TEMPLATES}" ttl="15m">
+<DATA id="TEMPLATES" url="data://{DD0.TEMPLATES}" ttl="15m">
 	<FILTER filter="{template_type_key} == 8 || {template_type_key} == 29 ||{template_type_key} == 13 &amp;&amp; {template_status} != 1"/>
-</Datasource>
+</DATA>
 
 <SELECT id="DD0" Datasource="ASSETS">
 	<OPTION value="{asset_guid}" label="Trailer# {asset_number}"/>
