@@ -87,27 +87,27 @@
 - **[LIST](./List)**
 
 ### Utility Widgets
-- **[VARIABLE/VAR](./Varible)**
+- **[VARIABLE/VAR](./Variable)**
 # Databrokers
-- **[Overview](./Overview)**
-- **[DATA](./Databrokers#Data)**
-- **[DELETE](./Databrokers#Delete)**
-- **[GET](./Databrokers#Get)**
-- **[POST](./Databrokers#Post)**
-- **[PUT](./Databrokers#Put)**
-- **[MQTT](./Databrokers#MQTT)**
-- **[SOCKET](./Databrokers#Socket)**
-- **[CAMERA](./Databrokers#Camera)**
-- **[FILE](./Databrokers#File)**
-- **[GPS](./Databrokers#GPS)**
-- **[NFC](./Databrokers#NFC)**
-- **[BEACON](./Databrokers#Beacon)**
+- **[Overview](./Databrokers#Overview)**
+- **[DATA](./Data)**
+- **[DELETE](./Delete)**
+- **[GET](./Get)**
+- **[POST](./Post)**
+- **[PUT](./Put)**
+- **[MQTT](./MQTT)**
+- **[SOCKET](./Socket)**
+- **[CAMERA](./Camera)**
+- **[FILE](./File)**
+- **[GPS](./GPS)**
+- **[NFC](./NFC)**
+- **[BEACON](./Beacon)**
 - **[DETECTOR/DETECT](./Databrokers#Media-Detector-Databrokers)**
-  - **[BARCODE](./Databrokers#Barcode)**
-  - **[BIOMETRIC](./Databrokers#Biometric)**
-  - **[OCR](./Databrokers#OCR)**
+  - **[BARCODE](./Barcode)**
+  - **[BIOMETRIC](./Biometric)**
+  - **[OCR](./OCR)**
 - **[TRANSFORM](./Databrokers#Transforms)**
-  - **[CALC](./Databrokers#Calc)**
-  - **[FILTER](./Databrokers#Filter)**
-  - **[PIVOT](./Databrokers#Pivot)**
-  - **[SORT](./Databrokers#Sort)**
+  - **[CALC](./Calc)**
+  - **[FILTER](./Filter)**
+  - **[PIVOT](./Pivot)**
+  - **[SORT](./Sort)**
