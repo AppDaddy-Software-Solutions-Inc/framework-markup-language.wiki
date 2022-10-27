@@ -223,5 +223,6 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
-
+- [GET](./GET)
+- [DELETE](./DELETE)
+- [POST](./POST)
