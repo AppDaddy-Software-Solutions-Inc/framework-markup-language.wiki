@@ -12,6 +12,8 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
+        - [(*fig. b*)](#fig-b)
+        - [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
