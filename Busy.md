@@ -1,6 +1,6 @@
 ## Overview
 
-The [`BUSY`](./Busy) widget expands to fill an area with a semi transparent box and a loading spinner. `BUSY` is a purely a visual widget designed to prevent a user from interacting with the underlying page or notify the user that an action is in progress.
+The [`BUSY`](./Busy) widget expands to fill an area with a semi transparent box and a loading spinner. `BUSY` is a purely a visual widget designed to prevent a user from interacting with the underlying page and/or notify a user that an action is in progress.
 
 #### Table of Contents <!-- omit in toc -->
 
