@@ -52,7 +52,7 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 <INPUT id="username"/>
 <INPUT id="age"/>
 <INPUT id="gender"/>
-<BUTTON onclick="P1.Fire()" label="Submit!"/>
+<BUTTON onclick="P1.post()" label="Submit!"/>
 ```
 ###### (*example 2*)
 
