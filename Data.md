@@ -1,16 +1,12 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
-The [`DATA`] Datasource is a custom URL that can access the raw xml of any widgets data, including nested structures. This allows for a user to manipulate nested data as if it were its own separate broker.
+The `DATA` datasource widget is nested inside of another datasource and is used to filter, transform and/or access all or part of its parents data. [`DATA`] elements do not use acess data directly but do so by nexting them inside of another data broker and using transforms, aggregation and dot notation to manage data from another source. 
 
 ## Usage
-The [`DATA`] Datasource is used to apply Datasource functionality to raw or nested xml.
+The `DATA` datasource widget is used to extract a set or subset of data from its parent datasource and transform that data through the use of the [`TRANSFORM`](./TRANSFORM) widget. Data can also be aggregated based on the `type` attribute.
 
 #### Ideals:
- - To manipulate a nested piece of data returned from another broker.
- - If a widgets bound element has nested data.
-
-#### Restrictions: 
- - DATA cannot access deeper nests within itself without the use of other methods. 
+ - to manipulate data.
 
 ## Examples
 ```xml
