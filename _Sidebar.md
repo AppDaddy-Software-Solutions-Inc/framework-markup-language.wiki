@@ -91,10 +91,10 @@
 # Datasources
 - **[Overview](./Databrokers#Overview)**
 - **[TRANSFORM](./Databrokers#Transforms)**
-    - **[CALC](./Databrokers#Calc)**
-    - **[FILTER](./Databrokers#Filter)**
-    - **[PIVOT](./Databrokers#Pivot)**
-    - **[SORT](./Databrokers#Sort)**
+  - **[CALC](./Databrokers#Calc)**
+  - **[FILTER](./Databrokers#Filter)**
+  - **[PIVOT](./Databrokers#Pivot)**
+  - **[SORT](./Databrokers#Sort)**
 ### Static Datasources
 - **[DATA](./Data)**
 ### HTTP Datasources
