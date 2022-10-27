@@ -43,6 +43,7 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 
 An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`](./Post) datasource. It is important we remember to handle removal of busy with all possible occurrences for a widget.
  
+###### (*fig. a*)
 ```xml
 <FML>
     <GET id="get1" autoexecute="false" url="testurl.com" onsuccess="b1.set(false, visible);" onfail="b1.set(false, visible);toast('Data Failed');"/>
@@ -52,11 +53,22 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
     <BUSY id="b1" visible="false"/>
 </FML>
 ```
-###### (*fig. a*)
+###### (*img. a*)
+![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BUSY-figa.png)
 
+###### (*fig. b*)
+```xml
+<FML>
+    <BUSY>
+        <CENTER>
+            <TEXT value="Loading" />
+        </CENTER>
+    </BUSY>
+</FML>
+```
+###### (*img. b*)
 ![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/busy.gif)
 
-###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
 - [Button](./Button)
