@@ -15,58 +15,58 @@ example #1
 The following snioppet demonstrates a static `DATA` element used to store information for use in the [`SELECT`](./SELECT) element.
 
 ```xml
-<DATA id="MONTHS" root="DATA">
+<DATA id="MONTHS" root="MONTH">
     <VALUE>
     <![CDATA[
     <SET>
-        <DATA>
+        <MONTH>
             <monthno>1</monthno>    
             <month>January</month>    
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>2</monthno>    
             <month>February</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>3</monthno>    
             <month>March</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>4</monthno>    
             <month>April</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>5</monthno>    
             <month>May</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>6</monthno>    
             <month>June</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>7</monthno>    
             <month>July</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>8</monthno>    
             <month>August</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>9</monthno>    
             <month>September</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>10</monthno>    
             <month>October</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>11</monthno>    
             <month>November</month>
-        </DATA>
-        <DATA>
+        </MONTH>
+        <MONTH>
             <monthno>12</monthno>    
             <month>December</month>
-        </DATA>
+        </MONTH>
     </SET>
     ]]>
     </VALUE>
