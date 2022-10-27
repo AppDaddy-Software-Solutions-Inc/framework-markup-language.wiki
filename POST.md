@@ -38,11 +38,14 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 ## Examples
 
 ###### (*example #1*)
+
+This example demonstrates a simple posting to an endpoint using the data collected from the INPUT values prior to hitting the SUBMIT button. 
+
 ```xml
-<POST id="P1" url="api/users/">
+<POST id="P1" url="api/users">
  <BODY>
    <USER>
-     <username>{username}</username>
+     <name>{username}</name>
      <age>{age}</age>
      <gender>{gender}</gender>
    </USER>
@@ -54,20 +57,14 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 <INPUT id="gender"/>
 <BUTTON onclick="P1.post()" label="Submit!"/>
 ```
-###### (*example 2*)
+The following posting body is sent to api/users.
 
 ```xml
-<FORM post="F1"/>
-
- <POST id="P1" url="api/users/" root="USER">
-
- <INPUT id="username"/>
- <INPUT id="age"/>
- <INPUT id="gender"/>
-
-</FORM>
-
-<BUTTON onclick="F1.Complete()" label="Save the Form!"/>
+<USER>
+ <name>Joe Test<name>
+ <age>20<age>
+ <gender>male<gender>
+</USER>
 ```
 
 ###### (*example 2*)
@@ -75,9 +72,36 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 ```xml
 <FORM post="F1"/>
 
+ <POST id="P1" url="api/users/" root="ROOT">
+
+ <INPUT id="username"/>
+ <INPUT id="age"/>
+ <INPUT id="gender"/>
+
+</FORM>
+
+<BUTTON onclick="F1.complete()" label="Save the Form!"/>
+```
+When the form is completed, the following posting body is submitted to /api/users.
+
+```xml
+<ROOT>
+ <username>Joe Test<username>
+ <age>20<age>
+ <gender>male<gender>
+</ROOT>
+```
+
+###### (*example 3*)
+
+This example demonstrates a POST within a form. In this case, the POST BODY tag is defined.
+
+```xml
+<FORM post="F1"/>
+
  <POST id="P1" url="api/users/">
    <BODY>
-     <user username="{username}" age="{username}" male="=({gender} = 'm' ? true : false)"/>
+     <PERSON username="{username}" age="{username}" male="=({gender} = 'm' ? true : false)"/>
    </BODY>
  </POST>
  
@@ -87,9 +111,14 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 
 </FORM>
 
-<BUTTON onclick="F1.Complete()" label="Save the Form!"/>
+<BUTTON onclick="F1.complete()" label="Save the Form!"/>
 ```
 
+When the form is completed, the following posting body is submitted to /api/users.
+
+```xml
+<PERSON username="Joe Test" age="20" male="true"/>
+```
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -110,71 +139,6 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
   <INPUT id="gender"/>
 </FORM>
 ```
-###### (*fig. a*)
-An automatically built [POSTBROKER] with a sample form that will submit oncomplete.   
-
-```xml
-	<USER>
-		<username>Value</username>
-		<age>Value</age>
-		<gender>Value</gender>
-	</USER>
-```
-###### (*fig. b*)
-
-The datapacket the [`POSTBROKER`] will build automatically based on the example above. Value is a placeholder for the value the user enters into the [`INPUT`] widgets.
-
-```xml
-<POST id="UserSave">
-  <USER>
-    <username>{username}</username>
-    <age>{age}</age>
-    <gender>{gender}</gender>
-  </USER>
-</POST>
-```
-###### (*fig. c*)
-
-A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`]. 
-
-```xml
-<TABLE id="devicetable" Datasource="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
-	<DATAROW>
-		<POSTBROKER id="save" url="/api/execute/DeviceUpdate">
-			<BODY>
-				<PARAMETERS>
-				<bit></bit>
-					<device_description>{device_description}</device_description>
-					<device_key>{device_key}</device_key>
-					<onoff></onoff>
-				</PARAMETERS>
-			</BODY>
-		</POSTBROKER>
-		<POSTBROKER id="save01" url="/api/execute/DeviceUpdate">
-			<BODY>
-				<PARAMETERS>
-					<bit>1</bit>
-					<device_description>{device_description}</device_description>
-					<device_key>{device_key}</device_key>
-					<onoff>{device_status_bit01}</onoff>
-				</PARAMETERS>
-			</BODY>
-		</POSTBROKER>
-		<POSTBROKER id="save02" url="/api/execute/DeviceUpdate">
-			<BODY>
-				<PARAMETERS>
-					<bit>2</bit>
-					<device_description>{device_description}</device_description>
-					<device_key>{device_key}</device_key>
-					<onoff>{device_status_bit02}</onoff>
-				</PARAMETERS>
-			</BODY>
-		</POSTBROKER>
-	</DATAROW>
-```
-###### (*fig. d*)
-
-A large example of multiple user built [`POSTBROKER`] widgets defined in the [`DATAROW`] of a [`TABLE`].
 
 ## Other Widgets You May Find Useful:
 - [GET](./GET)
