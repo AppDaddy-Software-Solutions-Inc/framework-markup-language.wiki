@@ -2,7 +2,7 @@
 
 <GET>
 
-The `GET` widget grabs data packets from a REST Api's url, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query.
+The `GET` datasource widget grabs data packets from a REST Api, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
 
 #### Table of Contents <!-- omit in toc -->
 
