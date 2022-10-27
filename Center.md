@@ -23,24 +23,26 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 #### Restrictions:
 - If [`CENTER`](./Center) wraps multiple children, it will place those children in a stack, causing the children to overlap.
 - If there are no constraints imposed by the parent, [`CENTER`](./Center) will walk up the tree and use constraints of the closest parent, with the screen size being the highest level.
+- If a widget has siblings, consider using the `center` attribute on [`BOX`](./Box), `ROW`(./Row) or `COLUMN`(./Column).
 
 ## Center Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
+| visible             | bool| true | If the widget is visible. It is inherited from the base ['WIDGET']|
 
 ## Examples
 
-An XML example of an [`ICON`](./Icon) centered with a [`CARD`](./Card).
+An XML example of an [`ICON`](./Icon) centered with a [`BOX`](./Box).
 
 ```xml
-<TEMPLATE>
-    <CARD width="600" height="300" elevation="10" color="blue">
+<FML>
+    <BOX width="600" height="300" elevation="10" color="blue">
         <CENTER>
             <ICON icon="lens" color="red"/>
         </CENTER>
-    </CARD>
-</TEMPLATE>
+    </BOX>
+</FML>
 ```
 ###### (*fig. a*)
 
