@@ -1,6 +1,8 @@
 ## Overview
 
-The [`POSTMASTER`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Postmaster) is the manager of the [`POSTBROKER`]'s posting documents. The POSTMASTER can be accessed using the SQL table=POST as well as bound to using the POSTMASTER system bindings. The POSTMASTER has a janitor job that cleans up ALL forms and posts after 7 days, regardless of status. Complete posts are cleaned up after one day.
+The [`POSTMASTER`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Postmaster) service manages forms posted offline or in the background (when the internet is unavailable). Posting documents can be marked for backgriounbd or offline posting by setting the background="true" attribue on the datasource. This servive is NOT available on the web version of FML.
+
+The POSTMASTER todo list can be accessed using the SQL table=POST as well as bound to using the POSTMASTER system bindings. The POSTMASTER has a janitor job that cleans up ALL forms and posts after 7 days, regardless of status. Complete posts are cleaned up after one day. Refer to the [Janitor](./Janitor) here.
 
 The postmaster wakes up to attempt posting every 5 minutes, on startup, when the users network status toggles, as well as whenever a new post is placed in the table. The POSTMASTER attempts posting forms that first have NO parents, in no particular order, then attempts forms that have parents in a random order. The POSTMASTER also can register a subform that is dependent on the parents completion. If the parent is save()d, opening a subform() will register that subform with the parent. Upon complete(), the subform will wait on the parents status to be 2 before being allowed to post.
 
