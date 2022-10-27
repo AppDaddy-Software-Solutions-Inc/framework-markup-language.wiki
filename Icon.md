@@ -44,7 +44,7 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 ###### (*fig. a*)
 An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).   
 
-![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
+![Icon Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
