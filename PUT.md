@@ -50,43 +50,21 @@ The `GET` widget is used to return a data package to be used and bound to within
 | statuscode      | string | null  | Returns the http status code. |
 | httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
-## Examples
+## Example
 
 ```xml
-<GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
+<PUT id="P1" url="api/users/update">
+    <BODY>
+       <USER key="{KEY}">
+         <PHONE>{PHONE}</PHONE>
+       <USER>
+    </BODY>
+</PUT>
 
-<TEXT label="{UserData.username}"/>
-<TEXT label="{UserData.age}"/>
-<TEXT label="{UserData.gender}"/>
-
+<INPUT id="KEY" text="Enter User Key"/>
+<INPUT id="PHONE" text="Enter User Phone"/>
+<BUTTON text="Submit" onclick="P1.Fire()"/>
 ```
-###### (*fig. a*)
-A `GET` with text bound to the data packet fields(#figb).   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Datasource-figa.png)
-###### (*img. a*)
-
-```xml
-<USERS>
-	<USER>
-		<username>TheOlajos</username>
-		<age>27</age>
-		<gender>Male</gender>
-		<occupation>Wizard</occupation>
-	</USER>
-</USERS>
-```
-###### (*fig. b*)
-
-The data the `GET` is expecting.
-
-```xml
-<TEXT label="{UserData.status}"/>
-<BUTTON onclick="fire('UserData')" label="Fire!"/>
-```
-###### (*fig. c*)
-
-A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
