@@ -4,7 +4,8 @@
 - ℹ️[About](./About)
 - ❓[FAQ](./FAQ)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png)Configurations
+![logo](https://fml.dev/assets/images/logo-25x25.png) 
+#Configurations
 - [Templates](./Template)
 - [Authentication](./Authentication)
 - [Server Configuration](./Backend-server-configuration)
