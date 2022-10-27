@@ -25,34 +25,30 @@ A `COL` is best used to position multiple children in a vertical orientation for
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Data Attributes
+## Row Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | string     | null   | The id of the widget used for databinding. |
+| id          | string     | null   | The id of the widget used for databinding |
+| visible   | bool     | true   | Setting the widgets visibility |
+| width      | int / %  | null | The width of the column, overrides expand |
+| height       |  Int / % | match children  | The height of the row |
+| center             | bool |  false | Centers on both axis |
+| halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
+| valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
+| expand        | bool | true | If true will size to parent on the horizontal axis, if false shrink to children |
+| wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
 
-## Layout Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| visible   | bool     | true   | Setting the widgets visibility. |
-| width      | int / %  | false   | The width of the widget. |
-| height       |  Int / % | true   |  The height of the widget. |
-| center             | bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
-| halign             | string | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| valign             | string | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| expand      | bool   | true | If false will size to children instead of parent in the main axis direction. |
-| wrap        | bool   | false | If the parent will allow its children to wrap rather than overflow. |
-| pad   | string Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
-
-## Secondary Attributes
+## Alignment Attributes
 | Name            | Primary Attribute  | Description |
-|-----------------|-------------|----------|
+|-----------------|-------------|:--------|
 | start              | halign, valign     | Aligns children at the start end of the axis. |
 | end   | halign, valign | Aligns children at the end of the axis. |
 | center      |halign, valign  | Aligns children in the center end of the axis. |
-| between       | valign  |  Places the free space evenly between the children along the vertical axis. |
-| around       | valign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the vertical axis.|
-| evenly        | valign   | Places the free space evenly between the children as well as before and after the first and last child along the vertical axis. |
+| between       | halign  |  Places the free space evenly between the children along the horizontal axis. |
+| around       | halign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the horizontal axis.|
+| evenly        | halign   | Places the free space evenly between the children as well as before and after the first and last child along the horizontal axis. |
 
+> For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
 
 ```xml
