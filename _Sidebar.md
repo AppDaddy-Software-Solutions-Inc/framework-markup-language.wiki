@@ -4,8 +4,13 @@
 - ℹ️[About](./About)
 - ❓[FAQ](./FAQ)
 
-# Templating Guides
-- *wip*
+# Configurations
+- [Templates](./Template)
+- [Authentication](./Authentication)
+- [Server Configuration](./Backend-server-configuration)
+- [PostMaster Service](./Postmaster)
+- [Janitor Service](./Janitor)
+- [Logs](./Logs)
 
 # Data Binding
 - [Databinding-Basics](./Databinding-Basics)
@@ -17,14 +22,6 @@
 # Events
 - [Events](./Event)
 - [Evaluation](./Eval)
-
-# Configurations
-- [Authentication](./Authentication)
-- [Backend Server Configuration](./Backend-server-configuration)
-- [Template](./Template)
-- [Post Master Service](./Postmaster)
-- [Janitor Service](./Janitor)
-- [Logs](./Logs)
 
 # Widgets
 ### Interactive Widgets
