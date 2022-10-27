@@ -3,21 +3,6 @@
 
 The `PUT` datasource widget is used to retrive data from an external HTTP data source via a standard HTTP PUT method. The widget is envoked when the templte is opened unless autoexecute is set to false.  Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `PUT` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Properties](#properties)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*fig. c*)](#fig-c)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
 ## Usage
 The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
 #### Ideals:
