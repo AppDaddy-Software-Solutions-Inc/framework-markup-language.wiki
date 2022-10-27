@@ -1,3 +1,4 @@
+![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
 The `POST` widget contains a posting URL and builds a posting body to send data payloads.
