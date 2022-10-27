@@ -22,7 +22,6 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 
 #### Restrictions:
 - `SCRIBBLE` only produces as a UTF8 Base64 string value.
-- `SCRIBBLE` has a set size, 300px x 230px, with 180px height for the drawable area.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
