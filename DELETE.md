@@ -53,7 +53,9 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 ## Examples
 
 ```xml
-<DELETE id="DeleteUser" url="api/users/delete?key={key}"/>
+<DELETE id="DeleteUser" url="api/users/delete?key={KEY.value}"/>
+<INPUT id="KEY" text="Enter User Key"/>
+<BUTTON text="Submit" onclick="DeleteUser.Fire()"/>
 ```
 
 ## Other Widgets You May Find Useful:
