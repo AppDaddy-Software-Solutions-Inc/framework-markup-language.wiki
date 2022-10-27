@@ -1,5 +1,7 @@
 # Authentication & Security
 
+## OAuth 2.0 and Jason Web Tokens
+
 FML core uses OAuth 2.0 authentication and Jason Web Tokens (JWT). To learn more about JWT you can visit https://jwt.io/.
 
 JSON Web Token (JWT, RFC 7519) is a way to encode claims in a JSON document that is then signed.
