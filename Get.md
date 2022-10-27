@@ -26,8 +26,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 - To populate populable widgets like [LIST] or [SELECT].
 
 #### Restrictions:
-- `GET must return valid xml.
-- `GET` plans to accept json in future releases.
+- `GET` must return valid xml or json.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
