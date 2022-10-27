@@ -88,6 +88,7 @@
 - **[LIST](./List)**
 
 ### Utility Widgets
+- **[TRIGGER](./Trigger)**
 - **[VARIABLE/VAR](./Variable)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Datasources
