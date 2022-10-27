@@ -1,6 +1,6 @@
 ## Overview
 
-The [`BUSY`](./Busy) widget expands to fill an area with a semi transparent box and a loading spinner. [`BUSY`](./Busy) is a purely a visual widget designed to prevent a user from interacting with the underlying page and/or notify a user that an action is in progress.
+The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a loading spinner. [`BUSY`](./Busy) is a purely a visual widget designed to prevent a user from interacting with the underlying page and/or notify a user that an action is in progress. [`BUSY`](./Busy) can take children and will put them in a [`STACK`](./Stack)
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -31,6 +31,13 @@ The [`BUSY`](./Busy) widget expands to fill an area with a semi transparent box 
 | id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
 | visible         | bool   | true   | The visibility of the widget.|
 | size | int | 20 | The size of the busy spinner.|
+| expand          | int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| width           | int / %    | null   | The width of the widget. |
+| height          | int / %    | null   | The height of the widget. |
+| maxwidth           | int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | int   |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
+| minwidth           | int    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
+| minheight          | int    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 
 ## Examples
 
@@ -39,15 +46,10 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 ```xml
 <FML>
     <GET id="get1" autoexecute="false" url="testurl.com" onsuccess="b1.set(false, visible);" onfail="b1.set(false, visible);toast('Data Failed');"/>
-
-    
-
-        <STACK center="true">
-			<BUTTON label="load data" onclick="b1.set(true, visible);get1.start();"/>
-
-			<BUSY id="b1" visible="false"/>
-	</STACK>
-    
+    <CENTER>
+          <BUTTON label="load data" onclick="b1.set(true, visible);get1.start();"/>
+    </CENTER>
+    <BUSY id="b1" visible="false"/>
 </FML>
 ```
 ###### (*fig. a*)
