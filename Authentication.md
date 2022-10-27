@@ -1,8 +1,8 @@
 # Authentication & Security
 
-## OAuth 2.0 and Jason Web Tokens
+## OAuth 2.0 and JSON Web Tokens
 
-FML core uses OAuth 2.0 authentication and Jason Web Tokens (JWT). To learn more about JWT you can visit https://jwt.io/.
+FML core uses OAuth 2.0 authentication and JSON Web Tokens (JWT). To learn more about JWT you can visit https://jwt.io/.
 
 JSON Web Token (JWT, RFC 7519) is a way to encode claims in a JSON document that is then signed.
 JWTs can be used as OAuth 2.0 Bearer Tokens to encode all relevant parts of an access token into the access token itself instead of having to store them in a database.
