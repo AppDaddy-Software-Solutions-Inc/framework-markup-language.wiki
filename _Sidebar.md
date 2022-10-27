@@ -28,7 +28,7 @@
 - **[CALENDAR](./Calendar)**
 - **[CAMERA](./Camera)**
 - **[CHECKBOX](./Checkbox)**
-- **[DATEPICKER/DATE/TIME/DATETIME](./Datepicker)**
+- **[DATEPICKER](./Datepicker)**
 - **[DRAG/DROP](./Drag-&-Drop)**
 - **[DRAWER](./Drawer)**
 - **[INPUT](./Input)**
