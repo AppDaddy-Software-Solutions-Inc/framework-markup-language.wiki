@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-25x25.png) [Wiki Home](./home)
+![logo](https://fml.dev/assets/images/logo-25x25.png) [HOME](./home)
 ![logo](https://fml.dev/assets/images/logo-25x25.png) [Official FML Site](https://fml.dev)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Flutter Markup Language
