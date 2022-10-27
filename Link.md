@@ -13,12 +13,12 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 	- [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To make a widget interactable without the overhead that comes with using a `<BUTTON>`
+- To make a widget interactable without the graphical overhead that comes with using a `<BUTTON>`
 - Application linking to a outside software for phoning / text(sms) messaging / emailing / facetime 
 - To perform an event on less common user haptic feedback such as `doubletap`/`longpress`
 
 #### Ideals:
-- Before using a link ensure a `<BUTTON>` would not suffice for your use-case.
+- Before using a link ensure a `<BUTTON>` would not suffice for your use-case for uniformity.
 
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
@@ -37,31 +37,33 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 ## Examples
 
 ```xml
-<ROW>
-	<LINK url="mailto:info@appdaddy.co">
-		<COL halign="center" valign="center">
-			<ICON icon="email_outlined" size="30" color="grey"/>
-			<BOX height="20" width="0"/>
-			<TXT value="info@appdaddy.co" color="grey" width=""/>
-		</COL>
-	</LINK>
-	<LINK url="tel:16133406481">
-		<COL halign="center" valign="center">
-			<ICON icon="local_phone_outlined" size="30" color="grey"/>
-			<BOX height="20" width="0"/>
-			<TXT value="+1.613.340.6481" color="grey" width=""/>
-		</COL>
-	</LINK>
-	<LINK onclick="open('https://discord.gg/NEXAXmNXTZ')">
-		<COL halign="center" valign="center">
-			<IMAGE url="assets/images/Discord-Logo-White.svg" height="30" />
-			<BOX height="20" width="0"/>
-			<TXT value="appdaddy#3003" color="grey" width=""/>
-		</COL>
-	</LINK>
-</ROW>
-
+<FML>
+    <ROW halign="around">
+        <LINK url="mailto:info@appdaddy.co">
+            <COL halign="center" valign="center">
+                <ICON icon="email_outlined" size="30" color="black"/>
+                <BOX height="20" width="0"/>
+                <TXT value="info@appdaddy.co" color="black" width=""/>
+            </COL>
+        </LINK>
+        <LINK url="tel:16133406481">
+            <COL halign="center" valign="center">
+                <ICON icon="local_phone_outlined" size="30" color="black"/>
+                <BOX height="20" width="0"/>
+                <TXT value="+1.613.340.6481" color="black" width=""/>
+            </COL>
+        </LINK>
+        <LINK onclick="open('https://discord.gg/NEXAXmNXTZ')">
+            <COL halign="center" valign="center">
+                <IMAGE url="https://cdn-icons-png.flaticon.com/512/5968/5968898.png" height="30" />
+                <BOX height="20" width="0"/>
+                <TXT value="FML Discord" color="black" width=""/>
+            </COL>
+        </LINK>
+    </ROW>
+</FML>
 ```
+![Links](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/link.png)
 
 ### Other Widget(s) You May Find Useful:
 - [Button](./Button)
