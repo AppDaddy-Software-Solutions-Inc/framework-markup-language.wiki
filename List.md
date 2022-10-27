@@ -1,91 +1,124 @@
 # List Widget <!-- omit in toc -->
 
 ### Overview
-The `LIST` widget creates a single-file list of widgets that is more efficient at displaying list items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a Datasource on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
+The `LIST` widget displays an ordered column of widgets that is more efficient at building and displaying items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a [Datasource](./Datasources) on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
 ##### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
 - [Attributes](#attributes)
-- [Examples](#examples)
-			- [View](#view)
-			- [Model](#model)
-- [Restrictions and Caveats](#restrictions-and-caveats)
-		- [Ideals:](#ideals)
+- [Usage:](#usage)
+	- [Ideals:](#ideals)
+	- [Restrictions and Caveats](#restrictions-and-caveats)
 		- [Child(ren):](#children)
+- [Examples](#examples)
+			- [List](#list)
+			- [Collapsed List](#collapsed-list)
+- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ### Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| Datasource | string | n/a| Replicates the `ITEM` for each row see [example](#Model) | |
-| scrollshadows | bool | false | Adds a shadow  | |
-| direction | string | "vertical" | Determines the direction of the list | |
+| data | string | n/a| Iterates the `ITEM` for each datarow | |
+| collapsed | bool | false| If set to true creates a collapsed list | |
 
-### Examples
-###### View
-Two lists in a `ROW`
-![List of Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/LIST-FIGA.png)
 
-###### Model
-```xml
-<ROW>
-	<CARD height="600" width="340" padding="0">
-		<LIST Datasource="DB1">
-			<ITEM>
-				<CARD>
-					<COLUMN align="left">
-						<TEXT size="24" color="blue" weight="regular" label="{v}"/>
-						<ROW align="left">
-							<COLUMN align="right">
-								<TEXT size="16" color="#66dd66" weight="regular" label="State Name:"/>
-								<TEXT size="16" color="#66dd66" weight="regular" label="State Flag:"/>
-								<TEXT size="16" color="#66dd66" weight="regular" label="State Key:"/>
-							</COLUMN>
-							<COLUMN align="left">
-								<TEXT size="16" color="#B2D44C" weight="regular" label=" {v}"/>
-								<TEXT size="16" color="#B2D44C" weight="regular" label=" Image Missing"/>
-								<TEXT size="16" color="#B2D44C" weight="regular" label=" {k}"/>
-							</COLUMN>
-						</ROW>
-						<ROW align="end">
-							<EXPANDED/>
-							<ICON icon="keyboard_arrow_right" color="blue" size="48"/>
-						</ROW>
-					</COLUMN>
-				</CARD>
-			</ITEM>
-		</LIST>
-	</CARD>
-	<CARD height="140" width="340" padding="0">
-		<LIST>
-			<ITEM>
-				<ROW><TEXT size="18" label="Item A." /><EXPANDED /><ICON size="20" icon="close" /></ROW>
-			</ITEM>
-			<ITEM>
-				<ROW><TEXT size="18" label="Item B." /><EXPANDED /><ICON size="20" icon="close" /></ROW>
-			</ITEM>
-			<ITEM>
-				<ROW><TEXT size="18" label="Item C." /><EXPANDED /><ICON size="20" icon="close" /></ROW>
-			</ITEM>
-			<ITEM>
-				<ROW><TEXT size="18" label="Item D." /><EXPANDED /><ICON size="20" icon="close" /></ROW>
-			</ITEM>
-			<ITEM>
-				<ROW><TEXT size="18" label="Item E." /><EXPANDED /><ICON size="20" icon="close" /></ROW>
-			</ITEM>
-			<ITEM>
-				<ROW><TEXT size="18" label="Item F." /><EXPANDED /><ICON size="20" icon="close" /></ROW>
-			</ITEM>
-		</LIST>
-	</CARD>
-</ROW>
-```
+### Usage:
+List provides a simple way to layout multiple items, collapsed lists will minimize the screen space lists take up on a page and let the user decide what it relevant to them to see while uncollapsed lists will display a full list that loads items as the user scrolls reducing resource usage.
 
-### Restrictions and Caveats 
+#### Ideals:
+- A `collapsed=false` `LIST` is best used long lists of items as it will dynamically load the items as the user scrolls
+- A `collapsed=true` `LIST` is best for items that are large that you want to take up less space
 
-> A `LIST` is built solely out of `ITEM` wrapper children
-
-##### Ideals:
-`LIST` excels at displaying a single column of many `ITEM`s that is expected to expand far offscreen.
+#### Restrictions and Caveats 
+- A `LIST` is built solely out of `ITEM` wrapper children
 
 ##### Child(ren):
-- [`CARD`](./Card)
+- `ITEM`
+### Examples
+###### List
+```xml
+<T>
+    <COLUMN>
+        <CONTAINER color="#B7D1DA" expand="false" width="100%">
+            <CENTER>
+                <PADDING all="20">
+                    <TEXT style="h6" value="A dynamic list for when you have a long list of items." />
+                    <TEXT style="h6" value="Dynamic lists only load items when they are needed on the screen." />
+                </PADDING>
+            </CENTER>
+        </CONTAINER>
+        <EXPANDED>
+            <CONTAINER>
+                <LIST collapsed="false">
+                    <ITEM>
+                        <CONTAINER color="brown,blur" start="left" end="right" width="100%" height="20%" center="true">
+                            <TEXT value="Brown"/>
+                        </CONTAINER>
+                    </ITEM>
+                    <ITEM>
+                        <CONTAINER color="black,blur" start="left" end="right" width="100%" height="20%" center="true">
+                            <TEXT value="Black"/>
+                        </CONTAINER>
+                    </ITEM>
+                    <ITEM>
+                        <CONTAINER color="bluegrey,blur" start="left" end="right" width="100%" height="20%" center="true">
+                            <TEXT value="Bluegrey"/>
+                        </CONTAINER>
+                    </ITEM>
+                    <ITEM>
+                        <CONTAINER color="grey,blur" start="left" end="right" width="100%" height="20%" center="true">
+                            <TEXT value="Grey"/>
+                        </CONTAINER>
+                    </ITEM>
+                    <ITEM>
+                        <CONTAINER color="white,blur" start="left" end="right" width="100%" height="20%" center="true">
+                            <TEXT value="White"/>
+                        </CONTAINER>
+                    </ITEM>
+                </LIST>
+            </CONTAINER>
+        </EXPANDED>
+    </COLUMN>
+</T>
+```
+![Dynamic List](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/list.png)
+
+###### Collapsed List
+```xml
+<T>
+    <COLUMN>
+        <BOX color="#B7D1DA" center="true" expand="false" width="100%">
+            <PADDING all="20">
+                <TEXT style="h6" value="A collapsible list for when you have a short list containing large items" />
+            </PADDING> 
+        </BOX>
+        <EXPANDED>
+            <LIST collapsed="true">
+                <ITEM>
+                    <BOX color="yellow" start="left" end="right" width="100%" height="50%" center="true">
+                        <TEXT value="Yellow" bold="true" size="64" />
+                    </BOX>
+                </ITEM>
+                <ITEM>
+                    <BOX color="red" width="100%" height="50%" center="true">
+                        <TEXT value="Red" bold="true" size="64" />
+                    </BOX>
+                </ITEM>
+                <ITEM>
+                    <BOX color="blue" start="left" end="right" width="100%" height="50%" center="true">
+                        <TEXT value="Blue" bold="true" size="64" />
+                    </BOX>
+                </ITEM>
+            </LIST>
+        </EXPANDED>
+    </COLUMN>
+</T>
+```
+![Collapsed List](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/list-collapsed.png)
+
+### Other Widgets You May Find Useful
+- [Datasources](./Datasources)
+- [`COLUMN`](./COLUMN)  
+- [`ROW`](./Row)
+- [`SCROLLER`](./Scroller)  
+

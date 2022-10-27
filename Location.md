@@ -40,7 +40,7 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 | label           | string   | null | (Web Only) a Text Label String that overlays the marker icon.|  |
 | marker          | string (file) | Pin_Drop.png| A file (icon) name with its extension (.png only). The default file size is rendered as the marker size. |     |
 | visible         | bool  | true | Sets the marker to be visible by the user on the `MAP` screen. This is set to true by default.|     |
-| Datasource         | string  | null | Sets the Datasource to be called for the location template|     |
+| data         | string  | null | Sets the Datasource to be called for the location template|     |
 
  
 

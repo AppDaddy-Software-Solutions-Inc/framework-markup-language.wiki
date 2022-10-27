@@ -41,7 +41,7 @@ Any
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| Datasource | URL | n/a | Data source | |
+| data | URL | n/a | Data source | |
 | scrollshadows | bool | false | Shadows to indicate scrollable | |
 | direction | string | "Vertical" | Direction of grid list | |
 
