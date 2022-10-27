@@ -37,7 +37,7 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 
 ## Examples
 
-###### (*Example 1*)
+###### (*example #1*)
 ```xml
 <POST id="P1" url="api/users/">
  <BODY>
