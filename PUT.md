@@ -65,8 +65,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 <INPUT id="PHONE" text="Enter User Phone"/>
 <BUTTON text="Submit" onclick="P1.Fire()"/>
 ```
-
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
-- [POST](./Post)
-- [TABLE](./Table)
+- [DELETE](./DELETE)
+- [GET](./GET)
+- [POST](./POST)
