@@ -4,10 +4,11 @@
 - [Overview](./About)
 - [Templates](./Template)
 - [Authentication](./Authentication)
-- [Server Configuration](./Backend-server-configuration)
+- [Offline Use](./Offline)
 - [PostMaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Logs](./Logs)
+- [Server Setup](./Backend-server-configuration)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Data Binding
 - [Overview](./Databinding-Basics)
