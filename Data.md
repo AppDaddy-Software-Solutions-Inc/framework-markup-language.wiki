@@ -15,69 +15,66 @@ example #1
 The following snioppet demonstrates a static `DATA` element used to store information for use in the [`SELECT`](./SELECT) element.
 
 ```xml
-<DATA id="MONTHS" root="MONTH">
-    <VALUE>
-    <![CDATA[
-    <SET>
-        <MONTH>
-            <monthno>1</monthno>    
-            <month>January</month>    
-        </MONTH>
-        <MONTH>
-            <monthno>2</monthno>    
-            <month>February</month>
-        </MONTH>
-        <MONTH>
-            <monthno>3</monthno>    
-            <month>March</month>
-        </MONTH>
-        <MONTH>
-            <monthno>4</monthno>    
-            <month>April</month>
-        </MONTH>
-        <MONTH>
-            <monthno>5</monthno>    
-            <month>May</month>
-        </MONTH>
-        <MONTH>
-            <monthno>6</monthno>    
-            <month>June</month>
-        </MONTH>
-        <MONTH>
-            <monthno>7</monthno>    
-            <month>July</month>
-        </MONTH>
-        <MONTH>
-            <monthno>8</monthno>    
-            <month>August</month>
-        </MONTH>
-        <MONTH>
-            <monthno>9</monthno>    
-            <month>September</month>
-        </MONTH>
-        <MONTH>
-            <monthno>10</monthno>    
-            <month>October</month>
-        </MONTH>
-        <MONTH>
-            <monthno>11</monthno>    
-            <month>November</month>
-        </MONTH>
-        <MONTH>
-            <monthno>12</monthno>    
-            <month>December</month>
-        </MONTH>
-    </SET>
-    ]]>
-    </VALUE>
-</DATA>
-
-<SELECT id="S1" datasource="MONTHS">
-  <OPTION value="{DATA.monthno}" label="{DATA.month}"/>
-</SELECT>
-
-<TEXT text="Month 1 in datasource {MONTH.id} is {MONTHS.DATA.month:0}/>
-<TEXT text="Month 2 in datasource {MONTH.id} is {MONTHS.DATA.month:1}/>
+    <DATA id="MONTHS" root="SET.MONTH">
+        <VALUE>
+        <![CDATA[
+        <SET>
+            <MONTH>
+                <monthno>1</monthno>
+                <month>January</month>
+            </MONTH>
+            <MONTH>
+                <monthno>2</monthno>
+                <month>February</month>
+            </MONTH>
+            <MONTH>
+                <monthno>3</monthno>
+                <month>March</month>
+            </MONTH>
+            <MONTH>
+                <monthno>4</monthno>
+                <month>April</month>
+            </MONTH>
+            <MONTH>
+                <monthno>5</monthno>
+                <month>May</month>
+            </MONTH>
+            <MONTH>
+                <monthno>6</monthno>
+                <month>June</month>
+            </MONTH>
+            <MONTH>
+                <monthno>7</monthno>
+                <month>July</month>
+            </MONTH>
+            <MONTH>
+                <monthno>8</monthno>
+                <month>August</month>
+            </MONTH>
+            <MONTH>
+                <monthno>9</monthno>
+                <month>September</month>
+            </MONTH>
+            <MONTH>
+                <monthno>10</monthno>
+                <month>October</month>
+            </MONTH>
+            <MONTH>
+                <monthno>11</monthno>
+                <month>November</month>
+            </MONTH>
+            <MONTH>
+                <monthno>12</monthno>
+                <month>December</month>
+            </MONTH>
+        </SET>
+        ]]>
+        </VALUE>
+    </DATA>
+    
+    <SELECT id="S1" data="MONTHS">
+      <OPTION value="{data.monthno}" label="{data.month}"/>
+    </SELECT>
 
 ```
 
