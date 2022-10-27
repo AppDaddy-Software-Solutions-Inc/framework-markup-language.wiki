@@ -50,11 +50,11 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 An automatically built `POST` widget with a sample form that will submit oncomplete.   
 
 ```xml
-	<USER>
-		<username>Value</username>
-		<age>Value</age>
-		<gender>Value</gender>
-	</USER>
+<USER>
+  <username>Value</username>
+  <age>Value</age>
+  <gender>Value</gender>
+</USER>
 ```
 ###### (*fig. b*)
 
@@ -62,11 +62,11 @@ The datapacket the [`POSTBROKER`] will build automatically based on the example 
 
 ```xml
 <POSTBROKER id="UserSave">
-	<USER>
-		<username>{username}</username>
-		<age>{age}</age>
-		<gender>{gender}</gender>
-	</USER>
+   <USER>
+     <username>{username}</username>
+     <age>{age}</age>
+     <gender>{gender}</gender>
+   </USER>
 </POSTBROKER>
 ```
 ###### (*fig. c*)
@@ -75,17 +75,17 @@ A user defined [`POSTBROKER`] tied to the fields in the above example [`FORM`].
 
 ```xml
 <TABLE id="devicetable" Datasource="device" oncomplete="alert('success', 'Save Complete', 'Device Updated')">
-	<DATAROW>
-		<POSTBROKER id="save" url="/api/execute/DeviceUpdate">
-			<BODY>
-				<PARAMETERS>
-				<bit></bit>
-					<device_description>{device_description}</device_description>
-					<device_key>{device_key}</device_key>
-					<onoff></onoff>
-				</PARAMETERS>
-			</BODY>
-		</POSTBROKER>
+  <DATAROW>
+  <POSTBROKER id="save" url="/api/execute/DeviceUpdate">
+     <BODY>
+	<PARAMETERS>
+	  <bit></bit>
+	  <device_description>{device_description}</device_description>
+	  <device_key>{device_key}</device_key>
+	  <onoff></onoff>
+	</PARAMETERS>
+     </BODY>
+   </POSTBROKER>
 		<POSTBROKER id="save01" url="/api/execute/DeviceUpdate">
 			<BODY>
 				<PARAMETERS>
@@ -123,14 +123,13 @@ A large example of multiple user built [`POSTBROKER`] widgets defined in the [`D
 ## Examples
 
 ```xml
-<POSTBROKER id="SaveData" url="api/users/" tti="25s" body="USER"/>
+<POST id="P1" url="api/users/" tti="25s" body="USER"/>
+<POST id="P2" url="http://someotherwebsite/api/users/" tti="25s" body="USER"/>
 <BUTTON onclick="complete('saveform')" label="Save Form!"/>
-<FORM id="saveform">
-	<PAGE>
-<INPUT id="username"/>
-<INPUT id="age"/>
-<INPUT id="gender"/>
-	</PAGE>
+<FORM id="saveform" post="P1,P2">
+  <INPUT id="username"/>
+  <INPUT id="age"/>
+  <INPUT id="gender"/>
 </FORM>
 ```
 ###### (*fig. a*)
@@ -148,13 +147,13 @@ An automatically built [POSTBROKER] with a sample form that will submit oncomple
 The datapacket the [`POSTBROKER`] will build automatically based on the example above. Value is a placeholder for the value the user enters into the [`INPUT`] widgets.
 
 ```xml
-<POSTBROKER id="UserSave">
-	<USER>
-		<username>{username}</username>
-		<age>{age}</age>
-		<gender>{gender}</gender>
-	</USER>
-</POSTBROKER>
+<POST id="UserSave">
+  <USER>
+    <username>{username}</username>
+    <age>{age}</age>
+    <gender>{gender}</gender>
+  </USER>
+</POST>
 ```
 ###### (*fig. c*)
 
