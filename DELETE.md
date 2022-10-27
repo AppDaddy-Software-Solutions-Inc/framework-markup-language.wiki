@@ -3,21 +3,6 @@
 
 The `DELETE` datasource widget sends a standard HTTP DELETE to an external url. The widget is envoked by using the [`FIRE`](./Events) event or by setting autoexecute="true".  Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `DELETE` widgets can have multiple [`TRANSFORM`](./Transform) widgets to filter returned by the call. Data returned must be valid JSON or XML.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Properties](#properties)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*fig. c*)](#fig-c)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
 ## Usage
 The `DELETE` widget is used to send an HTTP DELETE message to the specified url. DATES calls can return data that can be bound using curly braces {}.  
 
