@@ -1,6 +1,6 @@
-# ![logo](https://fml.dev/assets/images/logo-25x25.png)[fml.dev](https://fml.dev/)  ![logo](https://fml.dev/assets/images/logo-25x25.png)[home](./home) 
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) [Wiki Home](./home) 
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Flutter Markup Language
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Flutter Markup Language ([fml.dev](https://fml.dev)) 
 - [Overview](./About)
 - [Templates](./Template)
 - [Authentication](./Authentication)
