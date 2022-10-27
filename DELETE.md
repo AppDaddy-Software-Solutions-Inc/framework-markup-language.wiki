@@ -1,31 +1,16 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `DELETE` datasource widget grabs data packets from a REST Api, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Properties](#properties)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*fig. c*)](#fig-c)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+The `DELETE` datasource widget sends a standard HTTP DELETE to an external url. The widget is envoked by using the [`FIRE`](./Events) event or by setting autoexecute="true".  Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `DELETE` widgets can have multiple [`TRANSFORM`](./Transform) widgets to filter returned by the call. Data returned must be valid JSON or XML.
 
 ## Usage
-The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
+The `DELETE` widget is used to send an HTTP DELETE message to the specified url. DATES calls can return data that can be bound using curly braces {}.  
+
 #### Ideals:
-- To return bindable data to drive the the template.
-- To populate populable widgets like [LIST] or [SELECT].
+- To execute and HTTP Delete on a remote URL.
 
 #### Restrictions:
-- `GET` must return valid xml or json.
+- Data returned from a `DELETE` call must be valid xml or json.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -53,43 +38,13 @@ The `GET` widget is used to return a data package to be used and bound to within
 ## Examples
 
 ```xml
-<GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
-
-<TEXT label="{UserData.username}"/>
-<TEXT label="{UserData.age}"/>
-<TEXT label="{UserData.gender}"/>
-
+<DELETE id="D1" url="api/users/delete?key={KEY.value}"/>
+<INPUT id="KEY" text="Enter User Key"/>
+<BUTTON text="Submit" onclick="D1.Fire()"/>
 ```
-###### (*fig. a*)
-A `GET` with text bound to the data packet fields(#figb).   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Datasource-figa.png)
-###### (*img. a*)
-
-```xml
-<USERS>
-	<USER>
-		<username>TheOlajos</username>
-		<age>27</age>
-		<gender>Male</gender>
-		<occupation>Wizard</occupation>
-	</USER>
-</USERS>
-```
-###### (*fig. b*)
-
-The data the `GET` is expecting.
-
-```xml
-<TEXT label="{UserData.status}"/>
-<BUTTON onclick="fire('UserData')" label="Fire!"/>
-```
-###### (*fig. c*)
-
-A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
 
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
-- [POST](./Post)
-- [TABLE](./Table)
+- [GET](./GET)
+- [PUT](./PUT)
+- [POST](./POST)
 
