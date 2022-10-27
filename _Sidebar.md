@@ -90,30 +90,29 @@
 - **[VARIABLE/VAR](./Variable)**
 # Datasources
 - **[Overview](./Databrokers#Overview)**
-- #### Datasource Types
-  - ###### Static Datasources
-    - **[DATA](./Data)**
-  - ###### HTTP Datasources
-    - **[DELETE](./Delete)**
-    - **[GET](./Get)**
-    - **[POST](./Post)**
-    - **[PUT](./Put)**
-  
-  - ###### TCP Datasources
-    - **[MQTT](./MQTT)**
-    - **[SOCKET](./Socket)**
-  - ###### Hardware Datasources
-    - **[CAMERA](./Camera)**
-    - **[FILE](./File)**
-    - **[GPS](./GPS)**
-    - **[NFC](./NFC)**
-    - **[BEACON](./Beacon)**
-  - ###### Media Detector Datasources
-    - **[BARCODE](./Barcode)**
-    - **[BIOMETRIC](./Biometric)**
-    - **[OCR](./OCR)**
 - **[TRANSFORM](./Databrokers#Transforms)**
     - **[CALC](./Databrokers#Calc)**
     - **[FILTER](./Databrokers#Filter)**
     - **[PIVOT](./Databrokers#Pivot)**
     - **[SORT](./Databrokers#Sort)**
+### Static Datasources
+- **[DATA](./Data)**
+### HTTP Datasources
+- **[DELETE](./Delete)**
+- **[GET](./Get)**
+- **[POST](./Post)**
+- **[PUT](./Put)**
+  
+### TCP Datasources
+- **[MQTT](./MQTT)**
+- **[SOCKET](./Socket)**
+### Hardware Datasources
+- **[CAMERA](./Camera)**
+- **[FILE](./File)**
+- **[GPS](./GPS)**
+- **[NFC](./NFC)**
+- **[BEACON](./Beacon)**
+### Media Detector Datasources
+- **[BARCODE](./Barcode)**
+- **[BIOMETRIC](./Biometric)**
+- **[OCR](./OCR)**
