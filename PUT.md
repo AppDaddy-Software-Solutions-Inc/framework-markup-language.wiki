@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `GET` datasource widget grabs data packets from a REST Api, and creates response body for databinding within the template. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
+The `PUT` datasource widget is used to retrive data from an external HTTP data source. The widget is envoked when the templte is opened unless autoexecute is set to false.  Data returned from the call can be bound using [DOTNOTATION](./DotNotation). `PUT` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
 
 #### Table of Contents <!-- omit in toc -->
 
