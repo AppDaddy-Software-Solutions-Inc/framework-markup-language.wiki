@@ -24,9 +24,9 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id   | string   | null   | The id of the widget used for databinding. |
-| visible | bool   | 'true'   | Whether or not the widget is visible. |
+| visible | bool   | true  | Whether or not the widget is visible. |
 | icon | string  | null  | The name of the [`ICON`] that will be displayed. |
-| size  | int/%  | '20' | The size of the widget/the sized percent of its closest sized parent. |
+| size  | int/%  | 20 | The size of the widget/the sized percent of its closest sized parent. |
 | color  | string/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
 | opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
 
