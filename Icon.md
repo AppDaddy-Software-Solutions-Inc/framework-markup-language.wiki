@@ -48,6 +48,6 @@ An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
-- [`BOX`](./Box)
+- [`IMAGE`](./Image)
 - [`BUTTON`](./Button)
 
