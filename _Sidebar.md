@@ -29,7 +29,6 @@
 - **[CAMERA](./Camera)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
-- **[DRAG/DROP](./Drag-&-Drop)**
 - **[DRAWER](./Drawer)**
 - **[INPUT](./Input)**
 - **[GESTURE](./Link)**
