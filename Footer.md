@@ -1,6 +1,6 @@
 ## Overview
 
-The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descendant of [`FML`]. `FOOTER` will always be positioned at the bottom of the page.
+The `FOOTER` widget is a specialized type of `STACK` that is a direct child of `TEMPLATE`. `FOOTER` will always be positioned at the bottom of the page.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,78 +10,58 @@ The `FOOTER` widget is a specialized type of [`STACK`] that is a direct descenda
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To position widgets at the bottom of the page.
+- Adds a footer containing widget that is permanently affixed to the bottom of the page regardless of scroll offset.
 
 #### Ideals:
-- When a persistent footer is needed to aid the user.
+- If your footer is static but is used on many templates consider using an [`INCLUDE`](./Include) to avoid duplicate template code
+- Put the most universal and important features of an app within the footer, such as a navigation bar 
 
 #### Restrictions:
-- `FOOTER` will not paint if it is not a direct child of [`TEMPLATE`].
-- [`POSITIONED`] is used to position children inside of the [`FOOTER`].
+- `FOOTER` will not paint if it is not a direct child of the `TEMPLATE`
+- `FOOTER` is wraps its children with `STACK` not (the more common) `COLUMN` 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | string   | null     | The id of the widget used for databinding. |
-| Visible  | bool   | null     | The number of pixels from the top of the STACK's parent. |
-| Color | string   | grey | The color of the widgets background. |
-| height | int   | 200 | The height of the footer. |
+| id    | string   | null     | The id of the widget used for databinding. |
+| visible  | bool   | true     | The number of pixels from the top of the STACK's parent. |
+| color | color   | null     | The color of the widgets background. |
+| height | int   | int  | The height of the widget . |
 
 ## Examples
 
 ```xml
+<FML>
+    <FOOTER height="33" color="#272727">
+        <ROW center="true">
+            <BUTTON onclick="" value="Home" color="white" type="outlined"/>
+            <BUTTON onclick="" value="Camera" color="white"/>
+            <BUTTON onclick="" value="Form" color="white"/>
+            <BUTTON onclick="" value="Profile" color="white"/>
+        </ROW>
+    </FOOTER>
 
-	<FOOTER height="60.0" color="grey">
-			<POSITIONED bottom="10.0" right="125.0">
-				<BUTTON onclick="scroll('left', 500);" >
-					<ICON icon="arrow_back_ios" color="black"/>
-					</BUTTON>
-		</POSITIONED>
-		
-		<POSITIONED bottom="10.0" right="25.0">
-				<BUTTON onclick="scroll('right', 500);">
-					<ICON icon="arrow_forward_ios" color="black"/>
-					</BUTTON>
-		</POSITIONED>
-		<POSITIONED bottom="0.0">
-			<ROW halign="center" visible="eval({railcar.rowcount}&gt;0)">
+    <SCROLLER>
+        <BOX center="true" color="#E4E4E4" height="60%">
+            <TEXT style="h6"> Section 1 </TEXT>
+        </BOX>
+        <BOX center="true" color="#EFEFEF" height="60%">
+            <TEXT style="h6"> Section 2 </TEXT>
+        </BOX>
+    </SCROLLER>
+</FML>
+``` 
 
-				<BUTTON type="icon" enabled="eval(!{railcar.busy})" onclick="set('paged', {paged} - ({paged} > 1? 1: 0)); fire('railcar')">
-					<ICON icon="navigate_before" color="white"/>
-				</BUTTON>
-				<PADDING top="4">
-				<INPUT id="paged" value="1" allow="0-9" length="3" width="35" clear="false" onchange="fire('railcar')" halign="center" color="white"/> 
-				</PADDING>
-				<PADDING top="20" right="8">
-				<TEXT label="of" color="white"/>
-				</PADDING>
-				<PADDING top="19">
-				<TEXT label="{pageLast}" size="16" color="white"/>
-				</PADDING>
-				<BUTTON type="icon" enabled="eval(!{railcar.busy})" onclick="set('paged', {paged} + ({paged} == {pageLast}? 0: 1)); fire('railcar')">
-					<ICON icon="navigate_next" color="white"/>
-				</BUTTON>
-				<PADDING top="20">
-				<TEXT valign="end" label="{railcar.row} to {pageToFrom} of {railcar.rows} results" color="white"/>
-				</PADDING>
-			</ROW>
-		</POSITIONED>
-	</FOOTER>
-	
-
-```
-###### (*fig. a*)
-A [`FOOTER`] with databindings to create pagination for an api based [`TABLE`] paginator.   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FOOTER-figa.png)
-###### (*img. a*)
+![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/footer.png)
 
 ## Other Widgets You May Find Useful:
-- [`HEADER``](./Header)
-- [Datasources](./Datasources)
+- [BREADCRUMB](./Breadcrumb)
+- [HEADER](./Header)
+- [IMAGE](./Image)
+- [IMAGE](./Image)
+- [STACK](./Stack)
+- [TEXT](./Text)
 

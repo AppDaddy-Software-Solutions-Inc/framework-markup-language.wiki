@@ -67,6 +67,8 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)
+- [FOOTER](./Footer)
+- [IMAGE](./Image)
 - [IMAGE](./Image)
 - [STACK](./Stack)
 - [TEXT](./Text)
