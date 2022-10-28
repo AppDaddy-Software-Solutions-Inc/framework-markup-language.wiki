@@ -84,7 +84,7 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
     </POS>
 </FML>
 ```
-![Links](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/drawer.gif)
+![Links](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/drawers.gif)
 
 ### Other Widget(s) You May Find Useful:
 - [Events](./Event)
