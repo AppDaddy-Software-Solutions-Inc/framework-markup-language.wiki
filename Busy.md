@@ -50,7 +50,7 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 <FML>
     <GET id="get1" autoexecute="false" url="testurl.com" onsuccess="b1.set(false, visible);" onfail="b1.set(false, visible);toast('Data Failed');"/>
     <CENTER>
-          <BUTTON label="load data" onclick="b1.set(true, visible);get1.start();"/>
+          <BUTTON label="load data" onclick="b1.set(true, visible);wait('2s');get1.start();"/>
     </CENTER>
     <BUSY id="b1" visible="false"/>
 </FML>
