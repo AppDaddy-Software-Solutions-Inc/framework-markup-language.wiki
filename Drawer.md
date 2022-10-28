@@ -1,6 +1,6 @@
 ## Overview
 
-The [`LINK`](./Link) widget creates a clickable wrapper around a widget. 
+The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which do not take up screen space when closed.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -13,29 +13,28 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 	- [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To make a widget interactable without the graphical overhead that comes with using a `<BUTTON>`
-- Application linking to a outside software for phoning / text(sms) messaging / emailing / facetime 
-- To perform an event on less common user haptic feedback such as `doubletap`/`longpress`
+Drawer allows for more widget real-estate without leaving, permanently obstructing or growing the templates visible area. This can be really powerful for storing widgets that may not relate directly to the main content but need a way to be accessed easily. 
 
 #### Ideals:
-- Before using a link ensure a `<BUTTON>` would not suffice for your use-case for uniformity.
+- In most cases a template should only have a single drawer, however we don't impose this. 
+- Because drawers are used sparingly and are not always displayed, important information should not be stored within them and try to keep the content(s) similar when using in multiple templates.
+- Drawer is really useful for when a page is designed to be full screen but to adjust settings the user would have to scroll or open a `MODAL` - `DRAWER` provides a compelling use-case as the user maintains the main page focus and can slide the drawer open and adjust the settings without page interruption/screen clutter.
 
 #### Restrictions:
-- You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
+- Only 1 drawer can be in the open position at a time
+- `DRAWER` must be a direct child of the `TEMPLATE`
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
-| enabled | bool  | 'true'  | Whether or not you can click the link. |
-| hint | string  | null  | hint text indicating what the link will do |
-| url | string  | null  | The url the link activates on click/tap |
-| onclick | string  | null  | The event the link activates on click/tap |
-| onlongpress | string  | null  | The event the link activates on a long press |
-| ondoubletap | string  | null  | The event the link activates on a double click/tap |
+| id    | string   | null     | The id of the widget used for databinding. | ✔️ |
+| visible | bool  | true  | Whether or not you can click the link. | |
+| side | string  | null  | The event the link activates on click/tap | ✔️ |
+| handle | bool  | false  | handle indicating a drawer and can be used to drag | |
+| size | string  | 100%  | The max size a drawer can open to | |
 
 ## Examples
-
+This Drawer playground lets you get a feel for how drawers work because they are the most interactive layout widget, try it out yourself or view the .gif below 
 ```xml
 <FML>
     <DRAWER id="topd" side="top">
@@ -84,9 +83,9 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
     </POS>
 </FML>
 ```
-![Links](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/drawers.gif)
+![Drawer](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/drawers.gif)
 
 ### Other Widget(s) You May Find Useful:
 - [Events](./Event)
+- [TEMPLATE](./Template)
 
-You can also open() and close() using the drawer ID
