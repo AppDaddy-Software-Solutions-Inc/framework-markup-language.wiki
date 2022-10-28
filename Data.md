@@ -15,6 +15,8 @@ example #1
 The following snioppet demonstrates a static `DATA` element used to store information for use in the [`SELECT`](./SELECT) element.
 
 ```xml
+<FML title="Isaac test">
+<COLUMN>    
     <DATA id="MONTHS" root="SET.MONTH">
         <VALUE>
         <![CDATA[
@@ -75,7 +77,10 @@ The following snioppet demonstrates a static `DATA` element used to store inform
     <SELECT id="S1" data="MONTHS">
       <OPTION value="{data.monthno}" label="{data.month}"/>
     </SELECT>
-
+    
+    <TEXT label="Month 1 in datasource MONTHS is {MONTHS.data:0.month}" />
+    <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
+</COLUMN>
 ```
 
 This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's chosen option. The individual rows nested within the selects option are then filtered.
@@ -103,4 +108,4 @@ example #2
         </DATA>
     </GET>
 ```
-
+[`See it in Action`](https://fml.dev/#/samples/data-example1.xml)
