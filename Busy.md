@@ -8,7 +8,7 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Center Attributes](#center-attributes)
+- [Busy Attributes](#center-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -27,7 +27,7 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 - [`BUSY`](./Busy) will block interaction with its underlying siblings if in a stack, and therefore must always be set correctly.
 - [`BUSY`](./Busy) will expand to fill its parent.
 
-## Center Attributes
+## Busy Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
