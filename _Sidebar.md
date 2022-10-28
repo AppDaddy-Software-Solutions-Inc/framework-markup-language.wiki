@@ -29,7 +29,6 @@
 - **[CAMERA](./Camera)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
-- **[DRAWER](./Drawer)**
 - **[INPUT](./Input)**
 - **[GESTURE](./Link)**
 - **[POPOVER](./Popover)**
@@ -53,6 +52,7 @@
 - **[BOX](./Box)**
 - **[CENTER](./Center)**
 - **[COLUMN](./Column)**
+- **[DRAWER](./Drawer)**
 - **[EXPAND](./Expanded)**
 - **[FOOTER](./Footer)**
 - **[GRID](./Grid)**
