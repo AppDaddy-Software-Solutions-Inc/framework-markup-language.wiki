@@ -6,11 +6,11 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-	- [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
+  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 - To make a widget interactable without the graphical overhead that comes with using a `<BUTTON>`
@@ -26,7 +26,7 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | string   | null     | The id of the widget used for databinding. |
+| id    | string   | null     | The id of the widget used for databinding. |
 | enabled | bool  | 'true'  | Whether or not you can click the link. |
 | hint | string  | null  | hint text indicating what the link will do |
 | url | string  | null  | The url the link activates on click/tap |
@@ -66,4 +66,4 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 ![Links](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/link.png)
 
 ### Other Widget(s) You May Find Useful:
-- [Button](./Button)
+- [BUTTON](./Button)
