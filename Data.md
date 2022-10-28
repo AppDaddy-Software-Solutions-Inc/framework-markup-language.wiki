@@ -12,7 +12,7 @@ The `DATA` datasource widget is used to extract a set or subset of data from its
 
 ### Example #1
 
-The following snioppet demonstrates a static `DATA` element used to store information for use in the [`SELECT`](./SELECT) element.
+The following snippet demonstrates a static `DATA` element used to store information for use in the [`SELECT`](./SELECT) element.
 
 ```xml
 <FML title="Isaac test">
