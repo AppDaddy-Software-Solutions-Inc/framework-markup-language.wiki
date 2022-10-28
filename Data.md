@@ -82,7 +82,7 @@ The following snioppet demonstrates a static `DATA` element used to store inform
     <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
 </COLUMN>
 ```
-###[See it in Action](https://fml.dev/#/samples/data-example1.xml)
+### [See it in Action](https://fml.dev/#/samples/data-example1.xml)
 
 This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's chosen option. The individual rows nested within the selects option are then filtered.
 
