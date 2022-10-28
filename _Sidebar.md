@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/wiki-home.png) [Home](./home) ![logo](https://fml.dev/assets/images/wiki-web.png) [Web](https://fml.dev) ![logo](https://fml.dev/assets/images/wiki-faq.png) [Faq's](./FAQ)
+![logo](https://fml.dev/assets/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/assets/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/assets/images/wiki-faq.png) [Faq's](./FAQ)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Flutter Markup Language
 - [Overview](./About)
