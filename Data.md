@@ -82,7 +82,7 @@ The following snippet demonstrates a static `DATA` element used to store informa
     <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
 </COLUMN>
 ```
-### ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/examples/data-example1.xml?title=1)
+### ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/examples/data-example1.xmltitle=Data&nbsp;Example1)
 
 ### Example #2
 
