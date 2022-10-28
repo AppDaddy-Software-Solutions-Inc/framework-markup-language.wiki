@@ -10,7 +10,7 @@ The `DATA` datasource widget is used to extract a set or subset of data from its
 
 ## Examples
 
-example #1
+### Example #1 (![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/examples/data-example1.xml))
 
 The following snioppet demonstrates a static `DATA` element used to store information for use in the [`SELECT`](./SELECT) element.
 
@@ -82,7 +82,6 @@ The following snioppet demonstrates a static `DATA` element used to store inform
     <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
 </COLUMN>
 ```
-### ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/examples/data-example1.xml)
 
 This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's chosen option. The individual rows nested within the selects option are then filtered.
 
