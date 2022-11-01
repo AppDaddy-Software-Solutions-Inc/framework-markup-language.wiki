@@ -74,8 +74,6 @@
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
-   - **[CHART AXIS](./Chart-Axis)**
-   - **[CHART SERIES](./Chart-Series)**
 - **[FORM](./Form)**
    - **[ALARM](./Alarm)**
 - **[MAP](./Map)**
