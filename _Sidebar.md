@@ -44,6 +44,7 @@
 - **[BUSY](./Busy)**
 - **[HTML](./HTML)**
 - **[ICON](./Icon)**
+- **[IFRAME](./Iframe)**
 - **[IMAGE](./Image)**
 - **[MODAL](./Modal)**
 - **[TEXT](./Text)**
