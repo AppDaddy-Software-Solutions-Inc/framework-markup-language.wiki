@@ -1,6 +1,6 @@
 ## Overview
 
-The [`HTML`](./Busy) widget renders HTML5 and CSS as native flutter widgets, as supported by the [`flutter_html`](https://pub.dev/packages/flutter_html) package. It will display on all platforms.
+The [`HTML`](./HTML) widget renders HTML5 and CSS as native flutter widgets, as supported by the [`flutter_html`](https://pub.dev/packages/flutter_html) package. It will display on all platforms.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -8,7 +8,7 @@ The [`HTML`](./Busy) widget renders HTML5 and CSS as native flutter widgets, as 
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Busy Attributes](#center-attributes)
+- [HTML Attributes](#html-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -17,7 +17,7 @@ The [`HTML`](./Busy) widget renders HTML5 and CSS as native flutter widgets, as 
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-[`HTML`](./Busy) is best used to display simple HTML and CSS.
+[`HTML`](./HTML) is best used to display simple HTML and CSS.
 
 #### Ideals:
 - HTML should only be used if using existing html/css is unavoidable as the widget converts HTML into flutter widgets.
@@ -27,7 +27,7 @@ The [`HTML`](./Busy) widget renders HTML5 and CSS as native flutter widgets, as 
 - [`HTML`](./Html) will expand to fill its parent.
 - [`HTML`](./Html)'s value must be within CDATA.
 
-## Busy Attributes
+## HTML Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
