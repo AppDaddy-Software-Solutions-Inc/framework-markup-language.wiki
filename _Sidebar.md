@@ -8,6 +8,7 @@
 - [PostMaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Logs](./Logs)
+- [Evaluate](./Eval)
 - [Server Setup](./Backend-server-configuration)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Data Binding
