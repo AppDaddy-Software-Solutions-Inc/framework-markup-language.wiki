@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Input) that opens a calendar style datepicker, and displays the date in an input field.
+The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Input) that opens a calendar style datepicker, and displays the date in an input field. Datepicker uses [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -39,7 +39,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 | default | string | null |   The value if `Value` is null.  |
 | type | bool   | Post When Visible   | Whether or not the widget will post to a postbroker. 'True' will always post even when visible="false", 'false' will never post. |
 | mode | bool   | Post When Visible   | Whether or not the widget will post to a postbroker. 'True' will always post even when visible="false", 'false' will never post. |
-| format  | string | 'yMd' | The expected format of the input and output of the widget.  |
+| format  | string | 'y/M/d' 'H:m' 'y/M/d H:m' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
 | width  | int  | 100 |  The width of the input field.  |
 
 ## Examples
