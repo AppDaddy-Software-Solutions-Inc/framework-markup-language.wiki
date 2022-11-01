@@ -31,12 +31,12 @@ The [`EXPANDED`](./Expanded) widget is used as a direct child of either [`ROW`](
  - Be cautious of minimum and maximum size of the [`ROW`](./Row)/[`COLUMN`](./COLUMN), [`EXPANDED`](./Expanded) is a responsive wrapper which will expand and contract based on its parent's size, this can adversely space children an unintended/unconventional distance apart on large displays.
 
 #### Restrictions: 
-> [`EXPANDED`](./Expanded) does not increase the parent [`ROW`](./Row)/[`COLUMN`](./COLUMN) size, the parent needs to be larger than the combined children to utilize [`EXPANDED`](./Expanded)'s wrapping expansion effect.
+- [`EXPANDED`](./Expanded) does not increase the parent [`ROW`](./Row)/[`COLUMN`](./COLUMN) size, the parent needs to be larger than the combined children to utilize [`EXPANDED`](./Expanded)'s wrapping expansion effect.
 
-> If `wrap` is enabled, [`EXPANDED`](./Expanded) will grow its child to force wrapping of the widget.
+- If `wrap` is enabled, [`EXPANDED`](./Expanded) will grow its child to force wrapping of the widget.
 
 
-> Some children have built in alignments causing them to appear not to be affected by an `EXPANDED` wrapper, an example is [`TEXT`](./Text). [`TEXT`](./Text) is left aligned for reading so if you need to expand a [`TEXT`](./Text) widget and align it center you would need to first wrap [`TEXT`](./Text) in a [`ROW`](./Row) with a `halign="center"` attribute to center it then [`EXPANDED`](./Expanded) that row. [(*fig. 1*)](#fig-1) example shows a comparison, without the [`EXPANDED`](./Expanded) wrapper the [`ROW`](./Row) shrinks to the [`TEXT`](./Text) child making the `halign` attribute moot.
+- Some children have built in alignments causing them to appear not to be affected by an `EXPANDED` wrapper, an example is [`TEXT`](./Text). [`TEXT`](./Text) is left aligned for reading so if you need to expand a [`TEXT`](./Text) widget and align it center you would need to first wrap [`TEXT`](./Text) in a [`ROW`](./Row) with a `halign="center"` attribute to center it then [`EXPANDED`](./Expanded) that row. [(*fig. 1*)](#fig-1) example shows a comparison, without the [`EXPANDED`](./Expanded) wrapper the [`ROW`](./Row) shrinks to the [`TEXT`](./Text) child making the `halign` attribute moot.
 
 #### Parent: 
 [`ROW`](./Row), [`COLUMN`](./Column) or [`BOX`](./Box) when `layout="row or col/column"`
