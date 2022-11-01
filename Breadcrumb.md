@@ -36,11 +36,11 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 ###### (*Basic Breadcrumb*)
 
 ```xml
-<FMLTEMPLATE>
+<FML>
     <HEADER>
         <BREADCRUMB />
     </HEADER>
-</FMLTEMPLATE>
+</FML>
 ```
 
 ## Other Widgets You May Find Useful:
