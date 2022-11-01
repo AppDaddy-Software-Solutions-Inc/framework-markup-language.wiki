@@ -32,14 +32,6 @@ The [`HTML`](./Busy) widget renders HTML5 and CSS as native flutter widgets, as 
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
 | visible         | bool   | true   | The visibility of the widget.|
-| size | int | 20 | The size of the busy spinner.|
-| expand          | int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
-| width           | int / %    | null   | The width of the widget. |
-| height          | int / %    | null   | The height of the widget. |
-| maxwidth           | int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
-| maxheight          | int   |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
-| minwidth           | int    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
-| minheight          | int    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 
 ## Examples
 
