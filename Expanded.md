@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-[`EXPANDED`](./Expanded) is really useful for creating dynamic [`ROW`](./Row) or [`COLUMN`](./Column) widgets which have variable sized children expanding them to a uniform size, which allows you to create really consistent and reuseable layouts regardless of varying children widgets. 
+[`EXPANDED`](./Expanded) when used within a [`ROW`](./Row), [`COLUMN`](./Column), or [`BOX`](./Box) using the respective `layout` of row or column, expands its unsized children to fill and share the remaining space within the parent widget based on its flex factor.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -23,20 +23,23 @@
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`EXPANDED`](./Expanded) widget is used as a direct child of either [`ROW`](./Row) or [`COLUMN`](./Column) and to equalize the space children take up and to match the parent's size. 
+The [`EXPANDED`](./Expanded) widget is used as a direct child of either [`ROW`](./Row) or [`COLUMN`](./Column) to fill and share the space children take up within their parent. 
 
 #### Ideals:
- - Use `EXPANDED` completely fill a row with the child(ren)
- - Use `EXPANDED` to create evenly spaced children where children are different relative dimensions
- - Be cautious of minimum and maximum size of the `ROW`/`COLUMN`, `EXPANDED` is a responsive wrapper which will expand and contract based on its parent's size, this can adversely space children an unintended/unconventional distance apart on large displays.
+ - Use [`EXPANDED`](./Expanded) completely fill a row with the child(ren).
+ - Use [`EXPANDED`](./Expanded) to create evenly spaced children where children are different relative dimensions.
+ - Be cautious of minimum and maximum size of the [`ROW`](./Row)/[`COLUMN`](./COLUMN), [`EXPANDED`](./Expanded) is a responsive wrapper which will expand and contract based on its parent's size, this can adversely space children an unintended/unconventional distance apart on large displays.
 
 #### Restrictions: 
-> `EXPANDED` does not increase the parent `ROW` / `COLUMN` size, the parent needs to be larger than the combined children to utilize `EXPANDED`'s wrapping expansion effect
+> [`EXPANDED`](./Expanded) does not increase the parent [`ROW`](./Row)/[`COLUMN`](./COLUMN) size, the parent needs to be larger than the combined children to utilize [`EXPANDED`](./Expanded)'s wrapping expansion effect.
 
-> Some children have built in alignments causing them to appear not to be affected by an `EXPANDED` wrapper, an example is [`TEXT`](./Text). `TEXT` is left aligned for reading so if you need to expand a `TEXT` widget and align it center you would need to first wrap `TEXT` in a `ROW` with a `halign="center"` attribute to center it then `EXPAND` that row. [(*fig. 1*)](#fig-1) example shows a comparison, without the `EXPANDED` wrapper the `ROW` shrinks to the `TEXT` child making the `halign` attribute moot.
+> If `wrap` is enabled, [`EXPANDED`](./Expanded) will grow its child to force wrapping of the widget.
+
+
+> Some children have built in alignments causing them to appear not to be affected by an `EXPANDED` wrapper, an example is [`TEXT`](./Text). [`TEXT`](./Text) is left aligned for reading so if you need to expand a [`TEXT`](./Text) widget and align it center you would need to first wrap [`TEXT`](./Text) in a [`ROW`](./Row) with a `halign="center"` attribute to center it then [`EXPANDED`](./Expanded) that row. [(*fig. 1*)](#fig-1) example shows a comparison, without the [`EXPANDED`](./Expanded) wrapper the [`ROW`](./Row) shrinks to the [`TEXT`](./Text) child making the `halign` attribute moot.
 
 #### Parent: 
-[`ROW`](./Row) or [`COLUMN`](./Column)
+[`ROW`](./Row), [`COLUMN`](./Column) or [`BOX`](./Box) when `layout="row or col/column"`
 
 #### Children:
 Any
