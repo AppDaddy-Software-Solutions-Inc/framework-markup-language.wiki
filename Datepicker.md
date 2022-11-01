@@ -1,6 +1,6 @@
 ## Overview
 
-The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that opens a calendar style datepicker, and displays the date in an input field.
+The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Input) that opens a calendar style datepicker, and displays the date in an input field.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -15,13 +15,15 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`] that 
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
--To allow a user to pick a date using the calendar.
+-To allow a user to pick a date using the calendar and clock UI elements.
 
 #### Ideals:
--When a date input is needed with a more user friendly UI.
+-When a date input is needed with a more user friendly UI than a formatted [`INPUT`](./Input).
 
 #### Restrictions:
--The DATEPICKER will only take yyyy-MM-dd format by default.
+- The [`DATEPICKER`](./Datepicker) will be yyyy-MM-dd format by default. 
+- The format can be changed with the `format` attribute.
+- The input and output formats will always be the same. If required to be different, using [`evals`](./eval) such as `todate()` and other methods of data manipulation is required.
 
 ## Datepicker Attributes
 | Name            | Type   | Default | Description | Req      |
