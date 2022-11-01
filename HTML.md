@@ -43,33 +43,16 @@ The [`HTML`](./Busy) widget renders HTML5 and CSS as native flutter widgets, as 
 
 ## Examples
 
-An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`](./Post) datasource. It is important we remember to handle removal of busy with all possible occurrences for a widget.
+An XML example of a [`HTML`](./HTML).
  
 ###### (*fig. a*)
 ```xml
 <FML>
-    <GET id="get1" autoexecute="false" url="testurl.com" onsuccess="b1.set(false, visible);" onfail="b1.set(false, visible);toast('Data Failed');"/>
-    <CENTER>
-          <BUTTON label="load data" onclick="b1.set(true, visible);wait('2s');get1.start();"/>
-    </CENTER>
-    <BUSY id="b1" visible="false"/>
+
 </FML>
 ```
 ###### (*img. a*)
-![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BUSY-figa.png)
-
-###### (*fig. b*)
-```xml
-<FML>
-    <BUSY>
-        <CENTER>
-            <TEXT value="Loading" />
-        </CENTER>
-    </BUSY>
-</FML>
-```
-###### (*img. b*)
-![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/busy.gif)
+![HTML Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/HTML-figa.png)
 
 
 ## Other Widgets You May Find Useful:
