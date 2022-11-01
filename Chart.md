@@ -59,10 +59,9 @@ The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a ran
 > Requires [`SERIES`](#Series-Attributes) child(ren)
 
 #### Children:
-- [XAXIS](#Axis-Attributes)
-- [YAXIS](#Axis-Attributes)
+- [XAXIS/YAXIS](#Axis-Attributes)
 - [SERIES](#Series-Attributes)
-- [POSITIONED](./Positioned)
+- [POSITIONED](./Stack#positioned)
 
 ## Series Attributes
 
@@ -189,6 +188,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
+
 ### Line Series Examples
 ![Line Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartline.png)
 ```xml
@@ -201,6 +201,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
+
 ### Bar Series Examples
 
 #### Bar Series
@@ -213,6 +214,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 	</CHART>
 ```
 -----
+
 #### Combination Bar Series
 ![Combination Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartcombination.png)
 ```xml
@@ -224,6 +226,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
+
 #### Grouped Bar Series
 ![Grouped Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedbar.png)
 ```xml
@@ -235,6 +238,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
+
 #### Stacked Bar Series
 ![Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartstackedbar.png)
 ```xml
@@ -246,6 +250,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
+
 #### Grouped & Stacked Bar Series
 ![Grouped Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedstackedbar.png)
 ```xml
