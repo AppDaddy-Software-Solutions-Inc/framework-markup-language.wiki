@@ -54,7 +54,7 @@
 - **[CENTER](./Center)**
 - **[COLUMN](./Column)**
 - **[DRAWER](./Drawer)**
-- **[EXPAND](./Expand)**
+- **[EXPANDED](./Expanded)**
 - **[FOOTER](./Footer)**
 - **[GRID](./Grid)**
 - **[HEADER](./Header)**
