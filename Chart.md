@@ -2,11 +2,11 @@
 The [`CHART`](#Overview) framework element displays a graphical representation of a dataset. 
 
 #### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
+- [Chart Attributes](#chart-attributes)
+	- [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
 		- [Children:](#children)
-- [Chart Attributes](#chart-attributes)
 - [Series Attributes](#series-attributes)
 	- [Usage](#usage-1)
 		- [Ideals:](#ideals-1)
@@ -17,17 +17,27 @@ The [`CHART`](#Overview) framework element displays a graphical representation o
 		- [Restrictions:](#restrictions-2)
 - [DataPoint Selection Binding](#datapoint-selection-binding)
 - [Examples](#examples)
-		- [Pie Series Examples](#pie-series-examples)
-		- [Line Series Examples](#line-series-examples)
-		- [Bar Series Examples](#bar-series-examples)
-				- [Bar Series](#bar-series)
-				- [Combination Bar Series](#combination-bar-series)
-				- [Grouped Bar Series](#grouped-bar-series)
-				- [Stacked Bar Series](#stacked-bar-series)
-				- [Grouped & Stacked Bar Series](#grouped--stacked-bar-series)
+	- [Pie Series Examples](#pie-series-examples)
+	- [Line Series Examples](#line-series-examples)
+	- [Bar Series Examples](#bar-series-examples)
+		- [Bar Series](#bar-series)
+		- [Combination Bar Series](#combination-bar-series)
+		- [Grouped Bar Series](#grouped-bar-series)
+		- [Stacked Bar Series](#stacked-bar-series)
+		- [Grouped & Stacked Bar Series](#grouped--stacked-bar-series)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-## Usage
+## Chart Attributes
+
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | string | n/a | id of the chart |✔|
+| type | string | n/a | pie/cartesian, only required for pie charts | |
+| showlegend | string | bottom | display legend (can be set false) top / bottom /left / right | |
+| horizontal | bool | false | Swap the orientation of the axis (not for pie charts) | |
+| animated | bool | false | animates the chart | |
+
+### Usage
 The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](./Stack) so you can place widgets as a over/underlay using `POSITIONED` wrapper from within `<CHART />` tags.
 
 #### Ideals:
@@ -53,16 +63,6 @@ The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a ran
 - [YAXIS](#Axis-Attributes)
 - [SERIES](#Series-Attributes)
 - [POSITIONED](./Positioned)
-
-## Chart Attributes
-
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the chart |✔|
-| type | string | n/a | pie/cartesian, only required for pie charts | |
-| showlegend | string | bottom | display legend (can be set false) top / bottom /left / right | |
-| horizontal | bool | false | Swap the orientation of the axis (not for pie charts) | |
-| animated | bool | false | animates the chart | |
 
 ## Series Attributes
 
@@ -179,7 +179,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 
 -----
 
-#### Pie Series Examples
+### Pie Series Examples
 ![Pie Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartpie.png)
 ```xml
 <CHART id="testchart" type="pie" showlegend="bottom">
@@ -189,7 +189,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
-#### Line Series Examples
+### Line Series Examples
 ![Line Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartline.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
@@ -201,9 +201,9 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
-#### Bar Series Examples
+### Bar Series Examples
 
-###### Bar Series
+#### Bar Series
 ![Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartbar.png)
 ```xml
 	<CHART id="examplechart" showlegend="false">
@@ -213,7 +213,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 	</CHART>
 ```
 -----
-###### Combination Bar Series
+#### Combination Bar Series
 ![Combination Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartcombination.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
@@ -224,7 +224,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
-###### Grouped Bar Series
+#### Grouped Bar Series
 ![Grouped Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="false">
@@ -235,7 +235,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
-###### Stacked Bar Series
+#### Stacked Bar Series
 ![Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartstackedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
@@ -246,7 +246,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 </CHART>
 ```
 -----
-###### Grouped & Stacked Bar Series
+#### Grouped & Stacked Bar Series
 ![Grouped Stacked Bar Series](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/chartgroupedstackedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
