@@ -29,7 +29,7 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 |-----------------|--------|---------|-------------|:--------:|
 | height          | int    | 25      | The height of the breadcrumb bar |
 | color           | string | black   | The Color of the breadcrumb text, takes hex, RGB, and color names. |
-| backgroundcolor | string | white   | The Color of the breadcrumb bar, takes hex, RGB, and color names. |
+| backgroundcolor | string | transparent   | The Color of the breadcrumb bar, takes hex, RGB, and color names. |
 | opacity         | double | null    | The opacity of the breadcrumb background. |
 
 ## Examples
