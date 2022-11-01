@@ -20,7 +20,7 @@ The [`IFRAME`](./Iframe) widget renders an inline frame within the widget across
 [`IFRAME`](./Iframe) allows for rendering of an inline frame within an application from a specified source.
 
 #### Ideals:
-- IFRAME is used to display inline frames that are needed to be brought within an FML application and bind to its data.
+- [`IFRAME`](./Iframe) is used to display inline frames that are needed to be brought within an FML application and bind to its data.
 
 #### Restrictions:
 - [`IFRAME`](./Iframe) should ensure that a connection can be established to the url provided, ideally the file will be located within the application.
@@ -55,6 +55,6 @@ An XML example of a [`IFRAME`](./Iframe) displaying a banking portal within the 
 
 
 ## Other Widgets You May Find Useful:
-- [Button](./Button)
+- [HTML](./HTML)
 - [Datasources](./Datasources)
 
