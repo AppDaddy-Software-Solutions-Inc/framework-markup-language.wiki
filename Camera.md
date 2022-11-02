@@ -1,35 +1,32 @@
 ## Overview  <!-- omit in toc -->
-The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
+The [`CAMERA`](./Camera) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget (`GRID`) Attributes](#widget-grid-attributes)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+    - [Parent:](#parent)
+    - [Children:](#children)
+- [Widget (`CAMERA`) Attributes](#widget-camera-attributes)
 - [Widget (`ITEM`) Attributes](#widget-item-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. a*)](#img-a)
-				- [(*img. b*)](#img-b)
-				- [(*img. c*)](#img-c)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+        - [(*Camera Template*)](#camera-template)
+        - [(*Camera*)](#camera)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`GRID`](./Grid) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
+The [`CAMERA`](./Camera) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
 
 #### Ideals:
- - `GRID` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
+ - `CAMERA` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
  - `ITEM` children should be similarly sized to ensure visual consistency
 
 #### Restrictions: 
 > The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
 
-> The `GRID` `ITEM`s must be smaller than the minimum screen size
+> The `CAMERA` `ITEM`s must be smaller than the minimum screen size
 
-> The direction indicates its forced extent and the cross-axis is its fit extent, so a horizontal direction `GRID` will try and fit items vertically and then force another column of items when there is no more room.
+> The direction indicates its forced extent and the cross-axis is its fit extent, so a horizontal direction `CAMERA` will try and fit items vertically and then force another column of items when there is no more room.
 
 #### Parent: 
 Any
@@ -37,17 +34,17 @@ Any
 #### Children:
 [`ITEM`](#Widget-(`ITEM`)-Attributes)
 
-## Widget (`GRID`) Attributes
+## Widget (`CAMERA`) Attributes
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data | URL | n/a | Data source | |
 | scrollshadows | bool | false | Shadows to indicate scrollable | |
-| direction | string | "Vertical" | Direction of grid list | |
+| direction | string | "Vertical" | Direction of camera list | |
 
 ## Widget (`ITEM`) Attributes
 
-The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](./Datasources) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`BOX`](./Box) with 4px padding all around with a `COLUMN` for its children. 
+The `ITEM` is a wrapper for children of camera. When driven from a [Datasources](./Datasources) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`BOX`](./Box) with 4px padding all around with a `COLUMN` for its children. 
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
