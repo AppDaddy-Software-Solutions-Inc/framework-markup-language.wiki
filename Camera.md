@@ -1,21 +1,18 @@
 ## Overview  <!-- omit in toc -->
-The [`CAMERA`](./Camera) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
-
+The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interactable graphical widget. When a device has a camera this widget will give access to the hardware and any subsequent data from it (pictures/stream).
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
     - [Parent:](#parent)
-    - [Children:](#children)
 - [Widget (`CAMERA`) Attributes](#widget-camera-attributes)
-- [Widget (`ITEM`) Attributes](#widget-item-attributes)
 - [Examples](#examples)
         - [(*Camera Template*)](#camera-template)
         - [(*Camera*)](#camera)
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`CAMERA`](./Camera) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
+The [`CAMERA`](./Camera) is used to get picture data, it outputs utf8 encoded base64 jpg files 
 
 #### Ideals:
  - `CAMERA` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
@@ -31,9 +28,6 @@ The [`CAMERA`](./Camera) is the best layout widget to display a lot of widgets i
 #### Parent: 
 Any
 
-#### Children:
-[`ITEM`](#Widget-(`ITEM`)-Attributes)
-
 ## Widget (`CAMERA`) Attributes
 
 | Name    | Type    | Default | Description | Req |
@@ -42,14 +36,7 @@ Any
 | scrollshadows | bool | false | Shadows to indicate scrollable | |
 | direction | string | "Vertical" | Direction of camera list | |
 
-## Widget (`ITEM`) Attributes
-
-The `ITEM` is a wrapper for children of camera. When driven from a [Datasources](./Datasources) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`BOX`](./Box) with 4px padding all around with a `COLUMN` for its children. 
-
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| height | int | n/a | Height of each `ITEM`, see [restriction](#Restrictions) |✔|
-| width | int | n/a | Width of each `ITEM`, see [restriction](#Restrictions) |✔|
+> Camera also contains the base [Datasource](./Datasources) attributes
 
 ## Examples
 
