@@ -23,7 +23,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 - Useful in a standard template when there are fewer than 10 form fields and a [`POST`](./Post) can be manually defined.
 
 #### Restrictions:
-- The to bind to or set attributes of a input you must initialize the attribute, see example fo input icon: [`<INPUT id="i1a" />`](#examples)
+- The to bind to or set attributes of a input you must initialize the attribute.
 - A [SELECT](./Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
 
 ## Functional Attributes
@@ -93,5 +93,4 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ### Other Pages You May Find Useful:
 - [`ALARM`](./Alarm)
 - [`FORM`](./Form)
-- [Datasources](./Datasources)
-- [Databinding Basics](./Databinding-Basics)
+- [`SELECT`](./Select)
