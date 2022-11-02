@@ -18,7 +18,7 @@ The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in bot
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`GRID`](./Toolbar) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
+The [`GRID`](./Grid) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
 
 #### Ideals:
  - `GRID` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
@@ -47,7 +47,7 @@ Any
 
 ## Widget (`ITEM`) Attributes
 
-The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](./Datasources) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`CARD`](./Card) with 4px padding all around with a `COLUMN` for its children. 
+The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](./Datasources) you can use a single `ITEM` child to be replicated for each return row of data, otherwise each `ITEM` child will be built out individually. `ITEM` has a built in [`BOX`](./Box) with 4px padding all around with a `COLUMN` for its children. 
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
@@ -62,7 +62,7 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 <GRID Datasource="DB1" scrollshadows="true">
 	<ITEM width="200">
 		<COLUMN>
-			<ROW halign="spacebetween"><CARD><TEXT style="caption" label="{k}"/></CARD><ICON size="22" color="red" icon="flag" /></ROW>
+			<ROW halign="spacebetween"><BOX><TEXT style="caption" label="{k}"/></BOX><ICON size="22" color="red" icon="flag" /></ROW>
 			<ROW halign="center"><TEXT label="{v}"/></ROW>
 		</COLUMN>
 	</ITEM>
@@ -72,12 +72,30 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ###### (*fig. b*) 
 [Varying Screen Size Example](#img-c)
 ```xml
-<GRID>
-	<ITEM width="200" height="200"><SHAPE width="192" height="192"><CENTER><TEXT size="48" label="A" /></CENTER></SHAPE></ITEM>
-	<ITEM width="200" height="200"><SHAPE width="192" height="192"><CENTER><TEXT size="48" label="B" /></CENTER></SHAPE></ITEM>
-	<ITEM width="200" height="200"><SHAPE width="192" height="192"><CENTER><TEXT size="48" label="C" /></CENTER></SHAPE></ITEM>
-	<ITEM width="200" height="200"><SHAPE width="192" height="192"><CENTER><TEXT size="48" label="D" /></CENTER></SHAPE></ITEM>
-</GRID>
+<FML>
+    <GRID>
+        <ITEM width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
+                <TEXT size="48" label="A" />
+            </BOX>
+        </ITEM>
+        <ITEM width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
+                <TEXT size="48" label="B" />
+            </BOX>
+        </ITEM>
+        <ITEM width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
+                <TEXT size="48" label="C" />
+            </BOX>
+        </ITEM>
+        <ITEM width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
+                <TEXT size="48" label="D" />
+            </BOX>
+        </ITEM>
+    </GRID>
+</FML>
 ```
 
 ###### (*img. a*)
@@ -92,6 +110,6 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
 - [`BUTTON`](./Button)  
-- [`CARD`](./Card)
+- [`BOX`](./Box)
 - [`COLUMN`](./Column)  
 - [`ROW`](./Row)
