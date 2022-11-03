@@ -12,18 +12,15 @@ The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interact
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`CAMERA`](./Camera) is used to get picture data, it outputs utf8 encoded base64 jpg files 
+The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
 
 #### Ideals:
- - `CAMERA` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
- - `ITEM` children should be similarly sized to ensure visual consistency
+- 1
+- 2
 
 #### Restrictions: 
-> The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
-
-> The `CAMERA` `ITEM`s must be smaller than the minimum screen size
-
-> The direction indicates its forced extent and the cross-axis is its fit extent, so a horizontal direction `CAMERA` will try and fit items vertically and then force another column of items when there is no more room.
+- 1
+- 2
 
 #### Parent: 
 Any
@@ -32,11 +29,13 @@ Any
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data | URL | n/a | Data source | |
-| scrollshadows | bool | false | Shadows to indicate scrollable | |
-| direction | string | "Vertical" | Direction of camera list | |
+| id | string | n/a | Datasource id to allow binding | ✔ |
+| controls | bool | true | Adds a shutter button |  |
+| onsuccess | string | n/a | [Event](./Event) string to execute on success | |
+| onfail | string | n/a | [Event](./Event) string to execute on fail | |
+| oninitialized | string | n/a | [Event](./Event) string to execute on initialization | |
 
-> Camera also contains the base [Datasource](./Datasources) attributes
+> Camera also contains the base [Datasource](./Datasources) attributes as well as the viewable widget attributes like width, height, visible etc.
 
 ## Examples
 
@@ -84,4 +83,7 @@ Any
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
-- [`BUTTON`](./Button)  
+- [BUTTON](./Button)  
+- [BARCODE](./Barcode)
+- [BIOMETRIC](./Biometric)
+- [OCR](./OCR)

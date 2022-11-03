@@ -3,33 +3,33 @@ The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in bot
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+    - [Parent:](#parent)
+    - [Children:](#children)
 - [Widget (`GRID`) Attributes](#widget-grid-attributes)
 - [Widget (`ITEM`) Attributes](#widget-item-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. a*)](#img-a)
-				- [(*img. b*)](#img-b)
-				- [(*img. c*)](#img-c)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+        - [(*fig. a*)](#fig-a)
+        - [(*fig. b*)](#fig-b)
+        - [(*img. a*)](#img-a)
+        - [(*img. b*)](#img-b)
+        - [(*img. c*)](#img-c)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`GRID`](./Grid) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
 
 #### Ideals:
- - `GRID` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
- - `ITEM` children should be similarly sized to ensure visual consistency
+- `GRID` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
+- `ITEM` children should be similarly sized to ensure visual consistency
 
 #### Restrictions: 
-> The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
+- The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
 
-> The `GRID` `ITEM`s must be smaller than the minimum screen size
+- The `GRID` `ITEM`s must be smaller than the minimum screen size
 
-> The direction indicates its forced extent and the cross-axis is its fit extent, so a horizontal direction `GRID` will try and fit items vertically and then force another column of items when there is no more room.
+- The direction indicates its forced extent and the cross-axis is its fit extent, so a horizontal direction `GRID` will try and fit items vertically and then force another column of items when there is no more room.
 
 #### Parent: 
 Any
