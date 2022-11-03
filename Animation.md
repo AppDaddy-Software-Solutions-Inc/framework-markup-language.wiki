@@ -17,7 +17,7 @@ The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
   - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Demo
-[Animation Demo](https://fml.dev/#/assets/templates/demo/treenav.xml?demo=Animation)
+[🔗 Animation Demo](https://fml.dev/#/assets/templates/demo/treenav.xml?demo=Animation)
 
 ## Usage
 Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled?);`) or `autoplay=true`, they can improve the user experience and enhance the design.
