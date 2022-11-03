@@ -9,6 +9,8 @@ The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interact
 - [Examples](#examples)
         - [(*Camera Template*)](#camera-template)
         - [(*Camera*)](#camera)
+        - [(*QR Reader Template*)](#qr-reader-template)
+        - [(*QR COde Reader*)](#qr-code-reader)
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -40,7 +42,6 @@ Any
 ## Examples
 
 ###### (*Camera Template*)
-
 ```xml
 <FML>
 	<VAR id="istaking" value="true"/>
@@ -79,6 +80,34 @@ Any
 
 ###### (*Camera*)
 ![Camera in Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/camera.png)
+
+###### (*QR Reader Template*)
+```xml
+<FML>
+    <COL center="true" height="100%">
+        <BUTTON label="Open QR Reader" onclick="qrcamwindow.open()" type="outlined" />
+        <PAD all="20">
+    </COL>
+    <MODAL id="qrcamwindow" width="300" height="400">
+        <STACK>
+            <CAMERA id="qrcam" controls="false" invert="true" cropx="20" cropy="70" cropwidth="260" cropheight="260" enabled="true" width="300" height="400">
+                <DETECTOR id="QRCODE" type="barcode" />
+            </CAMERA>
+            <POS left="20" top="70">
+                <BOX height="260" width="260" border="all" borderwidth="2" bordercolor="black" radius="4" />
+            </POS>
+            <POS left="20" top="70">
+                <BOX height="260" width="260" border="all" borderwidth="1" bordercolor="yellow" radius="4" />
+            </POS>
+            <POS left="2" top="2">
+                <LINK onclick="qrcam.set(!{qrcam.invert}, invert)"><ICON icon="flip_camera_ios_outlined"/></LINK>
+            </POS>
+        </STACK>
+    </MODAL>
+</FML>
+```
+###### (*QR COde Reader*)
+![QR Code Reader in Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/qrcamera.png)
 
 
 ### Other Widgets You May Find Useful
