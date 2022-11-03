@@ -10,7 +10,7 @@ The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interact
         - [(*Camera Template*)](#camera-template)
         - [(*Camera*)](#camera)
         - [(*QR Reader Template*)](#qr-reader-template)
-        - [(*QR COde Reader*)](#qr-code-reader)
+        - [(*QR Code Reader*)](#qr-code-reader)
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -99,14 +99,11 @@ Any
             <POS left="20" top="70">
                 <BOX height="260" width="260" border="all" borderwidth="1" bordercolor="yellow" radius="4" />
             </POS>
-            <POS left="2" top="2">
-                <LINK onclick="qrcam.set(!{qrcam.invert}, invert)"><ICON icon="flip_camera_ios_outlined"/></LINK>
-            </POS>
         </STACK>
     </MODAL>
 </FML>
 ```
-###### (*QR COde Reader*)
+###### (*QR Code Reader*)
 ![QR Code Reader in Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/qrcamera.png)
 
 
