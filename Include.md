@@ -22,7 +22,7 @@ The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into
 #### Ideals:
 - Used to break complex templates into manageable parts.
 - Used to share a set of bindings across multiple templates.
-- Reuse a single file across multiple templates to reduce editing time, such as HEADER's
+- Reuse a single file across multiple templates to reduce editing time, such as [`HEADER`](./Header)'s
 - Pass in attributes using the `url`.
 
 
