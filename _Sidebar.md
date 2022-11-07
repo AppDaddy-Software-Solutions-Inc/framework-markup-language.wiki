@@ -30,8 +30,9 @@
 - **[CAMERA](./Camera)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
+- **[GESTURE](./Gesture)**
 - **[INPUT](./Input)**
-- **[GESTURE](./Link)**
+- **[LINK](./Link)**
 - **[POPOVER](./Popover)**
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
