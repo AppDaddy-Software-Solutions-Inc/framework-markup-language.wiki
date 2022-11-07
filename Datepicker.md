@@ -65,6 +65,8 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 
 ## Examples
 
+###### (*fig. a*)
+A [`DATEPICKER`] that is opened.   
 ```xml
 <FML>
 	<CENTER>
@@ -73,14 +75,12 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 	</CENTER>        
 </FML>
 ```
-###### (*fig. a*)
-A [`DATEPICKER`] that is opened.   
 
-![Datepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figa.png)
 ###### (*img. a*)
+![Datepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figa.png)
 
-![Timepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figb.png)
 ###### (*img. b*)
+![Timepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figb.png)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/datepicker-example1.xml?title=Datepicker&nbsp;Example1)
