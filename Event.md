@@ -58,15 +58,15 @@ To manipulate custom behavior and data dynamically within the system.
 
 ## Examples
 
+###### (*fig. a*)
+A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.  
 ```xml
 <TEMPLATE id="temp1">
 <VAR id="test" value="3">
 <BUTTON onclick="set('test', '4'); continue('error', 'Continue?', 'Did you want to test?');(close('temp1'))">
 </TEMPLATE>
-
 ```
-###### (*fig. a*)
-A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.   
+ 
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
