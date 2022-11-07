@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FILEPICKER`](./Filepicker) widget displays a clickable [`BUTTON`](./Button) that opens a file-picker in WEB, or the camera gallery in MOBILE. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and displays that file beside the button.
+The [`FILE`](./File) widget is a `datasource` that opens the native filepicker allowing the user to store a single or multiple files. When a file is chosen, [`FILE`](./File) encodes the file in base 64 and stores the data within itself.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -17,12 +17,11 @@ The [`FILEPICKER`](./Filepicker) widget displays a clickable [`BUTTON`](./Button
 Anywhere the user needs to choose a file.
 
 #### Ideals:
-- For files that can be any format including images.
+- For selecting and including files that can be any format, including images.
 
 #### Restrictions:
-- If `Maximum` is set to 1, the file will replace the [`FILEPICKER`](./Filepicker) button.
-- The final file if a `Maximum` is set will always replace the filepicker button.
-- You should never bind to the value of FILEPICKER as it can crash the application if it is very large or being evaluated.
+- You should never use an `evaluation` or `event` the `value` of [`FILE`](./File) as it is not performant to parse an entire base64 string.
+- In order to include the file in a FORM, a hidden [`INPUT`](./Input) bound to the [`FILE`](./File) value should be used.
 
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
