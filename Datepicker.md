@@ -72,7 +72,6 @@ A [`DATEPICKER`] that is opened.
 	<CENTER>
 		<DATEPICKER id="dt1" clear="true" type="datetime"/>
 		<TEXT value="{dt1}"/>
-		<BUTTON onclick="fire('dt1')" label="Open Picker" />
 	</CENTER>        
 </FML>
 ```
