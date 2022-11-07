@@ -8,10 +8,12 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Datepicker Attributes](#datepicker-attributes)
+- [Functional Attributes](#functional-attributes)
+- [Style Attributes](#style-attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
+				- [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -65,10 +67,10 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 
 ```xml
 <FML>
-<CENTER>
-        <DATEPICKER id="d1" clear="true" type="datetime"/>
-	<TEXT value="{d1}"/>
-</CENTER>        
+	<CENTER>
+			<DATEPICKER id="d1" clear="true" type="datetime"/>
+		<TEXT value="{d1}"/>
+	</CENTER>        
 </FML>
 ```
 ###### (*fig. a*)
@@ -78,7 +80,10 @@ A [`DATEPICKER`] that is opened.
 ###### (*img. a*)
 
 ![Timepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/DATEPICKER-figb.png)
-###### (*img. a*)
+###### (*img. b*)
+
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/datepicker-example1.xml?title=Datepicker&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
