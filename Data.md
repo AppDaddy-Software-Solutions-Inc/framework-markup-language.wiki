@@ -9,7 +9,6 @@ The `DATA` datasource widget can be used standalone to store static data. I can 
     - [Ideals:](#ideals)
 - [Examples](#examples)
   - [Example #1](#example-1)
-  - [!logo [See it in Action](https://fml.dev/#/assets/templates/examples/data-example1.xml?title=Data&nbsp;Example1)](#-see-it-in-action)
   - [Example #2](#example-2)
 ## Usage
 The `DATA` datasource widget is used to extract a set or subset of data from its parent datasource and transform that data through the use of the [`TRANSFORM`](./TRANSFORM) widget. Data can also be aggregated based on the `type` attribute.
@@ -91,7 +90,7 @@ The following snippet demonstrates a static `DATA` element used to store informa
     <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
 </COLUMN>
 ```
-### ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/data-example1.xml?title=Data&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/data-example1.xml?title=Data&nbsp;Example1)
 
 ### Example #2
 
