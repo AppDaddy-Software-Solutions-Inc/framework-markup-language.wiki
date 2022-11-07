@@ -39,14 +39,16 @@ The [`GESTURE`](./Gesture) widget creates a interactable wrapper around a widget
 
 ```xml
 <FML>
-    <GESTURE onswipeleft="toast('Swiped Left');" onswiperight="toast('Swiped Right');" onswipeup="toast('Swiped Up');" onswipedown="toast('Swiped Down');" >
-        <BOX height="300" width="300" center="true" color="amber" layout="column">
-            <ICON icon="swipe" size="190" />
-            <TEXT size="64">
-                Swipe
-            </TEXT>
-        </BOX>
-    </GESTURE>
+    <CENTER>
+        <GESTURE onswipeleft="toast('Swiped Left');" onswiperight="toast('Swiped Right');" onswipeup="toast('Swiped Up');" onswipedown="toast('Swiped Down');" >
+            <BOX height="300" width="300" center="true" color="amber" layout="column">
+                <ICON icon="swipe" size="190" />
+                <TEXT size="64">
+                    Swipe
+                </TEXT>
+            </BOX>
+        </GESTURE>
+    </CENTER>
 </FML>
 ```
 
