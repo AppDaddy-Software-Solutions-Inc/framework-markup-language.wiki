@@ -4,7 +4,7 @@
 ### Predefined colors
 
 ![Predefined Colors](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/COLORS-figA.png)
-
+| | | | | |
 | ------------- | - | - | - | - |
 | red | redaccent | | teal | tealaccent |
 | pink | pinkaccent | | green | greenaccent |
