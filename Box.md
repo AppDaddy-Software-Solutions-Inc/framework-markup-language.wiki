@@ -14,7 +14,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 - [Decoration Attributes](#decoration-attributes)
 				- [** `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
 - [Examples](#examples)
-				- [(*a basic box with a border*)](#a-basic-box-with-a-border)
+				- [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 - [Examples](#examples)
@@ -78,12 +78,14 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 ## Examples
 
-###### (*a basic box with a border*)
+###### (*a basic box with a elevation*)
 ```xml
 <FML>
-    <BOX color="lightblue" width="50%" height="50%" center="true" border="all" radius="10">
-       <TEXT value="Hello World!"/>
-    </BOX>
+    <CENTER>
+        <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
+           <TEXT bold="true" style="h3" color="blue" value="BOX"/>
+        </BOX>
+    </CENTER>
 </FML>
 ```
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/box-example1.xml?title=Box&nbsp;Example1)
