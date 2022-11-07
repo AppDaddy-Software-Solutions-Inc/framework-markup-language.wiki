@@ -33,22 +33,24 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 
 ## Examples
 
+###### (*fig. a*)
 An XML example of an [`ICON`](./Icon) centered with a [`BOX`](./Box).
 
 ```xml
 <FML>
-    <BOX width="600" height="300" elevation="10" color="blue">
+    <BOX width="300" height="500" elevation="10" color="blue">
         <CENTER>
             <ICON icon="lens" color="red"/>
         </CENTER>
     </BOX>
 </FML>
 ```
-###### (*fig. a*)
 
-![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CENTER-figa.png)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/center-example1.xml?title=Center&nbsp;Example1)
 
 ###### (*img. a*)
+![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CENTER-figa.png)
+
 
 ## Other Widgets You May Find Useful:
 - [Location](./Location)
