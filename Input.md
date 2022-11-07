@@ -19,11 +19,10 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 - Allow a user to interact with and enter keyboard data.
 
 #### Ideals:
-- Useful to set unique values in a form
+- Set unique values in a form.
 - Useful in a standard template when there are fewer than 10 form fields and a [`POST`](./Post) can be manually defined.
 
 #### Restrictions:
-- The to bind to or set attributes of a input you must initialize the attribute.
 - A [SELECT](./Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
 
 ## Functional Attributes
@@ -33,8 +32,9 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | value | string | null | The current value of the input field | |
 | default | string | n/a | A default value to give the input field if value is null | |
 | hint  | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
-| type | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
-| mask | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
+| onchange | event | null | The string of events executed on value change. | |
+| onfocuslost | event | null | The string of events executed when focus is lost. | |
+
 
 
 ## FormField Attributes
@@ -49,16 +49,18 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | errortext | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
 
 
+
 ## Entry Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | allow | string | All | regex characters to allow | |
 | deny | string | None | regex characters to block | |
-| mask | string | null | # denote any characters, 0 denotes numeric. | |
-| ~~capitalization~~ | string | string/text | other types: numeric, integer, boolean | | * in development
-| ~~type~~ | string | string/text | other types: numeric, integer, boolean | | * in development
+| type | string | null | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int', 'expire'. | |
+| mask | string | null | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
 | keyboardinput | string | next | *mobile* keyboard input action (next, done, go, search, send) | |
 | keyboardtype | string | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
+| clear | bool | false | If the clear button is shown. | |
+| length | int | null | The max length in characters allowed. | |
 
 
 ## Style Attributes
@@ -67,16 +69,16 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | width | int | 200/width of parent | width of the input field | |
 | size | int | 16 | Input font size | |
 | bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
-| textcolor | string | Theme | Input font color  ="enabled, disabled, hint, error" | |
-| ~~style~~ | string | n/a | Input style | |
-| ~~weight~~ | int | n/a | Input Weight | |
-| ~~lines~~ | int | 1 | Number of lines the input can run  | |
+| textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
+| radius | int | 2 | The radius of the border. | |
+| lines | int | 1 | Number of lines the input can run  | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
 | clear | bool | false | Show the clear field button | |
 | icon | string | n/a | Icon to prefix the input with | |
 | border | string | null | "outline", "none", null | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | halign | string | start | alignment of input  (start/end/center) | |
+| padding | int | 2 | The padding around the characters in the field. | |
 
 ## Examples
 
