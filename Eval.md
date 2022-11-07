@@ -82,42 +82,42 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 
 ## Examples
 
+###### (*fig. a*)
+An `eval` returning a color string based on a variables value. 
 ```xml
 <VAR id="isred" value="true"/>
 <TEXT color="={isred}?red:green" label="amired"/>
 ```
-###### (*fig. a*)
-An `eval` returning a color string based on a variables value. 
 
-```xml
-<DATAROW id="datarow" color="=mod({datarow.index}, 2)==0?#0AFF0000:#0A0000FF"/>
-```
 ###### (*fig. b*)
-An `eval()` setting a [DATAROW] widgets color to alternating based on the modulus of the index. 
+An `eval()` setting a [TABLEROW](./Table#tr-table-row-widget-attributes) widgets color to alternating based on the modulus of the index. 
+```xml
+<TABLEROW id="datarow" color="=mod({datarow.index}, 2)==0?#0AFF0000:#0A0000FF"/>
+```
 
+###### (*fig. c*)
+Round and return the value 123.40. 
 ```xml
 <TEXT value="=round(123.4, 2, true))" />
 ```
-###### (*fig. c*)
-Round and return the value 123.40. 
 
-```xml
-<TEMPLATE>
-<VAR id="inputvalue" value="Hello"/>
-<TEXT color="=contains({inputvalue}, He)?green:red" label="Succeeded?"/>
-</TEMPLATE>
-```
 ###### (*fig. d*)
 An `eval` setting the texts color to green using `contains()` if the input variable contains 'He'. 
-
 ```xml
-<TEMPLATE>
-<VAR id="inputvalue" value="HelloThereHi"/>
-<TEXT color="black" label="=substring('{inputvalue}', 5, 10)"/>
-</TEMPLATE>
+<FML>
+	<VAR id="inputvalue" value="Hello"/>
+	<TEXT color="=contains({inputvalue}, He)?green:red" label="Succeeded?"/>
+</FML>
 ```
+
 ###### (*fig. e*)
 An `eval` with a `substring()` returning the word 'There'. 
+```xml
+<FML>
+	<VAR id="inputvalue" value="HelloThereHi"/>
+	<TEXT color="black" label="=substring('{inputvalue}', 5, 10)"/>
+</FML>
+```
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
