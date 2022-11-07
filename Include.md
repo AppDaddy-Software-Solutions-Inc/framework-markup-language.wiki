@@ -27,25 +27,63 @@ The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into
 
 
 #### Restrictions:
-- Widgets within INCLUDE should ideally not try to bind to widgets outside of itself, apart from using the url to pass in bindings.
-- An INCLUDE should be treated as if its file was written within the template it is included in.
-- INCLUDE should never use the same url twice within a template, unless NO id's are present within the file.
+- Widgets within INCLUDE should ideally not try to bind to widgets outside of itself, apart from using the `url` to pass in bindings.
+- An [`INCLUDE`](./Include) should be treated as if its file was written within the template it is included in.
+- [`INCLUDE`](./Include) should never use the same `url` twice within a template, unless NO `id`'s are present within the file.
+- The [`INLCUDE`](./Include) document should always be wrapped in `<FML>` tags on the outermost level.
 
 ## INCLUDE Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the widget used for databinding. It is inherited from the base ['WIDGET']||
 | url | bool   | true   | The visibility of the widget.||
-| ignore | bool   | true   | If the widget is included. Is not mutable once the template is loaded.||
+| exclude | bool   | false | If the widget is excluded. Is not mutable once the template is loaded.||
 
 ## Examples
 
-An XML example of a [`INCLUDE`](./Include).
+An XML example of a [`INCLUDE`](./Include) being used to include color bindings.
  
 ###### (*fig. a*)
 ```xml
 <FML>
-      
+      <INCLUDE url="resources/templates/colors.xml" />
+</FML>
+
+<!--The included file-->
+<FML>
+    <VAR id="tcol"      value="#109FE9" />
+    <VAR id="stcol"     value="#C6C9CF" />
+    <VAR id="hcol"      value="#3F4347" />
+    <VAR id="tcol"      value="#5dae6e" />
+    <VAR id="stcol"     value="#29533a" />
+    <VAR id="hcol"      value="#3F4347" />
+</FML>
+```
+
+An XML example of a [`INCLUDE`](./Include) being used to include a visual header.
+ 
+###### (*fig. b*)
+```xml
+<FML>
+      <INCLUDE url="resources/templates/header.xml?email=info@fml.dev" />
+</FML>
+
+<!--The included file-->
+ <FML>
+	<FOOTER height="35" >
+		<BOX color="white" width="100%" height="100%"/>
+		<POSITIONED right="20" top="0">
+			<IMAGE url="resources/images/Rocketfunds.svg"  height="30" opacity="0.5"/>
+		</POSITIONED>
+		<POSITIONED left="10" bottom="9">
+			<ROW expand="false">
+				<TEXT style="caption" size="12" value="For assistance email" />
+				<BOX width="5" height="0"/>
+				<TEXT style="button" size="12" value="{email}" color="green" />
+			</ROW>
+		</POSITIONED>
+
+	</FOOTER>
 </FML>
 ```
 ###### (*img. a*)
@@ -53,6 +91,6 @@ An XML example of a [`INCLUDE`](./Include).
 
 
 ## Other Widgets You May Find Useful:
-- [Button](./Button)
-- [Datasources](./Datasources)
+- [BUTTON](./Button)
+- [VAR](./Var)
 
