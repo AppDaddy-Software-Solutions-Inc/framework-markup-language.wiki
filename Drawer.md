@@ -6,11 +6,11 @@ The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-	- [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
+  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 Drawer allows for more widget real-estate without leaving, permanently obstructing or growing the templates visible area. This can be really powerful for storing widgets that may not relate directly to the main content but need a way to be accessed easily. 
@@ -84,6 +84,9 @@ This Drawer playground lets you get a feel for how drawers work because they are
 </FML>
 ```
 ![Drawer](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/drawers.gif)
+
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/drawer-example1.xml?title=Drawer&nbsp;Example1)
 
 ### Other Widget(s) You May Find Useful:
 - [Events](./Event)
