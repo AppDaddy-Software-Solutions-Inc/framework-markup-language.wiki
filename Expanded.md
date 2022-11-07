@@ -79,7 +79,6 @@ Any
 ```
 Visual comparison of above example with and without `EXPANDED` [(*img. 1*)](#img-1)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/expanded-example1.xml?title=Expanded&nbsp;Example1)
 
 #### Space by `flex` Ratio
 ###### (*fig. 2*)
@@ -107,8 +106,6 @@ Visual comparison of above example with and without `EXPANDED` [(*img. 1*)](#img
 ```
 Visual breakdown of above example with `flex` 1/2/1:4 [(*img. 2*)](#img-2)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/expanded-example2.xml?title=Expanded&nbsp;Example2)
-
 #### Fill Remaining Space
 ###### (*fig. 3*)
 You can also utilize `EXPANDED` to fill remaining space in a row, in the below example we only wrap the `ROW` child so that it expands as much as it can, pushing the children on either side to achieve a visually similar effect to a parent `ROW` with `halign="spacebetween"`. 
@@ -131,7 +128,6 @@ You can also utilize `EXPANDED` to fill remaining space in a row, in the below e
 ```
 Visual example of using expanded to fill empty space in a row [(*img. 3*)](#img-3)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/expanded-example3.xml?title=Expanded&nbsp;Example3)
 
 ### Visualizations
 
@@ -147,6 +143,8 @@ You can compare this to the above image example [(*fig. 1*)](#fig-1) with a 1/1/
 ###### (*img. 3*)
 Template: [(*fig. 3*)](#fig-3)
 ![EXPANDED to fill row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/EXPANDED-FIG3.png)
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/expanded-example1.xml?title=Expanded&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [`ROW`](./Row) 
