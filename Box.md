@@ -6,6 +6,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
+- [Demo](#demo)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
@@ -19,6 +20,8 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 - [Examples](#examples)
 	
+## Demo
+[🔗 Box Demo](https://fml.dev/#/assets/templates/demo/treenav.xml?demo=Box)
 
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
