@@ -83,7 +83,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 <FML>
     <CENTER>
         <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
-           <TEXT bold="true" style="h3" color="blue" value="BOX"/>
+           <TEXT bold="true" style="h3" color="blue" value="&lt;BOX&gt;"/>
         </BOX>
     </CENTER>
 </FML>
