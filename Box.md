@@ -6,7 +6,6 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-- [Demo](#demo)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
@@ -19,9 +18,6 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 - [Examples](#examples)
-	
-## Demo
-[🔗 Box Demo](https://fml.dev/#/assets/templates/demo/treenav.xml?demo=Box)
 
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
@@ -82,14 +78,15 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 ## Examples
 
+###### (*a basic box with a border*)
 ```xml
 <FML>
-    <BOX color="blue" width="50%" height="50%" center="true" border="all" radius="10">
+    <BOX color="lightblue" width="50%" height="50%" center="true" border="all" radius="10">
        <TEXT value="Hello World!"/>
     </BOX>
 </FML>
 ```
-###### (*a basic box with a border*)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/box-example1.xml?title=Box&nbsp;Example1)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
