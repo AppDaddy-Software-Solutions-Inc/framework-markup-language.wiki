@@ -12,8 +12,6 @@ The [`HTML`](./HTML) widget renders HTML5 and CSS as native flutter widgets, as 
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -81,6 +79,7 @@ An XML example of a [`HTML`](./HTML).
 ###### (*img. a*)
 ![HTML Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/HTML-figa.png)
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/html-example1.xml?title=Html&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Button](./Button)
