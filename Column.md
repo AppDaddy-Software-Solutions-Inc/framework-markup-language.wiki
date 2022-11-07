@@ -8,9 +8,8 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Data Attributes](#data-attributes)
-- [Layout Attributes](#layout-attributes)
-- [Secondary Attributes](#secondary-attributes)
+- [Attributes](#attributes)
+- [Alignment Attributes](#alignment-attributes)
 - [Examples](#examples)
         - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
@@ -52,6 +51,7 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
 
+###### (*a basic column with an alignment*)
 ```xml
 <FML>
     <COL valign="between">
@@ -62,7 +62,8 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
     </COL>
 </FML>
 ```
-###### (*a basic column with an alignment*)
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/column-example1.xml?title=Column&nbsp;Example1)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
