@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FORM`](./Form) widget wraps its children in a specialized container that allows postbrokers to interact with its children and contains unique attributes.
+The [`FORM`](./Form) widget wraps its children in a specialized container that allows [`POST`](./Post) to interact with it's children. [`FORM`](./Form) adds additional behaviors to `FormField` children as well as automatically builds a [`POST`](./Post) `body` using the `FormField`'s `id`s and `value`s.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -20,27 +20,28 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 - To designate a postable area.
 
 #### Ideals:
-- When an template has items that need to be saved or posted to a `POSTBOKER`.
+- When an template has items that need to be saved or posted to a [`POST`](./Post).
 
 #### Restrictions:
-- [FORM] must be called by its ID if there are multiple forms on one template.
-- The `dirty` property is set automatically when a field tied to a postbroker is edited. This can also be manipulated manually.
+- [`FORM`](./Form) must be called by its `id` if there are multiple forms on one template.
+- The `dirty` property is set automatically when a field tied to the form is edited. This can also be manipulated manually.
+- A [`FORM`](./Form) can only be turned into a posting body by using the `complete()` event.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id  | string   | null   | The Id of the form used for databinding.  | . |
-| Type | string  | 'false'  | The type of form being used.| |
-| Mandatory | bool  | false  | If this form will pop an alert if not filled.| |
-| Gps | bool  | false  | Submits a users gps location with the form if enabled.| |
-| Oncomplete | string/Event  | null  | Shows a scrollbar over the scroller.| |
-| Onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
-| Showexception | bool  | true  | If the system alert will pop on an exception.| |
+| id  | string   | null   | The Id of the form used for databinding.  | . |
+| type | string  | 'false'  | The type of form being used.| |
+| mandatory | bool  | false  | If this form will pop an alert if not filled.| |
+| gps | bool  | false  | Submits a users gps location with the form if enabled.| |
+| oncomplete | string/Event  | null  | Shows a scrollbar over the scroller.| |
+| onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
+| showexception | bool  | true  | If the system alert will pop on an exception.| |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Dirty  | bool   | false   | If the form is marked as dirty by its fields. Can be set and observed manually by using {id.dirty}.  | . |
+| dirty  | bool   | false   | If the form is marked as dirty by its fields. Can be set and observed manually by using {id.dirty}.  | . |
 
 ## Examples
 
