@@ -18,7 +18,7 @@ The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in bot
   - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`GRID`](./Grid) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns.
+The [`GRID`](./Grid) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns. `GRID` will automatically create more vertical space with a scroller if the combined height of the items is larger than the available height.
 
 #### Ideals:
 - `GRID` should be used for laying out 7+ items on a trivial screen size, otherwise consider one or both of a Row/Column
@@ -98,8 +98,6 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/grid-example1.xml?title=Grid&nbsp;Example1)
-
 ###### (*img. a*)
 ![GRID w/ Datasource](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/GRID-FIGA.png)
 
@@ -109,6 +107,8 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ###### (*img. c*)
 ![GRID w/ Datasource](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/GRID-FIGC.png)
 
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/grid-example1.xml?title=Grid&nbsp;Example1)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
