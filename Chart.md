@@ -187,6 +187,8 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES name="Pie Series 1" type="pie" data="DB1" x="{data.x2}" y="{data.y2}" label="${data.y2}" />
 </CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example1.xml?title=Chart&nbsp;Example1)
+
 -----
 
 ### Line Series Examples
@@ -200,6 +202,8 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES id="ls3" name="Line Series 3" type="line" data="DB1" x="{data.x2}" y="={data.y} - 1" color="={data.y} &lt; {data.y2} ? 'red' : 'white'" showline="false" radius="3.5"/>
 </CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example2.xml?title=Chart&nbsp;Example2)
+
 -----
 
 ### Bar Series Examples
@@ -213,6 +217,8 @@ You can also bind to the selected series id with the data field key: `series` ex
 		<SERIES id="s1" name="Bar Series 1" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y}" color="lightblue" />
 	</CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example3.xml?title=Chart&nbsp;Example3)
+
 -----
 
 #### Combination Bar Series
@@ -225,6 +231,8 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES id="ls1" name="Line Series 1" type="line" data="DB1" x="={data.x} - 1" y="{data.y2}" color="red" stroke="2" showarea="true" showpoints="false" />
 </CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example4.xml?title=Chart&nbsp;Example4)
+
 -----
 
 #### Grouped Bar Series
@@ -237,6 +245,8 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES id="s2" name="Bar Series 2" group="1" type="bar" data="DB1" x="{data.x3}" y="{data.y2}" color="blue" />
 </CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example5.xml?title=Chart&nbsp;Example5)
+
 -----
 
 #### Stacked Bar Series
@@ -249,6 +259,8 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES id="s2" name="Bar Series 2" stack="1" type="bar" data="DB1" x="{data.x2}" y="{data.y2}" color="blue" label="{data.y2}" labeled="true" />
 </CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example6.xml?title=Chart&nbsp;Example6)
+
 -----
 
 #### Grouped & Stacked Bar Series
@@ -265,6 +277,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES stack="2" group="4" name="Bar Series 6" type="bar" data="DB1" x="{data.x}" y="{data.y2}" color="lightgreen" stroke="1" />
 </CHART>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/chart-example7.xml?title=Chart&nbsp;Example7)
 
 ## Other Widgets You May Find Useful:
 - [XAXIS/YAXIS](#Axis-Attributes)
