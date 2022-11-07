@@ -70,8 +70,9 @@ A [`DATEPICKER`] that is opened.
 ```xml
 <FML>
 	<CENTER>
-			<DATEPICKER id="d1" clear="true" type="datetime"/>
-		<TEXT value="{d1}"/>
+		<DATEPICKER id="dt1" clear="true" type="datetime"/>
+		<TEXT value="{dt1}"/>
+		<BUTTON onclick="fire('dt1')" label="Open Picker" />
 	</CENTER>        
 </FML>
 ```
