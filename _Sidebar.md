@@ -41,7 +41,7 @@
 - **[TOOLTIP](./Tooltip)**
 
 ### Display Widgets
-- **[ANIMATE](./Animation)**
+- **[ANIMATION](./Animation)**
 - **[BUSY](./Busy)**
 - **[HTML](./HTML)**
 - **[ICON](./Icon)**
