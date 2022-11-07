@@ -70,8 +70,7 @@ A [`DATEPICKER`] that is opened.
 ```xml
 <FML>
 	<CENTER>
-		<DATEPICKER id="dt1" clear="true" type="datetime"/>
-		<TEXT value="{dt1}"/>
+		<DATEPICKER id="dt1" type="datetime"/>
 	</CENTER>        
 </FML>
 ```
