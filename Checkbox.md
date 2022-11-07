@@ -113,6 +113,8 @@ A `CHECKBOX` populated by a [`DATA`](./Datasources#Data) Datasource
 </FML>
 ```
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/checkbox-example1.xml?title=Checkbox&nbsp;Example1)
+
 ---
 
 ## Other Widgets You May Find Useful:
