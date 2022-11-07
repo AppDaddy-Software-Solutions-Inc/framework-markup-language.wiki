@@ -6,7 +6,6 @@ The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-- [Demo](#demo)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -14,10 +13,11 @@ The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
   - [Transition Types](#transition-types)
   - [Transition Curves](#transition-curves)
 - [Examples](#examples)
+- [!logo [See it in Action](https://fml.dev/#/assets/templates/examples/animation-example1.xml?title=Animation&nbsp;Example1)](#-see-it-in-action)
   - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
-## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/demo/treenav.xml?demo=Animation)
+<!-- ## Demo
+[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
 
 ## Usage
 Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled?);`) or `autoplay=true`, they can improve the user experience and enhance the design.
@@ -161,6 +161,8 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
     </SCROLLER>
 </FML>
 ```
+## ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/animation-example1.xml?title=Animation&nbsp;Example1)
+
 ![Animation](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/animation.gif)
 
 ### Other Widget(s) You May Find Useful:
