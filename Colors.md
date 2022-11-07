@@ -14,10 +14,10 @@
 | blue | blueaccent | | amber | amberaccent |
 | lightblue | lightblueaccent | | orange | orangeaccent |
 | cyan | cyanaccent | | deeporange | deeporangeaccent |
-| black | white | | grey | blur* |
-| brown | bluegrey | | | transparent  |
+| black | white | | grey | bluegrey |
+| brown | transparent | | blur | *see below |
 
-*Special interaction with [Box](./Box), it creates a near transparent layer that blurs the layer behind (otherwise it produces white with 10% opacity).
+> *Special interaction with [BOX](./Box), it creates a near transparent layer that blurs the layer behind (otherwise it produces white with 10% opacity).
 
 ### Hex Colors
 You can also define colors by hex value
