@@ -37,7 +37,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 | statuscode      | string | null  | Returns the http status code. |
 | httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
-## Example
+## Example #1
 
 ```xml
 <PUT id="P1" url="api/users/update">
@@ -52,6 +52,27 @@ The `GET` widget is used to return a data package to be used and bound to within
 <INPUT id="PHONE" text="Enter User Phone"/>
 <BUTTON text="Submit" onclick="P1.Fire()"/>
 ```
+
+## Example #2
+
+```xml
+<PUT id="P1" url="api/users/update">
+    <HEADERS>
+      <HEADER key="content-type" value="application/json"/>
+    </HEADERS>
+    <BODY>
+    <![CDATA[
+       {"USER" : "key": "{KEY}", "phone" : "{PHONE}"}
+    ]]>
+    </BODY>
+</PUT>
+
+<INPUT id="KEY" text="Enter User Key"/>
+<INPUT id="PHONE" text="Enter User Phone"/>
+<BUTTON text="Submit" onclick="P1.Fire()"/>
+```
+
+
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
 - [GET](./GET)
