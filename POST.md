@@ -151,4 +151,4 @@ and the following body is sent to api/users.
 ## Other Widgets You May Find Useful:
 - [GET](./GET)
 - [DELETE](./DELETE)
-- [POST](./POST)
+- [PUT](./PUT)
