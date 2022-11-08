@@ -30,6 +30,11 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 | online          | bool   | true      |  If connected to the internet, the transaction executes immediately in the foreground while the user waits for it to complete. | 
 | offline         | bool   | true      |  If offline="true" the transaction will be written to the persistent `HIVE` cache and executed at a future date by the [`POSTMASTER`](./POSTMASTER) service ni the background. This executes immediately if connected to the internet, otherwise, it executes as soon as the device comes back into view of the web. |
 
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Fires the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
