@@ -17,12 +17,12 @@ The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interact
 The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
 
 #### Ideals:
-- 1
-- 2
+- To allow the user to take a single or multiple images.
+- To read and capture `ocr`, `barcode`, `face` or other [`DETECTOR`] data.
 
 #### Restrictions: 
-- 1
-- 2
+- The widget must be in a visible area on the stack. If Fullscreen is desired, it must be a direct child of [`TEMPLATE`](./Template) at the top position of the [`STACK`](./Stack)
+- Like [`FILE`](./file), [`CAMERA`](./Camera) should not do an eval or event on its value, only straight bindings as parsing the base64 string is not efficient.
 
 #### Parent: 
 Any
@@ -43,39 +43,32 @@ Any
 
 ###### (*Camera Template*)
 ```xml
-<FML>
-	<VAR id="istaking" value="true"/>
-    <COL center="true" height="100%">
-        <BUTTON label="Open Camera" onclick="camwindow.open()" type="outlined" />
-        <PAD all="20">
-            <TEXT visible="=!noe({camera.data.name})">
-                name: {camera.data.name}, type: {camera.data.type}, ext: {camera.data.extension}, size: {camera.data.size} 
-            </TEXT>
-        </PAD>
-        <SCROLLER height="400">
-            <TEXT size="8">
-                <!-- ```{camera.data.file}``` -->
-            </TEXT>
-        </SCROLLER>
-    </COL>
-    <MODAL id="camwindow">
-        <CENTER visible="true">
-            <STACK>
-                <BOX width="100%" height="100%" color="black"/>
-                <CAMERA controls="false" enabled="true" id="camera" width="100%" height="100%" oninitialized="istaking.set(false)" onsuccess="post.start();" onfail="set('returnerror', 'We were unable to access your camera, please enter your details or try again.');back();">
-                    <CENTER>
-                        <BUSY id="busy" visible="false" width="100%" height="100%"/>
-                    </CENTER>
-                </CAMERA>
-                <COL halign="center">
-                    <BUTTON type="elevated" color="white" enabled="=!{istaking}" onclick="set('istaking', 'true');set('busy.visible', 'true');wait('50ms');camera.snapshot();camera.stop();wait('500ms');set('busy.visible', 'false');camwindow.close();">
-                        <ICON icon="photo_camera_outlined" /> <TEXT bold="true" color="#333333" label="Take Photo"></TEXT>
-                    </BUTTON>
-                </COL>
-            </STACK>
-        </CENTER>
-    </MODAL>
+     <FML>
+	<!--CAMERA-->
+	<COL halign="center">
+
+		<BUTTON onclick="c1.set(true,'visible');c1.stop();">
+			<BOX expand="false" border="all" bordercolor="=!noe({c1.data.file}) ? green : 'red'" pad="20">
+				<ICON icon="camera" visible="=noe({c1.data.file})"/>
+				<IMAGE url="{c1.data.file}" visible="=!noe({c1.data.file})"/>
+			</BOX>
+		</BUTTON>
+
+		<TEXT value="Image captured, tap to retake" color="grey" visible="=!noe({c1.data.file})"/>
+	</COL>
+	<INPUT id="F20060" visible="false" post="true" value="={c1.data.file}"/>
+        <!--CAMERA MUST be in the outer most level of the stack to appear full screen-->
+	<CAMERA id="c1" visible="false" onsuccess="c1.set(false, 'visible');c1.stop();" onfail="toast('Camera error, please retry')" enabled="{c1.visible}">
+		<POS right="0">
+			<BUTTON onclick="c1.set(false, 'visible');c1.stop();">
+				<ICON icon="close" color="white"/>
+			</BUTTON>
+		</POS>
+	</CAMERA>
+
 </FML>
+</FML>
+
 ```
 
 ###### (*Camera*)
