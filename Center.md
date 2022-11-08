@@ -53,6 +53,10 @@ An XML example of an [`ICON`](./Icon) centered with a [`BOX`](./Box).
 
 
 ## Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Datasources](./Datasources)
+- [Layout Basics](./Layout-Basics)
+- [BOX](./Box)
+- [COLUMN](./Column)
+- [ROW](./Row)
+- [STACK](./Stack)
+
 
