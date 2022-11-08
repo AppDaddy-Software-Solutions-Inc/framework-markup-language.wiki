@@ -68,6 +68,8 @@ Theis example demonstrates sending a single content-type header and authorizatio
 
 ## Examples
 
+###### Example #1
+
 ```xml
 <GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
 
@@ -76,11 +78,8 @@ Theis example demonstrates sending a single content-type header and authorizatio
 <TEXT label="{UserData.gender}"/>
 
 ```
-###### (*fig. a*)
+###### *fig. a*
 A `GET` with text bound to the data packet fields(#figb).   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/Datasource-figa.png)
-###### (*img. a*)
 
 ```xml
 <USERS>
