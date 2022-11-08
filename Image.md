@@ -75,7 +75,7 @@ Graphic result of different `fit` attribute values
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-example2.xml?title=Image&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-example2.xml?title=Image&nbsp;Example2)
 
 ![Image Rotation](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/image-rotate.gif)
 

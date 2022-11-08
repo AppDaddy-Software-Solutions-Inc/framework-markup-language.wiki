@@ -8,6 +8,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
 - [Functional Attributes](#functional-attributes)
+- [FormField Attributes](#formfield-attributes)
 - [Entry Attributes](#entry-attributes)
 - [Style Attributes](#style-attributes)
 - [Examples](#examples)
@@ -82,18 +83,20 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 
 ## Examples
 
+###### (*fig. a*)
+3 inputs using the various attributes and showing the error state. 
 ```xml
 <FML>
     <INPUT id="mobile" mask="### ### ####" allow="0-9" width="70%" radius="99" value="" hint="Mobile Number no area code" keyboardtype="number" />
     <INPUT id="mobiletype" type="phone" width="70%" radius="99" hint="Mobile Number autodetect"/>
     <INPUT id="Password" type="password" width="70%" radius="99" hint="Password type"/>
 </FML>
-```
-###### (*fig. a*)
-3 inputs using the various attributes and showing the error state.  
+``` 
 
-![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/INPUT-figa.png)
 ###### (*img. a*)
+![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/INPUT-figa.png)
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/input-example1.xml?title=Input&nbsp;Example1)
 
 ### Other Pages You May Find Useful:
 - [`ALARM`](./Alarm)
