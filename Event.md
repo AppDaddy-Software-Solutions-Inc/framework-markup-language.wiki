@@ -55,11 +55,7 @@ To manipulate custom behavior and data dynamically within the system.
 | &lt;id>.trigger()  || Triggers the 'TRIGGER' widget.  | . |
 | &lt;id>.animate(enabled)  | bool  | Animates the widget. | all |
 | &lt;id>.copy()  | bool  | Copies the value of the widget to clipboard. | all |
-|||||
-|(F) quit('id', 'value')  | string |   null   | . |
-|(F) zoom('zoom')  | string   | zooms a certain amount around the coordinate given | all |
-|(F) &lt;id>.scroll()  | string   | scrolls to a certain widget if within the scroll widget. | all |
-|(F) &lt;id>.toggle('attribute')  | string   | Toggles the boolean value of the given attribute. | all |
+
 
 
 ## Examples
