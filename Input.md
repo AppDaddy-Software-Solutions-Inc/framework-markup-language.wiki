@@ -87,9 +87,11 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 3 inputs using the various attributes and showing the error state. 
 ```xml
 <FML>
-    <INPUT id="mobile" mask="### ### ####" allow="0-9" width="70%" radius="99" value="" hint="Mobile Number no area code" keyboardtype="number" />
-    <INPUT id="mobiletype" type="phone" width="70%" radius="99" hint="Mobile Number autodetect"/>
-    <INPUT id="Password" type="password" width="70%" radius="99" hint="Password type"/>
+    <BOX center="true">
+        <INPUT id="mobile" mask="### ### ####" allow="0-9" width="70%" maxwidth="300" radius="99" value="" hint="Mobile Number no area code" keyboardtype="number" />
+        <INPUT id="mobiletype" type="phone" width="70%" maxwidth="300" radius="99" hint="Mobile Number autodetect"/>
+        <INPUT id="Password" type="password" width="70%" maxwidth="300" radius="99" hint="Password type"/>
+    </BOX>
 </FML>
 ``` 
 
