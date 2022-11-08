@@ -37,6 +37,35 @@ The `GET` widget is used to return a data package to be used and bound to within
 | statuscode      | string | null  | Returns the http status code. |
 | httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
+## Headers
+
+The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
+
+* age = '0';
+* content-encoding= 'utf8';
+* content-type = "application/xml";
+* authorization = [`JWT TOKEN`](./Authentication#Create-a-JWT-Server-Side)
+
+If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
+
+###### Example #1 
+
+This example demonsstartes how to omit all headers
+
+```xml
+<HEADERS/>
+```
+###### Example #2 
+
+Theis example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
+
+```xml
+<HEADERS>
+  <HEADER id="content-type" value="application/json"/>
+  <HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
+</HEADERS>
+```
+
 ## Example #1
 
 ```xml
