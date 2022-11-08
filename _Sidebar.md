@@ -122,7 +122,7 @@
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
 
-### Configuration Documents
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Configuration Documents
 - **[CONFIG](./Config)**
 - **[THEME](./Theme)**
 
