@@ -18,7 +18,7 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. |
 | url             | string | null     | The url the data is sent to. |
-| type            | string   | null   | replace, lifo, fifo, append, prepend, Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
+| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | body            | string    | null   | The outer wrapper of the posting document |
 | maxrecords      | int    | 10000   | The maximum number of data rows |
 | tti             | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
