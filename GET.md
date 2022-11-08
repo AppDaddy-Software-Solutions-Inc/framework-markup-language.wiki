@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `GET` datasource widget is used to retrive data from an external HTTP data source via a standard HTTP GET method. The widget is envoked when the templte is opened unless autoexecute is set to false.  Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
+The `GET` datasource widget is used to retrieve data from an external HTTP data source using the standard HTTP GET method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `GET' widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically when the [`TEMPLATE'](./TEMPLATE) is first opened. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `GET` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Data can be returned as JSON or XML (default).
 
 ## Usage
 The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
