@@ -41,6 +41,11 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
 | autoplay | bool  | false  | Start animation on page load | |
 
+## Methods
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| start() ||| Plays the animation. Envoked in any event strinf using &lt;id>.play() where &lt;id> | |
+
 ### Transition Types
 `rotate`
 `fade`
