@@ -11,6 +11,7 @@ The `MENU` widget displays a responsive full screen tiled menu.
 - [Ideals:](#ideals)
 - [Restrictions](#restrictions)
 - [Examples](#examples)
+- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ### Menu Attributes
 
@@ -55,4 +56,13 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 </FML>
 ```
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/menu-example1.xml?title=Menu&nbsp;Example1)
+
+### Other Widgets You May Find Useful
+- [Datasources](./Datasources)
+- [`COLUMN`](./COLUMN)  
+- [`ROW`](./Row)
+- [`LIST`](./List)  
+- [`LINK`](./Link)  
+- [`BUTTON`](./Button)  
 
