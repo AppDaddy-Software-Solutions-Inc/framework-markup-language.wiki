@@ -27,6 +27,8 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 | tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
+| online          | bool   | true      |  If connected to the internet, the transaction executes immediately in the foreground while the user waits for it to complete | 
+| offline         | bool   | true      |  If offline="true" and the application is currently not connected to the internet, the body of the `POST' will be written to the persistent `HIVE` cache and later posted in the background by the [`POSTMASTER`](./POSTMASTER) once the device comes back into view of the web  |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
