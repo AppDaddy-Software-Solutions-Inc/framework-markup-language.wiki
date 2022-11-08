@@ -37,6 +37,17 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 | statuscode      | string | null  | Returns the http status code. |
 | httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
+## HEADERS
+
+The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
+
+* max-age = '0';
+* content-encdoing = 'utf8';
+* content-type = "application/xml";
+* authorization = [`JWT TOKEN`]();
+
+If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
+
 ## Examples
 
 ```xml
