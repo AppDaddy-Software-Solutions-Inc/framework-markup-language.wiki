@@ -93,7 +93,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
+- [Layout Basics](./Layout-Basics)
 - [ROW](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW)
 - [COLUMN](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN)
 - [STACK](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/STACK)
-
