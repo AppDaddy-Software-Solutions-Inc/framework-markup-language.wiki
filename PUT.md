@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `PUT` datasource widget is used to post data to an external HTTP data source using the standard HTTP PUT method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `PUT` widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `PUT` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is returned from the call. Data can be returned as JSON or XML (default).
+The `PUT` datasource widget is used to post data to an external HTTP data source using the standard HTTP PUT method. The widget is executed by using the  [`&lt;id&gt;.start`](./Event#Event-Types) event where &lt;id&gt; is the id of the `PUT` widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `PUT` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is returned from the call. Data can be returned as JSON or XML (default).
 
 ## Usage
 The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
