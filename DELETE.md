@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `DELETE` datasource widget sends a standard HTTP DELETE to an external url. The widget is executed by using its the  [`id.start`](./Event#Event-Types) event where <id> is the id of the widget and/or by setting autoexecute="true". If autoexecute="true", the widget fires automatically whenever its url changes.  Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `DELETE` widgets can have multiple [`TRANSFORM`](./Transform) widgets to filter returned by the call. Data returned must be valid JSON or XML.
+The `DELETE` datasource widget is used to post data to an external HTTP data source using the standard HTTP DELETE method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `DELETE' widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `DELETE` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Data can be returned as JSON or XML (default).
 
 ## Usage
 The `DELETE` widget is used to send an HTTP DELETE message to the specified url. DATES calls can return data that can be bound using curly braces {}.  
