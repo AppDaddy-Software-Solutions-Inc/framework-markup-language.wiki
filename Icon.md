@@ -5,10 +5,12 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#data-attributes)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes](#attributes)
 - [Examples](#examples)
+        - [(*fig. a*)](#fig-a)
+        - [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -34,11 +36,11 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 
 ```xml
 <FML>
-<CENTER>
-    <BUTTON onclick="toast('Make me Do something')">
-        <ICON icon="save" color="blue"/>
-    </BUTTON>
-</CENTER>
+    <CENTER>
+        <BUTTON onclick="toast('Make me Do something')">
+            <ICON icon="save" color="blue"/>
+        </BUTTON>
+    </CENTER>
 </FML>
 ```
 ###### (*fig. a*)
