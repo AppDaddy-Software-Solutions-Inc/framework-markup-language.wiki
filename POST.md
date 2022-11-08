@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `POST` datasource widget is used to post data to an external HTTP data source using the standard HTTP POST method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `POST' widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `POST` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively return data from a query. Data can be returned as JSON or XML (default).
+The `POST` datasource widget is used to post data to an external HTTP data source using the standard HTTP POST method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `POST' widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `POST` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively data that is returned from the call. Data can be returned as JSON or XML (default).
 
 ## Usage
 The `POST` widget is used to automatically build a posting body within A [`FORM`] using id's, or manually inside of the framework if a `body` is specified. `POST`, like `GET`, will also create a response body that is bindable.
