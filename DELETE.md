@@ -34,6 +34,8 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | start() || Fires the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
