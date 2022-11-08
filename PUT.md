@@ -66,7 +66,9 @@ Theis example demonstrates sending a single content-type header and authorizatio
 </HEADERS>
 ```
 
-## Example #1
+## Examples
+
+###### Example #1
 
 ```xml
 <PUT id="P1" url="api/users/update">
@@ -82,7 +84,7 @@ Theis example demonstrates sending a single content-type header and authorizatio
 <BUTTON text="Submit" onclick="P1.start()"/>
 ```
 
-## Example #2
+###### Example #2
 
 ```xml
 <PUT id="P2" url="api/users/update">
