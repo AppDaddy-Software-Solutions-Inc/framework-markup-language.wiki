@@ -50,13 +50,13 @@ The `GET` widget is used to return a data package to be used and bound to within
 
 <INPUT id="KEY" text="Enter User Key"/>
 <INPUT id="PHONE" text="Enter User Phone"/>
-<BUTTON text="Submit" onclick="P1.Fire()"/>
+<BUTTON text="Submit" onclick="P1.start()"/>
 ```
 
 ## Example #2
 
 ```xml
-<PUT id="P1" url="api/users/update">
+<PUT id="P2" url="api/users/update">
     <HEADERS>
       <HEADER key="content-type" value="application/json"/>
     </HEADERS>
@@ -69,7 +69,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 
 <INPUT id="KEY" text="Enter User Key"/>
 <INPUT id="PHONE" text="Enter User Phone"/>
-<BUTTON text="Submit" onclick="P1.Fire()"/>
+<BUTTON text="Submit" onclick="P2.start()"/>
 ```
 
 
