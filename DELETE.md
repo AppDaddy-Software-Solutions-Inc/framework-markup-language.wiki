@@ -41,12 +41,27 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 
 The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
 
-* max-age = '0';
-* content-encdoing = 'utf8';
+* age = '0';
+* content-encoding= 'utf8';
 * content-type = "application/xml";
-* authorization = [`JWT TOKEN`]();
+* authorization = [`JWT TOKEN`](/.Authentication#Create-a-JWT-Server-Side)
 
 If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
+
+## Example #1 (No Headers)
+
+```xml
+<HEADERS/>
+```
+
+## Example #2 (content type and authorization headers using current Json Web Token)
+
+```xml
+<HEADERS>
+  <HEADER id="content-type" value="application/json"/>
+  <HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
+</HEADERS>
+```
 
 ## Examples
 
