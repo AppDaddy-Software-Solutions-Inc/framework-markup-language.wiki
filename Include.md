@@ -27,7 +27,7 @@ The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into
 
 
 #### Restrictions:
-- Widgets within INCLUDE should ideally not try to bind to widgets outside of itself, apart from using the `url` to pass in bindings.
+- Widgets within [`INCLUDE`](./Include) should ideally not try to bind to widgets outside of itself, apart from using the `url` to pass in bindings.
 - An [`INCLUDE`](./Include) should be treated as if its file was written within the template it is included in.
 - [`INCLUDE`](./Include) should never use the same `url` twice within a template, unless NO `id`'s are present within the file.
 - The [`INLCUDE`](./Include) document should always be wrapped in `<FML>` tags on the outermost level.
@@ -51,9 +51,6 @@ An XML example of a [`INCLUDE`](./Include) being used to include color bindings.
 
 <!--The included file-->
 <FML>
-    <VAR id="tcol"      value="#109FE9" />
-    <VAR id="stcol"     value="#C6C9CF" />
-    <VAR id="hcol"      value="#3F4347" />
     <VAR id="tcol"      value="#5dae6e" />
     <VAR id="stcol"     value="#29533a" />
     <VAR id="hcol"      value="#3F4347" />
