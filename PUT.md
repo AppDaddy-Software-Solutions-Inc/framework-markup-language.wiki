@@ -16,20 +16,22 @@ The `GET` widget is used to return a data package to be used and bound to within
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
-| url           | string | null   | The url the data is retrieved from. | ✔ |
-| format     | string | xml | The format the expected data will be in. Currently only supports xml. |
-| root          | string   | transparent    |   The root tag that the broker will look in for your xml fields. This can be a nested field  |
+| url             | string | null     | The url the data is sent to. | ✔ |
+| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
+| body            | string    | null   | The outer wrapper of the posting document |
+| maxrecords      | int    | 10000   | The maximum number of data rows |
+| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
 | autoexecute         | bool   | true      |   If the widget will fire when initially opening the template page.  |
 | autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
 | ttl         | int(s,m,h)   | 0s       |   The time that the Datasources data will be held in the cache. Saves requery and data.  |
 | tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
-| onsuccess         | string/Event   | null       |  The string of events the Datasource will execute upon a successful query.  |
-| onfail         | string/Event   | null       |   The string of events the Datasource will execute upon a failed query.  |
-| showexception         | bool | 'true'       |   The option to show error code popups.  |
+| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
+| onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
+| rowcount        | int    | 0 | The number of records in the data bindable |
 | status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
 | statusmessage   | string | null  | Returns a status message (usually from the response on an exception ). |
 | statuscode      | string | null  | Returns the http status code. |
