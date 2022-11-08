@@ -116,10 +116,15 @@
 - **[GPS](./GPS)**
 - **[NFC](./NFC)**
 - **[BEACON](./Beacon)**
+- **[ZEBRA](./Zebra)**
 ### Media Detector Datasources
 - **[BARCODE](./Barcode)**
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
+
+### Configuration Documents
+- **[CONFIG](./Config)**
+- **[THEME](./Theme)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
