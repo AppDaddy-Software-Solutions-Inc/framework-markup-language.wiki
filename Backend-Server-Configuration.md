@@ -81,3 +81,4 @@ Example config for `fml.dev`
 
 ### Documentation you may find useful
 [Authentication](./Authentication)
+[Template](./Template)
