@@ -91,7 +91,7 @@
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE/VAR](./Variable)**
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Datasources
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Data
 - **[Overview](./Datasources)**
 ### Static Datasources
 - **[DATA](./Data)**
