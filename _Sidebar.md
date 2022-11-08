@@ -7,7 +7,6 @@
 - [Offline Use](./Offline)
 - [PostMaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
-- [Logs](./Logs)
 - [Evaluate](./Eval)
 - [Server Configuration](./Backend-server-configuration)
 - [Theme](./Theme)
@@ -89,7 +88,8 @@
 ### Utility Widgets
 - **[INCLUDE](./Include)**
 - **[TRIGGER](./Trigger)**
-- **[VARIABLE/VAR](./Variable)**
+- **[VARIABLE](./Variable)**
+- **[LOG](./Log)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Data
 - **[Overview](./Datasources)**
