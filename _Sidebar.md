@@ -116,7 +116,6 @@
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
 ### Data Manipulation
-- **[Overview](./Datasources)**
 - **[TRANSFORM](./Datasources#Transforms)**
   - **[CALC](./Datasources#Calc)**
   - **[FILTER](./Datasources#Filter)**
