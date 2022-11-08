@@ -44,7 +44,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 ## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Plays the animation. Envoked in any [`EVENT`](./EVENTS) string using &lt;id>.play() | |
+| start() || Plays the animation. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.play() | |
 
 ### Transition Types
 `rotate`
