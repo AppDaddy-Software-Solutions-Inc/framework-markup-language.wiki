@@ -88,6 +88,8 @@
 
 ![halign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row-alignment.png)
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/layout-basics-example1.xml?title=Layout&nbsp;Basics&nbsp;Example1)
+
 #### Column layout `valign` alignment:
 
 ```xml
