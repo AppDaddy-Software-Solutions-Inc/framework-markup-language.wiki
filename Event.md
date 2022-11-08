@@ -33,10 +33,10 @@ To manipulate custom behavior and data dynamically within the system.
 | &lt;id>.save(complete)  | bool   | saves the form locally or to the api if possible. If no id is given, it will save the first form found walking up the widget tree.| 'id' |
 | &lt;id>.complete()  | string   | completes a form, table, list or grid.  If no id is given, it will complete() the first widget found walking up the widget tree. | n/a |
 | export('format', raw)  | string, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
-| showlog('format')  | string  | exports the error log to a file of the given format (default HTML). Formats include HTML and CSV | |
+| showlog('format', withHistory)  | string, bool  | exports the error log to a file of the given format as html (default) or csv. withHistory="true" returns all history othersise just the session log is returned.| |
 | showtemplate()  | | exports the current template to a file | |
 | showdebug()  | | displays the debug option menu | |
-| showlog('format')  | string  | exports the error log to a file of the given format (default HTML). Formats include HTML and CSV | |
+| clearlog()  | | clears the error log | |
 | scroll('Direction', Pixels)  | string, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
 | back()  | string   |  pops the current page off the navigation stack  | n/a |
 | refresh()  | string   | refreshes the current page, for data refresh use `id.start()` | n/a |
