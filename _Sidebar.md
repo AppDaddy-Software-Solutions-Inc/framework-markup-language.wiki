@@ -10,6 +10,7 @@
 - [Evaluate](./Eval)
 - [Server Configuration](./Backend-server-configuration)
 - [Theme](./Theme)
+- [Layout Basics](./Layout-Basics)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting & Syntax
 - [Databinding](./Databinding-Basics)
