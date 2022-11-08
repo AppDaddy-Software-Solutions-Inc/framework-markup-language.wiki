@@ -4,7 +4,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Flutter Markup Language is kept up to date with Flutter Releases as well as converted to Dart's nullsafe language feature as of version 0.9.51, built using Flutter version 3.3.3.
 
-For a more in depth description, [**`Visit The About Page`**](./About)!
+For a more in depth description, [**`Visit The Getting Started Guide`**](./Getting-Started-Guide)!
 
 ```NOTE: This documentation is **NOT** compatible with versions older than ENGINE 1.0.0 beta - Dec 1 2021. For documentation on an older or forked versions, please refer to its respective wiki.```
 

@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/assets/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/assets/images/wiki-faq.png) [Faq's](./FAQ)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Foundation & Setup
-- [Getting Started Guide](./About)
+- [Getting Started Guide](./Getting-Started-Guide)
 - [Templates](./Template)
 - [Authentication](./Authentication)
 - [Offline Use](./Offline)
