@@ -34,22 +34,23 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 
 ## Examples
 
+###### (*fig. a*)
+An [`ICON`](./Icon) inside of a [`BUTTON`](./Button). 
 ```xml
 <FML>
     <CENTER>
-        <BUTTON onclick="toast('Make me Do something')">
+        <BUTTON onclick="toast('Saved')">
             <ICON icon="save" color="blue"/>
         </BUTTON>
     </CENTER>
 </FML>
-```
-###### (*fig. a*)
-An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).   
+```  
 
-![Icon Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 ###### (*img. a*)
+![Icon Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ICON-figa.png)
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/icon-example1.xml?title=Icon&nbsp;Example1)
 ## Other Widgets You May Find Useful:
-- [`IMAGE`](./Image)
 - [`BUTTON`](./Button)
+- [`TOOLTIP`](./Tooltip)
 
