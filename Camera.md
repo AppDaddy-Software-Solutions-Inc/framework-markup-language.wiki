@@ -41,9 +41,9 @@ Any
 
 ## Examples
 
-###### (*Camera Template*)
+###### (*Camera With and IMAGE and INPUT to post and display*)
 ```xml
-     <FML>
+<FML>
 	<!--CAMERA-->
 	<COL halign="center">
 
@@ -65,39 +65,15 @@ Any
 			</BUTTON>
 		</POS>
 	</CAMERA>
-
-</FML>
 </FML>
 
 ```
 
 ###### (*Camera*)
-![Camera in Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/camera.png)
+![Camera tied to an image and link](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CAMERA-figa.png)
 
-###### (*QR Reader Template*)
-```xml
-<FML>
-    <COL center="true" height="100%">
-        <BUTTON label="Open QR Reader" onclick="qrcamwindow.open()" type="outlined" />
-        <PAD all="20">
-    </COL>
-    <MODAL id="qrcamwindow" width="300" height="400">
-        <STACK>
-            <CAMERA id="qrcam" controls="false" invert="true" cropx="20" cropy="70" cropwidth="260" cropheight="260" enabled="true" width="300" height="400">
-                <DETECTOR id="QRCODE" type="barcode" />
-            </CAMERA>
-            <POS left="20" top="70">
-                <BOX height="260" width="260" border="all" borderwidth="2" bordercolor="black" radius="4" />
-            </POS>
-            <POS left="20" top="70">
-                <BOX height="260" width="260" border="all" borderwidth="1" bordercolor="yellow" radius="4" />
-            </POS>
-        </STACK>
-    </MODAL>
-</FML>
-```
 ###### (*QR Code Reader*)
-![QR Code Reader in Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/qrcamera.png)
+![Camera interface](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CAMERA-figb.png)
 
 
 ### Other Widgets You May Find Useful
