@@ -83,11 +83,14 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ## Examples
 
 ```xml
-
-
+<FML>
+    <INPUT id="mobile" mask="### ### ####" allow="0-9" width="70%" radius="99" value="" hint="Mobile Number no area code" keyboardtype="number" />
+    <INPUT id="mobiletype" type="phone" width="70%" radius="99" hint="Mobile Number autodetect"/>
+    <INPUT id="Password" type="password" width="70%" radius="99" hint="Password type"/>
+</FML>
 ```
 ###### (*fig. a*)
-12 different inputs using an assortment of `INPUT` `attributes` to test visually and interactively how each works.  
+3 inputs using the various attributes and showing the error state.  
 
 ![INPUT Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/INPUT-figa.png)
 ###### (*img. a*)
