@@ -27,7 +27,6 @@ The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into
 
 
 #### Restrictions:
-- Widgets within [`INCLUDE`](./Include) should ideally not try to bind to widgets outside of itself, apart from using the `url` to pass in bindings.
 - An [`INCLUDE`](./Include) should be treated as if its file was written within the template it is included in.
 - [`INCLUDE`](./Include) should never use the same `url` twice within a template, unless NO `id`'s are present within the file.
 - The [`INLCUDE`](./Include) document should always be wrapped in `<FML>` tags on the outermost level.
@@ -70,7 +69,7 @@ An XML example of a [`INCLUDE`](./Include) being used to include a visual header
 	<FOOTER height="35" >
 		<BOX color="white" width="100%" height="100%"/>
 		<POSITIONED right="20" top="0">
-			<IMAGE url="resources/images/Rocketfunds.svg"  height="30" opacity="0.5"/>
+			<IMAGE url="resources/images/fml.svg"  height="30" opacity="0.5"/>
 		</POSITIONED>
 		<POSITIONED left="10" bottom="9">
 			<ROW expand="false">
