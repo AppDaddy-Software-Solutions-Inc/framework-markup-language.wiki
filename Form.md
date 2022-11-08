@@ -17,7 +17,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To designate a postable area.
+- To designate an area that FormField features are needed, such as automatic posting body generation, `dirty` flags, and `error` notification.
 
 #### Ideals:
 - When an template has items that need to be saved or posted to a [`POST`](./Post).
