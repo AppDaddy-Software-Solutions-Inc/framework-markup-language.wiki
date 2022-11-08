@@ -91,13 +91,8 @@
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE/VAR](./Variable)**
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Datasources
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Data
 - **[Overview](./Datasources)**
-- **[TRANSFORM](./Datasources#Transforms)**
-  - **[CALC](./Datasources#Calc)**
-  - **[FILTER](./Datasources#Filter)**
-  - **[PIVOT](./Datasources#Pivot)**
-  - **[SORT](./Datasources#Sort)**
 ### Static Datasources
 - **[DATA](./Data)**
 ### HTTP Datasources
@@ -120,6 +115,12 @@
 - **[BARCODE](./Barcode)**
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
+### Data Manipulation
+- **[TRANSFORM](./Datasources#Transforms)**
+  - **[CALC](./Datasources#Calc)**
+  - **[FILTER](./Datasources#Filter)**
+  - **[PIVOT](./Datasources#Pivot)**
+  - **[SORT](./Datasources#Sort)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
