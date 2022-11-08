@@ -143,6 +143,3 @@ This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's ch
         </DATA>
     </GET>
 ```
-Events
-Name	Type	Description
-clear()		Clears the databroker. Envoked in any [EVENT](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/EVENT) string using <id>.clear()
