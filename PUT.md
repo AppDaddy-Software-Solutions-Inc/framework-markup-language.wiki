@@ -28,7 +28,7 @@ The `GET` widget is used to return a data package to be used and bound to within
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 | online          | bool   | true      |  If connected to the internet, the transaction executes immediately in the foreground while the user waits for it to complete | 
-| offline         | bool   | true      |  If offline="true" and the application is currently not connected to the internet, the body of the `POST' will be written to the persistent `HIVE` cache and later posted in the background by the [`POSTMASTER`](./POSTMASTER) once the device comes back into view of the web  |
+| offline         | bool   | true      |  If offline="true" the body of the `POST` will be written to the persistent `HIVE` cache and later in the background by the [`POSTMASTER`](./POSTMASTER) service once the device comes back into view of the web. |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -110,3 +110,4 @@ Theis example demonstrates sending a single content-type header and authorizatio
 - [DELETE](./DELETE)
 - [GET](./GET)
 - [POST](./POST)
+- [Running Offline](./OFFLINE)
