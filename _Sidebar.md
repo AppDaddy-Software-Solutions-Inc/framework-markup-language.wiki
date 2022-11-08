@@ -12,16 +12,14 @@
 - [Server Configuration](./Backend-server-configuration)
 - [Theme](./Theme)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Data Binding
-- [Overview](./Databinding-Basics)
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting and Syntax
+- [Databinding](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
 - [Dot Notation](./DotNotation)
-- [System Bindables](./DotNotation#SystemVariables)
-- [Themes](./Theme)
-
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Events
 - [Events](./Event)
 - [Evaluation](./Eval)
+- [System Bindables](./DotNotation#SystemVariables)
+- [Themes](./Theme)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
 ### Interactive Widgets
