@@ -47,35 +47,13 @@ Anywhere the user needs to choose a file.
 ## Examples
 
 ```xml
-<TEMPLATE>
-<FORM id="form">
-<POSTBROKER id="save" url="/api/document/load">
-   <BODY>
-      <FILES>
-         <FILE>{filepicker.value}</FILE>
-         <FILE>{filepicker.value:1}</FILE>
-         <FILE>{filepicker.value:2}</FILE>
-         <table_key>334</table_key>
-         <document_type_key>15</document_type_key>
-         <table_name>TICKET</table_name>
-      </FILES>
-   </BODY>
-</POSTBROKER>
-   <COLUMN>
-      <BUTTON label="Save" onclick="complete('form')"/>
-      <CARD>
-         <FILEPICKER id="filepicker" post="true" maxiumum="3"/>
-      </CARD>
-    </COLUMN>
-</FORM>
 
-</TEMPLATE>
 ```
 
-An example of [`FILEPICKER`](./Filepicker) with 3 files tied to a postbroker.
+An example of [`FILEPICKER`](./Filepicker) tied to a postbroker.
 ###### (*fig. a*)
 
-![Filepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/ATTACHMENT-figa.png)
+![Filepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FILE-figa.png)
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
