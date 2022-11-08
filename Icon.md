@@ -40,7 +40,7 @@ An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).
 <FML>
     <CENTER>
         <BUTTON onclick="toast('Saved')">
-            <ICON icon="save" color="blue"/>
+            <ICON icon="save" color="blue" size="64"/>
         </BUTTON>
     </CENTER>
 </FML>
