@@ -50,7 +50,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
    <FML>
    
 	<POST id="post" onsuccess="toast('Check Saved', '5');back();" url="api/posttestdata" root="Row"/>
-	<GET id="formdata" autoexecute="=!noe({FORM_KEY_PASSED})" url="api/gettestdata"/>
+	<GET id="formdata" url="api/gettestdata"/>
 	
 	<FORM post="post" id="form">
 
@@ -85,6 +85,10 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 ```
 ###### (*fig. a*)
 An example of a form that can both save and retrieve data.
+
+###### (*Form*)
+![Simple FORM example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FORM-figa.png)
+
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
