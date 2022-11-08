@@ -49,12 +49,16 @@ The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
 
 If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
 
-#### Example #1 (No Headers)
+###### Example #1 
+
+This example demonsstartes how to omit all headers
 
 ```xml
 <HEADERS/>
 ```
-#### Example #2 (content type and authorization headers using current Json Web Token)
+###### Example #2 
+
+Theis example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
 
 ```xml
 <HEADERS>
@@ -66,7 +70,7 @@ If the `<HEADERS>` element is specified, the defaults headers are omitted and re
 
 ## Examples
 
-###### (*example #1*)
+###### Example #1
 
 This example demonstrates a simple posting to an endpoint using the data collected from the INPUT values prior to hitting the SUBMIT button. 
 
