@@ -42,9 +42,9 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 | autoplay | bool  | false  | Start animation on page load | |
 
 ## Methods
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| start() ||| Plays the animation. Envoked in any event strinf using &lt;id>.play() where &lt;id> | |
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Plays the animation. Envoked in any [`EVENT`](./EVENTS) string using &lt;id>.play() | |
 
 ### Transition Types
 `rotate`
