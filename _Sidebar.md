@@ -10,6 +10,7 @@
 - [Logs](./Logs)
 - [Evaluate](./Eval)
 - [Server Configuration](./Backend-server-configuration)
+- [Theme](./Theme)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Data Binding
 - [Overview](./Databinding-Basics)
@@ -121,10 +122,6 @@
 - **[BARCODE](./Barcode)**
 - **[BIOMETRIC](./Biometric)**
 - **[OCR](./OCR)**
-
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Configuration Documents
-- **[CONFIG](./Config)**
-- **[THEME](./Theme)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
