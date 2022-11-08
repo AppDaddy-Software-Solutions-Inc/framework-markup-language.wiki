@@ -45,47 +45,46 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 
 ## Examples
 
-```xml
 
-<FORM id="form" oncomplete="alert('info','Save Success')" Datasource="user" showexception="false">
-	<POSTBROKER id="save" url="/api/user/update" type="1" root="USER" showexception="false"/>	
-		<PAGE>
-				<PADDING all="20">
-					<INPUT id="user_first_name" hint= " First Name" value="{user.user_first_name}" post="true"/>
-				</PADDING>
-				<PADDING all="20">
-					<INPUT id="user_last_name" hint=" Last name" value="{user.user_last_name}" post="true"/>
-				</PADDING>
-				<PADDING all="20">
-					<INPUT id="user_display_name" hint=" Display Name" value="{user.user_display_name}" post="true"/>
-				</PADDING>
-		</PAGE>
+```xml
+   <FML>
+   
+	<POST id="post" onsuccess="toast('Check Saved', '5');back();" url="api/posttestdata" root="Row"/>
+	<GET id="formdata" autoexecute="=!noe({FORM_KEY_PASSED})" url="api/gettestdata"/>
+	
+	<FORM post="post" id="form">
+
+		<COL>
+		
+		<TEXT label="Amount" size="16" weight="bold"/>
+		<ROW left="15" valign="center" visible="{F20014:0}">
+		
+			<SLIDER id="FIELD2" color="blue" minimum="0" maximum="3" divisions="3" value="={formdata.data.FIELD2} ?? 0" width="300" range="false"/>
+			<BOX bordercolor="={FIELD2} == 0 ? 'green' : {FIELD2} == 1 ? 'yellow' : {FIELD2} == 2 ? 'orange' : {FIELD2} == 3 ? 'red' : 'black'" center="true" borderwidth="2" border="all" radius="25" width="40" height="40">
+				<TEXT value="{FIELD2}" size="25"/>
+			</BOX>
+
+		</ROW>
+		
+		<CHECK id="FIELD3" value="{formdata.data.FIELD3}">
+			<OPTION  value="false" label="N/A"/>
+		</CHECK>
+		
+		<BOX height="30"/>
+		
+		<BUTTON onclick="complete();" radius="8">
+			<BOX halign="center" elevation="4" valign="center" width="43%" height="50" color="#162066">
+				<ROW halign="center" valign="center" height="100%">
+					<Text label="Save" bold="true" color="white" size="17"/>
+				</ROW>
+			</BOX>
+		</BUTTON>
+		</COL>
 	</FORM>
+</FML>
 ```
 ###### (*fig. a*)
-A [`FORM`] with fields and an alert when the form completes.   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FORM-figa.png)
-###### (*img. a*)
-
-```xml
-<POSITIONED right="0" bottom="-5">
-	<ROW>
-	<STACK>
-	<BUTTON onclick="complete()" color="transparent" enabled="{form.dirty}">
-	     <TOOLTIP text="save page">
-		 <ICON icon="save" color="eval('{form.dirty}'=='true'?'white':'grey')"/>
-	     </TOOLTIP>
-	</BUTTON>
-	</STACK>
-	<BUTTON onclick="set('form.dirty', 'false');fire('user', 'true');" color="transparent">
-             <ICON icon="refresh" color="white"/>
-        </BUTTON>
-	</ROW>
-</POSITIONED>
-```
-###### (*fig. b*)
-An example of checking and setting the `dirty` property on a form and firing the broker to refresh the data.
+An example of a form that can both save and retrieve data.
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
