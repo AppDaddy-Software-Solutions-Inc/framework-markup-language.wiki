@@ -430,5 +430,5 @@ brightness| "light" / "dark"
 </details>
 
 ### Documentation you may find useful
-[Colors](./Colors)
-[Server Configuration](./Backend-server-configuration)
+- [Colors](./Colors)
+- [Server Configuration](./Backend-server-configuration)
