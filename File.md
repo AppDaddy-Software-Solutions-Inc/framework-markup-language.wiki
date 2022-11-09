@@ -36,12 +36,6 @@ Anywhere the user needs to choose a file.
 | post       | bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | minimum       | int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
 | maximum      | int   | null   | The maximum amount of files the [`FILEPICKER`] will accept. |
-| width      | int   | 50   | The width of the tile. |
-| height  | int   | 50   | The height of the tile. |
-| icon | Icon | upload_file | Filepicker button icon |
-| color  | Color | Theme.primary | Color of the icon |
-| onchange | string | n/a | declares events to be called on change | |
-| buttonmode | bool | false | Stops the selected file from replacing the icon thumbnail when selected. Will only work if `maximum="1"`. | |
 | isempty | bool | true | Returns true if the list is empty. | |
 
 ## Examples
