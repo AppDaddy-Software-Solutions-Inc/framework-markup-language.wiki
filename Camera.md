@@ -18,7 +18,7 @@ The [`CAMERA`](./Camera) is used to get image data from a user's device, it outp
 
 #### Ideals:
 - To allow the user to take a single or multiple images.
-- To read and capture `ocr`, `barcode`, `face` or other [`DETECTOR`] data.
+- To read and capture `ocr`, `barcode`, `face` or other [`DETECTOR`](./Detector) data.
 
 #### Restrictions: 
 - The widget must be in a visible area on the stack. If Fullscreen is desired, it must be a direct child of [`TEMPLATE`](./Template) at the top position of the [`STACK`](./Stack)
@@ -37,7 +37,13 @@ Any
 | onfail | string | n/a | [Event](./Event) string to execute on fail | |
 | oninitialized | string | n/a | [Event](./Event) string to execute on initialization | |
 
-> Camera also contains the base [Datasource](./Datasources) attributes as well as the viewable widget attributes like width, height, visible etc.
+
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Starts the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the cameras image data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Examples
 
