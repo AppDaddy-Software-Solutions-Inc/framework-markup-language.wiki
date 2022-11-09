@@ -4,7 +4,7 @@
 - Install cocoapods $
 > sudo gem install cocoapods
 - Clone git to a _lowercase letters, single word_ folder. eg `applecore`
-- Open Android Studio and ensure settings are ste to mobile
+- Open Android Studio/VSCode and ensure system.dart is set to mobile
 - If you have any changes commit them to a disposable branch
 - Go to your folder `applecore` > ios > Open the *.xcworkspace with Xcode. eg `Runner.xcworkspace` with Xcode
 - In Xcode click the `Runner` xcodeproj
