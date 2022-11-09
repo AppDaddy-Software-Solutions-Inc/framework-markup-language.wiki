@@ -60,3 +60,6 @@ So weighing the options:
 </FML>
 ```
 ![Modal](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/modal.gif)
+
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/modal-example1.xml?title=Modal&nbsp;Example1)
