@@ -61,26 +61,18 @@ This Drawer playground lets you get a feel for how drawers work because they are
         </BOX>
     </DRAWER>
 
-    <POS top="={SYSTEM.screenheight}/2 - 60">
-        <ROW width="100%" center="true">
-            <BUTTON onclick="open('topd')"><ICON icon="keyboard_double_arrow_down" /></BUTTON>
-        </ROW>
+    <POS top="={SYSTEM.screenheight}/2 - 90" left="={SYSTEM.screenwidth}/2 - 30">
+        <BUTTON onclick="open('topd')"><ICON icon="keyboard_double_arrow_down" /></BUTTON>
     </POS>
-    <POS bottom="={SYSTEM.screenheight}/2 - 60">
-        <ROW width="100%" center="true">
-            <BUTTON onclick="open('bottomd')"><ICON icon="keyboard_double_arrow_up" /></BUTTON>
-        </ROW>
+    <POS top="={SYSTEM.screenheight}/2 + 30" left="={SYSTEM.screenwidth}/2 - 30">
+        <BUTTON onclick="open('bottomd')"><ICON icon="keyboard_double_arrow_up" /></BUTTON>
     </POS>
-    <POS left="={SYSTEM.screenwidth}/2 - 60">
-        <COL height="100%" valign="center">
-            <BUTTON onclick="open('leftd')"><ICON icon="keyboard_double_arrow_right" /></BUTTON>
-        </COL>
+    <POS left="={SYSTEM.screenwidth}/2 - 90" top="={SYSTEM.screenheight}/2 - 30">
+        <BUTTON onclick="open('leftd')"><ICON icon="keyboard_double_arrow_right" /></BUTTON>
     </POS>
-    <POS right="={SYSTEM.screenwidth}/2 - 60">
-        <COL height="100%" center="true">
-            <BUTTON onclick="open('rightd')"><ICON icon="keyboard_double_arrow_left" /></BUTTON>
-        </COL>
-    </POS>
+    <POS left="={SYSTEM.screenwidth}/2 + 30" top="={SYSTEM.screenheight}/2 - 30">
+        <BUTTON onclick="open('rightd')"><ICON icon="keyboard_double_arrow_left" /></BUTTON>
+    </POS> 
 </FML>
 ```
 ![Drawer](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/drawers.gif)
