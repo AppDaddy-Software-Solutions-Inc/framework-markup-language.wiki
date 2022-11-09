@@ -6,14 +6,14 @@ The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into
 
 - [Overview](#overview)
 - [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
 - [INCLUDE Attributes](#include-attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. b*)](#img-b)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
+				- [(*fig. b*)](#fig-b)
+				- [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -45,7 +45,13 @@ An XML example of a [`INCLUDE`](./Include) being used to include color bindings.
 ###### (*fig. a*)
 ```xml
 <FML>
-      <INCLUDE url="resources/templates/colors.xml" />
+	<INCLUDE url="templates/colors.xml" />
+
+    <BOX center="true" color="{stcol}">
+        <BOX height="50%" width="50%" radius="20" color="{tcol}" center="true">
+            <TEXT style="h6" color="{hcol}" value="_Colors Included_" />
+        </BOX>
+    </BOX>
 </FML>
 
 <!--The included file-->
@@ -55,10 +61,13 @@ An XML example of a [`INCLUDE`](./Include) being used to include color bindings.
     <VAR id="hcol"      value="#3F4347" />
 </FML>
 ```
+###### (*img. a*)
+![INCLUDE Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/include.png)
 
-An XML example of a [`INCLUDE`](./Include) being used to include a visual header.
- 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/include-example1.xml?title=Include&nbsp;Example1)
+
 ###### (*fig. b*)
+An XML example of a [`INCLUDE`](./Include) being used to include a visual footer.
 ```xml
 <FML>
       <INCLUDE url="resources/templates/header.xml?email=info@fml.dev" />
@@ -82,7 +91,7 @@ An XML example of a [`INCLUDE`](./Include) being used to include a visual header
 	</FOOTER>
 </FML>
 ```
-###### (*img. a*)
+###### (*img. b*)
 ![INCLUDE Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/INCLUDE-figa.png)
 
 
