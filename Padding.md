@@ -48,6 +48,8 @@ To create space around or within widgets and reduce crowding
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/padding.png)
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/padding-example1.xml?title=Padding&nbsp;Example1)
+
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
 - [`COLUMN`](./Column)
