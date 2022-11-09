@@ -38,7 +38,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 | mode | string | 'gui' | The display format of the datepicker popup. Can be `gui`, `input`, or (to choose the start display with the user option to switch) `bothgui`, `bothinput`.  |
 | format  | string | 'y/M/d' 'H:m' 'y/M/d H:m' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
 | newest | string | ''  | The newest date available when picking from the calendar. |
-| oldest | string | ''  | The oldest date available when pikcing from the calendar. |
+| oldest | string | ''  | The oldest date available when picking from the calendar. |
 
 
 ##FormField Attributes

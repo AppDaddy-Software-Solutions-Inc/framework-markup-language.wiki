@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-[`EXPANDED`](./Expanded) when used within a [`ROW`](./Row), [`COLUMN`](./Column), or [`BOX`](./Box) using the respective `layout` of row or column, expands its unsized children to fill and share the remaining space within the parent widget based on its flex factor.
+[`EXPANDED`](./Expanded) when used within a [`ROW`](./Row), [`COLUMN`](./Column), or [`BOX`](./Box) using the respective `layout` of row or column, expands its non sized children to fill and share the remaining space within the parent widget based on its flex factor.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)

@@ -29,7 +29,7 @@ The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into
 #### Restrictions:
 - An [`INCLUDE`](./Include) should be treated as if its file was written within the template it is included in.
 - [`INCLUDE`](./Include) should never use the same `url` twice within a template, unless NO `id`'s are present within the file.
-- The [`INLCUDE`](./Include) document should always be wrapped in `<FML>` tags on the outermost level.
+- The [`INCLUDE`](./Include) document should always be wrapped in `<FML>` tags on the outermost level.
 
 ## INCLUDE Attributes
 | Name            | Type   | Default | Description | Req      |

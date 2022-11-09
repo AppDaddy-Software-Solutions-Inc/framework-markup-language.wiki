@@ -86,7 +86,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 An `eval` returning a color string based on a variables value. 
 ```xml
 <VAR id="isred" value="true"/>
-<TEXT color="={isred}?red:green" label="amired"/>
+<TEXT color="={isred}?red:green" label="Am I Red?"/>
 ```
 
 ###### (*fig. b*)

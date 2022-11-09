@@ -10,6 +10,7 @@ The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
+- [Events](#events)
   - [Transition Types](#transition-types)
   - [Transition Curves](#transition-curves)
 - [Examples](#examples)
@@ -44,7 +45,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Plays the animation. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| start() || Plays the animation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
 
 ### Transition Types
 `rotate`

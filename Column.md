@@ -20,7 +20,7 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 #### Ideals:
 - For vertical layout and spacing of widgets.
 - To use valign your column must have a parent with a size that it can expand to.
-- You can use the [`EXPAND`](./Expand) widget to allow unsized children to fill any remaining space in the column.
+- You can use the [`EXPAND`](./Expand) widget to allow non sized children to fill any remaining space in the column.
 
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
