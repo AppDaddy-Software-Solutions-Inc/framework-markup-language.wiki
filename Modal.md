@@ -43,7 +43,7 @@ So weighing the options:
         <BOX color="#F0F0F0" width="370" height="120" center="true" radius="8">
             <PADDING all="10" halign="end" valign="center" >
                 <BUTTON id="policybtn" visible="true" label="Please view and accept our policy to submit" onclick="m1.open()"/>
-                <BUTTON id="submitbtn" enabled="false" label="Submit" onclick=""/>
+                <BUTTON id="submitbtn" enabled="false" label="Submit" onclick="toast('submitted');policybtn.set(true, visible);submitbtn.set(false, enabled);"/>
             </PADDING>
         </BOX>
     </CENTER>
