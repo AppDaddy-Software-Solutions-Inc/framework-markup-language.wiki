@@ -27,7 +27,7 @@ The [`CAMERA`](./Camera) is used to get image data from a user's device, it outp
 #### Parent: 
 Any
 
-## Widget (`CAMERA`) Attributes
+## Attributes
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
