@@ -3,15 +3,15 @@ The [`POPOVER`](./Popover) widget allows a user to open and display a popover op
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Design Restrictions:](#design-restrictions)
-		- [Children:](#children)
+    - [Ideals:](#ideals)
+    - [Design Restrictions:](#design-restrictions)
+    - [Children:](#children)
 - [Widget (`POPOVER`) Attributes](#widget-popover-attributes)
 - [Child (`ITEM`) Widget Attributes](#child-item-widget-attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+        - [(*fig. a*)](#fig-a)
+        - [(*img. a*)](#img-a)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`POPOVER`](./Popover) creates a button wherever you place it and clicking the button opens the popover button list from the position of the button. It can be brought up and dismissed on the same page preventing the need to overload a page with buttons, therefore a very useful widget where space is limited and when having all the button functions accessible within 1 extra click or tap is a good solution. It is a user dismissible widget so it does not impede the order or flow of user interaction.
@@ -71,6 +71,8 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 ###### (*img. a*)
 Here is a canvas page with a sheet button positioned at the bottom
 ![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/popover.png)
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/popover-example1.xml?title=Popover&nbsp;Example1)
 
 ### Other Widgets You May Find Useful
 - [`BUTTON`](./Button) 
