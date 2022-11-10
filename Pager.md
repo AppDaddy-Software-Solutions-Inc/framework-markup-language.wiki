@@ -6,8 +6,8 @@ The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the u
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Bindables](#bindables)
 - [Children](#children)
@@ -102,6 +102,8 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 ```
 
 ![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/pager.gif)
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/Pager-example1.xml?title=Pager&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
