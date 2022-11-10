@@ -51,3 +51,5 @@ Example
     </COLUMN>
 </FML>
 ```
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/trigger-example1.xml?title=Trigger&nbsp;Example1)
