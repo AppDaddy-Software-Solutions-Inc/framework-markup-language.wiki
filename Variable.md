@@ -58,7 +58,7 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 ```
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/varible-example1.xml?title=Variable&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/variable-example1.xml?title=Variable&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Databinding](./Databinding-Basics)
