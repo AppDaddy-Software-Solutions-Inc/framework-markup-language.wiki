@@ -11,7 +11,6 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 - [Attributes](#attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -38,26 +37,28 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 ## Examples
 
 ###### (*fig. a*)
-A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based on that value. 
+`VAR` used to hold a selection state and a calculated value 
 ```xml
-<TMPL8>
-	<VAR id="colorpick" value="red"/>
-	<FORM oncomplete="set('colorpick', 'green')">
-	</FORM>
-	<ICON color="{colorpick}" icon="save"/>
-</TMPL8>
+<FML>
+    <CENTER>
+        <BOX layout="row" expand="false" width="250" halign="between" color="{THEME.onprimary}" radius="20">
+            <BTN type="={tab} == 1 ? elevated : outlined" label="Tab 1" onclick="tab.set(1)" />
+            <BTN type="={tab} == 2 ? elevated : outlined" label="Tab 2" onclick="tab.set(2)" />
+            <BTN type="={tab} == 3 ? elevated : outlined" label="Tab 3" onclick="tab.set(3)" />
+        </BOX>
+        <BOX width="200" height="100" center="true">
+            <PAD top="20" />
+            <TEXT visible="=!noe({tab})" value="Selected Tab: **{tab}**" />
+            <PAD top="10" />
+            <TEXT visible="=!noe({tab})" value="Swapped Tabs: **{count}**" />
+        </BOX>
+    </CENTER>
+</FML>
 
 ```
 
-###### (*fig. b*)
-A `VAR` setting itself based on an incoming value and passing that value to an icon to be set. 
-```xml
-<TMPL8>
-	<GET id="broker" url="api/get/shipments" />
-	<VAR id="iconpick" value="=({broker.transport_vehicle == 'train' ? 'directions_train' : 'bus_alert')"/>
-	<ICON color="black" icon="{iconpick}"/>
-</TMPL8>
-```
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/varible-example1.xml?title=Variable&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Databinding](./Databinding-Basics)
