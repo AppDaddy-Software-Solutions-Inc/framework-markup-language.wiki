@@ -190,6 +190,8 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 ### Splitview containing a Treeview and a Tabview
 ![Splitview Treeview/Tabview Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/splitview-tabview.png)
 
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/splitview-example1.xml?title=Splitview&nbsp;Example1)
 ## Other Widgets You May Find Useful:
 - [`TREEVIEW`](./Treeview)
 - [`TABVIEW`](./Tabview)
