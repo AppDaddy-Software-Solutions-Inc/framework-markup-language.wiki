@@ -6,8 +6,8 @@ The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for it
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
@@ -48,6 +48,7 @@ The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for it
     </BOX>
 </FML>
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/scroller-example1.xml?title=Scroller&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
