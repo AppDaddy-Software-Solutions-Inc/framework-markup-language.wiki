@@ -113,6 +113,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/row-example1.xml?title=Row&nbsp;Example1)
+![Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row.gif)
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
