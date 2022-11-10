@@ -279,6 +279,8 @@ All examples will use this dataset
 ###### (*Image Example*)
 ![Table](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/tablenonpaged.png)
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/table-example1.xml?title=Table&nbsp;Example1)
+
 ### Other Documentation You May Find Useful
 - [Datasources](./Datasources)
   
