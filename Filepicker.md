@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FILE`](./File) widget is a `datasource` that opens the native filepicker allowing the user to store a single or multiple files. When a file is chosen, [`FILE`](./File) encodes the file in base 64 and stores the data within itself.
+The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native filepicker allowing the user to store a single or multiple files. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and stores the data within itself.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -20,8 +20,8 @@ Anywhere the user needs to choose a file.
 - For selecting and including files that can be any format, including images.
 
 #### Restrictions:
-- You should never use an `evaluation` or `event` the `file` attribute of [`FILE`](./File) as it is not performant to parse an entire base64 string.
-- In order to include the file in a [`FORM`](./Form), a hidden [`INPUT`](./Input) bound to the [`FILE`](./File) value should be used.
+- You should never use an `evaluation` or `event` the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
+- In order to include the file in a [`FORM`](./Form), a hidden [`INPUT`](./Input) bound to the [`FILEPICKER`](./Filepicker) value should be used.
 
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -81,10 +81,10 @@ Anywhere the user needs to choose a file.
 </FML>
 ```
 
-An example of [`FILE`](./File) tied to a button.
+An example of [`FILEPICKER`](./Filepicker) tied to a button.
 ###### (*fig. a*)
 
-![File Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FILE-figa.png)
+![FilepickerExample](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FILE-figa.png)
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
