@@ -55,9 +55,9 @@ Anywhere the user needs to choose a file.
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Starts the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the cameras image data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Starts the filepicker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the filepicker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the file data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Examples
 
