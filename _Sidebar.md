@@ -90,18 +90,17 @@
 - **[INCLUDE](./Include)**
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
-- **[LOG](./Log)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Data
 - **[Overview](./Datasources)**
 ### Static Datasources
 - **[DATA](./Data)**
+- **[LOG](./Log)**
 ### HTTP Datasources
 - **[DELETE](./Delete)**
 - **[GET](./Get)**
 - **[POST](./Post)**
-- **[PUT](./Put)**
-  
+- **[PUT](./Put)**  
 ### TCP Datasources
 - **[MQTT](./MQTT)**
 - **[SOCKET](./Socket)**
