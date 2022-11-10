@@ -27,17 +27,13 @@ Anywhere the user needs to choose a file.
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding. |
-| visible   | bool     | true   | Setting the widgets visibility. |
-| mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
-| minimum       | int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
-| maximum      | int   | null   | The maximum amount of files the [`FILEPICKER`] will accept. |
-| isempty | bool | true | Returns true if the list is empty. | |
+| enabled | bool | true | If the datasource is enabled. | |
 | allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
-| onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
-| autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
+| onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
+| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
 | type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| maxrecords      | int    | 10000   | The maximum number of data rows |
+| maxrecords      | int    | 1 | The maximum number of data rows |
    
 
 ## Data Bindables
@@ -48,7 +44,6 @@ Anywhere the user needs to choose a file.
 | type || The mimeType of the file. | |
 | size || The size of the file. | |
 | extension || The extension type of the file. | |
-
 
 
 ## Events
