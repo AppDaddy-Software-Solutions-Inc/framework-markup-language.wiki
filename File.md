@@ -29,16 +29,15 @@ Anywhere the user needs to choose a file.
 | id          | string     | null   | The id of the widget used for databinding. |
 | visible   | bool     | true   | Setting the widgets visibility. |
 | mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
-| editable       |  Bool | true   |  Sets whether or not the user can check the box. |
-| enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
-| data        | string   | null   | The Datasource id tied to the widgets data-bindings. See [Datasources](./Datasources). |
-| value        | string   | null   | The initial value that the widget will mark as selected, can be a list seperated by commas. |
-| post       | bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | minimum       | int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
 | maximum      | int   | null   | The maximum amount of files the [`FILEPICKER`] will accept. |
 | isempty | bool | true | Returns true if the list is empty. | |
-| allow | bool | true | Returns true if the list is empty. | |
-| onstart | bool | true | Returns true if the list is empty. | |
+| allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
+| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
+| onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
+| autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
+| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
+| maxrecords      | int    | 10000   | The maximum number of data rows |
    
 
 ## Data Bindables
@@ -58,6 +57,14 @@ Anywhere the user needs to choose a file.
 | start() || Starts the filepicker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
 | stop() || Stops the filepicker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
 | clear() || Clears the file data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+
+## Properties
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| rowcount        | int    | 0 | The number of records in the data bindable |
+| status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
+| statusmessage   | string | null  | Returns a status message. |
+| statuscode      | string | null  | Returns the http status code. |
 
 ## Examples
 
