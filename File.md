@@ -20,8 +20,8 @@ Anywhere the user needs to choose a file.
 - For selecting and including files that can be any format, including images.
 
 #### Restrictions:
-- You should never use an `evaluation` or `event` the `value` of [`FILE`](./File) as it is not performant to parse an entire base64 string.
-- In order to include the file in a FORM, a hidden [`INPUT`](./Input) bound to the [`FILE`](./File) value should be used.
+- You should never use an `evaluation` or `event` the `file` attribute of [`FILE`](./File) as it is not performant to parse an entire base64 string.
+- In order to include the file in a [`FORM`](./Form), a hidden [`INPUT`](./Input) bound to the [`FILE`](./File) value should be used.
 
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -69,13 +69,27 @@ Anywhere the user needs to choose a file.
 ## Examples
 
 ```xml
+<FML>
+	<COL halign="center" visible="=noe({formdata.data.F20060})">
+		<FILEPICKER allow=".png,.jpg,.jpeg" id="f1" onsuccess="toast('Image uploaded')" onfail="toast('Upload error, please retry')"/>
+		<BUTTON onclick="f1.start();">
 
+			<BOX expand="false" maxwidth="300" border="all" bordercolor="=!noe({f1.data.file}) ? green : 'orange'" padd="20">
+
+				<ICON icon="camera" visible="=noe({f1.data.file})"/>
+				<IMAGE width="250" url="={f1.data.file}" visible="=!noe({f1.data.file})"/>
+			</BOX>
+
+		</BUTTON>
+		<TEXT value="Image captured, tap to retake" color="grey" visible="=!noe({f1.data.file})"/>
+	</COL>
+</FML>
 ```
 
-An example of [`FILEPICKER`](./Filepicker) tied to a postbroker.
+An example of [`FILE`](./File) tied to a button.
 ###### (*fig. a*)
 
-![Filepicker Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FILE-figa.png)
+![File Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FILE-figa.png)
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
