@@ -55,10 +55,9 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
     <BOX layout="column" valign="between" halign="end" height="400" width="400">
         <BOX height="350" width="1000" color="#F8FAFB">
             <INPUT value="" lines="5" width="400"/>
-            <SCRIBBLE id="s" height="200" width="400" />
         </BOX>
         <ROW valign="center" halign="end" width="400">
-            <POPOVER enabled="=!noe({s.value})" color="=noe({s.value}) ? black : blue" icon="save" label="Save">
+            <POPOVER color="blue" icon="save" label="Save">
                 <ITEM label="Save to Cache" onclick=""></ITEM>
                 <ITEM label="Save to Cloud" onclick=""></ITEM>
                 <ITEM label="Save to Disk" onclick=""></ITEM>
