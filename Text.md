@@ -6,11 +6,12 @@ The [`TEXT`](./text) element creates a text widget that displays stylized charac
     - [Ideals:](#ideals)
     - [Character Restrictions:](#character-restrictions)
     - [Children:](#children)
-- [Widget Parameters](#widget-parameters)
+- [Text Widget Parameters](#text-widget-parameters)
 - [Inline Styling Parameters](#inline-styling-parameters)
 - [Examples](#examples)
     - [Character Restrictions within a `TEXT` element string](#character-restrictions-within-a-text-element-string)
     - [Style and Theme Examples](#style-and-theme-examples)
+    - [Theme and Style within a SPAN](#theme-and-style-within-a-span)
 
 ## Usage
 By default [`TEXT`](./Text) uses the base theme and style which matches the rest of your app and is intended for outputting general text. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to use [inline styling](#inline-styling-parameters) or break the text into multiple customized [`TEXT`](./Text) element wrappers.
@@ -142,3 +143,5 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 
 ![Image Example of SPAN](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/SPAN-figa.png)
 
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/text-example1.xml?title=Text&nbsp;Example1)
