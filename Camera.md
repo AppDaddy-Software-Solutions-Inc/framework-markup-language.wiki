@@ -37,6 +37,16 @@ Any
 | onfail | string | n/a | [Event](./Event) string to execute on fail | |
 | oninitialized | string | n/a | [Event](./Event) string to execute on initialization | |
 
+## Data Bindables
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| file || The base64 string representing the file. | |
+| name || The name of the image file specified by the device. | |
+| type || The mimeType of the file. | |
+| size || The size of the file. | |
+| extension || The extension type of the file. | |
+
+
 
 ## Events
 | Name            | Type   | Description |
