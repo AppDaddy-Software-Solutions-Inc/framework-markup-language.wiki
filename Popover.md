@@ -52,23 +52,25 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 ###### (*fig. a*)
 ```xml
 <FML>
-    <BOX layout="column" valign="between" halign="end" height="400" width="400">
-        <BOX height="350" width="1000" color="#F8FAFB">
-            <INPUT value="" lines="5" width="400"/>
+    <CENTER>
+        <BOX layout="column" center="true" height="400" width="100%">
+            <BOX height="200" width="300" color="#F1F5F7" valign="between">
+                <INPUT value="" lines="5" width="300" />
+                <ROW valign="center" halign="end" width="300">
+                    <POPOVER color="blue" icon="save" label="Save">
+                        <ITEM label="Save to Cache" onclick=""></ITEM>
+                        <ITEM label="Save to Cloud" onclick=""></ITEM>
+                        <ITEM label="Save to Disk" onclick=""></ITEM>
+                    </POPOVER>
+                </ROW>
+            </BOX>
         </BOX>
-        <ROW valign="center" halign="end" width="400">
-            <POPOVER color="blue" icon="save" label="Save">
-                <ITEM label="Save to Cache" onclick=""></ITEM>
-                <ITEM label="Save to Cloud" onclick=""></ITEM>
-                <ITEM label="Save to Disk" onclick=""></ITEM>
-            </POPOVER>
-        </ROW>
-    </BOX>
+    </CENTER>
 </FML>
 ```
 
 ###### (*img. a*)
-Here is a canvas page with a sheet button positioned at the bottom
+Using a popover to allow for multiple similar options 
 ![POPOVER](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/popover.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/popover-example1.xml?title=Popover&nbsp;Example1)
