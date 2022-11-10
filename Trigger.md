@@ -31,24 +31,28 @@
 - For handling single cases with many possible outcomes and would be cumbersome as an inline ternary operator evaluation.
 
 #### Restrictions:
-- The CASE events happen in an ordered sequence.
+- The `CASE` clauses happen in an ordered sequence.
 
 Example 
 
 ```xml
 <FML>
-    <GET id="db1" url="https://test.appdaddy.co/api/registration/email/appdaddy@appdaddy.co" 
-    onsuccess="txt.set('Success: 200 - OK')"
-    onfail="trigger('t1');" />
-    <TRIGGER id="t1" type="single">
-        <CASE when="={db1.statuscode} == 400" call="txt.set('400 Bad Request to Server: {db1.message}')" />
-        <CASE when="={db1.statuscode} == 500" call="txt.set('500 Server had an internal error: {db1.message}');" />
-        <CASE when="true" call="txt.set('{db1.statuscode}: Unknown error returned from API');" />
-    </TRIGGER>
-
-    <COLUMN>
-        <TEXT id="txt" value="" />
-    </COLUMN>
+    <CENTER>
+        <TRIGGER id="pop" type="multi">
+            <CASE when="={pineappleonpizza} == true" call="reward.set(':pineapple:')" />
+            <CASE when="={pineappleonpizza} == false" call="reward.set(':pizza:')" />
+            <CASE when="=!noe({pineappleonpizza})" call="toast('Thank you for your input');" />
+            <CASE when="=noe({pineappleonpizza})" call="reward.set(':angry:')" />
+        </TRIGGER>
+    
+        <TEXT style="caption" bold="true" size="32">Settle a debate</TEXT>
+        <SELECT id="pineappleonpizza" onchange="trigger('pop')">
+            <OPTION value="" label=""/>
+            <OPTION value="true" label="Yes"/>
+            <OPTION value="false" label="No"/>
+        </SELECT>
+        <TEXT id="reward" size="64" value="" />
+    </CENTER>
 </FML>
 ```
 
