@@ -75,38 +75,38 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 
 ```xml
 <FML>
-        <BOX layout="column" expand="false" width="100%" maxwidth="500" color="bluegrey">
-            <ROW halign="evenly" wrap="true">
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-                <BOX width="100" height="28" color="amber" center="true">
-                    <TEXT>Hey Hi Hello</TEXT>    
-                </BOX>
-                <ICON icon="waving_hand" color="orange" />
-            </ROW>
-        </BOX>
+    <BOX layout="column" expand="false" width="100%" maxwidth="500" color="bluegrey">
+        <ROW halign="evenly" wrap="true">
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+        </ROW>
+    </BOX>
 </FML>
 ```
 ![Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row.gif)
