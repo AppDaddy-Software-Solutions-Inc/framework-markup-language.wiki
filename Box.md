@@ -15,6 +15,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 				- [** `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
 - [Examples](#examples)
 				- [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)
+				- [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 - [Examples](#examples)
@@ -89,6 +90,45 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 </FML>
 ```
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/box-example1.xml?title=Box&nbsp;Example1)
+
+###### (*a dynamically sized box with children in a wrapping row*)
+```xml
+<FML>
+    <SCROLLER>
+        <BOX layout="row" wrap="true" expand="false" width="100%" maxwidth="500" color="bluegrey">
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+            <BOX width="100" height="28" color="amber" center="true">
+                <TEXT>Hey Hi Hello</TEXT>    
+            </BOX>
+            <ICON icon="waving_hand" color="orange" />
+        </BOX>
+    </SCROLLER>
+</FML>
+```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/box-example2.xml?title=Box&nbsp;Example2)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
