@@ -37,6 +37,27 @@ Anywhere the user needs to choose a file.
 | minimum       | int   | null   | The minimum amount of files the [`FILEPICKER`] will accept. |
 | maximum      | int   | null   | The maximum amount of files the [`FILEPICKER`] will accept. |
 | isempty | bool | true | Returns true if the list is empty. | |
+| allow | bool | true | Returns true if the list is empty. | |
+| onstart | bool | true | Returns true if the list is empty. | |
+   
+
+## Data Bindables
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| file || The base64 string representing the file. | |
+| name || The name of the image file specified by the device. | |
+| type || The mimeType of the file. | |
+| size || The size of the file. | |
+| extension || The extension type of the file. | |
+
+
+
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Starts the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the cameras image data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Examples
 
