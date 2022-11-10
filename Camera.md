@@ -44,7 +44,7 @@ Any
 | start() || Starts the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
 | stop() || Stops the camera. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
 | clear() || Clears the cameras image data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
-| snapshot() || Takes a snapshot of the stream and saves it to the `file` attribute [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| snapshot() || Takes a snapshot of the stream and saves it to the `file` attribute [`EVENT`](./EVENT) string using &lt;id>.snapshot() | |
 
 ## Examples
 
