@@ -1,24 +1,25 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `DELETE` datasource widget is used to post data to an external HTTP data source using the standard HTTP DELETE method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `DELETE` widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `DELETE` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Data can be returned as JSON or XML (default).
+The [`DELETE`](./Delete) datasource widget is used to delete data via an API endpoint using the standard HTTP DELETE method.  Much like [`GET`](./Get), [`DELETE`](./Delete) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
+
 
 ## Usage
-The `DELETE` widget is used to send an HTTP DELETE message to the specified url. DATES calls can return data that can be bound using curly braces {}.  
+The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the specified url. [`DELETE`](./Delete) upon succeeding can return data that can be bound using curly braces {}.  
 
 #### Ideals:
+- To remove data in its entirety from an API endpoint.
 - To execute and HTTP Delete on a remote URL.
 
 #### Restrictions:
-- Data returned from a `DELETE` call must be valid xml or json.
+- Data returned from a [`DELETE`](./Delete) call must be valid xml or json.
+- [`DELETE`](./Delete) removes both the tag and the value of data, up to the entire document depending on the configuration of the API. If removing the values of a data package is desired, a [`POST`](./Post) or [`PUT`](./Put) can be used.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url the data is sent to. | ✔ |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| body            | string    | null   | The outer wrapper of the posting document |
 | maxrecords      | int    | 10000   | The maximum number of data rows |
 | root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
 | autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
@@ -28,14 +29,14 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 | online          | bool   | true      |  If connected to the internet, the transaction executes immediately in the foreground while the user waits for it to complete. | 
-| offline         | bool   | true      |  If offline="true" the transaction will be written to the persistent `HIVE` cache and executed at a future date by the [`POSTMASTER`](./POSTMASTER) service ni the background. This executes immediately if connected to the internet, otherwise, it executes as soon as the device comes back into view of the web. |
+| offline         | bool   | true      |  If offline="true" the transaction will be written to the persistent cache and executed at a future date by the [`POSTMASTER`](./POSTMASTER) service in the background. This executes immediately if connected to the internet, otherwise, it executes as soon as the device comes back into view of the web. |
 
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Fires the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Fires the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -48,7 +49,7 @@ The `DELETE` widget is used to send an HTTP DELETE message to the specified url.
 
 ## Headers
 
-The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
+The default HTTP headers for [`POST`](./Post), [`PUT`](./Put), [`GET`](./Get) and [`DELETE`](./Delete) are as follows:
 
 * age = '0';
 * content-encoding= 'utf8';
@@ -59,7 +60,7 @@ If the `<HEADERS>` element is specified, the defaults headers are omitted and re
 
 ###### Example #1 
 
-This example demonsstartes how to omit all headers
+This example demonstrates how to omit all headers
 
 ```xml
 <HEADERS/>
