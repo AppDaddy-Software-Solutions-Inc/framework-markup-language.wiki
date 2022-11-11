@@ -61,6 +61,20 @@ Anywhere the user needs to choose a file.
 | statusmessage   | string | null  | Returns a status message. |
 | statuscode      | string | null  | Returns the http status code. |
 
+## Detector
+The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File) used to retrieve `text`, `barcode`, or `face` data from its parent's `file` or stream.
+
+## Detector Attributes
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| id | string | n/a | Datasource id to allow binding | ✔ |
+| source | string | any | the source of the image to detect, can be `any`, `stream`, or `image`. |  |
+| type | string | n/a | the type of detection. Can be `barcode`, `face` or `text`. | ✔  |
+| detected | event | n/a | The event string executed on a detection | |
+| tryharder | bool | false | If the detector will try more often with more transforms on the image to attempt to read it. This is less preformant | |
+| invert | bool | true | If the image or stream will be inverted during the read attempt. | |
+| enabled | bool | n/a | If the detector is enabled. | |
+
 ## Examples
 
 ```xml
