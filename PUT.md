@@ -1,23 +1,25 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `PUT` datasource widget is used to post data to an external HTTP data source using the standard HTTP PUT method. The widget is executed by using the  [`<id>.start`](./Event#Event-Types) event where &lt;id&gt; is the id of the `PUT` widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `PUT` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is returned from the call. Data can be returned as JSON or XML (default).
+The [`PUT`](./Put) datasource widget is used to create or update data via an API endpoint using the standard HTTP PUT method. Much like [`GET`](./Get), [`PUT`](./Put) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
 
 ## Usage
-The `GET` widget is used to return a data package to be used and bound to within the [`FRAMEWORK`]. Curly braces {} are used to denote bindable fields that return a value.  
+The [`PUT`](./Put) widget is used to make an idempotent put call and put and automatically built a data document within a [`FORM`](./Form) using `FormField` widget `id`'s and the `<FormID>.complete()` event, or put a manually built data document inside of the framework using `<id>.start()` on the datasource using bindings and xml tags. All HTTP datasources can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is *returned* from the call.
+  
 #### Ideals:
-- To return bindable data to drive the the template.
-- To populate populable widgets like [LIST] or [SELECT].
+- To create or update data via an api.
+- To receive response data after a create or update task.
+- To make an http put method call tthat is idempotent.
 
 #### Restrictions:
-- `GET` must return valid xml or json.
+- FormField IDs will be the <tags></tags> surrounding their value when `complete()` or `save()` is called on the form.
+- If the method should not be idempotent, consider the [`POST`](./Post) widget.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url the data is sent to. | ✔ |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | body            | string    | null   | The outer wrapper of the posting document |
 | maxrecords      | int    | 10000   | The maximum number of data rows |
 | root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
