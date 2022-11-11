@@ -106,9 +106,7 @@
 - **[SOCKET](./Socket)**
 ### Hardware Datasources
 - **[CAMERA](./Camera)**
-  -- **[DETECTOR](./Detector)**
 - **[FILE](./File)**
-  -- **[DETECTOR](./Detector)**
 - **[GPS](./GPS)**
 - **[NFC](./NFC)**
 - **[BEACON](./Beacon)**
