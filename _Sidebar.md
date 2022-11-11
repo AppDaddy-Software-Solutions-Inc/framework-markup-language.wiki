@@ -106,15 +106,14 @@
 - **[SOCKET](./Socket)**
 ### Hardware Datasources
 - **[CAMERA](./Camera)**
+  -- **[DETECTOR](./Detector)**
 - **[FILE](./File)**
+  -- **[DETECTOR](./Detector)**
 - **[GPS](./GPS)**
 - **[NFC](./NFC)**
 - **[BEACON](./Beacon)**
 - **[ZEBRA](./Zebra)**
-### Media Detector Datasources
-- **[BARCODE](./Barcode)**
-- **[BIOMETRIC](./Biometric)**
-- **[OCR](./OCR)**
+
 ### Data Manipulation
 - **[TRANSFORM](./Datasources#Transforms)**
   - **[CALC](./Datasources#Calc)**
