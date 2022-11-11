@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded `OPTION`[./Option] values. 
+The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. 
 
 #### Table of Contents <!-- omit in toc -->
 
