@@ -10,7 +10,7 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 - To populate populable widgets like [`LIST`](./List) or [`SELECT`](./Select).
 
 #### Restrictions:
-- `GET` must return valid xml or json.
+- [`GET`](./Get) must return valid xml or json.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -45,7 +45,7 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 
 ## Headers
 
-The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
+The default HTTP headers for [`POST`](./Post), [`PUT`](./Put), [`GET`](./Get) and [`DELETE`](./Delete) are as follows:
 
 * age = '0';
 * content-encoding= 'utf8';
@@ -100,7 +100,7 @@ A `GET` with text bound to the data packet fields(#figb).
 ```
 ###### (*fig. b*)
 
-The data the `GET` is expecting.
+The data the [`GET`](./Get) is expecting.
 
 ```xml
 <TEXT label="{UserData.status}"/>
@@ -108,7 +108,7 @@ The data the `GET` is expecting.
 ```
 ###### (*fig. c*)
 
-A [`TEXT`]  widget reporting the status of the `GET` widget, and a [`BUTTON`] calling the `fire()` event. 
+A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and a [`BUTTON`](./Button) calling the `fire()` event. 
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
