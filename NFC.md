@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data that is read or written on the device. Data read by the NFC widget can be bound to, including serialized url attributes.
+The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data from the device hardware that can be read or written to. Data read by the [`NFC`] widget can be bound to, including serialized url attributes.
 
 #### Table of Contents <!-- omit in toc --> 
 - [Usage](#usage)
@@ -13,9 +13,9 @@ The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data t
 The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC capable device.
 
 #### Ideals:
- - NFC can both read and write to tags using the method= attribute.
-
- - NFC can be bound to an embedded uri value in the tag data. 
+ - [`NFC`](./NFC) can both read and write to tags using the method= attribute.
+ - [`NFC`](./NFC) can be bound to an embedded uri value in the tag data. 
+ - NFC readers are currently only available in mobile devices that support them. 
 
 #### Restrictions: 
 
@@ -23,22 +23,37 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
 ## Properties
 
-| Name    | Type    | Description |
-|---------|---------|:-------------:|
-| serial  | string | The serial number on the NFC tag. |
-| payload | string/URI | The contents of the NFC tag. Can be bound to. |
+##Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| id          | string     | null   | The id of the widget used for databinding. |
+| method | string     | read | `Read` or `write`. |
+| enabled | bool | true | If the datasource is enabled. | |
+| allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
+| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
+| onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
+| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
+| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
+| maxrecords      | int    | 1 | The maximum number of data rows |
+
+
+## Data Bindables
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| serial || The serial number of the NFC. | |
+| payload || The payload of the NFC. | |
+| value || The value of the entire broker data packet. | |
+| url parameters** || if a url is the resulting read of the NFC, all parameters after the ? are bindable. | |
 
 ## Examples
 
 ```xml
 <NFC id="DB1"/>
-
 <BOX>
-
 		<BOX height="80" />
-		<TEXT label="Read Result: {DB1.serial}"  color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.payload}" color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.99}"      color="black" size="11"/>
+		<TEXT label="Read Result: {DB1.data.serial}"  color="black" size="11"/>
+		<TEXT label="Read Result: {DB1.data.payload}" color="black" size="11"/>
+		<TEXT label="Read Result: {DB1.data.99}"      color="black" size="11"/>
 </BOX>
 ```
 An example outlining a bindable uri field called '99' in the NFC data.
