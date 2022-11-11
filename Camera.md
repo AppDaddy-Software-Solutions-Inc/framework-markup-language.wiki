@@ -46,8 +46,6 @@ Any
 | size || The size of the file. | |
 | extension || The extension type of the file. | |
 
-
-
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
