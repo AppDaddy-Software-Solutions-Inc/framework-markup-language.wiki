@@ -1,35 +1,36 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The `POST` datasource widget is used to post data to an external HTTP data source using the standard HTTP POST method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the `POST' widget and/or by setting `autoexecute="true"`. If `autoexecute="true"`, the widget fires automatically whenever its url changes. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. `POST` widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is returned from the call. Data can be returned as JSON or XML (default).
+The [`POST`](./Post) datasource widget is used to create or update data via an API endpoint using the standard HTTP POST method. Much like [`GET`](./Get), [`POST`](./Post) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
 
 ## Usage
-The `POST` widget is used to automatically build a posting body within A [`FORM`] using id's, or manually inside of the framework if a `body` is specified. `POST`, like `GET`, will also create a response body that is bindable.
+The [`POST`](./Post) widget is used to automatically build a posting document within a [`FORM`] using `FormField` widget `id`'s and the `<FormID>.complete()` event, or inside of the framework using `<id>.start()` on the datasource and manually building the `body` from bindings and xml tags. All HTTP datasources can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is *returned* from the call.
   
 #### Ideals:
-- To return bindable data to inform the user.
-- To populate populable widgets like [LIST] or [SELECT].
+- To create or update data via an api.
+- To receive response data after a create or update task.
+- To make an http post method call.
 
 #### Restrictions:
-- Formfield IDs will be the <tags></tags> surrounding their value when `oncomplete()` or `save()` is called.
+- FormField IDs will be the <tags></tags> surrounding their value when `complete()` or `save()` is called on the form.
+- If the method should be idempotent, consider the [`PUT`](./Put) widget.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url the data is sent to. | ✔ |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| body            | string    | null   | The outer wrapper of the posting document |
-| maxrecords      | int    | 10000   | The maximum number of returned data rows to keep |
-| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
-| autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
+| body            | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually, or attribute when creating the body automatically via a [`FORM`](./Form) |
+| maxrecords      | int    | 10000   | The maximum number of returned data rows to keep. |
+| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field. |
+| autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change. |
 | autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
-| ttl         | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
+| ttl         | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent database for the period specified. This saves requerying data that changes infrequently.  |
 | tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 | online          | bool   | true      |  If connected to the internet, the transaction executes immediately in the foreground while the user waits for it to complete. | 
-| offline         | bool   | true      |  If offline="true" the transaction will be written to the persistent `HIVE` cache and executed at a future date by the [`POSTMASTER`](./POSTMASTER) service ni the background. This executes immediately if connected to the internet, otherwise, it executes as soon as the device comes back into view of the web. |
+| offline         | bool   | true      |  If offline="true" the transaction will be written to the persistent `HIVE` cache and executed at a future date by the [`POSTMASTER`](./POSTMASTER) service in the background. This executes immediately if connected to the internet, otherwise, it executes as soon as the device comes back into view of the web. |
 
 ## Events
 | Name            | Type   | Description |
@@ -49,7 +50,7 @@ The `POST` widget is used to automatically build a posting body within A [`FORM`
 
 ## Headers
 
-The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
+The default HTTP headers for [`POST`](./Post), [`PUT`](./Put), [`GET`](./Get) and [`DELETE`](./Delete) are as follows:
 
 * age = '0';
 * content-encoding= 'utf8';
