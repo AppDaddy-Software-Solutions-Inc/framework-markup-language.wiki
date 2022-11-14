@@ -23,8 +23,6 @@
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
-- **[CALENDAR](./Calendar)**
-- **[CAMERA](./Camera)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
 - **[GESTURE](./Gesture)**
