@@ -70,6 +70,8 @@
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
+- **[GRID](./Grid)**
+- **[LIST](./List)**
 - **[MAP](./Map)**
   - **[PIN](./Location)**
 - **[MENU](./Menu)**
@@ -77,8 +79,6 @@
   - **[CELL](./Cell)**
   - **[TABLEHEADER](./Datacolumn)**
   - **[TABLEROW](./Datarow)**
-- **[GRID](./Grid)**
-- **[LIST](./List)**
 
 ### Utility Widgets
 - **[FORM](./Form)**
