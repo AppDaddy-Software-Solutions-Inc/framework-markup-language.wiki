@@ -56,7 +56,5 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 An example showing how to access the GPS data and its bindables.
 
 ### Other Widgets You May Find Useful
-- [Datasources](./Datasources)
-- [`CALC`](./Calc)
-- [`PIVOT`](./Pivot)
-- [`SORT`](./Sort)
+- [`GET`](./Get)
+- [`TEXT`](./Text)
