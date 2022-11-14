@@ -59,7 +59,6 @@
 - **[FOOTER](./Footer)**
 - **[GRID](./Grid)**
 - **[HEADER](./Header)**
-- **[IFRAME](./Iframe)**
 - **[LIST](./List)**
 - **[MENU](./Menu)**
 - **[PADDING](./Padding)**
