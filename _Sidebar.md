@@ -15,10 +15,8 @@
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting & Syntax
 - [Databinding](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
-- [Dot Notation](./DotNotation)
 - [Events](./Event)
 - [Evaluation](./Eval)
-- [System Bindables](./DotNotation#SystemVariables)
 - [Themes](./Theme)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
