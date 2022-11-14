@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data from the device hardware that can be read or written to. Data read by the [`NFC`] widget can be bound to, including serialized url attributes.
+The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data from the device hardware that can be read or written to. Data read by the [`NFC`](./NFC) widget can be bound to, including serialized url attributes.
 
 #### Table of Contents <!-- omit in toc --> 
 - [Usage](#usage)
@@ -13,7 +13,7 @@ The [`NFC`](./Filter) Datasource is a custom Data Widget that returns nfc data f
 The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC capable device.
 
 #### Ideals:
- - [`NFC`](./NFC) can both read and write to tags using the method= attribute.
+ - [`NFC`](./NFC) can both read and write to tags using the `method` attribute.
  - [`NFC`](./NFC) can be bound to an embedded uri value in the tag data. 
  - NFC readers are currently only available in mobile devices that support them. 
 
