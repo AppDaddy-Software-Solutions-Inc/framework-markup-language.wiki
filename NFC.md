@@ -44,6 +44,13 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | value || The value of the entire broker data packet. | |
 | url parameters** || if a url is the resulting read of the NFC, all parameters after the ? are bindable. | |
 
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Starts listening. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops listening. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the NFC data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+
 ## Examples
 
 ```xml
