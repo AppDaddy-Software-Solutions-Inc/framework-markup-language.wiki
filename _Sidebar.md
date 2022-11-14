@@ -57,7 +57,6 @@
 - **[DRAWER](./Drawer)**
 - **[EXPANDED](./Expanded)**
 - **[FOOTER](./Footer)**
-- **[FORM](./Form)**
 - **[GRID](./Grid)**
 - **[HEADER](./Header)**
 - **[IFRAME](./Iframe)**
@@ -75,8 +74,6 @@
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
-- **[FORM](./Form)**
-   - **[ALARM](./Alarm)**
 - **[MAP](./Map)**
   - **[PIN](./Location)**
 - **[TABLE](./Table)**
@@ -87,6 +84,7 @@
 - **[LIST](./List)**
 
 ### Utility Widgets
+- **[FORM](./Form)**
 - **[INCLUDE](./Include)**
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
