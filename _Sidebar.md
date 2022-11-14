@@ -68,7 +68,6 @@
 - **[SPLITVIEW](./Splitview)**
 - **[STACK](./Stack)**
 - **[TABVIEW](./Tabview)**
-- **[TEMPLATE](./Template)**
 - **[TREEVIEW](./Treeview)**
 
 ### Data UI Widgets
@@ -85,6 +84,7 @@
 ### Utility Widgets
 - **[FORM](./Form)**
 - **[INCLUDE](./Include)**
+- **[TEMPLATE](./Template)**
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
 
