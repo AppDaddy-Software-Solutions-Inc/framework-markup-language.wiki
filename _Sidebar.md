@@ -57,7 +57,6 @@
 - **[DRAWER](./Drawer)**
 - **[EXPANDED](./Expanded)**
 - **[FOOTER](./Footer)**
-- **[GRID](./Grid)**
 - **[HEADER](./Header)**
 - **[PADDING](./Padding)**
 - **[PAGER](./Pager)**
