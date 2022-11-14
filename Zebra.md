@@ -13,13 +13,14 @@ The [`ZEBRA`](./Zebra) Datasource is a custom Data Widget that returns barcode d
 The [`ZEBRA`](./Zebra) is used to read and display barcode data on a Zebra branded device with a laser barcode scanner.
 
 #### Ideals:
- - [`NFC`](./NFC) can both read and write to tags using the `method` attribute.
- - [`NFC`](./NFC) can be bound to an embedded uri value in the tag data. 
- - NFC readers are currently only available in mobile devices that support them. 
+ - [`ZEBRA`](./Zebra) can read any barcode tags using the Zebra Device scanner.
+ - [`ZEBRA`](./Zebra) is much quicker than image recognition if equipped.
+ - [`ZEBRA`](./Zebra) is easier to launch for the user if equipped.
 
 #### Restrictions: 
 
- - NFC can only be enabled on devices with an NFC reader. 
+  - If the device is not a Zebra scanner, or not equipped with the laser, [`CAMERA`](./Camera) can be used with a [`DETECTOR`](./Camera).
+
 
 ## Properties
 
@@ -44,7 +45,7 @@ The [`ZEBRA`](./Zebra) is used to read and display barcode data on a Zebra brand
 ## Examples
 
 ```xml
-<NFC id="DB1"/>
+<ZEBRA id="DB1"/>
 <BOX>
 		<BOX height="80" />
 		<TEXT label="Read Result: {DB1.data.serial}"  color="black" size="11"/>
