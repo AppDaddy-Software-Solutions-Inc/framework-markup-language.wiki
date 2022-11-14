@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`GPS`](./GPS) Datasource is a custom URL that returns the gps data on the device. It can be accessed by using the url="gps:\\\\LocalHost?" one one of the [Datasources](./Datasources).
+The [`GPS`](./GPS) Datasource returns the location services data on the device that can be bound to.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -13,35 +13,45 @@ The [`GPS`](./GPS) Datasource is a custom URL that returns the gps data on the d
 The [`GPS`](./GPS) is used to access device location data from within a template.
 
 #### Ideals:
- - To access device location data.
+ - To access device location data on web or mobile.
 
 #### Restrictions: 
- - Only works on mobile platforms with a GPS.
+ - Only works on mobile platforms with location services enabled.
+ - Accuracy of the reading depends on the device and users settings.
+ - Availability of properties depends on the device and user settings.
 
-## Properties
-| Name    | Type    | Description |
-|---------|---------|:------------:|
+##Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| id          | string     | null   | The id of the widget used for databinding. |
+| enabled | bool | true | If the datasource is enabled. | |
+| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
+| onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
+| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
+
+## Data Bindables
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
 | latitude | string | The latitude of the device. |
 | longitude| string | The longitude of the device. |
+| accuracy | string | The lat/long accuracy of the reading. |
 | altitude | string | The altitude of the device. |
-| speed  (future)  | string | The speed of the device. |
-| heading (future)    | string | The heading of the device. |
+| altitudeaccuracy | string | The altitude accuracy of the reading. |
+| speed  | string | The speed of the device. |
+| heading    | string | The heading of the device. |
+| epoch    | string | The epoch of the reading. |
+
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Starts the gps. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the gps. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the location data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Examples
 
 ```xml
-<TEMPLATE mandatory="false" id="GPS" version="2" type="1" title="GPS FORM">
-	<Datasource id="GPS" url="gps://localhost"/>
 
-<CARD width="100%">
-<BOX height="80"/>
-
-		<TEXT label="Location Result: {GPS.latitude} {GPS.longitude} {GPS.altitude} {GPS.heading} {GPS.speed}" color="black" size="11"/>
-		<BUTTON label="Fire GPS" onclick="fire('GPS')" color="grey"/>
-
-	</CARD>
-		
-</TEMPLATE>
 ```
 An example showing how to access the GPS data and its bindables.
 
