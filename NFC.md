@@ -29,7 +29,6 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | id          | string     | null   | The id of the widget used for databinding. |
 | method | string     | read | `Read` or `write`. |
 | enabled | bool | true | If the datasource is enabled. | |
-| allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
 | autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
