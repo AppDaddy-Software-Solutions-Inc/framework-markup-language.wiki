@@ -59,8 +59,6 @@
 - **[FOOTER](./Footer)**
 - **[GRID](./Grid)**
 - **[HEADER](./Header)**
-- **[LIST](./List)**
-- **[MENU](./Menu)**
 - **[PADDING](./Padding)**
 - **[PAGER](./Pager)**
 - **[ROW](./Row)**
@@ -74,6 +72,7 @@
 - **[CHART](./Chart)**
 - **[MAP](./Map)**
   - **[PIN](./Location)**
+- **[MENU](./Menu)**
 - **[TABLE](./Table)**
   - **[CELL](./Cell)**
   - **[TABLEHEADER](./Datacolumn)**
