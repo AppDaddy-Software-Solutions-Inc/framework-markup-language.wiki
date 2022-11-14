@@ -27,9 +27,7 @@ The [`ZEBRA`](./Zebra) is used to read and display barcode data on a Zebra brand
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding. |
-| method | string     | read | `Read` or `write`. |
 | enabled | bool | true | If the datasource is enabled. | |
-| allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
 | autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
@@ -40,10 +38,8 @@ The [`ZEBRA`](./Zebra) is used to read and display barcode data on a Zebra brand
 ## Data Bindables
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| serial || The serial number of the NFC. | |
-| payload || The payload of the NFC. | |
-| value || The value of the entire broker data packet. | |
-| url parameters** || if a url is the resulting read of the NFC, all parameters after the ? are bindable. | |
+| format || The format of the barcode read. | |
+| barcode || The value of the barcode read. | |
 
 ## Examples
 
