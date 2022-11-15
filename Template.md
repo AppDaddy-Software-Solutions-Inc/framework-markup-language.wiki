@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TEMPLATE`](./Template) widget is the outermost widget that defines your page. The [`TEMPLATE`] places its children in a [`STACK`] by default, and can therefore use [`POSITONED`]. 
+The [`TEMPLATE`](./Template) is the outermost widget that wraps the FML template. The [`TEMPLATE`] places its children in a [`STACK`](./STACK) by default, and can therefore use [`POSITIONED`](./Stack#positioned). 
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -10,55 +10,42 @@ The [`TEMPLATE`](./Template) widget is the outermost widget that defines your pa
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To house the internals of a single template.
+Wraps the FML template code.
 
 #### Ideals:
-- Any time a template is created.
+- Recommended to use the `title` and `version` attributes even though they are not mandatory.
 
 #### Restrictions:
-- The FRAMEWORK widget is ignored when using [`INCLUDE`] and will place its children within the [`INCLUDE`] widgets parent.
-- The FRAMEWORK can only be the outer layer, and has direct children like [`HEADER`] and [`FOOTER`]
+- It is required in every template to be the most outer wrapper and can be named anything, our examples mostly use `<FML>` or `<FMLTEMPLATE>` for the element.
+- The `TEMPLATE` widget is not inserted when using `INCLUDE` and will place the children it wraps where the `INCLUDE` is called, but it is still required in every FML template file.
+- The `TEMPLATE` may only be the outer layer, and has direct children like `HEADER` and `FOOTER`
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | string   | null   | The Id of the form used for databinding.  | . |
-| title | string  | 'false'  | The type of form being used.| |
-| version | bool  | false  | If this page will pop an alert if its fields are not filled.| |
-| onstart | bool  | false  | If this page will pop an alert if its fields are not filled.| |
+| title | string  | ''  | The title of the template, recommended to always set for platform accessibility | |
+| version | string  | ''  | The template version number | |
+| onstart | string event  | ''  | Triggers the event string when the template is first opened | |
+| onreturn | string event  | ''  | Triggers the event string when the template is returned back to | |
+| rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
 
 ## Examples
 
 ```xml
-
-<TEMPLATE onstart="open('searchuser','true')">
-
-    <Datasource id="users" autoexecute="false">
-		<URL>
-			<![CDATA[/api/query/users]]>
-		</URL>
-	</Datasource>
-	
-    <HEADER minheight="100" maxheight="150">
-    ...
-    </HEADER>
-    <TABLE Datasource="users" paged="true" scrollbuttons="true" pad="evenly">
-    ...
-    </TABLE>
-</TEMPLATE>
-
+<FMLTEMPLATE title="Home Portal" version="1.0" onstart="toast('Successfully Connected');">
+    <CENTER>
+        <TEXT>Home Portal</TEXT>
+    </CENTER>
+</FMLTEMPLATE>
 ```
-###### (*fig. a*)
-A [`FRAMEWORK`] with an Onstart to open a second [`FRAMEWORK`] as a modal.   
-
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FRAMEWORK-figa.png)
-###### (*img. a*)
 
 ## Other Widgets You May Find Useful:
-- [`BOX`](./Box)
+- [`HEADER`](./Header)
+- [`FOOTER`](./Footer)
+- [`STACK`](./Stack)
+- [`POSITIONED`](./Stack#positioned)
+- [`INCLUDE`](./Include)
 
