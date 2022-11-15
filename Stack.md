@@ -112,7 +112,6 @@ In the below example `STACK` is used to create a custom header which is `POSITIO
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [`POSITIONED`](./Positioned)
 - [`CENTER`](./Center)
 - [`BOX`](./Box)
 
