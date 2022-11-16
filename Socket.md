@@ -79,61 +79,30 @@ This example demonstrates how to omit all headers.
 
 
 ###### (*fig. a*)
-[Filter API Call](#Examples)
+[A SOCKET for a filepicker displaying upload progress](#Examples)
 ```xml
-<Datasource id="db1">
-	<URL><![CDATA[api.web/data]]></URL>
-	<FILTER filter="'{COUNTRY}' == 'Canada'" />
-</Datasource>
+    <FILEPICKER id="attach" ondismissed="b1.set(false, visible);" onstart="b1.set(true, visible);" onsuccess="post.start();" onfail="b1.set(false, visible);"/>
+
+    <SOCKET id="post" url="api/application/license/ws?bytes={post.bytes}" onsuccess="open('resources/templates/next.xml');b1.set(false, visible);" onfail="attach.clear();set(err, 'error decoding image, please retry or enter details manually.');b1.set(false, visible);">
+        <BODY>
+            <Application>
+                <license>0</license>
+                <document_license>
+                    <![CDATA[{attach.data.file}]]>
+                </document_license>
+            </Application>
+        </BODY>
+    </SOCKET>
+
+    <CENTER>
+        <BOX id="b1" visible="false" center="true" color="#40CED4D3">
+            <BUSY width="100%" height="100%"/>
+            <PAD top="20"/>
+            <TEXT size="25" value="{post.data.message}"/>
+        </BOX>
+    </CENTER>
 ```
 
-returns
-
-```xml
-<DATA>
-	<ROW>
-		<NAME>Ben Bordeau</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Kingston</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Jim Jaimison</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Ottawa</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Samantha Smith</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Kingston</CITY>
-	</ROW>
-</DATA>
-```
-
-###### (*fig. b*) 
-[Filter a Datasource](#fig-a)
-```xml
-<DATA id="db2">
-	<URL><![CDATA[Datasource://db1]]></URL>
-	<FILTER filter="'{CITY}' == 'Kingston'" />
-</DATA>
-```
-
-returns
-
-```xml
-<DATA>
-	<ROW>
-		<NAME>Ben Bordeau</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Kingston</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Samantha Smith</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Kingston</CITY>
-	</ROW>
-</DATA>
-```
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
