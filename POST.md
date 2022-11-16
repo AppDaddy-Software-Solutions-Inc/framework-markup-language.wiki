@@ -61,7 +61,7 @@ If the `<HEADERS>` element is specified, the defaults headers are omitted and re
 
 ###### Example #1 
 
-This example demonsstartes how to omit all headers
+This example demonstrates how to omit all headers
 
 ```xml
 <HEADERS/>
