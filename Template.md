@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TEMPLATE`](./Template) is the outermost widget that wraps the FML template. The [`TEMPLATE`] places its children in a [`STACK`](./STACK) by default, and can therefore use [`POSITIONED`](./Stack#positioned). 
+The [`TEMPLATE`](./Template) is the outermost widget that wraps the FML template. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default, and can therefore use [`POSITIONED`](./Stack#positioned). 
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -19,9 +19,9 @@ Wraps the FML template code.
 - Recommended to use the `title` and `version` attributes even though they are not mandatory.
 
 #### Restrictions:
-- It is required in every template to be the most outer wrapper and can be named anything, our examples mostly use `<FML>` or `<FMLTEMPLATE>` for the element.
-- The `TEMPLATE` widget is not inserted when using `INCLUDE` and will place the children it wraps where the `INCLUDE` is called, but it is still required in every FML template file.
-- The `TEMPLATE` may only be the outer layer, and has direct children like `HEADER` and `FOOTER`
+- The [TEMPLATE](./Template) element, or `<FML>`, is required in every template to be the most outer wrapper.
+- The [`TEMPLATE`](./Template) widget is not inserted when using [`INCLUDE`](./Include) and will place the children it wraps where the [`INCLUDE`](./Include) is called, but it is still required in every FML template file.
+- The [`TEMPLATE`](./Template) may only be the outer layer, and has direct children like [`HEADER`](./Header), [`FOOTER`](./Footer) and [`DRAWER`](./Drawer).
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -35,11 +35,11 @@ Wraps the FML template code.
 ## Examples
 
 ```xml
-<FMLTEMPLATE title="Home Portal" version="1.0" onstart="toast('Successfully Connected');">
+<FML title="Home Portal" version="1.0" onstart="toast('Successfully Connected');">
     <CENTER>
         <TEXT>Home Portal</TEXT>
     </CENTER>
-</FMLTEMPLATE>
+</FML>
 ```
 
 ## Other Widgets You May Find Useful:
