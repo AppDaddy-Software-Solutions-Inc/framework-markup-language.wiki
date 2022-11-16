@@ -45,12 +45,11 @@ The [`ZEBRA`](./Zebra) is used to read and display barcode data on a Zebra brand
 ## Examples
 
 ```xml
-<ZEBRA id="DB1"/>
+<ZEBRA id="DB1" maxrecords="2"/>
 <BOX>
 		<BOX height="80" />
-		<TEXT label="Read Result: {DB1.data.serial}"  color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.data.payload}" color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.data.99}"      color="black" size="11"/>
+		<TEXT label="Read Result: {DB1.data.barcode:0}"  color="black" size="11"/>
+                <TEXT label="Read Result: {DB1.data.barcode:1}"  color="black" size="11"/>
 </BOX>
 ```
 An example outlining a bindable uri field called '99' in the NFC data.
