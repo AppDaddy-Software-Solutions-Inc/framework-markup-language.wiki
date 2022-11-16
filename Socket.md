@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`SOCKET`](./Filter) Data Widget is a URL that returns Web Services data that is read on the device.
+The [`SOCKET`](./Socket) opens a websocket between the application and an API that can both send and receive calls continuously.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -14,62 +14,69 @@ The [`SOCKET`](./Filter) Data Widget is a URL that returns Web Services data tha
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [Datasources](./Datasources) that is not useful or is hindering what you are integrating the data into.
+The [`SOCKET`](./Socket) datasource is used to open a websocket within the application. [`SOCKET`](./Socket) opens a two-way interactive communication session between the user's browser and a server without the need to poll the server for a response.
 
 #### Ideals:
- - `FILTER`s should be used only if you can not modify the `Datasource` data structure/source, ex: 
- getting data from an API, if you have modification access it is more efficient to modify the API for your call in most cases.
-
- - `FILTER` is useful for limiting external `Datasource` calls, ex: 
- An API returns a large set of data back. All of it is needed for a function of the page but one of the functions only needs a subset of that data. Rather than making another large API call instead create a `Datasource` from the former and filter out the data needed for this function. 
+ - [`SOCKET`](./Socket) can be used to open a two-way interactive communication session between the user's browser and a server, such as transferring a large file and receiving the percentage uploaded.
 
 #### Restrictions: 
- - The filter can only filter fields in the data using boolean expressions with comparison operators
+ - A [`SOCKET`](./Socket) should only be used when interactive communication is needed between the server and client. For fewer calls or pollable options, try [`GET`](./Get) and [`POST`](./Post) datasources.
 
 #### Parent: 
 [Datasources](./Datasources)
 
-#### Children:
-None
 
-## Widget Attributes
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| id              | string   | null   | The id of the widget used for databinding. | ✔ |
+| url             | string | null     | The url that opens the socket. | ✔ |
+| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
+| body            | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually, or attribute when creating the body automatically via a [`FORM`](./Form) |
+| autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
+| autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
+| ttl         | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
+| tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
+| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
+| onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| filter | string | "" | boolean expression to evaluate and filter against | ✔ |
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Fires the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+
+## Properties
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| rowcount        | int    | 0 | The number of records in the data bindable |
+| status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
+| statusmessage   | string | null  | Returns a status message (usually from the response on an exception ). |
+| statuscode      | string | null  | Returns the http status code. |
+| httpstatus      | string | null  | Returns the generic message associated with the http status code. |
+
+## Headers
+
+The default HTTP headers are as follows:
+
+* age = '0';
+* content-encoding= 'utf8';
+* content-type = "application/xml";
+* authorization = [`JWT TOKEN`](./Authentication#Create-a-JWT-Server-Side)
+
+If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
+
+###### Example #1 
+
+This example demonstrates how to omit all headers.
+
+```xml
+<HEADERS/>
+```
 
 ## Examples
 
-All examples will use this example data from this endpoint: `api.web/data`
-```xml
-<DATA>
-	<ROW>
-		<NAME>Avery Alberton</NAME>
-		<COUNTRY>United States</COUNTRY>
-		<CITY>Chicago</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Ben Bordeau</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Kingston</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Davey Downie</NAME>
-		<COUNTRY>United States</COUNTRY>
-		<CITY>Rochester</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Jim Jaimison</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Ottawa</CITY>
-	</ROW>
-	<ROW>
-		<NAME>Samantha Smith</NAME>
-		<COUNTRY>Canada</COUNTRY>
-		<CITY>Kingston</CITY>
-	</ROW>
-</DATA>
-```
 
 ###### (*fig. a*)
 [Filter API Call](#Examples)
