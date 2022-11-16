@@ -106,6 +106,6 @@ This example demonstrates how to omit all headers.
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
-- [`CALC`](./Calc)
-- [`PIVOT`](./Pivot)
-- [`SORT`](./Sort)
+- [`GET`](./Get)
+- [`POST`](./Post)
+- [`PUT`](./Put)
