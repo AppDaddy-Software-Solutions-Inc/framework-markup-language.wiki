@@ -99,10 +99,10 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 ```
 
 ###### (*Camera*)
-![Camera tied to an image and link](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CAMERA-figa.png)
+![Camera tied to an image and link](https://fml.dev/#//assets/images/docs/CAMERA-figa.png)
 
 ###### (*QR Code Reader*)
-![Camera interface](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CAMERA-figb.png)
+![Camera interface](https://fml.dev/#//assets/images/docs/CAMERA-figb.png)
 
 
 ### Other Widgets You May Find Useful

@@ -63,7 +63,7 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 </FML>
 ``` 
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/header.gif)
+![Example](https://fml.dev/#//assets/images/docs/header.gif)
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)

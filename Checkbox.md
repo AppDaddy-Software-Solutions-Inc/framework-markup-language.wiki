@@ -45,7 +45,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 
 ## Examples
 
-![Checkbox](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/checkbox.png)
+![Checkbox](https://fml.dev/#//assets/images/docs/checkbox.png)
 
 ```xml
 <COL valign="center" halign="between">

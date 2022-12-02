@@ -86,7 +86,7 @@
 </FML>
 ```
 
-![halign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/row-alignment.png)
+![halign](https://fml.dev/#//assets/images/docs/row-alignment.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/layout-basics-example1.xml?title=Layout&nbsp;Basics&nbsp;Example1)
 
@@ -144,4 +144,4 @@
 </FML>
 ```
 
-![valign](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/column-alignment.png)
+![valign](https://fml.dev/#//assets/images/docs/column-alignment.png)

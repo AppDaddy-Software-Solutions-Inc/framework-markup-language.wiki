@@ -68,7 +68,7 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 ###### (*fig. a*)
 An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations) lists passed to the map to be displayed. Each [`Datasource`]() is then assigned to a [`LOCATIONS`](./Locations) template.  
 
-![Map Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/MAP-figa.png)
+![Map Example](https://fml.dev/#//assets/images/docs/MAP-figa.png)
 ###### (*img. a*)
 
 ```xml

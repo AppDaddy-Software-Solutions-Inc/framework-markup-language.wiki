@@ -49,7 +49,7 @@ An XML example of an [`ICON`](./Icon) centered with a [`BOX`](./Box).
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/center-example1.xml?title=Center&nbsp;Example1)
 
 ###### (*img. a*)
-![Center Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/CENTER-figa.png)
+![Center Example](https://fml.dev/#//assets/images/docs/CENTER-figa.png)
 
 
 ## Other Widgets You May Find Useful:

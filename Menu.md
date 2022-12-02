@@ -42,7 +42,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 
 ### Examples
 
-![Menu w/ Hardcoded Items](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/menu.png)
+![Menu w/ Hardcoded Items](https://fml.dev/#//assets/images/docs/menu.png)
 
 ```xml
 <FML>

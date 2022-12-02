@@ -57,7 +57,7 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 ```
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/busy-example1.xml?title=Busy&nbsp;Example1)
 ###### (*img. a*)
-![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/BUSY-figa.png)
+![Busy Example](https://fml.dev/#//assets/images/docs/BUSY-figa.png)
 
 ###### (*fig. b*)
 ```xml
@@ -70,7 +70,7 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 </FML>
 ```
 ###### (*img. b*)
-![Busy Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/busy.gif)
+![Busy Example](https://fml.dev/#//assets/images/docs/busy.gif)
 
 
 ## Other Widgets You May Find Useful:

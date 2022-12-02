@@ -38,7 +38,7 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 ```
 Bind to the value directly by the id `sw` or do `sw.value` to determine the `SWITCH`'s current bool value.
 
-![Off](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/switchoff.png) ![On](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/switchon.png)
+![Off](https://fml.dev/#//assets/images/docs/switchoff.png) ![On](https://fml.dev/#//assets/images/docs/switchon.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/switch-example1.xml?title=Switch&nbsp;Example1)
 

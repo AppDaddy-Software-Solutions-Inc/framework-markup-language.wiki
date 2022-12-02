@@ -101,7 +101,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 </FML>
 ```
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/pager.gif)
+![Example](https://fml.dev/#//assets/images/docs/pager.gif)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/pager-example1.xml?title=Pager&nbsp;Example1)
 

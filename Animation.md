@@ -168,7 +168,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 ```
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/animation-example1.xml?title=Animation&nbsp;Example1)
 
-![Animation](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/animation.gif)
+![Animation](https://fml.dev/#//assets/images/docs/animation.gif)
 
 ### Other Widget(s) You May Find Useful:
 - [Events](./Event)

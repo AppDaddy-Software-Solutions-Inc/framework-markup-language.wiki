@@ -55,7 +55,7 @@ The `FOOTER` widget is a specialized type of `STACK` that is a direct child of `
 </FML>
 ``` 
 
-![Example](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/footer.png)
+![Example](https://fml.dev/#//assets/images/docs/footer.png)
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)
