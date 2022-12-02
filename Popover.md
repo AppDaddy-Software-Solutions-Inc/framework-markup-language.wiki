@@ -71,7 +71,7 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 
 ###### (*img. a*)
 Using a popover to allow for multiple similar options 
-![POPOVER](https://fml.dev/#//assets/images/docs/popover.png)
+![POPOVER](https://fml.dev/assets/images/docs/popover.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/popover-example1.xml?title=Popover&nbsp;Example1)
 

@@ -58,7 +58,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ###### (*Text Button*)
 
-![Text Button](https://fml.dev/#//assets/images/docs/buttontext.png)
+![Text Button](https://fml.dev/assets/images/docs/buttontext.png)
 ```xml
 <BUTTON label="Text Button" onclick="toast('Clicked!')" radius="36" color="purple" />
 ```
@@ -67,7 +67,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ###### (*Elevated Button*)
 
-![Elevated Button](https://fml.dev/#//assets/images/docs/buttonelevated.png)
+![Elevated Button](https://fml.dev/assets/images/docs/buttonelevated.png)
 ```xml
 <BUTTON id="elevatedbtn" type="elevated" onclick="set('elevatedbtn.color', 'random');" radius="36" color="random">
     <ICON icon="border_color" color="white" />
@@ -79,7 +79,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ###### (*Outlined Button*)
 
-![Outlined Button](https://fml.dev/#//assets/images/docs/buttonoutlined.png)
+![Outlined Button](https://fml.dev/assets/images/docs/buttonoutlined.png)
 ```xml
 <BUTTON id="outlinedbtn" type="outlined" onclick="{outlinedbtn.type} == 'outlined' ? outlinedbtn.set('elevated', type) : outlinedbtn.set('outlined', type)" radius="36" color="green">
     <ICON icon="keyboard_arrow_right" color="lightgreen" />

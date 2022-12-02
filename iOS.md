@@ -9,7 +9,7 @@
 - Go to your folder `applecore` > ios > Open the *.xcworkspace with Xcode. eg `Runner.xcworkspace` with Xcode
 - In Xcode click the `Runner` xcodeproj
 
-![Runner xcodeproj](https://fml.dev/#//assets/images/docs/Runner%20xcodeoproj.png)
+![Runner xcodeproj](https://fml.dev/assets/images/docs/Runner%20xcodeoproj.png)
 
 - This opens our app settings, we will need to adjust some of these, some are optional like the internal Display Name.
 - In _General_ under _Identity_ set a unique bundle identifier, this tutorial uses co.appdaddy.core - it is important to use a different bundle identifier for each application but you will have to generate new files, more on that later.
@@ -39,7 +39,7 @@
  1. Download one of the below bundles if you don't have a valid one for the project and put the file in your ios/Runner directory
  2. Then drag it over our `Runner` application folder in Xcode to link it, (be sure to add to all targets) as in the image below
 
-![Runner App Folder](https://fml.dev/#//assets/images/docs/Runner%20googleplist.png)
+![Runner App Folder](https://fml.dev/assets/images/docs/Runner%20googleplist.png)
 
 co.appdaddy.core bundle:
  [Get co.appdaddy.core plist](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/GoogleService-Info.plist)

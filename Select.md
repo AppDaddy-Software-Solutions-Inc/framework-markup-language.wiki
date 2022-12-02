@@ -109,7 +109,7 @@ A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchab
 </FML>
 ```
 ###### (*img. b*)
-![Example](https://fml.dev/#//assets/images/docs/select.png)
+![Example](https://fml.dev/assets/images/docs/select.png)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/select-example1.xml?title=Select&nbsp;Example1)

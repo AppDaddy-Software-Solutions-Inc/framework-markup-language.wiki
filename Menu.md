@@ -42,7 +42,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 
 ### Examples
 
-![Menu w/ Hardcoded Items](https://fml.dev/#//assets/images/docs/menu.png)
+![Menu w/ Hardcoded Items](https://fml.dev/assets/images/docs/menu.png)
 
 ```xml
 <FML>

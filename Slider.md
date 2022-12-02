@@ -54,7 +54,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 ```
 
 ###### (*img. a*)
-![Slider Example](https://fml.dev/#//assets/images/docs/slider.png)
+![Slider Example](https://fml.dev/assets/images/docs/slider.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/slider-example1.xml?title=Slider&nbsp;Example1)
 

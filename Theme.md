@@ -16,7 +16,7 @@ The [`THEME`](./Theme) involves three methods to give customization and control 
 - To apply a specific color to a [theme attribute](#theme-attributes) for a subset of widgets within a template you can use [inline themeing](#inline-theming)
 ### Default Scheme (light/blue)
 
-![](https://fml.dev/#//assets/images/docs/Flutter%20Theming.png)
+![](https://fml.dev/assets/images/docs/Flutter%20Theming.png)
 
 ### Theme Event
 
@@ -31,7 +31,7 @@ or
 
 ### Inline Theming
 
-![](https://fml.dev/#//assets/images/docs/inlinetheme.png)
+![](https://fml.dev/assets/images/docs/inlinetheme.png)
 This applies the scoped theme on a widget and its children for overriding system theming. To utilize it wrap a `THEME` widget around anything within a regular template.
 > Its important to note if wrapping multiple children to include a layout widget such as `<BOX>` 
 

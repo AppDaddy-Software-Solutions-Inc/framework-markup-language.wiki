@@ -77,7 +77,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 </FML>
 ```
 
-![Example](https://fml.dev/#//assets/images/docs/treeview-tabview.png)
+![Example](https://fml.dev/assets/images/docs/treeview-tabview.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/treeview-example1.xml?title=Treeview&nbsp;Example1)
 

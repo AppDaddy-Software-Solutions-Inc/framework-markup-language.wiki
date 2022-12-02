@@ -90,7 +90,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 
 ## Examples
 
-![Text Customization](https://fml.dev/#//assets/images/docs/text.png)
+![Text Customization](https://fml.dev/assets/images/docs/text.png)
 
 #### Character Restrictions within a `TEXT` element string
 ```xml
@@ -122,7 +122,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 </COLUMN>
 ```
 
-![Image Example of text style and theme](https://fml.dev/#//assets/images/docs/TEXT-IMGA.png)
+![Image Example of text style and theme](https://fml.dev/assets/images/docs/TEXT-IMGA.png)
 
 #### Theme and Style within a SPAN
 ```xml
@@ -141,7 +141,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 </FML>
 ```
 
-![Image Example of SPAN](https://fml.dev/#//assets/images/docs/SPAN-figa.png)
+![Image Example of SPAN](https://fml.dev/assets/images/docs/SPAN-figa.png)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/text-example1.xml?title=Text&nbsp;Example1)

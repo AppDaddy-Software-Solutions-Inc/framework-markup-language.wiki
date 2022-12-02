@@ -81,7 +81,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
     </COLUMN>
 </FML>
 ```
-![Dynamic List](https://fml.dev/#//assets/images/docs/list.png)
+![Dynamic List](https://fml.dev/assets/images/docs/list.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/list-example1.xml?title=List&nbsp;Example1)
 
@@ -116,7 +116,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
     </COLUMN>
 </FML>
 ```
-![Collapsed List](https://fml.dev/#//assets/images/docs/list-collapsed.png)
+![Collapsed List](https://fml.dev/assets/images/docs/list-collapsed.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/list-example2.xml?title=List&nbsp;Example2)
 

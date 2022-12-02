@@ -77,7 +77,7 @@ An XML example of a [`HTML`](./HTML).
 </FML>
 ```
 ###### (*img. a*)
-![HTML Example](https://fml.dev/#//assets/images/docs/HTML-figa.png)
+![HTML Example](https://fml.dev/assets/images/docs/HTML-figa.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/html-example1.xml?title=Html&nbsp;Example1)
 

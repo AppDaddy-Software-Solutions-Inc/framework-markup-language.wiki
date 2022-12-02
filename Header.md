@@ -63,7 +63,7 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 </FML>
 ``` 
 
-![Example](https://fml.dev/#//assets/images/docs/header.gif)
+![Example](https://fml.dev/assets/images/docs/header.gif)
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)

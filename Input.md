@@ -96,7 +96,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ``` 
 
 ###### (*img. a*)
-![INPUT Example](https://fml.dev/#//assets/images/docs/INPUT-figa.png)
+![INPUT Example](https://fml.dev/assets/images/docs/INPUT-figa.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/input-example1.xml?title=Input&nbsp;Example1)
 

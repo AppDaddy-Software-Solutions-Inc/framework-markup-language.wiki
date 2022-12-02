@@ -76,10 +76,10 @@ A [`DATEPICKER`] that is opened.
 ```
 
 ###### (*img. a*)
-![Datepicker Example](https://fml.dev/#//assets/images/docs/DATEPICKER-figa.png)
+![Datepicker Example](https://fml.dev/assets/images/docs/DATEPICKER-figa.png)
 
 ###### (*img. b*)
-![Timepicker Example](https://fml.dev/#//assets/images/docs/DATEPICKER-figb.png)
+![Timepicker Example](https://fml.dev/assets/images/docs/DATEPICKER-figb.png)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/datepicker-example1.xml?title=Datepicker&nbsp;Example1)

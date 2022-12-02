@@ -50,7 +50,7 @@ A [`TOOLTIP`] around an [`ICON`].
 ```
 
 ###### (*img. a*)
-![Tooltip Example](https://fml.dev/#//assets/images/docs/tooltip.png)
+![Tooltip Example](https://fml.dev/assets/images/docs/tooltip.png)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/tooltip-example1.xml?title=Tooltip&nbsp;Example1)

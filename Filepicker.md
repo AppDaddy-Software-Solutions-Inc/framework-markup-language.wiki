@@ -99,7 +99,8 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 An example of [`FILEPICKER`](./Filepicker) tied to a button.
 ###### (*fig. a*)
 
-![FilepickerExample](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/blob/main/doc/img/FILE-figa.png)
+
+![FilepickerExample](https://fml.dev/assets/images/docs/FILE-figa.png)
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:

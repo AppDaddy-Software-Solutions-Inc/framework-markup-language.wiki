@@ -106,7 +106,7 @@ In the below example `STACK` is used to create a custom header which is `POSITIO
     </STACK>
 </FML>
 ```
-![Stack Example](https://fml.dev/#//assets/images/docs/stack.png)
+![Stack Example](https://fml.dev/assets/images/docs/stack.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/stack-example1.xml?title=Stack&nbsp;Example1)
 

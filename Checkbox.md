@@ -45,7 +45,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 
 ## Examples
 
-![Checkbox](https://fml.dev/#//assets/images/docs/checkbox.png)
+![Checkbox](https://fml.dev/assets/images/docs/checkbox.png)
 
 ```xml
 <COL valign="center" halign="between">

@@ -99,13 +99,13 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ```
 
 ###### (*img. a*)
-![GRID w/ Datasource](https://fml.dev/#//assets/images/docs/GRID-FIGA.png)
+![GRID w/ Datasource](https://fml.dev/assets/images/docs/GRID-FIGA.png)
 
 ###### (*img. b*)
-![GRID w/ Datasource](https://fml.dev/#//assets/images/docs/GRID-FIGB.png)
+![GRID w/ Datasource](https://fml.dev/assets/images/docs/GRID-FIGB.png)
 
 ###### (*img. c*)
-![GRID w/ Datasource](https://fml.dev/#//assets/images/docs/GRID-FIGC.png)
+![GRID w/ Datasource](https://fml.dev/assets/images/docs/GRID-FIGC.png)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/grid-example1.xml?title=Grid&nbsp;Example1)

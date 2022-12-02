@@ -55,7 +55,7 @@ The `FOOTER` widget is a specialized type of `STACK` that is a direct child of `
 </FML>
 ``` 
 
-![Example](https://fml.dev/#//assets/images/docs/footer.png)
+![Example](https://fml.dev/assets/images/docs/footer.png)
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)

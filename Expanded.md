@@ -133,16 +133,16 @@ Visual example of using expanded to fill empty space in a row [(*img. 3*)](#img-
 
 ###### (*img. 1*)
 Template: [(*fig. 1*)](#fig-1)
-![With/Without EXPANDED](https://fml.dev/#//assets/images/docs/EXPANDED-FIG1.png)
+![With/Without EXPANDED](https://fml.dev/assets/images/docs/EXPANDED-FIG1.png)
 
 ###### (*img. 2*)
 Template: [(*fig. 2*)](#fig-2) displaying a 1/2/1:4 flex ratio
-![EXPANDED with flex](https://fml.dev/#//assets/images/docs/EXPANDED-FIG2.png)
+![EXPANDED with flex](https://fml.dev/assets/images/docs/EXPANDED-FIG2.png)
 You can compare this to the above image example [(*fig. 1*)](#fig-1) with a 1/1/1:3 flex ratio
 
 ###### (*img. 3*)
 Template: [(*fig. 3*)](#fig-3)
-![EXPANDED to fill row](https://fml.dev/#//assets/images/docs/EXPANDED-FIG3.png)
+![EXPANDED to fill row](https://fml.dev/assets/images/docs/EXPANDED-FIG3.png)
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/expanded-example1.xml?title=Expanded&nbsp;Example1)
 

@@ -87,7 +87,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 An example of a form that can both save and retrieve data.
 
 ###### (*Form*)
-![Simple FORM example](https://fml.dev/#//assets/images/docs/FORM-figa.png)
+![Simple FORM example](https://fml.dev/assets/images/docs/FORM-figa.png)
 
 
 ## Other Widgets You May Find Useful:

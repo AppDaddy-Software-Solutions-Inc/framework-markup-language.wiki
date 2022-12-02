@@ -75,7 +75,7 @@ This Drawer playground lets you get a feel for how drawers work because they are
     </POS> 
 </FML>
 ```
-![Drawer](https://fml.dev/#//assets/images/docs/drawers.gif)
+![Drawer](https://fml.dev/assets/images/docs/drawers.gif)
 
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/drawer-example1.xml?title=Drawer&nbsp;Example1)

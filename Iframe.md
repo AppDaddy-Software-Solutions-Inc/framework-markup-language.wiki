@@ -51,7 +51,7 @@ An XML example of a [`IFRAME`](./Iframe) displaying a banking portal within the 
 </FML>
 ```
 ###### (*img. a*)
-![HTML Example](https://fml.dev/#//assets/images/docs/HTML-figa.png)
+![HTML Example](https://fml.dev/assets/images/docs/HTML-figa.png)
 
 
 ## Other Widgets You May Find Useful:

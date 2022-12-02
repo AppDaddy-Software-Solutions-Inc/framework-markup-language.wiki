@@ -41,7 +41,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 
 ## Examples
 
-![Radio](https://fml.dev/#//assets/images/docs/radio.png)
+![Radio](https://fml.dev/assets/images/docs/radio.png)
 ```xml
 <RADIO id="radio" size="30" value="#0000FF">
     <OPTION value="#FF0000" label="Red"/>
