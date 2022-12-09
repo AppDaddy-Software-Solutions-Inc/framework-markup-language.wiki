@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`MQTT`](./Filter) Datasource is a direct link to Active MQ. This can be used to subscribe to, access and send messages to specific topics. The Datasource uses all of its base widget properties and transforms such as FILTER. For more information on Active MQ and MQTT, visit https://activemq.apache.org/.
+The [`MQTT`](./MQTT) Datasource is a direct link to Active MQ. This can be used to subscribe to, access and send messages to specific topics. The Datasource uses all of its base widget properties and transforms such as FILTER. For more information on Active MQ and MQTT, visit https://activemq.apache.org/.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -22,22 +22,16 @@ The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Stream
 
 ## Examples
 ```xml
-<Datasource id="DB1" url="mqtt://appdaddy.co:61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
-<POSTBROKER id="PB1" body="{newmsg}" url="mqtt://appdaddy.co:61614/chat">
-</POSTBROKER> <!--This is a subscription to post to the chat topic-->
+<MQTT id="DB1" method="read" url=":61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
+<MQTT id="PB1" method="write" body="{newmsg}" url=":61614/chat">
+</MQTT> <!--This is a subscription to post to the chat topic-->
 
 ```
-These are two MQTT urls on a postbroker and Datasource, showing how to call the widget.
+These are two MQTT widgets using read and write, showing how to call the widget.
 
 ```xml
-<Datasource id="DB1" url="mqtt://appdaddy.co:61614/chat" onsuccess="alert('warning', 'New {DB1.topic} Message', '{DB1.message}')"/> 
-```
-
-This is an example of an alert triggered by a new message from the MQTT broker nested in MAIN.
-
-```xml
-<Datasource id="DB1" url="mqtt://appdaddy.co:61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
-<POSTBROKER id="PB1" url="mqtt://appdaddy.co:61614/chat">
+<MQTT id="DB1" url="mqtt://appdaddy.co:61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
+<MQTT id="PB1" url="mqtt://appdaddy.co:61614/chat">
 <BODY>
 <MQ>
 	<from>
@@ -48,24 +42,24 @@ This is an example of an alert triggered by a new message from the MQTT broker n
 	</message>
 </MQ>
 </BODY>
-</POSTBROKER> <!--This is a subscription to post to the chat topic-->
+</MQTT> <!--This is a subscription to post to the chat topic-->
 <COLUMN>
-<CARD width="100%" height="50%">
-<LIST Datasource="DB1" height="80%">
+<BOX width="100%" height="50%">
+<LIST data="DB1" height="80%">
 	<ITEM>
-			<COLUMN>
+			<COL>
 			<PADDING all="10">
 			<TEXT label="{topic}" color="black" size="11"/>
 			<TEXT value="{message}" color="black" size="11"/>
 			</PADDING>
-			</COLUMN>
+			</COL>
 	</ITEM>
 </LIST>
-</CARD>
-		<CARD width="100%">
+</BOX>
+		<BOX width="100%">
 		<INPUT hint="new message" id="newmsg" lines="6" width="100%"/>
-		<BUTTON label="Send" onclick="post('PB1');set('newmsg','')" color="grey"/>
-		</CARD>
+		<BUTTON label="Send" onclick="PB1.start();newmsg.set('')" color="grey"/>
+		</BOX>
 
 	</COLUMN>	
 </TEMPLATE>
