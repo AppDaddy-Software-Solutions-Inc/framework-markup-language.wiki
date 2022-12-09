@@ -63,7 +63,7 @@ Anywhere the user needs to choose a file.
 | statuscode      | string | null  | Returns the http status code. |
 
 ## Detector
-The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File) used to retrieve `text`, `barcode`, or `face` data from its parent's `file` or stream.
+The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File) used to retrieve `text`, `barcode`, or `face` data from its parent's `file` or stream. Currently only works in mobile or mobile-browser platforms.
 
 ## Detector Attributes
 | Name    | Type    | Default | Description | Req |
