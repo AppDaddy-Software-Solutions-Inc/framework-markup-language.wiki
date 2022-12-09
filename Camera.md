@@ -55,7 +55,7 @@ Any
 | snapshot() || Takes a snapshot of the stream and saves it to the `file` attribute [`EVENT`](./EVENT) string using &lt;id>.snapshot() | |
 
 ## Detector
-The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File) used to retrieve `text`, `barcode`, or `face` data from its parent's `file` or stream.
+The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File) used to retrieve `text`, `barcode`, or `face` data from its parent's `file` or stream. Currently only works in mobile or mobile-browser platforms.
 
 ## Detector Attributes
 | Name    | Type    | Default | Description | Req |
