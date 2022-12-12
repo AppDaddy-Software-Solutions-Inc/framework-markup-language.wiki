@@ -4,11 +4,14 @@
 
 First, we start by creating the template. As best practice, we give it a version number and title.
 
+```
 <FML version="1.0" title="Counter-Page">
 </FML>
+```
 
 Next, we will look at the layout requirements. There is a header with a title at the top, a floating action button in the bottom right with an icon, and text with the counter below it in a column in the center. Lets start with the outer body. We need a CENTERED column, and a POSITIONED button.
 
+```
 <FML version="1.0" title="Counter-Page">
      <CENTER>
           <COL>
@@ -17,9 +20,11 @@ Next, we will look at the layout requirements. There is a header with a title at
      <POS bottom="10" right="10">
      </POS>
 </FML>
+```
 
 Lets then add the header with centered text.
 
+```
 <FML version="1.0" title="Counter-Page">
      <HEADER>
           <CENTER>
@@ -33,10 +38,11 @@ Lets then add the header with centered text.
      <POS bottom="10" right="10">
      </POS>
 </FML>
-
+```
 
 And now the remaining text for the column, the button, and add our alignment attributes to position the children within the column.
 
+```
 <FML version="1.0" title="Counter-Page">
      <HEADER>
           <CENTER>
@@ -54,9 +60,11 @@ And now the remaining text for the column, the button, and add our alignment att
           </BTN>
      </POS>
 </FML>
+```
 
 Now, we need to note that we require an ID for the text, as it is the only item that we will be manipulating with events and databinding, as well as an onclick="" event for the button in order to preform an action when it is pressed.
 
+```
 <FML version="1.0" title="Counter-Page">
      <HEADER>
           <CENTER>
@@ -74,9 +82,11 @@ Now, we need to note that we require an ID for the text, as it is the only item 
           </BTN>
      </POS>
 </FML>
+````
 
 Next, we add the icon to our button from the Flutter Icons Library.
 
+```
 <FML version="1.0" title="Counter-Page">
      <HEADER>
           <CENTER>
@@ -95,10 +105,11 @@ Next, we add the icon to our button from the Flutter Icons Library.
           </BTN>
      </POS>
 </FML>
-
+```
 
 Before we do our function, lets get the sizing correct by adjusting the HEADER height, the text sizing, and the button sizing.
 
+```
 <FML version="1.0" title="Counter-Page">
      <HEADER>
           <CENTER>
@@ -117,7 +128,7 @@ Before we do our function, lets get the sizing correct by adjusting the HEADER h
           </BTN>
      </POS>
 </FML>
-
+```
 
 
 
