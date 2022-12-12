@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/assets/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/assets/images/wiki-faq.png) [Faq's](./FAQ)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Resources
-- [Sample Social Media Appication](https://fml.dev/)
+- [Sample Social Clone Appication](https://fml.dev/)
 - [Interactive Widget Examples](https://fml.dev/#/assets/templates/examples/examples.xml)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
