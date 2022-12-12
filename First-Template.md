@@ -111,20 +111,67 @@ Before we do our function, lets get the sizing correct by adjusting the HEADER h
 
 ```
 <FML version="1.0" title="Counter-Page">
-     <HEADER>
+     <HEADER height="46">
           <CENTER>
-                <TEXT value="FML Demo Home Page"/>
+                <TEXT value="FML Demo Home Page" style="h6"/>
           </CENTER>
      </HEADER>
      <CENTER>
           <COL center="true">
                <TEXT value="You have pushed the button this many times:"/>
-               <TEXT id="clicknumber" value="0"/>
+               <TEXT id="clicknumber" value="0" style="h4"/>
           </COL>
      </CENTER>
      <POS bottom="10" right="10">
-          <BTN onclick="">
-               <ICON icon="add">
+          <BTN onclick="" width="40" height="50" radius="50">
+               <ICON icon="add"/>
+          </BTN>
+     </POS>
+</FML>
+```
+
+Now to create the increments! We will use the set() event to set the value of clicknumber `clicknumber.set`, and in that event we will evaluate the current value of clicknumber and add 1 using `{clicknumber} + 1`.
+
+```
+<FML version="1.0" title="Counter-Page">
+     <HEADER height="46">
+          <CENTER>
+                <TEXT value="FML Demo Home Page" style="h6"/>
+          </CENTER>
+     </HEADER>
+     <CENTER>
+          <COL center="true">
+               <TEXT value="You have pushed the button this many times:"/>
+               <TEXT id="clicknumber" value="0" style="h4"/>
+          </COL>
+     </CENTER>
+     <POS bottom="10" right="10">
+          <BTN onclick="clicknumber.set({clicknumber} + 1);" width="40" height="50" radius="50">
+               <ICON icon="add"/>
+          </BTN>
+     </POS>
+</FML>
+```
+
+
+And now for some final styling to match the colors. In a full app we would use the THEME, but in this case we can simply set attributes.
+
+```
+<FML version="1.0" title="Counter-Page">
+     <HEADER height="46" color="blue">
+          <CENTER>
+                <TEXT value="FML Demo Home Page" style="h6" color="white"/>
+          </CENTER>
+     </HEADER>
+     <CENTER>
+          <COL center="true">
+               <TEXT value="You have pushed the button this many times:"/>
+               <TEXT id="clicknumber" value="0" style="h4"/>
+          </COL>
+     </CENTER>
+     <POS bottom="10" right="10">
+          <BTN onclick="clicknumber.set({clicknumber} + 1);" width="40" height="50" radius="50" color="blue">
+               <ICON icon="add" color="white"/>
           </BTN>
      </POS>
 </FML>
