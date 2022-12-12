@@ -2,7 +2,7 @@
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
 - [Getting Started Guide](./Getting-Started-Guide)
-- [Databinding Basics](./Layout-Basics)
+- [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 - [Your First Template](./First-Template)
 
