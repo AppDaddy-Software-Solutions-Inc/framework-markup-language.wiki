@@ -48,6 +48,7 @@ To manipulate custom behavior and data dynamically within the system.
 | toast('message', duration)  | string, int   | Toasts a message from the bottom of the screen with a duration in seconds (3 by default). | 'type' |
 | continue(type, 'title', 'message', 'phrase1', 'phrase2')  | strings  | pops an alert dialog with y/n options that exits the event chain if 'no' is selected | 'type' |
 | open('url', 'modal', 'transition')  | string, bool, string   | opens a url as a new window or modal, with transitions if added | 'url' |
+| replace('url', 'transition')  | string, string  | replaces the existing window with a new window with transitions if added | 'url' |
 | &lt;id>.close()  | string   | closes the window with the correstponding ID. If no id is given, it will close the first closeable widget walking up the tree. | 'windowID' |
 | page('pageID/Number/Command')  | string   | Opens a page in the [`PAGE`] widget, and navigates to the specified page. Can also use 'previous', 'next', 'first', and 'last' | 'pageID/Number/Command' |
 | sound('file', 'url', 'duration(s)')  | string, string, int   | plays a sound when triggered | all |
