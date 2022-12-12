@@ -1,16 +1,20 @@
 ![logo](https://fml.dev/assets/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/assets/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/assets/images/wiki-faq.png) [Faq's](./FAQ)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Foundation & Setup
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
 - [Getting Started Guide](./Getting-Started-Guide)
-- [Templates](./Template)
-- [Authentication](./Authentication)
-- [Offline Use](./Offline)
-- [PostMaster Service](./Postmaster)
-- [Janitor Service](./Janitor)
-- [Evaluate](./Eval)
-- [Server Configuration](./Backend-server-configuration)
-- [Theme](./Theme)
+- [Databinding Basics](./Layout-Basics)
 - [Layout Basics](./Layout-Basics)
+- [Your First Template](./First-Template)
+
+
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Setup & Services
+- [Navigation](./Navigation)
+- [Authentication](./Authentication)
+- [Server Configuration](./Backend-server-configuration)
+- [Offline Use](./Offline)
+- [Postmaster Service](./Postmaster)
+- [Janitor Service](./Janitor)
+
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting & Syntax
 - [Databinding](./Databinding-Basics)
