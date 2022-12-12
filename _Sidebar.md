@@ -86,6 +86,7 @@
 - **[FORM](./Form)**
 - **[INCLUDE](./Include)**
 - **[TEMPLATE](./Template)**
+- **[TIMER](./Timer)**
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
 
