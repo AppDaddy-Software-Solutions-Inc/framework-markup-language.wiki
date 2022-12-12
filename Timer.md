@@ -22,9 +22,9 @@ The `TIMER` widget is used to fire a set of events after an elapsed period of ti
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id        | string  | null | The id of the widget used for databinding. |
-| action    | string  | null | A string of events that will execute AFTER the timer has elapsed. |
-| frequency | integer | null | Specifies the time in milliseconds between timer action. Can alos be expressed in seconds by appending s onto the value (10s) |
+| id        | string  | null | The id of the widget used for databinding. | false
+| action    | string  | null | A string of events that will execute AFTER the timer has elapsed. | true
+| frequency | integer | null | Specifies the time in milliseconds between timer action. Can alos be expressed in seconds by appending s onto the value (10s) | true
 
 ## Examples
 
