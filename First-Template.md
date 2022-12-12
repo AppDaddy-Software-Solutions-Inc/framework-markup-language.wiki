@@ -35,7 +35,7 @@ Lets then add the header with centered text.
 </FML>
 
 
-And now the remaining text for the column, and the button.
+And now the remaining text for the column, the button, and add our alignment attributes to position the children within the column.
 
 <FML version="1.0" title="Counter-Page">
      <HEADER>
@@ -44,7 +44,7 @@ And now the remaining text for the column, and the button.
           </CENTER>
      </HEADER>
      <CENTER>
-          <COL>
+          <COL center="true">
                <TEXT value="You have pushed the button this many times:"/>
                <TEXT value="0"/>
           </COL>
@@ -55,7 +55,7 @@ And now the remaining text for the column, and the button.
      </POS>
 </FML>
 
-Now, we need to note that we require an ID for the text, as it is the only item that we will be manipulating with events and databinding, and an onclick="" event for the button in order to preform an action when it is pressed.
+Now, we need to note that we require an ID for the text, as it is the only item that we will be manipulating with events and databinding, as well as an onclick="" event for the button in order to preform an action when it is pressed.
 
 <FML version="1.0" title="Counter-Page">
      <HEADER>
@@ -64,13 +64,56 @@ Now, we need to note that we require an ID for the text, as it is the only item 
           </CENTER>
      </HEADER>
      <CENTER>
-          <COL>
+          <COL center="true">
                <TEXT value="You have pushed the button this many times:"/>
                <TEXT id="clicknumber" value="0"/>
           </COL>
      </CENTER>
      <POS bottom="10" right="10">
           <BTN onclick="">
+          </BTN>
+     </POS>
+</FML>
+
+Next, we add the icon to our button from the Flutter Icons Library.
+
+<FML version="1.0" title="Counter-Page">
+     <HEADER>
+          <CENTER>
+                <TEXT value="FML Demo Home Page"/>
+          </CENTER>
+     </HEADER>
+     <CENTER>
+          <COL center="true">
+               <TEXT value="You have pushed the button this many times:"/>
+               <TEXT id="clicknumber" value="0"/>
+          </COL>
+     </CENTER>
+     <POS bottom="10" right="10">
+          <BTN onclick="" type="fab">
+               <ICON icon="add">
+          </BTN>
+     </POS>
+</FML>
+
+
+Before we do our function, lets get the sizing correct by adjusting the HEADER height, the text sizing, and the button sizing.
+
+<FML version="1.0" title="Counter-Page">
+     <HEADER>
+          <CENTER>
+                <TEXT value="FML Demo Home Page"/>
+          </CENTER>
+     </HEADER>
+     <CENTER>
+          <COL center="true">
+               <TEXT value="You have pushed the button this many times:"/>
+               <TEXT id="clicknumber" value="0"/>
+          </COL>
+     </CENTER>
+     <POS bottom="10" right="10">
+          <BTN onclick="">
+               <ICON icon="add">
           </BTN>
      </POS>
 </FML>
