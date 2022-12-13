@@ -11,7 +11,6 @@
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 - [Your First Template](./First-Template)
-- [TODO Application Start to Finish](./Sample-App-ToDo)
 
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Setup & Services
