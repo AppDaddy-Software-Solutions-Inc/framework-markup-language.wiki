@@ -2,7 +2,6 @@
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Resources
 - [Flutter Markup Overview](./FML-Overview)
-- [Sample ToDo Appication](https://fml.dev/)
 - [Interactive Widget Examples](https://fml.dev/#/assets/templates/examples/examples.xml)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
