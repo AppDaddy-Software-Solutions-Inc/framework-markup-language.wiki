@@ -1,6 +1,6 @@
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To start, we are going to build a reproduction of the Flutter Counter App. This is a simple application, but it satisfies the criteria for databinding, layout, and responsiveness.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To start, we are going to build a reproduction of the Flutter Counter App. This is a simple application, but it satisfies the criteria for databinding, layout, and responsiveness. This sample template will connect all of the basics from Databinding Basics and Layout Basics to form a simple functioning template.
 
 ## Layout
 
