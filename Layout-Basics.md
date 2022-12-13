@@ -2,8 +2,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;How an FML WIDGET lays-out and interacts with other widgets within a [`TEMPLATE`](./Template) is the fundamental aspect to understand in order to quickly and effectively build UI that is both responsive and flexible. Widgets by nature are written as they are displayed due to the syntax of the FML language. It should be simple and straight forward for an FML developer to garner the structure and responsiveness of a page by glancing at the [`TEMPLATE`](./Template). Although Widgets will all have their own unique characteristics and attributes to customize layout, most Widgets will fall into one of four layout rules by default:
 
-1) The widget will expand to its parents constraints in all directions such as [`BOX`] or ['TABLE'].
-2) The widget will expand to its parents constraints in only one, its main-axis, direction, and shrink to its child in the other, cross-axis, direction such as [`ROW`] or [`COLUMN`].
+1) The widget will expand to its parents constraints in all directions such as [`BOX`](./Box) or [`TABLE`](./Table).
+2) The widget will expand to its parents constraints in only one, its main-axis, direction, and shrink to its child in the other, cross-axis, direction such as [`ROW`](./Row) or [`COLUMN`](./Column).
 3) The widget has a pre determined fixed size such as [`INPUT`](./Input) and [`ICON`](./Icon).
 4) The widget will contract to the size of its child in all directions such as [`BUTTON`](./Button) or [`TOOLTIP`](./Tooltip).
 
