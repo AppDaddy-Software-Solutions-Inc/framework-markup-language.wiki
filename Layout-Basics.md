@@ -24,13 +24,17 @@ As you can see, the layout rules are highly dependent on where the Widget exists
 
 3) Size major elements based on [SYSTEM](./Global-Bindings) screen width and height, or use % `height` which will size a widget to a % of its parent's size within the same [`TEMPLATE`](./Template). This is great for very responsive sizing where elements are required to be a certain ratio within the tree.
 
-4) Use flexible attributes and widgets such as [`EXPANDED`](./Expanded), [`CENTER`](./Center), `layout`, `expand`, `minheight`, `maxheight` and `align`. These can be combined with any of the above strategies to create responsive layouts that meet all use cases, or used independently to create highly responsive layouts. Remember, these attributes can all be changed dynamically in response to the [SYSTEM](./Global-Bindings) platform or [SYSTEM](./Global-Bindings) screenwidths.
+4) Use flexible attributes and widgets such as [`EXPANDED`](./Expanded), [`CENTER`](./Center), `layout`, `expand`, `wrap`, `minheight`, `maxheight` and `align`. These can be combined with any of the above strategies to create responsive layouts that meet all use cases, or used independently to create highly responsive layouts. Remember, these attributes can all be changed dynamically in response to the [SYSTEM](./Global-Bindings) platform or [SYSTEM](./Global-Bindings) screenwidths.
 
 As you can see, layout in FML is expandable, customizable, and ultimately cross-platform-minded by default.
 
- 
+ <br/>
+<br/>
 
 ## Examples
+
+<br/>
+<br/>
 
 ## Stack Layout
 
