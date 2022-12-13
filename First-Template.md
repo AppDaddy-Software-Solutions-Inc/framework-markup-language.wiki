@@ -62,7 +62,7 @@ Lets then add the [`HEADER`](./Header) with centered [`TEXT`](./Text).
 <br/>
 <br/>
 
-And now the remaining [`TEXT`](./Text) for the [`COLUMN`]./Column, the [`BUTTON`](./Button), and add our alignment attributes to position the children within the [`COLUMN`](./Column).
+And now the remaining [`TEXT`](./Text) for the [`COLUMN`](./Column), the [`BUTTON`](./Button), and add our alignment attributes to position the children within the [`COLUMN`](./Column).
 
 <br/>
 
