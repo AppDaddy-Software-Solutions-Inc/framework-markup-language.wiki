@@ -10,7 +10,8 @@ First, we start by creating the template. As best practice, we give it a version
 <FML version="1.0" title="Counter-Page">
 </FML>
 ```
-
+<br/>
+<br/>
 Next, we will look at the layout requirements. There is a header with a title at the top, a floating action button in the bottom right with an icon, and text with the counter below it in a column in the center. Lets start with the outer body. We need a CENTERED column, and a POSITIONED button.
 
 ```xml
@@ -23,7 +24,8 @@ Next, we will look at the layout requirements. There is a header with a title at
      </POS>
 </FML>
 ```
-
+<br/>
+<br/>
 Lets then add the header with centered text.
 
 ```xml
@@ -41,7 +43,8 @@ Lets then add the header with centered text.
      </POS>
 </FML>
 ```
-
+<br/>
+<br/>
 And now the remaining text for the column, the button, and add our alignment attributes to position the children within the column.
 
 ```xml
@@ -63,7 +66,8 @@ And now the remaining text for the column, the button, and add our alignment att
      </POS>
 </FML>
 ```
-
+<br/>
+<br/>
 Now, we need to note that we require an ID for the text, as it is the only item that we will be manipulating with events and databinding, as well as an onclick="" event for the button in order to preform an action when it is pressed.
 
 ```xml
@@ -85,7 +89,8 @@ Now, we need to note that we require an ID for the text, as it is the only item 
      </POS>
 </FML>
 ````
-
+<br/>
+<br/>
 Next, we add the icon to our button from the Flutter Icons Library.
 
 ```xml
@@ -108,8 +113,9 @@ Next, we add the icon to our button from the Flutter Icons Library.
      </POS>
 </FML>
 ```
-
-Before we do our function, lets get the sizing correct by adjusting the HEADER height, the text sizing, and the button sizing.
+<br/>
+<br/>
+Before we implement our functional component, lets get the sizing correct by adjusting the HEADER height, the text sizing, and the button sizing.
 
 ```xml
 <FML version="1.0" title="Counter-Page">
@@ -131,7 +137,8 @@ Before we do our function, lets get the sizing correct by adjusting the HEADER h
      </POS>
 </FML>
 ```
-
+<br/>
+<br/>
 ## Function
 
 Now to create the increments! We will use the set() event to set the value of clicknumber `clicknumber.set`, and in that event we will evaluate the current value of clicknumber and add 1 using `{clicknumber} + 1`.
@@ -156,7 +163,8 @@ Now to create the increments! We will use the set() event to set the value of cl
      </POS>
 </FML>
 ```
-
+<br/>
+<br/>
 ## Style
 
 And now for some final styling to match the colors. In a full app we would use the THEME, but in this case we can simply set attributes, including the button type to allow the style to match.
@@ -183,5 +191,6 @@ And now for some final styling to match the colors. In a full app we would use t
 ```
 
 
-
+<br/>
+<br/>
 ![valign](https://fml.dev/assets/images/docs/column-alignment.png)
