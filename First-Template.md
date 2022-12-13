@@ -5,7 +5,7 @@
 <br/>
 ## Layout
 
-First, we start by creating the template. As best practice, we give it a version number and title.
+First, we start by creating the [TEMPLATE](./Template). As best practice, we give it a `version` number and `title`.
 
 ```xml
 <FML version="1.0" title="Counter-Page">
@@ -13,7 +13,7 @@ First, we start by creating the template. As best practice, we give it a version
 ```
 <br/>
 <br/>
-Next, we will look at the layout requirements. There is a header with a title at the top, a floating action button in the bottom right with an icon, and text with the counter below it in a column in the center. Lets start with the outer body. We need a [CENTER](./Center) column, and a [POSITION]ed(./Stack) [BUTTON](./Button).
+Next, we will look at the [layout](./Layout-Basics) requirements. There is a [HEADER](./Header) with a title at the top, an elevated [BUTTON](./Button) in the bottom right with an [ICON](./Icon), and [TEXT](./Text) with the counter below it in a [COLUMN](./Column) in the center. Lets start with the outer body. We need a [CENTER](./Center) column, and a [POSITION]ed(./Stack) [BUTTON](./Button).
 
 ```xml
 <FML version="1.0" title="Counter-Page">
