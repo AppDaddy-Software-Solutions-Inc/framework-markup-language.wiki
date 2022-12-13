@@ -1,20 +1,28 @@
 ## Overview
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To start, we are going to build a reproduction of the [Flutter Counter App](https://medium.com/flutter-community/flutter-understanding-counter-app-ca89de564170). This is a simple application, but it satisfies the criteria for databinding, layout, and responsiveness. This sample template will connect all of the basics from [Databinding Basics](./Databinding-Basics) and [Layout Basics](./Layout-Basics) to form a simple functioning template.
+
 <br/>
 <br/>
+
 ## Layout
 
 First, we start by creating the [TEMPLATE](./Template). As best practice, we give it a `version` number and `title`.
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
 </FML>
 ```
+
 <br/>
 <br/>
+
 Next, we will look at the [layout](./Layout-Basics) requirements. There is a [HEADER](./Header) with a title at the top, an elevated [BUTTON](./Button) in the bottom right with an [ICON](./Icon), and [TEXT](./Text) with the counter below it in a [COLUMN](./Column) in the center. Lets start with the outer body. We need a [CENTER](./Center) column, and a [POSITION]ed(./Stack) [BUTTON](./Button).
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <CENTER>
@@ -25,10 +33,14 @@ Next, we will look at the [layout](./Layout-Basics) requirements. There is a [HE
      </POS>
 </FML>
 ```
+
 <br/>
 <br/>
+
 Lets then add the [HEADER](./Header) with centered [TEXT](./Text).
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER>
@@ -44,12 +56,16 @@ Lets then add the [HEADER](./Header) with centered [TEXT](./Text).
      </POS>
 </FML>
 ```
+
 ![Header With Centered Text](https://fml.dev/assets/images/docs/first-template-1.png)
 
 <br/>
 <br/>
+
 And now the remaining [TEXT](./Text) for the [COLUMN]./Column, the [BUTTON](./Button), and add our alignment attributes to position the children within the [COLUMN](./Column).
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER>
@@ -69,12 +85,16 @@ And now the remaining [TEXT](./Text) for the [COLUMN]./Column, the [BUTTON](./Bu
      </POS>
 </FML>
 ```
+
 ![Remaining Text](https://fml.dev/assets/images/docs/first-template-2.png)
 
 <br/>
 <br/>
+
 Now, we need to note that we require an ID for the [TEXT](./Text), as it is the only item that we will be manipulating with [events](./Event) and [databinding](./Databinding-Basics), as well as an `onclick=""` [event](./Event) for the [BUTTON](./Button) in order to preform an action when it is pressed.
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER>
@@ -97,8 +117,11 @@ Now, we need to note that we require an ID for the [TEXT](./Text), as it is the 
 
 <br/>
 <br/>
+
 Next, we add the [ICON](./Icon) to our [BUTTON](./Button) from the [Flutter Icons Library](https://api.flutter.dev/flutter/material/Icons-class.html).
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER>
@@ -119,12 +142,16 @@ Next, we add the [ICON](./Icon) to our [BUTTON](./Button) from the [Flutter Icon
      </POS>
 </FML>
 ```
+
 ![Added Icon](https://fml.dev/assets/images/docs/first-template-3.png)
 
 <br/>
 <br/>
+
 Before we implement our functional component, lets get the sizing correct by adjusting the [HEADER](./Header) height, the [TEXT](./Text) sizing, and the [BUTTON](./Button) sizing.
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER height="46">
@@ -145,6 +172,7 @@ Before we implement our functional component, lets get the sizing correct by adj
      </POS>
 </FML>
 ```
+
 ![Adjusted Height](https://fml.dev/assets/images/docs/first-template-4.png)
 
 <br/>
@@ -153,7 +181,9 @@ Before we implement our functional component, lets get the sizing correct by adj
 ## Function
 
 Now to create the increments! We will use the `<id>.set()` [event](./Event) to set the value of clicknumber `clicknumber.set`, and in that event we will [evaluate](./Eval) the current value of clicknumber and add 1 using `{clicknumber} + 1`.
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER height="46">
@@ -174,6 +204,7 @@ Now to create the increments! We will use the `<id>.set()` [event](./Event) to s
      </POS>
 </FML>
 ```
+
 ![Added Function](https://fml.dev/assets/images/docs/first-template-5.png)
 
 <br/>
@@ -182,7 +213,9 @@ Now to create the increments! We will use the `<id>.set()` [event](./Event) to s
 ## Style
 
 And now for some final styling to match the colors. In a full app we would use the [THEME](./Theme), but in this case we can simply set attributes, including the [BUTTON](./Button) `type` to allow the style to match.
+
 <br/>
+
 ```xml
 <FML version="1.0" title="Counter-Page">
      <HEADER height="46" color="blue">
@@ -208,6 +241,7 @@ And now for some final styling to match the colors. In a full app we would use t
 
 <br/>
 <br/>
+
 There we have it! There is some fine tuning that can be done to get the layout pixel perfect in comparison to the flutter version, yet we see the quick and simple ability to estimate and choose everything on the fly using [FML](https://fml.dev/).
 
 
