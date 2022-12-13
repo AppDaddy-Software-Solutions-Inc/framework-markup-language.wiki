@@ -1,5 +1,7 @@
 ## Overview  <!-- omit in toc -->
-The [`BEACON`](./Filter) Datasource is a custom URL that returns bluetooth beacon data that is read on the device. It can be accessed by using the url="beacon:\\\\LocalHost?" from one of the [Datasources](./Datasources).
+THIS WIDGET IS IN DEVELOPMENT
+
+The [`BEACON`](./Filter) Datasource is a custom URL that returns bluetooth beacon data that is read on the device. It can be accessed by using the `BEACON` tags.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
