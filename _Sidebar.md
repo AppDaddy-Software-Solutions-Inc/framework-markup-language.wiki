@@ -6,8 +6,7 @@
 - [Interactive Widget Examples](https://fml.dev/#/assets/templates/examples/examples.xml)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
-- [Getting Started Guide](./Getting-Started-Guide)
-- [Setting Up Your Development Environment](./Dev-Environment)
+- [Quick Start Guide](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
