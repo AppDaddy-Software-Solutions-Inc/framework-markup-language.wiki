@@ -7,7 +7,7 @@
 
 ## Layout
 
-First, we start by creating the [TEMPLATE](./Template). As best practice, we give it a `version` number and `title`.
+First, we start by creating the [`TEMPLATE`](./Template). As best practice, we give it a `version` number and `title`.
 
 <br/>
 
@@ -19,7 +19,7 @@ First, we start by creating the [TEMPLATE](./Template). As best practice, we giv
 <br/>
 <br/>
 
-Next, we will look at the [layout](./Layout-Basics) requirements. There is a [HEADER](./Header) with a title at the top, an elevated [BUTTON](./Button) in the bottom right with an [ICON](./Icon), and [TEXT](./Text) with the counter below it in a [COLUMN](./Column) in the center. Lets start with the outer body. We need a [CENTER](./Center) column, and a [POSITION]ed(./Stack) [BUTTON](./Button).
+Next, we will look at the [layout](./Layout-Basics) requirements. There is a [`HEADER`](./Header) with a title at the top, an elevated [`BUTTON`](./Button) in the bottom right with an [`ICON`](./Icon), and [`TEXT`](./Text) with the counter below it in a [`COLUMN`](./Column) in the center. Lets start with the outer body. We need a [`CENTER`](./Center) column, and a [`POSITION`](./Stack)ed [`BUTTON`](./Button).
 
 <br/>
 
@@ -37,7 +37,7 @@ Next, we will look at the [layout](./Layout-Basics) requirements. There is a [HE
 <br/>
 <br/>
 
-Lets then add the [HEADER](./Header) with centered [TEXT](./Text).
+Lets then add the [`HEADER`](./Header) with centered [`TEXT`](./Text).
 
 <br/>
 
@@ -62,7 +62,7 @@ Lets then add the [HEADER](./Header) with centered [TEXT](./Text).
 <br/>
 <br/>
 
-And now the remaining [TEXT](./Text) for the [COLUMN]./Column, the [BUTTON](./Button), and add our alignment attributes to position the children within the [COLUMN](./Column).
+And now the remaining [`TEXT`](./Text) for the [`COLUMN`]./Column, the [`BUTTON`](./Button), and add our alignment attributes to position the children within the [`COLUMN`](./Column).
 
 <br/>
 
@@ -91,7 +91,7 @@ And now the remaining [TEXT](./Text) for the [COLUMN]./Column, the [BUTTON](./Bu
 <br/>
 <br/>
 
-Now, we need to note that we require an ID for the [TEXT](./Text), as it is the only item that we will be manipulating with [events](./Event) and [databinding](./Databinding-Basics), as well as an `onclick=""` [event](./Event) for the [BUTTON](./Button) in order to preform an action when it is pressed.
+Now, we need to note that we require an ID for the [`TEXT`](./Text), as it is the only item that we will be manipulating with [events](./Event) and [databinding](./Databinding-Basics), as well as an `onclick=""` [event](./Event) for the [`BUTTON`](./Button) in order to preform an action when it is pressed.
 
 <br/>
 
@@ -118,7 +118,7 @@ Now, we need to note that we require an ID for the [TEXT](./Text), as it is the 
 <br/>
 <br/>
 
-Next, we add the [ICON](./Icon) to our [BUTTON](./Button) from the [Flutter Icons Library](https://api.flutter.dev/flutter/material/Icons-class.html).
+Next, we add the [`ICON`](./Icon) to our [`BUTTON`](./Button) from the [Flutter Icons Library](https://api.flutter.dev/flutter/material/Icons-class.html).
 
 <br/>
 
@@ -148,7 +148,7 @@ Next, we add the [ICON](./Icon) to our [BUTTON](./Button) from the [Flutter Icon
 <br/>
 <br/>
 
-Before we implement our functional component, lets get the sizing correct by adjusting the [HEADER](./Header) height, the [TEXT](./Text) sizing, and the [BUTTON](./Button) sizing.
+Before we implement our functional component, lets get the sizing correct by adjusting the [`HEADER`](./Header) `height`, the [`TEXT`](./Text) `size` or `style`, and the [`BUTTON`](./Button) `width` and `height`.
 
 <br/>
 
@@ -212,7 +212,7 @@ Now to create the increments! We will use the `<id>.set()` [event](./Event) to s
 
 ## Style
 
-And now for some final styling to match the colors. In a full app we would use the [THEME](./Theme), but in this case we can simply set attributes, including the [BUTTON](./Button) `type` to allow the style to match.
+And now for some final styling to match the colors. In a full app we would use the [`THEME`](./Theme), but in this case we can simply set attributes, including the [`BUTTON`](./Button) `type` to allow the style to match.
 
 <br/>
 
