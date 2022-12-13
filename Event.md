@@ -41,8 +41,8 @@ To manipulate custom behavior and data dynamically within the system.
 | scroll('Direction', Pixels)  | string, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
 | back()  | string   |  pops the current page off the navigation stack  | n/a |
 | refresh()  | string   | refreshes the current page, for data refresh use `id.start()` | n/a |
-| &lt;id>.start(refresh)  | bool   | Querys a `DATA` type widget, if refresh is true it forces all values to be re-queried. | 'data ID' |
-| &lt;id>.stop()  | string   | Stops the process of a `DATA` type widget | 'id' |
+| &lt;id&gt;.start(refresh)  | bool   | Querys a `DATA` type widget, if refresh is true it forces all values to be re-queried. | 'data ID' |
+| &lt;id&gt;.stop()  | string   | Stops the process of a `DATA` type widget (HTTP/SOCKET/NFC/CAMERA) | 'id' |
 | wait(seconds)  | string   | waits x seconds before performing the next action in sequence | 'seconds' |
 | alert(type, 'title', 'message', 'phrase1', 'phrase2')  | strings   | pops an alert dialog, types are 'error','info','modal','success','warning','none' | 'type' |
 | toast('message', duration)  | string, int   | Toasts a message from the bottom of the screen with a duration in seconds (3 by default). | 'type' |
