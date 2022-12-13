@@ -24,7 +24,7 @@
 - [Databinding](./Databinding-Basics)
 - [Global Bindings](./Global-Bindings)
 - [Events](./Event)
-- [Evaluation](./Eval)
+- [Evaluations](./Eval)
 - [Themes](./Theme)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
