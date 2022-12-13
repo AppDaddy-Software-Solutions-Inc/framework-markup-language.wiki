@@ -6,6 +6,7 @@
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
 - [Getting Started Guide](./Getting-Started-Guide)
+- [Setting Up Your Development Environment](./Dev-Environment)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 - [Your First Template](./First-Template)
@@ -117,6 +118,13 @@
   - **[FILTER](./Datasources#Filter)**
   - **[PIVOT](./Datasources#Pivot)**
   - **[SORT](./Datasources#Sort)**
+
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Development and Deployment
+- [Compiling a Custom Release](./Custom-Release)
+- [Using an Existing Release](./Existing-Release)
+- [Web Deployment](./Web Deployment)
+- [Mobile Deployment](./Mobile-Deployment)
+- [Desktop Deployment](./Desktop-Deployment)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
