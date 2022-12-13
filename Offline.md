@@ -1,0 +1,1 @@
+Offline use of FML is currently being rewritten. Current offline capabilities are limited to the stash() event and inter-template manipulation. Once complete, users will have the ability to locally preform CRUD tasks to data tables, store offline form data when connectivity is interrupted, save data locally to requery at a later time, and more!
