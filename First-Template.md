@@ -91,7 +91,7 @@ And now the remaining [`TEXT`](./Text) for the [`COLUMN`](./Column), the [`BUTTO
 <br/>
 <br/>
 
-Now, we need to note that we require an ID for the [`TEXT`](./Text), as it is the only item that we will be manipulating with [events](./Event) and [databinding](./Databinding-Basics), as well as an `onclick=""` [event](./Event) for the [`BUTTON`](./Button) in order to preform an action when it is pressed.
+Now, we need to note that we require an `id` for the [`TEXT`](./Text), as it is the only item that we will be manipulating with [events](./Event) and [databinding](./Databinding-Basics), as well as an `onclick=""` [event](./Event) for the [`BUTTON`](./Button) in order to preform an action when it is pressed.
 
 <br/>
 
