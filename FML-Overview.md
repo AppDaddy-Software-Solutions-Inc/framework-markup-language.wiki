@@ -1,6 +1,6 @@
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to AppDaddy Software Inc.'s `Flutter Markup Language` Getting Started Guide! Here you will find an in depth overview detailing the features and uses of the `FML` package, an all-in-one solution to rapid cross-platform development!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to AppDaddy Software Inc.'s `Flutter Markup Language` Overview! Here you will find an in depth overview detailing the features and uses of the `FML` package, an all-in-one solution to rapid cross-platform development!
 
 #### Table of Contents <!-- omit in toc -->
 
