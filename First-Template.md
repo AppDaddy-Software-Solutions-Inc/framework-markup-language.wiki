@@ -44,6 +44,8 @@ Lets then add the header with centered text.
      </POS>
 </FML>
 ```
+![Header With Centered Text](https://fml.dev/assets/images/docs/first-template-1.png)
+
 <br/>
 <br/>
 And now the remaining text for the column, the button, and add our alignment attributes to position the children within the column.
@@ -67,6 +69,8 @@ And now the remaining text for the column, the button, and add our alignment att
      </POS>
 </FML>
 ```
+![Remaining Text](https://fml.dev/assets/images/docs/first-template-2.png)
+
 <br/>
 <br/>
 Now, we need to note that we require an ID for the text, as it is the only item that we will be manipulating with events and databinding, as well as an onclick="" event for the button in order to preform an action when it is pressed.
@@ -90,6 +94,7 @@ Now, we need to note that we require an ID for the text, as it is the only item 
      </POS>
 </FML>
 ````
+
 <br/>
 <br/>
 Next, we add the icon to our button from the Flutter Icons Library.
@@ -108,12 +113,14 @@ Next, we add the icon to our button from the Flutter Icons Library.
           </COL>
      </CENTER>
      <POS bottom="10" right="10">
-          <BTN onclick="" type="fab">
+          <BTN onclick="">
                <ICON icon="add">
           </BTN>
      </POS>
 </FML>
 ```
+![Added Icon](https://fml.dev/assets/images/docs/first-template-3.png)
+
 <br/>
 <br/>
 Before we implement our functional component, lets get the sizing correct by adjusting the HEADER height, the text sizing, and the button sizing.
@@ -122,13 +129,13 @@ Before we implement our functional component, lets get the sizing correct by adj
 <FML version="1.0" title="Counter-Page">
      <HEADER height="46">
           <CENTER>
-                <TEXT value="FML Demo Home Page" style="h6"/>
+                <TEXT value="FML Demo Home Page" size="20"/>
           </CENTER>
      </HEADER>
      <CENTER>
           <COL center="true">
                <TEXT value="You have pushed the button this many times:"/>
-               <TEXT id="clicknumber" value="0" style="h4"/>
+               <TEXT id="clicknumber" value="0" style="h3"/>
           </COL>
      </CENTER>
      <POS bottom="10" right="10">
@@ -138,6 +145,8 @@ Before we implement our functional component, lets get the sizing correct by adj
      </POS>
 </FML>
 ```
+![Adjusted Height](https://fml.dev/assets/images/docs/first-template-4.png)
+
 <br/>
 <br/>
 
@@ -149,13 +158,13 @@ Now to create the increments! We will use the set() event to set the value of cl
 <FML version="1.0" title="Counter-Page">
      <HEADER height="46">
           <CENTER>
-                <TEXT value="FML Demo Home Page" style="h6"/>
+                <TEXT value="FML Demo Home Page" size="20"/>
           </CENTER>
      </HEADER>
      <CENTER>
           <COL center="true">
                <TEXT value="You have pushed the button this many times:"/>
-               <TEXT id="clicknumber" value="0" style="h4"/>
+               <TEXT id="clicknumber" value="0" style="h3"/>
           </COL>
      </CENTER>
      <POS bottom="10" right="10">
@@ -165,6 +174,8 @@ Now to create the increments! We will use the set() event to set the value of cl
      </POS>
 </FML>
 ```
+![Added Function](https://fml.dev/assets/images/docs/first-template-5.png)
+
 <br/>
 <br/>
 
@@ -176,24 +187,29 @@ And now for some final styling to match the colors. In a full app we would use t
 <FML version="1.0" title="Counter-Page">
      <HEADER height="46" color="blue">
           <CENTER>
-                <TEXT value="FML Demo Home Page" style="h6" color="white"/>
+                <TEXT value="FML Demo Home Page" size="20" color="white"/>
           </CENTER>
      </HEADER>
      <CENTER>
           <COL center="true">
-               <TEXT value="You have pushed the button this many times:"/>
-               <TEXT id="clicknumber" value="0" style="h4"/>
+               <TEXT value="You have pushed the button this many times:" color="#7c7c7c"/>
+               <TEXT id="clicknumber" value="0" style="h3" color="#7c7c7c"/>
           </COL>
      </CENTER>
      <POS bottom="10" right="10">
-          <BTN onclick="clicknumber.set({clicknumber} + 1);" width="40" height="50" radius="50" color="blue" type="elevated">
+          <BTN onclick="clicknumber.set({clicknumber} + 1);" width="40" height="40" radius="50" color="blue" type="elevated">
                <ICON icon="add" color="white"/>
           </BTN>
      </POS>
 </FML>
 ```
 
+![The Final Template](https://fml.dev/assets/images/docs/first-template-6.png)
 
 <br/>
 <br/>
-![valign](https://fml.dev/assets/images/docs/column-alignment.png)
+There we have it! There is some fine tuning that can be done to get the layout pixel perfect in comparison to the flutter version, yet we see the quick and simple ability to estimate and choose everything on the fly using FML.
+
+
+<br/>
+<br/>
