@@ -61,6 +61,8 @@ To manipulate custom behavior and data dynamically within the system.
 
 ## Examples
 
+[See All Event Examples Here](https://fml.dev/#/assets/templates/examples/examples.xml)
+
 ###### (*fig. a*)
 A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.  
 ```xml
