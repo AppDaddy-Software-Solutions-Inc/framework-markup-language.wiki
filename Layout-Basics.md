@@ -1,53 +1,29 @@
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;How an FML WIDGET lays-out and interacts with other widgets within a TEMPLATE is the fundamental aspect to understand in order to quickly and effectively build UI that is both responsive and flexible. Widgets by nature are written as they are displayed due to the syntax of the FML language. It should be simple and straight forward for a developer to garner the structure and responsiveness of a page by glancing at the TEMPLATE. Although WIDGETS will all have their own unique characteristics and attributes to customize layout, most widgets will fall into one of four layout rules by default:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;How an FML WIDGET lays-out and interacts with other widgets within a [`TEMPLATE`](./Template) is the fundamental aspect to understand in order to quickly and effectively build UI that is both responsive and flexible. Widgets by nature are written as they are displayed due to the syntax of the FML language. It should be simple and straight forward for an FML developer to garner the structure and responsiveness of a page by glancing at the [`TEMPLATE`](./Template). Although Widgets will all have their own unique characteristics and attributes to customize layout, most Widgets will fall into one of four layout rules by default:
 
 1) The widget will expand to its parents constraints in all directions.
-2) The widget will expand to its parents constraints in only one direction, and shrink to its child in the other.
-3) The widget has a fixed size
-4) The widget will contract to the size of its child.
+2) The widget will expand to its parents constraints in only one, its main-axis, direction, and shrink to its child in the other, cross-axis, direction.
+3) The widget has a pre determined fixed size.
+4) The widget will contract to the size of its child in all directions.
 
-As you can see, the layout rules are highly dependent on where the WIDGET exists within the TEMPLATE tree, with the exception of rule 3. Each rule is ordered by commonality with 1-3 being the most common cases, and 4 being reserved for specific widgets by default. Although these are the basic rules for all widgets, they can be interchanged and overridden based on attributes that the developer sets. 
+As you can see, the layout rules are highly dependent on where the Widget exists within the [`TEMPLATE`](./template)'s Widget tree, with the exception of rule 3. Each rule is ordered by commonality with 1-3 being the most common cases, and 4 being reserved for specific Widgets by default. Although these are the basic rules for all widgets, they can be interchanged and overridden based on attributes that the developer specifies. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;All basic layouts are made up of 7 widgets: BOX, STACK, ROW, COLUMN, SCROLL, CENTER and EXPAND. Although widgets like BOX can lay their children out in the form of a ROW, COL, or STACK, it is important to use the simplest widget that fits the use case whenever possible. For instance, if the developer desires a layout showing multiple widgets aligned horizontally, with no background features, one would use a ROW rather than an empty BOX with the attribute layout="row". If additionally, a user requires either aesthetic elements to be around the children, such as a border, or requires the layout of those children to change between a row or column based on a defined evaluation, a user would instead choose a BOX utilizing its larger attribute selection. Although the performance values of these two cases are nearly indistinguishable, it is important to follow this guideline for readability of TEMPLATES and to avoid over cluttering with unnecessary attributes.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;All basic layouts are made up of 7 widgets: [`BOX`](./Box), [`STACK`](./Stack), [`ROW`](./Row), [`COLUMN`](./Column), [`SCROLL`](./Scroll), [`CENTER`](./Center) and [`EXPAND`](./Expand). Although widgets like [`BOX`](./Box) can lay their children out in the form of a [`ROW`](./Row), [`COLUMN`](./Column), or [`STACK`](./Stack), and therefore inherit their possible children and attributes, it is important to use the simplest widget that fits the use case whenever possible. For instance, if the developer desires a layout showing multiple widgets aligned horizontally, with no background features, one would use a [`ROW`](./Row) rather than an empty ['BOX'](./Box) with the attribute `layout="row"`. If additionally, a user requires either aesthetic elements to be around the children, such as a `border`, or requires the layout of those children to change between a `row` or `column` based on the device platform, a user would instead choose a [`BOX`](./Box) utilizing its larger attribute selection. Although the performance values of these two cases are nearly indistinguishable, it is important to follow this guideline for readability of [`TEMPLATE`](./Template)s and to avoid over cluttering with unnecessary attributes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;One of the major focus' of FML is to provide flexible layout options for all platforms. The way this is done is ultimately up to the developer, as they will have to choose if there are major differences between a mobile and web view, or if they would like to use WIDGETS such as TABLE that are better suited for large screens. In all, there are 4 major ways we can do this:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;One of the major focus' of [FML](https://fml.dev/) is to provide flexible layout options for all platforms. The way this is done is ultimately up to the developer, as they will have to choose if there are major differences between a mobile and web view, or if they would like to use Widgets such as [`TABLE`](./Table) that are better suited for large screens. In all, there are 4 major ways we can do this:
 
-1) Create a separate template based on the SYSTEM platform. This is for when the differences between one view and another differ greatly in order to reduce clutter.
+1) Create a separate template based on the [SYSTEM](./Global-Bindings) platform. This is for when the differences between one view and another differ greatly in order to reduce clutter.
 
-2) Create separate views withing the template based on the SYSTEM platform or screensizes. This is for when the differences between parts of a template differ greatly, but the majority of the template remains the same.
+2) Create separate views withing the template based on the [SYSTEM](./Global-Bindings) platform or screen sizes. This is for when the differences between parts of a [`TEMPLATE`](./Template) differ greatly, but the majority of the [`TEMPLATE`](./Template) remains the same. These views can be created using the `visible` attributes on outer layout Widgets, or with a widget like [`INCLUDE`](./Include).
 
-3) Size major elements based on SYSTEM screen width and height, or use % height which will size a widget to a % of its parents size within the same template. This is great for very responsive sizing where elements are required to be a certain ratio up the chain.
+3) Size major elements based on [SYSTEM](./Global-Bindings) screen width and height, or use % `height` which will size a widget to a % of its parent's size within the same [`TEMPLATE`](./Template). This is great for very responsive sizing where elements are required to be a certain ratio within the tree.
 
-4) Use flexible attributes and widgets such as EXPANDED, CENTER, layout, minheight, maxheight, expand and align. These can be combined with any of the above strategies to create responsive layouts that meet all use cases, or used independently to create highly responsive layouts. Remember, these attributes can all be changed dynamically in response to the SYSTEM platform or SYSTEM screenwidths.
+4) Use flexible attributes and widgets such as [`EXPANDED`](./Expanded), [`CENTER`](./Center), `layout`, `expand`, `minheight`, `maxheight` and `align`. These can be combined with any of the above strategies to create responsive layouts that meet all use cases, or used independently to create highly responsive layouts. Remember, these attributes can all be changed dynamically in response to the [SYSTEM](./Global-Bindings) platform or [SYSTEM](./Global-Bindings) screenwidths.
 
 As you can see, layout in FML is expandable, customisable, and ultimately cross-platform-minded by default.
 
-
-
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Examples](#examples)
-        - [(*fig. b*)](#fig-b)
-        - [(*fig. b*)](#fig-b-1)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-Databinding is used to miniplate the UI and associated data.
-
-#### Ideals:
-- To manipulate data in conjunction with EVENTS.
-- To populate a widget or multiple widgets.
-
-#### Restrictions:
-- Databinding to objects can only be found within their defined scopes.
-- Object ids within a scope must be unique.
-- Only bindable attributes will update state when bound to or modified (most attributes are bindable).
+ 
 
 ## Examples
 
