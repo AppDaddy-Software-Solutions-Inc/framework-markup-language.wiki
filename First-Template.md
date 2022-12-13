@@ -140,6 +140,7 @@ Before we implement our functional component, lets get the sizing correct by adj
 ```
 <br/>
 <br/>
+
 ## Function
 
 Now to create the increments! We will use the set() event to set the value of clicknumber `clicknumber.set`, and in that event we will evaluate the current value of clicknumber and add 1 using `{clicknumber} + 1`.
@@ -166,6 +167,7 @@ Now to create the increments! We will use the set() event to set the value of cl
 ```
 <br/>
 <br/>
+
 ## Style
 
 And now for some final styling to match the colors. In a full app we would use the THEME, but in this case we can simply set attributes, including the button type to allow the style to match.
