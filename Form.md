@@ -31,6 +31,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id  | string   | null   | The Id of the form used for databinding.  | . |
+| post | string | null | The `POST` widget that will be used to build the body of the form and send the data.| |
 | type | string  | 'false'  | The type of form being used.| |
 | mandatory | bool  | false  | If this form will pop an alert if not filled.| |
 | gps | bool  | false  | Submits a users gps location with the form if enabled.| |
