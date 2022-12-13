@@ -2,6 +2,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To start, we are going to build a reproduction of the Flutter Counter App. This is a simple application, but it satisfies the criteria for databinding, layout, and responsiveness.
 
+## Layout
+
 First, we start by creating the template. As best practice, we give it a version number and title.
 
 ```xml
@@ -130,6 +132,8 @@ Before we do our function, lets get the sizing correct by adjusting the HEADER h
 </FML>
 ```
 
+## Function
+
 Now to create the increments! We will use the set() event to set the value of clicknumber `clicknumber.set`, and in that event we will evaluate the current value of clicknumber and add 1 using `{clicknumber} + 1`.
 
 ```xml
@@ -153,6 +157,7 @@ Now to create the increments! We will use the set() event to set the value of cl
 </FML>
 ```
 
+## Style
 
 And now for some final styling to match the colors. In a full app we would use the THEME, but in this case we can simply set attributes, including the button type to allow the style to match.
 
