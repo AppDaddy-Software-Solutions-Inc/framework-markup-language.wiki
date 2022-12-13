@@ -8,6 +8,7 @@
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
 - [Getting Started Guide](./Getting-Started-Guide)
 - [Setting Up Your Development Environment](./Dev-Environment)
+- [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 - [Your First Template](./First-Template)
