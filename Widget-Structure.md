@@ -1,11 +1,11 @@
 
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The [WIDGET] is the building block of the entire UI in AppDaddy's RTS-CORE software. Each [`TEMPLATE`](./Template) , which is a WIDGET in its own, is composed of a hierarchy of widgets called PARENT and CHILD/CHILDREN widgets that collectively define the UI and make up the Widget Tree. Most WIDGETS can take multiple children, although some can only take specialized or specific children. Further, some widgets such as HEADER can only have a specific parent in order to be displayed. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The [WIDGET] is the building block of the entire UI in `Flutter Markup Language`. Each [`TEMPLATE`](./Template) , which is a WIDGET in its own, is composed of a hierarchy of widgets called PARENT and CHILD/CHILDREN widgets that collectively define the UI and make up the Widget Tree. Most WIDGETS can take multiple children, although some can only take specialized or specific children. Further, some widgets such as HEADER can only have a specific parent in order to be displayed. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A WIDGET is composed of its opening an closing <TAGS></TAGS> that wrap its children, the attributes on each <TAG attribute=""/>, as well as in most cases, its parent WIDGET. ATTRIBUTES are used to further modify and control both a widgets initial appearance, state, and interactions with other widgets. An attribute can also be defined as <ATTRIBUTE><ATTRIBUE/> within the WIDGET as a child. Most attributes can be bound to and updated dynamically as they are bindables.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To create a dynamic environment, Each widget is able to modify and update its state based on user interactions, databinding, and EVENTS. These can be triggered based on user defined EVENTS, or in some cases, hardcoded functionality of widgets such as opening the camera with a tap on the CAMERA widget. Each widget inherits the attributes below from the base Widget class.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To create a dynamic environment, Each widget is able to modify and update its state based on user interactions, [databinding]((./Databinding-Basics), and [EVENTS](./Event). These can be triggered based on user defined [EVENTS](./Events), or in some cases, hardcoded functionality of widgets such as opening the camera with a tap on the [`CAMERA`](./Camera) widget. Each widget inherits the attributes below from the base Widget class.
 
 #### Table of Contents
 
@@ -58,28 +58,28 @@ The basic structure of widget trees. The `<WIDGET>` in this example is also cons
 
 ```xml
 
-<TEMPLATE>
-    <CARD width="600" height="300" elevation="10" padding="50" color="blue">
-    </CARD>
-</TEMPLATE>
+<FML>
+    <BOX width="600" height="300" elevation="10" padding="50" color="blue">
+    </BOX>
+</FML>
 ```
 ###### (*fig. a*)
 
-A [CARD](./Card)  widget with multiple attributes.
+A [BOX](./Box)  widget with multiple attributes.
 
 ```xml
-<TEMPLATE>
-<INPUT id="inputvalue" value=""/>
-<TEXT color="eval(contains('{inputvalue}', 'He')?'green':'red')" label="Succeeded?"/>
-</TEMPLATE>
+<FML>
+     <INPUT id="inputvalue" value=""/>
+     <TEXT color==contains({inputvalue}, 'He')?'green':'red'" label="Succeeded?"/>
+</FML>
 
 ```
 ###### (*fig. b*)
 
-A databound TEXT widget that returns a color based on the users input.
+A databound [`TEXT`](./Text) widget that returns a color based on the users input.
 
 ## Other Widgets You May Find Useful:
-- [Container](https://github.com/x2ecom/core-client/wiki/Container)
-- [Datasources](./Datasources) 
-- [Template](https://github.com/x2ecom/core-client/wiki/Template)
+- [BOX](./Box)
+- [GET](./GET) 
+- [TEMPLATE](./Template)
 
