@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCROLLER`](./Scroller) widget creates a directional scrollable area for its children.
+The [`SCROLL`](./Scroller) widget creates a directional scrollable area for its children.
 
 #### Table of Contents <!-- omit in toc -->
 
