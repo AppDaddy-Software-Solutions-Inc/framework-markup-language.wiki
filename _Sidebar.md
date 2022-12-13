@@ -123,7 +123,8 @@
 - [Compiling a Custom Release](./Custom-Release)
 - [Using an Existing Release](./Existing-Release)
 - [Web Deployment](./Web Deployment)
-- [Mobile Deployment](./Mobile-Deployment)
+- [Android Deployment](./Android-Deployment)
+- [iOS Deployment](./iOS-Deployment)
 - [Desktop Deployment](./Desktop-Deployment)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
