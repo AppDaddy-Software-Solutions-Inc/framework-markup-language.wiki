@@ -22,7 +22,7 @@
 
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting & Syntax
-- [Databinding](./Databinding-Basics)
+- [Databinding](./Databinding)
 - [Global Bindings](./Global-Bindings)
 - [Events](./Event)
 - [Evaluations](./Eval)
