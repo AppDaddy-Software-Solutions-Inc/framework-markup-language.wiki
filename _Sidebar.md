@@ -95,6 +95,7 @@
 - **[Overview](./Datasources)**
 ### Static Datasources
 - **[DATA](./Data)**
+- **[LOCAL](./Local)**
 - **[LOG](./Log)**
 ### HTTP Datasources
 - **[DELETE](./Delete)**
