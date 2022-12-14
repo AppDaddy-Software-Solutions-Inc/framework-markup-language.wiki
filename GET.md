@@ -108,7 +108,7 @@ The data the [`GET`](./Get) is expecting.
 ```
 ###### (*fig. c*)
 
-A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and a [`BUTTON`](./Button) calling the `fire()` event. 
+A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and a [`BUTTON`](./Button) calling the `start()` event. 
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
