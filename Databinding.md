@@ -2,7 +2,7 @@
 
 Databinding in FML is the key component to its functional capabilities. Data can be bound to from any source, including [Global Bindings](./Global-Bindings), [Widget](./Widget) attributes, Datasource widgets from both hardware devices such as [`NFC`](./NFC), [Barcode reads and OCR Data](./Camera), HTTP sources such as a [`GET`](./GET) call and more. 
 
-Databinding is denoted using the {} syntax and the value replacement happens when a [Template](./Template) is first deseriealised before the widgets are rendered, and the value of the binding is manipulated or changed based on its listeners. The order of replacement is: First, passed in bindings using the URL will be replaced. Second bindings within the template and Global Bindings will be replaced, and finally based on their `success`, datasources will be replaced.
+Databinding is denoted using the {} syntax and the value replacement happens when a [Template](./Template) is first deseriealised before the widgets are rendered, and the value of the binding is manipulated or changed based on its listeners. The order of replacement is: First, passed in bindings using the URL of the template will be replaced. Second, bindings within the template and Global Bindings will be replaced, and finally based on their `success`, datasources will be replaced.
 
 Bound data registers listeners to its source, and therefore will always update the state of the binding and any widget that the binding belongs to in response to a change in value, all in real time. For a more broad overview of databinding, check out [Databinding Basics](./Databinding-Basics).
 
@@ -30,11 +30,25 @@ Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widge
 
 ## Eval and Event Syntax
 
+[Events](./Event) and [Evals](./Eval) are the heart of the capacity for data and UI to be manipulated within `FML`. When bindings are within [Evals](./Eval), the string will be evaluated any time a binding is initialised or changes within the eval, unless it is in an event attribute such as `onclick`. If a binding is in an event or event attribute, the string will be evaluated only when the event is triggered, which will be dependent on the widgets attribute.
+
+```xml
+
+```
+
 ## Widget Attributes and the `this` Keyword
 
-The most common type of binding to both
+Binding to a widgets attribute is done through the `{id.attribute}` binding syntax. When a widget is created, if an `id` is not specified, it will generate its own unique random id. These widgets can be referred to by id or by using the keyword `this` in place of the id. Like `{id}`, `{this}` will replace the binding with the `value` of the widget unless preceded by an attribute. Using this allows for widgets do change their `color`, `size`, `error`, etc without the error prone method of repeating individual id's throughout the widget. When a widget contains a data attribute, such as GET, INPUT, or DETECTOR, anything within this data packet is referred to using `{id.data.element}` and can be drilled down into if nested by appending `.elementname}` to the binding.
+
+```xml
+``` 
 
 ## Global Binding and Declaration
+
+Global bindings can be created from a few instances. The first is from an existing table, such as `SYSTEM` or `USER` as discussed in [Global Bindings](./Global-Bindings). The second is through setting the attribute of a Datasource `global="true"`, and the third is calling a set('value', 'attribute', `global`) event, with the `global` parameter being true. 
+
+```xml
+``` 
 
 ## Datasource Binding
 -binding to nested datasources
@@ -43,6 +57,7 @@ The most common type of binding to both
 
 
 ## Data and Scoped Widgets
+
 
 ## Passing Bindings
 Bindings and datasources can be passed effectively through urls in both an [INCLUDE](./Include) `url` and open('url') event. Parameters can be passed using the parameter syntax url?name=value, which can be chained together using `&` or `&amp;` depending if `CDATA` is used. It is important to note  Once passed, the bindings from the url will be 
