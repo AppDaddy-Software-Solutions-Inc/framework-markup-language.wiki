@@ -20,6 +20,7 @@ Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widge
 | CLOCK | CLOCK refers to the Global Bindable elements related to a systems clock that begin to tick once bound to such as `minute`. | {CLOCK.minute} | 
 | USER | USER refers to the Global Bindable elements related to the current logged in user taken from the JWT such as `username`.  | {USER.username} | 
 | STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
+| TEMPLATE | TEMPLATE refers to the outer most FML tags and it's attributes. | {TEMPLATE.version} | 
 | this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
 | \~any globally declared id\~ | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. It is recommended that global id's start with a double underscore. | {__globalbroker.data.element} |
 
