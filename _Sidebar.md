@@ -53,6 +53,7 @@
 - **[IMAGE](./Image)**
 - **[MODAL](./Modal)**
 - **[TEXT](./Text)**
+- **[VIDEO](./Video)**
 
 ### Layout Widgets
 - **[BOX](./Box)**
