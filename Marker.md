@@ -1,9 +1,8 @@
 
 ## Overview
 
-The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. A [`LOCATIONS`]() list takes a set of individual [`LOCATION`](#location) parameters to display. The [`LOCATIONS`](./Locations) data can be passed through a [`Datasource`]() or hard coded directly into the [`MAP`](./Map) template. 
+The [`MARKER`](./Marker) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. The [`MARKER`](./Markers) data can be passed through a [`Datasource`]() or hard coded directly into the [`MAP`](./Map) template. 
  
-
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
@@ -13,8 +12,6 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 - [Location Attributes](#location-attributes)
 - [Examples](#examples)
         - [(*Fig. a*)](#fig-a)
-        - [(*Fig. b*)](#fig-b)
-        - [(*Fig. c*)](#fig-c)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
