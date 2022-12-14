@@ -24,7 +24,9 @@ Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widge
 | STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
 | TEMPLATE | TEMPLATE refers to the outer most FML tags and it's attributes. | {TEMPLATE.version} | 
 | this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
-| \~any globally declared id\~ | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. It is recommended that global id's start with a double underscore. | {__globalbroker.data.element} |
+| \~any globally declared id\~ | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. **It is recommended that global id's start with a double underscore.** | {__globalbroker.data.element} |
+| \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** | {_passedid.value} or {_passedbroker.data.element} |
+
 
 ## Eval and Event Syntax
 
@@ -43,8 +45,13 @@ The most common type of binding to both
 ## Data and Scoped Widgets
 
 ## Passing Bindings
--Passing BINDINGS through urls and binding to them
+Bindings and datasources can be passed effectively through urls in both an [INCLUDE](./Include) `url` and open('url') event. Parameters can be passed using the parameter syntax url?name=value, which can be chained together using `&` or `&amp;` depending if `CDATA` is used. It is important to note  Once passed, the bindings from the url will be 
 -Nested Bindings within urls
+Because passed in bindings via a url are replaced before any other bindings, we can effectively nest bindings
+```xml
+<VAR id="anID{passedinbinding}" value="theID"/>
+<TEXT value="{anID{passedinbinding}}" style="h3" color="#7c7c7c"/>
+```
 
 
 -Creating DATA
