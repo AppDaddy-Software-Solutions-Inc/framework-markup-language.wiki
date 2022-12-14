@@ -24,87 +24,34 @@ The [`LOCATIONS`](./Locations) widget is an input widget for [`MAP`](./Map) that
 - [`LOCATIONS`](./Locations) tied to a [`Datasource`]() will update in real time.
 
 #### Restrictions:
-- A single [`LOCATION`](#location) must still be contained within [`LOCATIONS`](./Locations).
-- Both [`latitude`](#latitude) and [`longitude`](#longitude) must be valid to display a [`LOCATION`](#location).
-- A [`marker`](#marker) must be a .png file.
-- A [`marker`](#marker) image will always be the same size as the original file. 
+- A single [`MARKER`](#marker) must still be contained within [`MAP`](./Map).
+- Both [`latitude`](#latitude) and [`longitude`](#longitude) must be valid to display a [`MARKER`](#marker).
+- The body of the [`MARKER`](#marker) must be made up of valid FML Widgets.
 
 ## Location Attributes
 
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:---:|
+| width           | int     | 20   | The width of the marker area   | |
+| latitude        | int     | 20   | The height of the marker area   | |
 | latitude        | int     | null   | The latitude of the coordinate. If the value is null or invalid the marker will not appear.   | ✔ |
 | longitude       | int     | null   | The longitude of the coordinate. If the value is null or invalid the marker will not appear.  | ✔ |
 | visible         | bool    | true   | Sets the marker to be visible by the user on the `MAP` screen. This is set to true by default.|     |
 | data            | string  | null   | Sets the Datasource to be called for the location template|     |
 
- 
-
 ## Examples
 
 ```xml 
 <?xml version="1.0"?>
-<LOCATIONS>
-
-  <LOCATION>
-    <latitude>34.478900</latitude>
-    <longitude>-70.232740</longitude>
-	  <info>Boat 1 is shipping Cargo 2</info>
-	  <infoSnippet>Boat 1 is Active</infoSnippet>
-	  <label>Boat 1</label>
-    <marker>boat.png<marker>
-  </LOCATION>
-
-        //An individual location in the list.  
-
-  <LOCATION>
-    <latitude>36.478900</latitude>
-    <longitude>-71.232740</longitude>
-	  <info>Boat 2 is shipping Cargo 3</info>
-	  <infoSnippet>Boat 2 is Docked</infoSnippet>
-	  <label>Boat 2</label>
-    <marker>boat.png<marker>
-  </LOCATION>
+<MAP>
+	<MARKER data="planes" latitude="{data.latitude}" longitude="{data.longitude}">
+		<TOOLTIP label="({data.latitude},{data.longitude})">
+			<ICON icon="airplanemode_active" color="{data.color}" rotation="{data.heading}"/>
+		</TOOLTIP>
+	</MARKER>
   
-</LOCATIONS>
+</MAP>
 ```
-###### (*Fig. a*)
-BOATS.xml [`LOCATIONS`](./Locations) list example.  
-
-```xml
-		<Datasource id ="gps" autoquery="15">
-			<url><![CDATA[gps://localhost]]></url>
-		</Datasource>
-		<Datasource id="boats" autoquery="15"> 
-            <url><![CDATA[http://test.6ezq.com/templates/BOATS.xml]]></url>
-		</Datasource>  
-    
-          //setting the Datasource to a template file.
-
-	<LOCATION Datasource="gps" latitude="{latitude}" longitude="{longitude}" marker="plane.png" label="myWebLocation" info="My Location" infoSnippet="position: {latitude}, {longitude}"/>
-
-	<LOCATION Datasource="boats" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
-
-        //assigning the Datasource to a LOCATION template
-```
-###### (*Fig. b*)
-
-An example of passing [`LOCATIONS`](./Locations) to a [`MAP`](./Map) to be displayed. Setting a [`Datasource`]() and assigning it to a [`LOCATION`](#location) template. The [`GPS`]() [`Datasource`]() is set to use *plane.png* for all [`marker`]()s, where the "boats" [Datasource]() is set to use the [`marker`](#marker) called in the *BOATS.xml* file.  
-
-```xml
-<LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" Datasource="INSPECTION">
-	<info>
-	<![CDATA[<B>question</B>: {value}]]>
-	</info>
-
-	<infoSnippet>
-	<![CDATA[<B>time</B>: {time} <BR>user:{username}]]>
-	</infoSnippet>
-</LOCATION>
-```
-###### (*Fig. c*)
-
-An example of assigning the *time* and *value* to the [`info`](#info) and [`infosnippet`](#infosnippet) of each [`LOCATION`](#location) in a list. 
 
 ## Other Widgets You May Find Useful:
 - [`MAP`](./Map)
