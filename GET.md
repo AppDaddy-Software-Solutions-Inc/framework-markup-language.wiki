@@ -104,7 +104,7 @@ The data the [`GET`](./Get) is expecting.
 
 ```xml
 <TEXT label="{UserData.status}"/>
-<BUTTON onclick="fire('UserData')" label="Fire!"/>
+<BUTTON onclick="UserData.start()" label="Fire!"/>
 ```
 ###### (*fig. c*)
 
