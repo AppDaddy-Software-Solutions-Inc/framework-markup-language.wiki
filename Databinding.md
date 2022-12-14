@@ -6,7 +6,9 @@ Bound data registers listeners to its source, and therefore will always update t
 
 ## Syntax and Style
 
-Databinding is denoted with {id.attribute}. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, or [Global Binding Name](./Global-Bindings). If the binding is simply {id}, the widgets `value` will always be the attribute bound to. If the binding is {id.data.attribute}, or {data.attribute} if within an internally scoped widget such as [`LIST`](./List), the binding will always be referring to a Datasource or Data Widget's internal data. Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widgets, there is a small list of reserved terms that CANNOT be used as an id for a widget.
+Databinding is denoted with {id.attribute}. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, or [Global Binding Name](./Global-Bindings). If the binding is simply {id}, the widgets `value` will always be the attribute bound to. If the binding is {id.data.attribute}, or {data.attribute} if within an internally scoped widget such as [`LIST`](./List), the binding will always be referring to a Datasource or Data Widget's internal data. Data based widgets can be traversed throughout their tree structure by chaining elements together such as {id.data.element1.element2.element3}.
+
+Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widgets, there is a small list of reserved terms that CANNOT be used as an id for a widget.
 
 ## Restricted id's
 | Name            | Description | Useage Example|
