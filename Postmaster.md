@@ -1,10 +1,11 @@
 ## Overview
+THE POSTMASTER SERVICE IS PART OF THE OFFLINE PACKAGE AND WILL BE RE-RELEASED WITH IT
 
-The [`POSTMASTER`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/Postmaster) service manages forms posted offline or in the background (when the internet is unavailable). Posting documents can be marked for backgriounbd or offline posting by setting the background="true" attribue on the datasource. This servive is NOT available on the web version of FML.
+The [`POSTMASTER`](./Postmaster) service manages forms posted offline or in the background (when the internet is unavailable). Posting documents can be marked for background or offline posting by setting the `background="true"` attribute on the datasource.
 
-The POSTMASTER todo list can be accessed using the SQL table=POST as well as bound to using the POSTMASTER system bindings. The POSTMASTER has a janitor job that cleans up ALL forms and posts after 7 days, regardless of status. Complete posts are cleaned up after one day. Refer to the [Janitor](./Janitor) here.
+The POSTMASTER pending table can be accessed using the [`LOCAL`](./Local) `table="POST"` as well as bound to using the POSTMASTER system bindings. The POSTMASTER has a janitor job that cleans up ALL forms and posts after 7 days, regardless of status. Complete posts are cleaned up after one day. Refer to the [Janitor](./Janitor) here.
 
-The postmaster wakes up to attempt posting every 5 minutes, on startup, when the users network status toggles, as well as whenever a new post is placed in the table. The POSTMASTER attempts posting forms that first have NO parents, in no particular order, then attempts forms that have parents in a random order. The POSTMASTER also can register a subform that is dependent on the parents completion. If the parent is save()d, opening a subform() will register that subform with the parent. Upon complete(), the subform will wait on the parents status to be 2 before being allowed to post.
+The postmaster wakes up to attempt posting every 5 minutes, on startup, when the users network status toggles, as well as whenever a new post is placed in the table. The POSTMASTER attempts to post forms in a random order.
 
 When a document is added to the POSTMASTER, it can be accessed via Android\data\com.clienturl.core\files\POST using the hidden file explorer, and the posting body edited before it is sent out, failed, or pending.
 
@@ -25,7 +26,7 @@ The [`POSTMASTER`] manages all forms being sent from a mobile device. It wakes u
 - POSTMASTER is not a widget, but a bindable interface that interacts with the POSTBROKER.
 - POSTMASTER does not interact with save(), only complete().
 - To bind to non SYSTEM variables, the post table must be called by a Datasource.
-- To edit a posting body in data, ensure the SQL POST table has its attempts reset to 0 and status to 1 after editing.
+- To edit a posting body in data, ensure the [`LOCAL`](./Local) POST table has its attempts reset to 0 and status to 1 after editing.
 
 ## Bindings (POST TABLE)
 | Name            | Type   | Default | Description | Req      |
