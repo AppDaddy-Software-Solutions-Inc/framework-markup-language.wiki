@@ -6,7 +6,9 @@ Bound data registers listeners to its source, and therefore will always update t
 
 ## Syntax and Style
 
-Databinding is denoted with {id.attribute}. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, or [Global Binding Name](./Global-Bindings). If the binding is simply {id}, the widgets `value` will always be the attribute bound to. If the binding is {id.data.attribute}, or {data.attribute} if within an internally scoped widget such as [`LIST`](./List), the binding will always be referring to a Datasource or Data Widget's internal data. Data based widgets can be traversed throughout their tree structure by chaining elements together such as {id.data.element1.element2.element3}.
+Databinding is denoted with `{id.attribute}`. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, `data` or `this` keyword, or [Global Binding Name](./Global-Bindings). Once bound, a binding will infer its own data type such as a string or int based on it's sources value.
+
+If the binding is noted as simply `{id}`, the widgets `value` will always be the attribute bound to. If the binding contains the keyword `data` as the first or second term such as `{id.data.attribute}` or `{data.attribute}` (if within an internally scoped widget such as [`LIST`](./List)), the binding will always be referring to a [Datasource](./Datasource) or Data Widget's internal data. Data based widgets can be traversed throughout their tree structure by chaining elements together such as {id.data.element1.element2.element3}.
 
 Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widgets, there is a small list of reserved terms that CANNOT be used as an id for a widget.
 
@@ -19,7 +21,7 @@ Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widge
 | USER | USER refers to the Global Bindable elements related to the current logged in user taken from the JWT such as `username`.  | {USER.username} | 
 | STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
 | this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
-| ~any globally declared id | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. It is reccomended that global id's start with a double underscore. | {__globalbroker.data.element} |
+| ~any globally declared id~ | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. It is recommended that global id's start with a double underscore. | {__globalbroker.data.element} |
 
 ## Widget Attributes and the `this` Keyword
 
