@@ -4,7 +4,20 @@ Databinding in FML is the key component to its functional capabilities. Data can
 
 Bound data registers listeners to its source, and therefore will always update the state of the binding and any widget that the binding belongs to in response to a change in value, all in real time. For a more broad overview of databinding, check out [Databinding Basics](./Databinding-Basics).
 
+## Syntax and Style
 
+Databinding is denoted with {id.attribute}. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, or [Global Binding Name](./Global-Bindings). If the binding is simply {id}, the widgets `value` will always be the attribute bound to. If the binding is {id.data.attribute}, or {data.attribute} if within an internally scoped widget such as [`LIST`](./List), the binding will always be referring to a Datasource or Data Widget's internal data. Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widgets, there is a small list of reserved terms that CANNOT be used as an id for a widget.
+
+## Restricted id's
+| Name            | Description | Useage Example|
+|-----------------|-------------|:--------:|
+| data | The `data` id is used to denote a widgets `data` attribute. When in tables, the id of the datasource is not required and bindings will begin with {data.}. | {id.data.element} OR {data.element} | 
+| SYSTEM | SYSTEM refers to the Global Bindable elements in the SYSTEM level such as `screenwidth` | {SYSTEM.screenwidth} |
+| CLOCK | CLOCK refers to the Global Bindable elements related to a systems clock that begin to tick once bound to such as `minute`. | {CLOCK.minute} | 
+| USER | USER refers to the Global Bindable elements related to the current logged in user taken from the JWT such as `username`.  | {USER.username} | 
+| STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
+| this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
+| ~any globally declared id | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. It is reccomended that global id's start with a double underscore. | {__globalbroker.data.element} |
 
 ## Widget Attributes and the `this` Keyword
 
@@ -16,8 +29,7 @@ Bound data registers listeners to its source, and therefore will always update t
 -binding to nested datasources
 -binding to nested Data
 
-## Reserved ID's
--data, user, system, stash
+
 
 ## Data and Scoped Widgets
 
