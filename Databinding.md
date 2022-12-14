@@ -62,15 +62,17 @@ Global bindings can be created from a few instances. The first is from an existi
 
 
 ## Passing Bindings
-Bindings and datasources can be passed effectively through urls in both an [INCLUDE](./Include) `url` and open('url') event. Parameters can be passed using the parameter syntax url?name=value, which can be chained together using `&` or `&amp;` depending if `CDATA` is used. It is important to note  Once passed, the bindings from the url will be 
--Nested Bindings within urls
-Because passed in bindings via a url are replaced before any other bindings, we can effectively nest bindings
+Bindings and datasources can be passed effectively through urls in both an [INCLUDE](./Include) `url` and open('url') event. Parameters can be passed using the parameter syntax url?name=value, which can be chained together using `&` or `&amp;` depending if `CDATA` is used. It is important to note  Once passed, the bindings from the url will be .
+
+Data can be bound to the 
+
+Because passed in bindings via a url are replaced before any other bindings, we can effectively nest bindings two levels deep **only if the second, deepest level is a passed in binding.** Please note that nesting bindings is an experimental feature and may not be deprecated without warning.
 
 **Though not enforced, it is best practice that passed bindings and datasources be named using the single underscore `_id` prefix as a best practice.**
 
 ```xml
-<VAR id="anID{passedinbinding}" value="theID"/>
-<TEXT value="{anID{passedinbinding}}" style="h3" color="#7c7c7c"/>
+<VAR id="anID{_passedinbinding}" value="theID"/>
+<TEXT value="{anID{_passedinbinding}}" style="h3" color="#7c7c7c"/>
 ```
 
 
