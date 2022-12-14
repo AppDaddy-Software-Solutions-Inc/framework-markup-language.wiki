@@ -18,6 +18,7 @@ To access variables defined by the software.
 - `SYSTEM.binding` returns the system variables.
 - `CLOCK.binding` returns a created clock variable, outside of the system time.
 - `USER.binding` returns the user record variables, which are mapped from the API's returned document.
+- `TEMPLATE.attribute` returns the outer [`TEMPLATE`](./Template) `<FML>` tags' attributes without the need to use the ID's.
 
 #### Restrictions:
 - `USER.` are custom mapped vars and can contain whatever the developer has specified. 
