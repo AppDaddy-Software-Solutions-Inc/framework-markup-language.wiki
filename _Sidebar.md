@@ -76,7 +76,7 @@
 - **[GRID](./Grid)**
 - **[LIST](./List)**
 - **[MAP](./Map)**
-  - **[PIN](./Location)**
+  - **[MARKER](./Location)**
 - **[MENU](./Menu)**
 - **[TABLE](./Table)**
   - **[CELL](./Cell)**
