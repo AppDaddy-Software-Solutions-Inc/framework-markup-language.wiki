@@ -31,6 +31,7 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 | size  | int/%  | 20 | The size of the widget/the sized percent of its closest sized parent. |
 | color  | string/Hex | 'blue' |  The color name or hex value of the [`ICON`]. |
 | opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
+| rotation| double | 0.0 |  The roation of the [`ICON`] in degrees. |
 
 ## Examples
 
