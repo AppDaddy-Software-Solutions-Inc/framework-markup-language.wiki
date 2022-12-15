@@ -16,8 +16,6 @@ The [`LAYER`](./Layer) widget defines a map tile layer for the [`MAP`](./Map).
 ## Usage
 
 #### Ideals:
-- [`LOCATIONS`](./Locations) should be in a separate file to [`MAP`](./Map).
-- [`LOCATIONS`](./Locations) tied to a [`Datasource`]() will update in real time.
 
 #### Restrictions:
 - A [`LAYER`](#layer) must still be contained within a [`MAP`](./Map).
