@@ -29,78 +29,51 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 ## Map Attributes
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:--------:|
-| type            | string | hybrid    | The type of map displayed:  "hybrid", "satellite", "terrain", "roadmap".            |
-| zoom            | int    | 5.5     |     The initial zoom level of the map view: 0 - 24.       |
-| height          | int    | max     |  The height of the map window. Default sized to fit available space.  |
+| zoom            | int    | 16      | The initial zoom level of the map view: 1 - 20.       |
+| height          | int    | max     | The height of the map window. Default sized to fit available space.  |
 | width           | int    | max     | The width of the map window. Default sized to fit available space.   |
-| showAllPoints   | bool   | true    |  Choose whether or not to adjust zoom level to show all location points on the screen.   |
-| style           | string | null     |  Overrides type with a specified style sheet. Use the [style builder](https://mapstyle.withgoogle.com/) to create custom styling.  |
-| latitude        | int    | null    |   The starting latitude of the camera.  |
-| longitude       | int    | null   |   The starting Longitude of the camera.  |
+| latitude        | int    | null    |   The starting center point latitude of the map |
+| longitude       | int    | null    |   The starting center point longitude of the map  |
 
 ## Examples
 
 ```xml
-<?xml version="1.0" encoding="utf-8"?>
-<MAP id="MAP-1" version="1.00" >
-		<Datasource id ="gps" autoquery="15">
-			<url><![CDATA[gps://localhost]]></url>
-		</Datasource>
-		<Datasource id="boats" autoquery="15"> 
-            <url><![CDATA[http://test.6ezq.com/templates/BOATS.xml]]></url>
-		</Datasource>
-		<Datasource id="planes" autoquery="30">
-            <url><![CDATA[http://test.6ezq.com/templates/PLANES.xml]]></url>
-		</Datasource>
-		
-		<ZOOM>{planes.zoom}</ZOOM>
-		<MAPTYPE>terrain</MAPTYPE>
-		
+<MAP id="MAP-1" zoom="5" latitude="34.478900" longitude="-70.232740">	
+    
+    <LAYER url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
+	<LAYER url="https://api.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg90?access_token=pk.eyJ1IjoiYXBwZGFkZHkiLCJhIjoiY2xibzR0aDNmMHh4cTNxbGI2N2o4a2k4MyJ9.riZsjgk7CLABuqelqyV6fg"/>
 
-		<LATITUDE>{planes.latitude}</LATITUDE>
-		<LONGITUDE>{planes.longitude}</LONGITUDE>
+	<GPS id="gps" autoquery="15"/>	
+	<GET id="boats" autoquery="15"> 
+		<url><![CDATA[https://fml.dev/assets/templates/examples/data/boats.xml]]></url>
+	</GET>	
+	<GET id="planes" autoquery="30">
+		<url><![CDATA[https://fml.dev/assets/templates/examples/data/planes.xml]]></url>
+	</GET>
+
+	<MARKER data="planes" latitude="{data.latitude}" longitude="{data.longitude}">
+		<TOOLTIP label="({data.latitude},{data.longitude})">
+			<ICON icon="airplanemode_active" color="{data.color}" rotation="{data.heading}"/>
+		</TOOLTIP>
+	</MARKER>
 		
-		<LOCATION Datasource="planes" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
-		<LOCATION Datasource="boats" latitude="{latitude}" longitude="{longitude}" marker="{marker}" label="{label}" info="{info}" infoSnippet="{infoSnippet}"/>
-		<LOCATION Datasource="gps" latitude="{latitude}" longitude="{longitude}" marker="plane.png" label="myWebLocation" info="My Location" infoSnippet="position: {latitude}, {longitude}"/>
+	<MARKER data="boats" width="35" height="35" latitude="{data.latitude}" longitude="{data.longitude}">
+		<TOOLTIP label="({data.latitude},{data.longitude})">
+			<ICON icon="directions_boat_rounded" color="blue" rotation="{data.heading}"/>
+		</TOOLTIP>
+		<TEXT value="hello"/>
+	</MARKER>
+	
+	<MARKER data="gps" latitude="{data.latitude}" longitude="{data.longitude}">
+		<ICON icon="gps_fixed" color="yellow"/>
+	</MARKER>	
 </MAP>
 ```
 ###### (*fig. a*)
-An XML example with the initial camera position set to the users [`GPS`]() location, and two [`LOCATIONS`](./Locations) lists passed to the map to be displayed. Each [`Datasource`]() is then assigned to a [`LOCATIONS`](./Locations) template.  
+An XML example with the initial camera position set to the users [`GPS`]() location, and two data driven [`MARKER`](./Marker) points.
 
 ![Map Example](https://fml.dev/assets/images/docs/MAP-figa.png)
 ###### (*img. a*)
-
-```xml
-<?xml version="1.0"?>
-
-<MAP id="MAP-1">
-
-<Datasource id="INSPECTION" url="/api/inspection/items?key={inspection_key}"/>
-
-<LOCATION marker="dot.png" label="{label}" longitude="{longitude}" latitude="{latitude}" Datasource="INSPECTION">
-	<info>
-	<![CDATA[<B>question</B>: {value}]]>
-	</info>
-
-	<infoSnippet>
-	<![CDATA[<B>time</B>: {time} <BR>user:{username}]]>
-	</infoSnippet>
-</LOCATION>
-
-<ZOOM>15</ZOOM>
-
-<MAPTYPE>satellite</MAPTYPE>
-
-<LATITUDE>{INSPECTION.latitude:3}</LATITUDE>
-
-<LONGITUDE>{INSPECTION.longitude:3}</LONGITUDE>
-
-</MAP>
-
-```
-###### (*fig. b*)
-An alternate template assigning a single marker to all [`LOCATIONS`](./Locations) in a list, with [`infosnippet`](#infosnippet) and [`info`](#info) being set to specific values from the [`Datasource`]().
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/map-example1.xml?title=Map&nbsp;Example1)
 
