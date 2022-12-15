@@ -78,6 +78,7 @@
 - **[LIST](./List)**
 - **[MAP](./Map)**
   - **[MARKER](./Marker)**
+  - **[LAYER](./Layer)**
 - **[MENU](./Menu)**
 - **[TABLE](./Table)**
   - **[CELL](./Cell)**
