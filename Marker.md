@@ -17,13 +17,12 @@ The [`MARKER`](./Marker) widget is an input widget for [`MAP`](./Map) that conta
 ## Usage
 
 #### Ideals:
-- [`LOCATIONS`](./Locations) should be in a separate file to [`MAP`](./Map).
-- [`LOCATIONS`](./Locations) tied to a [`Datasource`]() will update in real time.
+- [`MARKER`](./Marker)'s tied to a [`Datasource`]() will update in real time.
 
 #### Restrictions:
-- A single [`MARKER`](#marker) must still be contained within [`MAP`](./Map).
+- A single [`MARKER`](#marker) must be a direct child of the [`MAP`](./Map) element.
 - Both [`latitude`](#latitude) and [`longitude`](#longitude) must be valid to display a [`MARKER`](#marker).
-- The body of the [`MARKER`](#marker) must be made up of valid FML Widgets.
+- The body of the [`MARKER`](#marker) must be made up of valid FML widget elements.
 
 ## Location Attributes
 
@@ -55,5 +54,6 @@ The [`MARKER`](./Marker) widget is an input widget for [`MAP`](./Map) that conta
 
 ## Other Widgets You May Find Useful:
 - [`MAP`](./Map)
+- [`LAYER`](./Layer)
 - [Datasources](./Datasources)
 
