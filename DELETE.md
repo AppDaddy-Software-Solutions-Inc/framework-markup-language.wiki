@@ -69,6 +69,8 @@ This example demonstrates how to omit all headers
 
 Theis example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/delete-example1.xml?title=DELETE&nbsp;Example1)
+
 ```xml
 <HEADERS>
   <HEADER id="content-type" value="application/json"/>
