@@ -114,6 +114,8 @@ Theis example demonstrates sending a single content-type header and authorizatio
 <BUTTON text="Submit" onclick="P2.start()"/>
 ```
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/put-example1.xml?title=PUT&nbsp;Example1)
+
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
