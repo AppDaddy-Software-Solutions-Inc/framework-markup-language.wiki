@@ -26,7 +26,7 @@ The [`LAYER`](./Layer) widget defines a map tile layer for the [`MAP`](./Map).
 
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:---:|
-| url             | string | https://tile.openstreetmap.org/{z}/{x}/{y}.png | The url to the tile provider | |
+| url             | string | https://tile.openstreetmap.org/{z}/{x}/{y}.png | The url to the tile provider | ✔ |
 | visible         | bool   | true    | Shows/hides the layer on the `MAP` | |
 
 ## Examples
