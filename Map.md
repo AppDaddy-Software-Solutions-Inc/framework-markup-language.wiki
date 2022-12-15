@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can be populated by a list of [`MARKER`](./Marker)'s.
+The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can display [`MARKER`](./Marker)'s as well as one or more map [`LAYER`](./Layer)'s.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -13,18 +13,16 @@ The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](http
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 
 #### Ideals:
-- [`MAP`](./Map) should always be passed seperate [`LOCATIONS`](./Locations) files.
-- [`MAP`](./Map) can update [`LOCATIONS`](./Locations) in real time via [`Datasource`]().
+- [`MAP`](./Map) requires at least one [`LAYER`](./Layer) in order to display. The example below shows a layer from openstreets whichis an open source map tile provider as well as a satellite layer from mapbox which requires an API subscription.
+- [`MAP`](./Map) can update [`MARKER`](./Marker)'s in real time via [`Datasource`]().
 
 #### Restrictions:
-- [`style`](#style) will always override [`maptype`](#maptype), but a [`maptype`](#maptype) can be set in the [style builder](https://mapstyle.withgoogle.com/).
-- [`MAP`](./Map) will reload [`LOCATIONS`](./Locations) when it detects a change. 
+- [`MAP`](./Map) will reload [`MARKER`](./Marker)'s when data droven markers change. 
 
 ## Map Attributes
 | Name            | Type   | Default | Description | Req |
