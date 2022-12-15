@@ -30,7 +30,7 @@ Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widge
 
 ## Eval and Event Syntax
 
-[Events](./Event) and [Evals](./Eval) are the heart of the capacity for data and UI to be manipulated within `FML`. When bindings are within [Evals](./Eval), the string will be evaluated any time a binding is initialised or changes within the eval, unless it is in an event attribute such as `onclick`. If a binding is in an event or event attribute, the string will be evaluated only when the event is triggered, which will be dependent on the widgets attribute. A binding within an event or eval must never be surrounded by quotes `~'{binding}'~`, as every binding infers its own type. Whereas hardcoded strings _will_ be surrounded by quotes such as `true ? 'red' : 'green'`.
+[Events](./Event) and [Evals](./Eval) are the heart of the capacity for data and UI to be manipulated within `FML`. When bindings are within [Evals](./Eval), the string will be evaluated any time a binding is initialised or changes within the eval, unless it is in an event attribute such as `onclick`. If a binding is in an event or event attribute, the string will be evaluated only when the event is triggered, which will be dependent on the widgets attribute. A binding within an event or eval must never be surrounded by quotes true ? ~'{binding}'~ : {binding}, as every binding infers its own type. Whereas hardcoded strings _will_ be surrounded by quotes such as `true ? 'red' : 'green'`.
 
 ```xml
 
