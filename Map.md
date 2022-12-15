@@ -41,7 +41,7 @@ The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widge
 <MAP id="MAP-1" zoom="5" latitude="34.478900" longitude="-70.232740">	
     
         <LAYER url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
-	<LAYER url="https://api.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg90?access_token=pk.eyJ1IjoiYXBwZGFkZHkiLCJhIjoiY2xibzR0aDNmMHh4cTNxbGI2N2o4a2k4MyJ9.riZsjgk7CLABuqelqyV6fg"/>
+	<LAYER url="https://api.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg90?access_token=<your mapbox api token here>"/>
 
 	<GPS id="gps" autoquery="15"/>	
 	<GET id="boats" autoquery="15"> 
