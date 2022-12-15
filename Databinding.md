@@ -12,6 +12,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the binding is noted as simply `{id}`, the widgets `value` will always be the attribute bound to. If the binding contains the keyword `data` as the first or second term such as `{id.data.attribute}` or `{data.attribute}` (if within an internally scoped widget such as [`LIST`](./List)), the binding will always be referring to a [Datasource](./Datasource) or Data Widget's internal data. Data based widgets can be traversed throughout their tree structure by chaining elements together such as {id.data.element1.element2.element3}.
 
+You can further implement this traversal by using the indexed syntax denoted with `:` if you are accessing repeated elements. For instance, if my table consists of a COUNTRY element which is the root of my data, and within that country is multiple PROVINCE elements, I can display the second province within the country by binding to `{id.data.province:1}`. This also allows for further traversing if each country contains a city, such as `{id.data.province:1.country:4}`. The count will always start at 0 for the first element, and if not specified, the 0th element is what will be displayed.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widgets, there is a small list of reserved terms that CANNOT be used as an id for a widget.
 
 ## Restricted id's
@@ -55,6 +57,7 @@
 ## Datasource Binding
 -binding to nested datasources
 -binding to nested Data
+-binding to positional data
 
 
 
