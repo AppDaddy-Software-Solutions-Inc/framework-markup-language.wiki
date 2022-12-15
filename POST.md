@@ -191,6 +191,8 @@ and the following body is sent to api/users.
 </FORM>
 ```
 
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/post-example1.xml?title=POST&nbsp;Example1)
+
 ## Other Widgets You May Find Useful:
 - [GET](./GET)
 - [DELETE](./DELETE)
