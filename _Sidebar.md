@@ -81,9 +81,6 @@
   - **[LAYER](./Layer)**
 - **[MENU](./Menu)**
 - **[TABLE](./Table)**
-  - **[CELL](./Cell)**
-  - **[TABLEHEADER](./Datacolumn)**
-  - **[TABLEROW](./Datarow)**
 
 ### Utility Widgets
 - **[FORM](./Form)**
