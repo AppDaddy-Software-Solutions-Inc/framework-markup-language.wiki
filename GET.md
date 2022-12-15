@@ -80,10 +80,9 @@ Theis example demonstrates sending a single content-type header and authorizatio
 ```xml
 <GET id="UserData" url="api/users/" autoexecute="true" tti="25s" ttl="5m" root="USER"/>
 
-<TEXT label="{UserData.username}"/>
-<TEXT label="{UserData.age}"/>
-<TEXT label="{UserData.gender}"/>
-
+<TEXT label="{UserData.data.username}"/>
+<TEXT label="{UserData.data.age}"/>
+<TEXT label="{UserData.data.gender}"/>
 ```
 ###### *fig. a*
 A `GET` with text bound to the data packet fields(#figb).   
@@ -109,6 +108,8 @@ The data the [`GET`](./Get) is expecting.
 ###### (*fig. c*)
 
 A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and a [`BUTTON`](./Button) calling the `start()` event. 
+
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/get-example1.xml?title=GET&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
