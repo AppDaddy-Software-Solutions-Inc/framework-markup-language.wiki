@@ -18,7 +18,8 @@ The [`LAYER`](./Layer) widget defines a map tile layer for the [`MAP`](./Map).
 #### Ideals:
 
 #### Restrictions:
-- A [`LAYER`](#layer) must still be contained within a [`MAP`](./Map).
+- A [`LAYER`](#layer) must still be contained within the [`MAP`](./Map) element.
+- If the map [`LAYER`](#layer) is not specified, the [`MAP`](./Map) will user the [open street map](https://www.openstreetmap.org/copyright).
 - If multiple [`LAYER`](#layer)'s are defined, they are stacked in the same order as defined in the template.
 
 ## Layer Attributes
