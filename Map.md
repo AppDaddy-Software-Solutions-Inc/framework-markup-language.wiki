@@ -76,6 +76,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/map-example1.xml?title=Map&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
-- [Location](./Location)
+- [`MARKER`](./Marker)
+- [`LAYER`](./Layer)
 - [Datasources](./Datasources)
 
