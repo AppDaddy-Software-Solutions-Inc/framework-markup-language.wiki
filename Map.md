@@ -1,7 +1,7 @@
 
 ## Overview
 
-The [`MAP`](./Map) widget displays a Google Map window. The [`MAP`](./Map) widget can be populated by a list of [`LOCATIONS`](./Locations).
+The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can be populated by a list of [`MARKER`](./Marker)'s.
 
 #### Table of Contents <!-- omit in toc -->
 
