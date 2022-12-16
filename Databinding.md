@@ -2,7 +2,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding in FML is the key component to its functional capabilities. Data can be bound to from any source, including [Global Bindings](./Global-Bindings), [Widget](./Widget) attributes, Datasource widgets from both hardware devices such as [`NFC`](./NFC), [Barcode reads and OCR Data](./Camera), HTTP sources such as a [`GET`](./GET) call and more. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding is denoted using the {} syntax and the value replacement happens when a [Template](./Template) is first deseriealised before the widgets are rendered, and the value of the binding is manipulated or changed based on its listeners. The order of replacement is: First, passed in bindings using the URL of the template will be replaced. Second, bindings within the template and Global Bindings will be replaced, and finally based on their `success`, datasources will be replaced.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding is denoted using the `{}` syntax and the value replacement happens when a [Template](./Template) is first deseriealised before the widgets are rendered, and the value of the binding is manipulated or changed based on its listeners. The order of replacement is: First, passed in bindings using the URL of the template will be replaced. Second, bindings within the template and Global Bindings will be replaced, and finally based on their `success`, datasources will be replaced.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bound data registers listeners to its source, and therefore will always update the state of the binding and any widget that the binding belongs to in response to a change in value, all in real time. For a more broad overview of databinding, check out [Databinding Basics](./Databinding-Basics).
 
@@ -77,7 +77,3 @@ You can further implement this traversal by using the indexed syntax denoted wit
 <VAR id="anID{_passedinbinding}" value="theID"/>
 <TEXT value="{anID{_passedinbinding}}" style="h3" color="#7c7c7c"/>
 ```
-
-
--Creating DATA
--Troubleshooting bindings
