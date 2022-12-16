@@ -5,7 +5,7 @@ This guide will have get FML engine running and setup to process user requests f
 - [Overview](#overview)
 - [Download the FML Server](#download-the-fml-server)
 - [Configure the Backend](#configure-the-backend)
-- [Connect to an application](#connect-to-an-application)
+- [Run the application](#run-the-application)
   - [Web](#web)
   - [Mobile](#mobile)
     - [iOS](#ios)
@@ -14,6 +14,7 @@ This guide will have get FML engine running and setup to process user requests f
     - [Windows](#windows)
     - [MacOS](#macos)
     - [Offline Desktop Application](#offline-desktop-application)
+- [Conclusion](#conclusion)
 - [Whats next?](#whats-next)
 
 
@@ -31,13 +32,13 @@ The server contains the web backend engine and the [configuration file](./Backen
 # Configure the Backend
 For this guide we are going to do the 2 basic requirements to get a functioning backend for FML applications.
 
-The `config.xml` is the file that provides all (except offline desktop) application platforms with the initial values they need to run, it must be served from root of address, ex: `https://fml.dev/config.xml`. **Ensure that config.xml gives read access** then we're going to open and modify the `HOME_PAGE` value. 
+The `config.xml` is the file that provides all (except offline desktop) application platforms with the initial values they need to run, it must be served from root of address, ex: `https://fml.dev/config.xml`. **Ensure that `config.xml` has read access** then we're going to open and modify the `HOME_PAGE` value. 
 
 We also recommend customizing the `APPLICATION_NAME` :)
 
 > If you want more information about the configuration file [click here](./Backend-server-configuration)
 
-# Connect to an application
+# Run the application
 
 ## Web
 Enter the address of your web server, it will run the application in the browser on any device.
@@ -57,11 +58,14 @@ You can download the apk from our website or download our Android application fr
 ### Offline Desktop Application
 Windows Only at the moment, download [here](https://fml.dev/downloads/desktop-local-1.0.0.zip)
 
+# Conclusion
+You now have everything setup to host and serve FML templates for all platforms. We recommend checking out the links below to learn how to write Flutter Markup Language and build your application's templates.
+
 # Whats next?
 - [Your First Template](./First-Template)
-- [Backend Server Configuration](./Backend-server-configuration)
+- [Checkout the Widget Demo Library](https://fml.dev/#/assets/templates/examples/examples.xml)
 - [Understanding Widgets](./Widget-Structure)
 - [Learn Layout Strategies](./Layout-Basics)
 - [Databinding Basics](./Databinding-Basics)
-- [Checkout the Widget Demo Library](https://fml.dev/#/assets/templates/examples/examples.xml)
+- [Backend Server Configuration](./Backend-server-configuration)
 - [Compile Your Own Version](./Compile-your-own-version)
