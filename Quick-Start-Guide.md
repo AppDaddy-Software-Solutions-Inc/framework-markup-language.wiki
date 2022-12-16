@@ -4,7 +4,7 @@ This guide will have get FML engine running and setup to process user requests f
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
 - [Download the FML Server](#download-the-fml-server)
-- [Configure the Backend](#configure-the-backend)
+- [Configure the Backend for FML](#configure-the-backend-for-fml)
 - [Run the application](#run-the-application)
   - [Web](#web)
   - [Mobile](#mobile)
@@ -29,7 +29,7 @@ The FML Server is already pre-compiled for simplicity, move the contents to the 
 
 The server contains the web backend engine and the [configuration file](./Backend-server-configuration) used for all of our platforms.
 
-# Configure the Backend
+# Configure the Backend for FML
 For this guide we are going to do the 2 basic requirements to get a functioning backend for FML applications.
 
 The `config.xml` is the file that provides all (except offline desktop) application platforms with the initial values they need to run, it must be served from root of address, ex: `https://fml.dev/config.xml`. **Ensure that `config.xml` has read access** then we're going to open and modify the `HOME_PAGE` value. 
@@ -57,6 +57,7 @@ You can download the exe from our website [here](https://fml.dev/downloads/windo
 You can download the dmg from our website [here](https://fml.dev/downloads/macos.zip)
 ### Offline Desktop Application
 Windows Only at the moment, download [here](https://fml.dev/downloads/windows-local.zip)
+The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. The `config.xml` is stored locally within `data > flutter_assets > assets` and is pre-configured to retrieve the `HOME_PAGE` from `value="file://templates/localtemplate.xml"` (assets/templates). Notice that when referencing local templates within the Offline Desktop Application `file://` is prepended onto the url.
 
 # Conclusion
 You now have everything setup to host and serve FML templates for all platforms. We recommend checking out the links below to learn how to write Flutter Markup Language and build your application's templates.
