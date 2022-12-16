@@ -12,7 +12,7 @@
 
 ## The Navigation Stack
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In FML, navigation is stack based. As a user opens() a page, it is added onto the stack and kept track of until the application is exited. When a user preforms back() or close() on the application, the page is popped off of the top of the stack. Multiple navigation events triggered from the same action will continue to preform even when the first page is exited. For instance, if the event string is `onclick="back();back();"`, two pages will pop in unnoticeable rapid succession. Using the back(), open() and replace() events, a developer can effectively manipulate the users position in the stack as desired.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In FML, navigation is stack based. As a user `open()`s a page, it is added onto the stack and kept track of until the application is exited. When a user preforms `back()` or `close()` on the application, the page is popped off of the top of the stack. Multiple navigation events triggered from the same action will continue to preform even when the first page is exited. For instance, if the event string is `onclick="back();back();"`, two pages will pop in unnoticeable rapid succession. Using the `back()`, `open()` and `replace()` events, a developer can effectively manipulate the users position in the stack as desired. Using the close() event, a developer can `close()` widgets such as [`DRAWER`](./Drawer) or [`MODAL`](./Modal) within the same [`TEMPLATE`](./Template).
 
 ## Open
 
@@ -27,13 +27,25 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finally, transition dictates the type of transition between the two pages that will happen. It defaults to the type of transition specified by the platforms design standard, such as slide for ios and macos. The options for transition are rotation, scale, slide, slideright, slideleft, linux (fade), windows (fade), android (scale), ios (slide), and macos (slide).
 
 ```xml
+<FML>
+    <GET id="d1" url="api/sample">
+    <BOX expand="false">
+          <BTN label="Open a new window with an external source" color="green" onclick="open('https://fml.dev/');" />
+	  <BTN label="Open as a MODAL" color="green" onclick="open('resources/templates/new.xml', true);" />
+	  <BTN label="Open a new template" color="green" onclick="open('resources/templates/new.xml');"/>
+	  <BTN label="Open and pass the datasource and a custom value" color="green" onclick="open('resources/templates/new.xml?data=d1&amp;newvalue=7');" />
+    </BOX>
+    <DRAWER id="d1"/>
+</FML>
 ```
 
-## Back and Replace
+## Back Close and Replace
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The `back()` [event](./Event) can pop items from the stack in any number, navigate backwards through the stack for a specific page, popping until that page, as well as simply pop the current page. If `back()` is supplied with a relative `url`, it will search the stack for that url and pop until it reaches that page. If `back()` is given a number `back([#])`, it will pop that many pages off of the stack or stop at the first page on the stack. The popuntil function can be useful in single page applications that have a home screen with multiple navigation routes for that home screen.
 
 If a developer wants to prevent a user from going `back()` after opening a page, the `replace('url')` event can be used. `replace()` removes the current page in the stack and opens the intended page in its place.
+
+The `close()` event will take an <id> to `close()` specific widgets such as [`DRAWER`](./Drawer), or will walk up the [widget tree](./Widget) and close the first widget that accepts close. If this is the outer most [`TEMPLATE`], the page will be popped off of the stack like `back()`.
 
 ```xml
 <FML>
@@ -42,7 +54,9 @@ If a developer wants to prevent a user from going `back()` after opening a page,
 	  <BTN label="Go Back 1 Pages" color="green" onclick="back();" />
 	  <BTN label="Go Back until HOME is hit" color="green" onclick="back('resources/templates/home.xml');"/>
 	  <BTN label="Replace this page with NEW page" color="green" onclick="replace('resources/templates/new.xml');" />
+          <BTN label="Close the drawer" color="green" onclick="d1.close();" />
     </BOX>
+    <DRAWER id="d1"/>
 </FML>
 ```
 
