@@ -58,6 +58,7 @@ You can download the dmg from our website [here](https://fml.dev/downloads/macos
 ### Offline Desktop Application
 Windows Only at the moment, download [here](https://fml.dev/downloads/windows-local.zip)
 The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. The `config.xml` is stored locally within `data > flutter_assets > assets` and is pre-configured to retrieve the `HOME_PAGE` from `value="file://templates/localtemplate.xml"` (assets/templates). Notice that when referencing local templates within the Offline Desktop Application `file://` is prepended onto the url.
+![Offline Application Assets](https://fml.dev/assets/images/docs/offline-app-assets.png)
 
 # Conclusion
 You now have everything setup to host and serve FML templates for all platforms. We recommend checking out the links below to learn how to write Flutter Markup Language and build your application's templates.
