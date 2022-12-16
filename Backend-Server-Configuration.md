@@ -69,12 +69,8 @@ Example config for `fml.dev`
 	<DEFAULT_PAGE       value="templates/home.xml" />
 	<HOME_PAGE          value="templates/home.xml" />
 	<LOGIN_PAGE         value="templates/login.xml"/>
-	<UNAUTHORIZED_PAGE  value="templates/404.xml"/>
 	
-        <MIRROR_API         value="" />
 	<REFRESH            value="true"/>
-
-        <SHOW_HOME_PAGE_ON_REFRESH value="true"/>
     </CONFIG>
 </FML>
 ```
