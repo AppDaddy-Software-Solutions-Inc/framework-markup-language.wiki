@@ -30,3 +30,12 @@ The format of the inventory report must be as follows:
 </Asset>
 </Assets>
 ```
+
+## File Attributes
+| Name            | Values | Description |
+|-----------------|--------|-------------|
+| type            | "file" / "folder" | Denotes asset is a file or folder | 
+| updated         | epoch | Time (epocoh seconds from GMT) when the file was last modified / created | 
+| name            | file / folder name | The actual name of the file or folder |
+| uri             | valid url | Url to download the asset |
+
