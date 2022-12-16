@@ -26,7 +26,7 @@ Wraps the FML template code.
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| title | string  | ''  | The title of the template, recommended to always set for platform accessibility | |
+| title | string  | ''  | The title of the template, recommended to always set for platform accessibility. In web, the browsers tab title is set to this value | |
 | version | string  | ''  | The template version number | |
 | linkable | boolean  | single page application ? true : false | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
 | onstart | string event  | ''  | Triggers the event string when the template is first opened | |
