@@ -1,6 +1,7 @@
 # Get Started with FML
 This guide will have the FML engine running and setup to process user requests from all devices / platforms. Afterwards you will be able to create your first [template](./First-Template) for your application front-end.  
 
+### Table of Contents <!-- omit in toc -->
 - [Get Started with FML](#get-started-with-fml)
 - [Download the FML Engine](#download-the-fml-engine)
 - [Configure the Backend](#configure-the-backend)
