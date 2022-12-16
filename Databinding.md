@@ -55,9 +55,12 @@ You can further implement this traversal by using the indexed syntax denoted wit
 ``` 
 
 ## Datasource Binding
--binding to nested datasources
--binding to nested Data
--binding to positional data
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Datasources can be created and bound to using the `data` keyword. If you are binding from within widgets that do not take in a data source to create elements such as SELECT, TABLE and LIST, no id. is required infront of the data keyword as the id. will automatically be that of the datasource and its index for the created OPTION, ITEM or CELL. In the case of binding to a datasource outside of these widgets, the id of the source will be required in the form of `{id.data.element}`.
+
+As noted in the Syntax section, Data can be both traversed by appending `.element` and bound to positionally if it is a repeating element using the index notation `:` after the data or element call. These can be mixed and matched to effectively bind to any element within a data structure such as `{id.data:2.element:3.subelement}`, with the initial traversal starting at the `root` element as specified on the datasources attribute.
+
+```xml
+```
 
 
 
