@@ -36,22 +36,20 @@ One exception, FML Applications can be ran without a backend (and fully offline)
 ### config.xml
 |name|type|description|
 |:-|-:|:-|
-|`APP_ICON` | (string, url) |  |
-|`APPLICATION_NAME` | (string) |  |
-|`BRIGHTNESS` | (string, light/dark) |  |
+|`APP_ICON` | (string, url) |  This is the store icon used for multi page applications |
+|`APPLICATION_NAME` | (string) |  This is the store application name displayed for multi page applications |
+|`BRIGHTNESS` | (string, light/dark) |  The applications theme |
 |`COLOR_SCHEME` | (string) |  |
-|`DEFAULT_PAGE` | (string, url) | Used if `HOME_PAGE` if left blank and a direct template link is not used |
 |`FIREBASE_API_KEY` | (string) |  |
 |`FIREBASE_AUTH_DOMAIN` | (string) |  |
 |`FML_VERSION` | (string, semantic v.) |  |
 |`FONT` | (string, google font) |  |
 |`HASHKEY` | (string) |  |
 |`HOME_PAGE` | (string, url) | The first page of your application, placed on the bottom of the navigation stack even when a template is directly linked |
-|`LOGIN_PAGE` | (string, url) |  |
-|`MIRROR_API` | (string, url) |  |
-|`REFRESH` | (bool) |  |
-|`UNAUTHORIZED_PAGE` | (string, url) |  |
-|`SHOW_HOME_PAGE_ON_REFRESH` | (bool) | if false, a browser refresh displays the home page. If omitted or true, it reloads the current page being refreshed |
+|`LOGIN_PAGE` | (string, url) | If the page rights are specified and the user has not logged on, this page is displayed |
+|`UNAUTHORIZED_PAGE` | (string, url) |  If the page rights exceed the user rights this page is displayed |
+|`MIRROR_API` | (string, url) |  The url of the server side mirror. This is used to download and cache assets and templates for offline use |
+|`REFRESH` | (bool) |  If true, ever template requested is downloaded from the FML server. If false or omitted, the template is pulled from the FML server on the initial reuest and cached locally. Subsequent requests for the same template are taken from the cache. |
 
 Example config for `fml.dev`
 ```xml
