@@ -28,7 +28,7 @@ Wraps the FML template code.
 |-----------------|--------|---------|-------------|:--------:|
 | title | string  | ''  | The title of the template, recommended to always set for platform accessibility. In web, the browsers tab title is set to this value | |
 | version | string  | ''  | The template version number | |
-| linkable | boolean  | single page application ? true : false | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
+| linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
 | onstart | string event  | ''  | Triggers the event string when the template is first opened | |
 | onreturn | string event  | ''  | Triggers the event string when the template is returned back to | |
 | rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
