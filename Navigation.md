@@ -5,6 +5,7 @@ App navigation in FML is as easy as using a few events. The stack based navigato
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
 | open('url', 'modal', 'transition')  | string, bool, string   | opens a url as a new window or modal, with transitions if added | 'url' |
+| back('parameter')  | string   |  pops the current page off the navigation stack.  | n/a |
 | replace('url', 'transition')  | string, string  | replaces the existing window with a new window with transitions if added | 'url' |
 | &lt;id>.close()  | string   | closes the window with the correstponding ID. If no id is given, it will close the first closeable widget walking up the tree. | 'windowID' |
 | page('pageID/Number/Command')  | string   | Opens a page in the [`PAGE`] widget, and navigates to the specified page. Can also use 'previous', 'next', 'first', and 'last' | 'pageID/Number/Command' |
@@ -17,7 +18,9 @@ In FML, navigation is stack based. As a user opens() a page, it is added onto th
 
 The open() event is likely the first event you will use when moving from a single to a multipage application. The open() event adds the given url to the navigation stack. It also allows for us to pass certain parameters that will allow for further manipulation of the navigation experience. The parameters involve in open() are 'url', 'modal', 'transition'. Url is simply the url of the template or external page you are wanting to open. The open url allows for either a relative or absolute url. If the url is relative (existing within the domain your application is hosted on), such as open('templates/new-page.xml'), the open() event will add the page onto the stack. If an absolute url (containing the fully qualified domain name) such as open('http://google.com/'), FML will attempt to open a new tab or browser outside of the current application.
 
-The open url can also be used to pass datasources and data forward to templates that are within the application using url parameters added using a question mark. Datasources can be passed using data=id,id,id, with comma seperated strings being each sources id from the current template that is preforming the open() event. Other parameters can be assigned and renamed using name=value. These can be chained together using & or &amp; for a near unlimited passing of data. For more in depth information on passing data values, you can visit [databinding](./databinding).
+The open url can also be used to pass datasources and data forward to templates that are within the application using url parameters added using a question mark. Datasources can be passed using data=_id,_id,_id, with comma seperated strings being each sources id from the current template that is preforming the open() event. Other parameters can be assigned and renamed using _name=value. These can be chained together using & or &amp; for a near unlimited passing of data. For more in depth information on passing data values, you can visit [databinding](./databinding).
+
+** It is reccomended that all passed in binding names and id's start with an _.
 
 The modal parameter on open accepts a boolean value, and dictates if the relative url will be opened and added to the stack, or displayed as a `MODAL` overlay. In the case of the MODAL widget, id.open() without any parameters will cause the modal to open. In the case where it is desired to open an existing template as a MODAL, the url can pass width= and height= as parameters to the open command.
 
@@ -28,8 +31,10 @@ Finally, transition dictates the type of transition between the two pages that w
 
 ## Back and Replace
 
+The back() event can pop items from the stack in any number, navigate backwards through the stack for a specific page, popping until that page, as well as simply pop the current page. If back() is supplied with a relative url, it will search the stack for that url and pop until it reaches that page. If back() is given a number back([#]), it will pop that many pages off of the stack or stop at the first page on the stack. The popuntil function can be useful in single page applications that have a home screen, but multiple navigation routes for that home screen.
 
-## Best Practices
+If a developer wants to prevent a user from going back() after opening a page, the replace('url') event can be used. replace() removes the current page in the stack and opens the intended page in its place.
 
+```xml
+```
 
-Passing through via urls for vars and data, etc
