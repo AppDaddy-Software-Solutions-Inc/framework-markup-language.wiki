@@ -19,6 +19,7 @@
 - [Offline Use](./Offline)
 - [Postmaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
+- [Mirror Service](./Mirror)
 
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting & Syntax
