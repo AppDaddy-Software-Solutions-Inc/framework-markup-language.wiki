@@ -1,5 +1,5 @@
 ## Overview
-
+App navigation in FML is as easy as using a few events. The stack based navigator allows for simple, single page style applications at its core. As well as allowing for multiwindow/tab style applications using widgets such as [`TREEVIEW`](./Treeview), and overlays using [`MODAL`](./Modal).
 
 ## Events
 | Name            | Type   | Description | Req Parameters|
