@@ -44,8 +44,8 @@ One exception, FML Applications can be ran without a backend (and fully offline)
 |`HOME_PAGE` | (string, url) | The first page of your application, placed on the bottom of the navigation stack even when a template is directly linked |
 |`LOGIN_PAGE` | (string, url) | If the page rights are specified and the user has not logged on, this page is displayed |
 |`UNAUTHORIZED_PAGE` | (string, url) |  If the page rights exceed the user rights this page is displayed |
-|`MIRROR_API` | (string, url) |  The url of the server side mirror. This is used to download and cache assets and templates for offline use |
-|`REFRESH` | (bool) |  If true, ever template requested is downloaded from the FML server. If false or omitted, the template is pulled from the FML server on the initial reuest and cached locally. Subsequent requests for the same template are taken from the cache. |
+|`MIRROR_API` | (string, url) |  The url of the server side mirror. This is used to download and cache assets and templates for offline use. Please refer to  |
+|`REFRESH` | (bool default false) |  If true, ever template requested is downloaded from the FML server. If false or omitted, the template is pulled from the FML server on the initial reuest and cached locally. Subsequent requests for the same template are taken from the cache. |
 |`FIREBASE_API_KEY` | (string) |  used for Social Media Login via the Logon() event |
 |`FIREBASE_AUTH_DOMAIN` | (string) |  Used for Social mdeia Login  via the Logon() event |
 |`FML_VERSION` | (string, semantic v.) | Use to denote the FML engine version to be used to render the widget |
