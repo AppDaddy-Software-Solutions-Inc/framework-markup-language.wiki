@@ -29,7 +29,7 @@ The FML Server is already pre-compiled for simplicity, move the contents to the 
 
 [Download FML Server](https://fml.dev/downloads/server.zip)
 
-The server contains the web backend engine used for all of our platforms.
+This contains the web backend engine and some crucial files used for all of our platforms.
 
 # Configure the Backend for FML
 For this guide there are a few basic requirements to get a functioning backend for FML applications.
