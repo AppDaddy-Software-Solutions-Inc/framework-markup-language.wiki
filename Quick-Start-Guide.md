@@ -51,9 +51,10 @@ Enter the address of your web server, it will run the application in the browser
 ## Mobile
 ### Android
 You can download the apk from our website [here](https://fml.dev/downloads/fml.apk) or download our Android application from the [Play Store](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US) and from the portal you can input the backend server address.
+![Connect from android](https://fml.dev/assets/images/docs/connect-to-an-application.jpg)
 ### iOS
 Without compiling the code the only option for iOS devices is to download our iOS application from the [App Store](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140) and then from the portal you can input the backend server address.
-
+![Connect from iOS](https://fml.dev/assets/images/docs/connect-to-an-application.jpg)
 ## Desktop
 ### Windows
 You can download the .exe from our website [here](https://fml.dev/downloads/windows.zip)
