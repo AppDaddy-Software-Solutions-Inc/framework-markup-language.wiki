@@ -11,6 +11,23 @@
 
 ## The Navigation Stack
 
+In FML, navigation is stack based. As a user opens() a page, it is added onto the stack and kept track of until the application is exited. When a user preforms back() or close() on the application, the page is popped off of the top of the stack. Multiple navigation events triggered from the same action will continue to preform even when the first page is exited. For instance, if the event string is `onclick="back();back();"`, two pages will pop in unnoticeable rapid succession. Using the back(), open() and replace() events, a developer can effectively manipulate the users position in the stack as desired.
+
+## Open
+
+The open() event is likely the first event you will use when moving from a single to a multipage application. The open() event adds the given url to the navigation stack. It also allows for us to pass certain parameters that will allow for further manipulation of the navigation experience. The parameters involve in open() are 'url', 'modal', 'transition'. Url is simply the url of the template or external page you are wanting to open. The open url allows for either a relative or absolute url. If the url is relative (existing within the domain your application is hosted on), such as open('templates/new-page.xml'), the open() event will add the page onto the stack. If an absolute url (containing the fully qualified domain name) such as open('http://google.com/'), FML will attempt to open a new tab or browser outside of the current application.
+
+The open url can also be used to pass datasources and data forward to templates that are within the application using url parameters added using a question mark. Datasources can be passed using data=id,id,id, with comma seperated strings being each sources id from the current template that is preforming the open() event. Other parameters can be assigned and renamed using name=value. These can be chained together using & or &amp; for a near unlimited passing of data. For more in depth information on passing data values, you can visit [databinding](./databinding).
+
+The modal parameter on open accepts a boolean value, and dictates if the relative url will be opened and added to the stack, or displayed as a `MODAL` overlay. In the case of the MODAL widget, id.open() without any parameters will cause the modal to open. In the case where it is desired to open an existing template as a MODAL, the url can pass width= and height= as parameters to the open command.
+
+Finally, transition dictates the type of transition between the two pages that will happen. It defaults to the type of transition specified by the platforms design standard, such as slide for ios and macos. The options for transition are rotation, scale, slide, slideright, slideleft, linux (fade), windows (fade), android (scale), ios (slide), and macos (slide).
+
+```xml
+```
+
+## Back and Replace
+
 
 ## Best Practices
 
