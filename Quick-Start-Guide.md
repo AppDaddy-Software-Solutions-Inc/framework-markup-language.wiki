@@ -26,6 +26,7 @@ A few precursory notes:
 
 # Download the FML Server
 The FML Server is already pre-compiled for simplicity, move the contents to the root directory of the web server.
+[Download FML Server](https://fml.dev/downloads/server.zip)
 
 The server contains the web backend engine used for all of our platforms.
 
