@@ -22,5 +22,11 @@ The format of the inventory report must be as follows:
   <name>advantagewon</name>
   <uri>https://test.appdaddy.co/resources/advantagewon</uri>
 </Asset>
+<Asset>
+  <type>file</type>
+  <updated>1668027509332</updated>
+  <name>debug.xml</name>
+  <uri>https://test.appdaddy.co/resources/debug.xml</uri>
+</Asset>
 </Assets>
 ```
