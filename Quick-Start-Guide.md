@@ -8,8 +8,8 @@ This guide will have get FML engine running and setup to process user requests f
 - [Run the application](#run-the-application)
   - [Web](#web)
   - [Mobile](#mobile)
-    - [iOS](#ios)
     - [Android](#android)
+    - [iOS](#ios)
   - [Desktop](#desktop)
     - [Windows](#windows)
     - [MacOS](#macos)
@@ -39,24 +39,22 @@ We also recommend customizing the `APPLICATION_NAME` :)
 > If you want more information about the configuration file [click here](./Backend-server-configuration)
 
 # Run the application
-
 ## Web
 Enter the address of your web server, it will run the application in the browser on any device.
 
 ## Mobile
+### Android
+You can download the apk from our website [here](https://fml.dev/downloads/fml.apk) or download our Android application from the [Play Store](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US) and from the portal you can input the backend server address.
 ### iOS
 Without compiling the code the only option for iOS devices is to download our iOS application from the [App Store](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140) and then from the portal you can input the backend server address.
 
-### Android
-You can download the apk from our website or download our Android application from the [Play Store](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US) and from the portal you can input the backend server address.
 ## Desktop
-
 ### Windows
-
+You can download the exe from our website [here](https://fml.dev/downloads/windows.zip)
 ### MacOS
-
+You can download the dmg from our website [here](https://fml.dev/downloads/macos.zip)
 ### Offline Desktop Application
-Windows Only at the moment, download [here](https://fml.dev/downloads/desktop-local-1.0.0.zip)
+Windows Only at the moment, download [here](https://fml.dev/downloads/windows-local.zip)
 
 # Conclusion
 You now have everything setup to host and serve FML templates for all platforms. We recommend checking out the links below to learn how to write Flutter Markup Language and build your application's templates.
