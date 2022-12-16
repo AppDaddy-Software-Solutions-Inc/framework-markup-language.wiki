@@ -5,7 +5,7 @@ This guide will have get FML engine running and setup to process user requests f
 - [Overview](#overview)
 - [Download the FML Server](#download-the-fml-server)
 - [Configure the Backend for FML](#configure-the-backend-for-fml)
-- [Run the application](#run-the-application)
+- [Running the Application](#running-the-application)
   - [Web](#web)
   - [Mobile](#mobile)
     - [Android](#android)
@@ -30,17 +30,21 @@ The FML Server is already pre-compiled for simplicity, move the contents to the 
 The server contains the web backend engine and the [configuration file](./Backend-server-configuration) used for all of our platforms.
 
 # Configure the Backend for FML
-For this guide we are going to do the 2 basic requirements to get a functioning backend for FML applications.
+For this guide there are a few basic requirements to get a functioning backend for FML applications.
 
-The `config.xml` is the file that provides all (except offline desktop) application platforms with the initial values they need to run, it must be served from root of address, ex: `https://fml.dev/config.xml`. **Ensure that `config.xml` has read access** then we're going to open and modify the `HOME_PAGE` value. 
+The `config.xml` file provides all (except offline desktop) application platforms with the initial values they need to operate. The `config.xml` must have read access permissions and be served from root of address, ex: `https://fml.dev/config.xml`. 
 
-When a user first connects to your application the `HOME_PAGE` is the template file they will be served, you can place the file anywhere within the root and ensure it has read access. Alternatively you can create an api to serve it from a end-point you choose. For fml.dev our home template is called `home.xml` and it sits under `assets/templates`, so our configured `HOME_PAGE` is set to `value="assets/templates/home.xml"`. It must be a relative path from the root of the server (root>assets>templates>home.xml).
+Open `config.xml` in your favorite text editor, we're going to modify the `HOME_PAGE` value, to learn more about the other configuration values [click here](./Backend-server-configuration). 
 
-We also recommend customizing the `APPLICATION_NAME` :)
+For fml.dev our home page template is called `home.xml` and it sits under `assets/templates`, so our configured `HOME_PAGE` is set to `value="assets/templates/home.xml"`. This must be a relative path from the root of the server (root>assets>templates>home.xml). 
+
+When a user first connects to your application the `HOME_PAGE` is the template file they will be served, you can place the template file anywhere within the root, but, as before, ensure it has read access permissions. Alternatively you can create an api to serve it from an end-point you choose. 
+
+You could also change the `APPLICATION_NAME` while you have the config open :)
 
 > If you want more information about the configuration file [click here](./Backend-server-configuration)
 
-# Run the application
+# Running the Application
 ## Web
 Enter the address of your web server, it will run the application in the browser on any device.
 
@@ -52,11 +56,11 @@ Without compiling the code the only option for iOS devices is to download our iO
 
 ## Desktop
 ### Windows
-You can download the exe from our website [here](https://fml.dev/downloads/windows.zip)
+You can download the .exe from our website [here](https://fml.dev/downloads/windows.zip)
 ### MacOS
-You can download the dmg from our website [here](https://fml.dev/downloads/macos.zip)
+You can download the .dmg from our website [here](https://fml.dev/downloads/macos.zip)
 ### Offline Desktop Application
-Windows Only at the moment, download [here](https://fml.dev/downloads/windows-local.zip)
+Currently only supported on Windows, download [here](https://fml.dev/downloads/windows-local.zip)
 
 The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. 
 
@@ -67,7 +71,7 @@ Notice that when referencing local templates within the Offline Desktop Applicat
 ![Offline Application Assets](https://fml.dev/assets/images/docs/offline-app-assets.png)
 
 # Conclusion
-You now have everything setup to host and serve FML templates for all platforms. We recommend checking out the links below to learn how to write Flutter Markup Language and build your application's templates.
+You now have everything setup to host and serve FML templates across all platforms. We recommend using the links below which explain using Flutter Markup Language to build applications from templates.
 
 # Whats next?
 - [Your First Template](./First-Template)
