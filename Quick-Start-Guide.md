@@ -27,14 +27,34 @@ A few precursory notes:
 # Download the FML Server
 The FML Server is already pre-compiled for simplicity, move the contents to the root directory of the web server.
 
-The server contains the web backend engine and the [configuration file](./Backend-server-configuration) used for all of our platforms.
+The server contains the web backend engine used for all of our platforms.
 
 # Configure the Backend for FML
 For this guide there are a few basic requirements to get a functioning backend for FML applications.
 
-The `config.xml` file provides all (except offline desktop) application platforms with the initial values they need to operate. The `config.xml` must have read access permissions and be served from root of address, ex: `https://fml.dev/config.xml`. 
+Create a file at the too called `config.xml` (all lowercase), `config.xml` file provides all (except offline desktop) application platforms with the initial values they need to operate. The `config.xml` must have read access permissions and be served at the root, ex: `https://fml.dev/config.xml`. 
 
-Open `config.xml` in your favorite text editor, we're going to modify the `HOME_PAGE` value, to learn more about the other configuration values [click here](./Backend-server-configuration). 
+Open the `config.xml` file you created in your favorite text editor, and paste in the following:
+```xml
+<FML>
+    <CONFIG>
+        <APP_ICON               value="logo.png"/>
+        <APPLICATION_NAME       value="Flutter Markup Language"/>
+        <BRIGHTNESS             value="light"/>
+        <COLOR_SCHEME           value="lightblue"/>
+        <FONT                   value=""/>
+        <HOME_PAGE              value="assets/templates/home.xml"/>
+        <LOGIN_PAGE             value=""/>
+        <UNAUTHORIZED_PAGE      value=""/>
+        <MIRROR_API             value=""/>
+        <REFRESH                value="true"/>
+        <FIREBASE_API_KEY       value=""/>
+        <FIREBASE_AUTH_DOMAIN   value=""/>
+    </CONFIG>
+</FML>
+```
+
+We're going to modify the `HOME_PAGE` value, to learn more about the other configuration values [click here](./Backend-server-configuration). 
 
 For fml.dev our home page template is called `home.xml` and it sits under `assets/templates`, so our configured `HOME_PAGE` is set to `value="assets/templates/home.xml"`. This must be a relative path from the root of the server (root>assets>templates>home.xml). 
 
