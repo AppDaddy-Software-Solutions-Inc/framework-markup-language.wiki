@@ -34,6 +34,8 @@ For this guide we are going to do the 2 basic requirements to get a functioning 
 
 The `config.xml` is the file that provides all (except offline desktop) application platforms with the initial values they need to run, it must be served from root of address, ex: `https://fml.dev/config.xml`. **Ensure that `config.xml` has read access** then we're going to open and modify the `HOME_PAGE` value. 
 
+When a user first connects to your application the `HOME_PAGE` is the template file they will be served, you can place the file anywhere within the root and ensure it has read access. Alternatively you can create an api to serve it from a end-point you choose. For fml.dev our home template is called `home.xml` and it sits under `assets/templates`, so our configured `HOME_PAGE` is set to `value="assets/templates/home.xml"`. It must be a relative path from the root of the server (root>assets>templates>home.xml).
+
 We also recommend customizing the `APPLICATION_NAME` :)
 
 > If you want more information about the configuration file [click here](./Backend-server-configuration)
