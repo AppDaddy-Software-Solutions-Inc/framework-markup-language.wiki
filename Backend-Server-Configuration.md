@@ -48,7 +48,7 @@ One exception, FML Applications can be ran without a backend (and fully offline)
 |`REFRESH` | (bool default false) |  If true, ever template requested is downloaded from the FML server. If false or omitted, the template is pulled from the FML server on the initial reuest and cached locally. Subsequent requests for the same template are taken from the cache. |
 |`FIREBASE_API_KEY` | (string) |  used for Social Media Login via the Logon() event |
 |`FIREBASE_AUTH_DOMAIN` | (string) |  Used for Social mdeia Login  via the Logon() event |
-|`FML_VERSION` | (string, semantic v.) | Use to denote the FML engine version to be used to render the widget |
+|`FML_VERSION` | (string, semantic v.) | *WIP* Use to denote the FML engine version to be used to render the widget |
 
 
 
