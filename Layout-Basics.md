@@ -29,27 +29,10 @@
 
 As you can see, layout in FML is expandable, customizable, and ultimately cross-platform-minded by default.
 
-## Spacing and Alignment
-
-
- <br/>
-<br/>
-
- <br/>
-<br/>
-
-## Examples
-
 <br/>
 <br/>
 
-## Stack Layout
-
-## Row / Column Layouts
-
-## Row / Column Alignment
-
-#### Attributes
+#### Alignment Attributes
 
 | Name     | Type   | Req | Default | Description                                                                                                           |
 |----------|--------|:---:|---------|-----------------------------------------------------------------------------------------------------------------------|
@@ -75,7 +58,7 @@ As you can see, layout in FML is expandable, customizable, and ultimately cross-
 
 ***
 
-### Examples
+### Alignment Examples
 
 #### Row layout `halign` alignment:
 
