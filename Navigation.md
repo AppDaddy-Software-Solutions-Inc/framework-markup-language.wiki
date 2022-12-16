@@ -16,9 +16,9 @@
 
 ## Open
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The open() event is likely the first event you will use when moving from a single to a multipage application. The open() event adds the given url to the navigation stack. It also allows for us to pass certain parameters that will allow for further manipulation of the navigation experience. The parameters involve in open() are 'url', 'modal', 'transition'. Url is simply the url of the template or external page you are wanting to open. The open url allows for either a relative or absolute url. If the url is relative (existing within the domain your application is hosted on), such as open('templates/new-page.xml'), the open() event will add the page onto the stack. If an absolute url (containing the fully qualified domain name) such as open('http://google.com/'), FML will attempt to open a new tab or browser outside of the current application.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The open() event is likely the first event you will use when moving from a single to a multipage application. The `open()` event adds the given `url` to the navigation stack. It also allows for us to pass certain parameters that will allow for further manipulation of the navigation experience. The parameters involve in `open()` are 'url', 'modal', 'transition'. `Url` is simply the url of the template or external page you are wanting to open. The open url allows for either a relative or absolute url. If the url is relative (existing within the domain your application is hosted on), such as `open('templates/new-page.xml')`, the `open()` event will add the page onto the stack. If an absolute url (containing the fully qualified domain name) such as `open('http://google.com/')`, FML will attempt to open a new tab or browser outside of the current application.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The open url can also be used to pass datasources and data forward to templates that are within the application using url parameters added using a question mark. Datasources can be passed using data=_id,_id,_id, with comma seperated strings being each sources id from the current template that is preforming the open() event. Other parameters can be assigned and renamed using _name=value. These can be chained together using & or &amp; for a near unlimited passing of data. For more in depth information on passing data values, you can visit [databinding](./databinding).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The `open()` url can also be used to pass [datasources](./Datasource) and data forward to templates that are within the application using url parameters added using a question mark. [Datasources](./Datasource) can be passed using `data=_id,_id,_id`, with comma seperated strings being each sources id from the current template that is preforming the `open()` event. Other parameters can be assigned and renamed using `_name=value`. These can be chained together using `& or &amp;` for a near unlimited passing of data. For more in depth information on passing data values, you can visit [databinding](./databinding).
 
 ** It is reccomended that all passed in binding names and id's start with an _.
 
@@ -28,12 +28,12 @@
 
 ```xml
 <FML>
-    <GET id="d1" url="api/sample">
+    <GET id="_d1" url="api/sample">
     <BOX expand="false">
           <BTN label="Open a new window with an external source" color="green" onclick="open('https://fml.dev/');" />
 	  <BTN label="Open as a MODAL" color="green" onclick="open('resources/templates/new.xml', true);" />
 	  <BTN label="Open a new template" color="green" onclick="open('resources/templates/new.xml');"/>
-	  <BTN label="Open and pass the datasource and a custom value" color="green" onclick="open('resources/templates/new.xml?data=d1&amp;newvalue=7');" />
+	  <BTN label="Open and pass the datasource and a custom value" color="green" onclick="open('resources/templates/new.xml?data=_d1&amp;_newvalue=7');" />
     </BOX>
     <DRAWER id="d1"/>
 </FML>
