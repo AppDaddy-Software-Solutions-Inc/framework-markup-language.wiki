@@ -18,13 +18,13 @@ One exception, FML Applications can be ran without a backend (and fully offline)
     *Mobile/Desktop*: The frontend system needs a domain specified either in `system.dart`'s `defaultDomain` or by allowing user to manually enter a domain with `system.dart`'s `AppConfig = AppConfig.MultiApp` so it knows where to get templates. 
 
     ex: Your application is hosted at `https://fml.dev`, all the templates are stored under your parent directory in a folder called `templates` (ensure the folder and all files have read access permissions). To open a template named `faq` call `open('templates/faq.xml')` which goes to `https://fml.dev/templates/faq.xml` 
-    
+
 2. **Configuration Files**
 
     The [`config.xml`](#config.xml) file must have read access and be placed directly in the parent directory, the FML application finds the `config.xml` with the domain setup from step 1, ensure your application knows where to point to for the backend. Once the application reads the config it is able to direct the application to the `HOME_PAGE`/`DEFAULT_PAGE` template.
 
 3. **API Setup**
-   
+
     FML can call APIs with RESTful HTTP Methods and expect a 200 status code on success. If you wish to return data to a Datasource such as a [`GET`](./Get) it expects the data in XML or JSON format.
     You could also setup an API endpoint to return the templates rather than having the file stored under the service in a static folder, this can allow for templates to be hosted elsewhere or to dynamically build templates on the backend.
 
