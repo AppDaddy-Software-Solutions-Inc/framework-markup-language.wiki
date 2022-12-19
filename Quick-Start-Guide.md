@@ -44,14 +44,14 @@ Open the `config.xml` file you created and paste in the following:
         <APPLICATION_NAME       value="Flutter Markup Language"/>
         <BRIGHTNESS             value="light"/>
         <COLOR_SCHEME           value="lightblue"/>
-        <FONT                   value=""/>
+        <!-- <FONT                   value=""/> -->
         <HOME_PAGE              value="assets/templates/home.xml"/>
-        <LOGIN_PAGE             value=""/>
-        <UNAUTHORIZED_PAGE      value=""/>
-        <MIRROR_API             value=""/>
+        <!-- <LOGIN_PAGE             value=""/> -->
+        <!-- <UNAUTHORIZED_PAGE      value=""/> -->
+        <!-- <MIRROR_API             value=""/> -->
         <REFRESH                value="true"/>
-        <FIREBASE_API_KEY       value=""/>
-        <FIREBASE_AUTH_DOMAIN   value=""/>
+        <!-- <FIREBASE_API_KEY       value=""/> -->
+        <!-- <FIREBASE_AUTH_DOMAIN   value=""/> -->
     </CONFIG>
 </FML>
 ```
