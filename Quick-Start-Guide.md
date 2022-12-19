@@ -80,7 +80,7 @@ Without compiling the code the only option for iOS devices is to download our iO
 ### Windows
 You can download the .exe from our website [here](https://fml.dev/downloads/windows.zip)
 ### MacOS
-You can download the .dmg from our website [here](https://fml.dev/downloads/macos.zip)
+You can download the .dmg from our website [here](https://fml.dev/downloads/macos.zip) (coming soon)
 ### Offline Desktop Application
 Currently only supported on Windows, download [here](https://fml.dev/downloads/windows-local.zip)
 
