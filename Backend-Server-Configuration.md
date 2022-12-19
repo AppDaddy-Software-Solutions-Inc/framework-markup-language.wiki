@@ -15,7 +15,7 @@ One exception, FML Applications can be ran without a backend (and fully offline)
 1. **Template Serving**
     
     *Web*: The web domain will serve as an automatic prefix for all template references, if you wish to serve the template files from a server other than your web server you can set up an api to dynamically serve them.
-    *Mobile/Desktop*: The frontend system needs a domain specified either in `system.dart`'s `defaultDomain` or by allowing user to manually enter a domain with `system.dart`'s `AppConfig = AppConfig.Varible` so it knows where to get templates. 
+    *Mobile/Desktop*: The frontend system needs a domain specified either in `system.dart`'s `defaultDomain` or by allowing user to manually enter a domain with `system.dart`'s `AppConfig = AppConfig.MultiApp` so it knows where to get templates. 
 
     ex: Your application is hosted at `https://fml.dev`, all the templates are stored under your parent directory in a folder called `templates` (ensure the folder and all files have read access permissions). To open a template named `faq` call `open('templates/faq.xml')` which goes to `https://fml.dev/templates/faq.xml` 
     
