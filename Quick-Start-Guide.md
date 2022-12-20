@@ -68,14 +68,14 @@ You could also change the `APPLICATION_NAME` while you have the config open :)
 
 # Running the Application
 ## Web
-Enter the address of your web server, it will run the application in the browser on any device.
+Enter the address of your web server, it will run the application in the browser on any device, just like https://fml.dev does.
 
 ## Mobile
 ![Connect from mobile](https://fml.dev/assets/images/docs/connect-to-an-application.png)
 ### Android
-You can download the apk from our website [here](https://fml.dev/downloads/fml.apk) or download our Android application from the [Play Store](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US) and from the portal you can input the backend server address.
+You can download the apk from our website [here](https://fml.dev/downloads/fml.apk) or download our Android application from the [Play Store](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US) and from the portal you can input the backend server address. (or try ours, https://fml.dev)
 ### iOS
-Without compiling the code the only option for iOS devices is to download our iOS application from the [App Store](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140) and then from the portal you can input the backend server address.
+Without compiling the code the only option for iOS devices is to download our iOS application from the [App Store](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140) and then from the portal you can input the backend server address. (or try ours, https://fml.dev)
 ## Desktop
 ### Windows
 You can download the .exe from our website [here](https://fml.dev/downloads/windows.zip)
