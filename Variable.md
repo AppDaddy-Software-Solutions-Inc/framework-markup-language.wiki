@@ -6,11 +6,11 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
+        - [(*fig. a*)](#fig-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -29,10 +29,11 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
-| value  | int  | null     | The value of the variable, can be an eval that returns a value. |
-| onchange  | string | null     | A string of events that will execute AFTER the value has changed. |
-| global | bool | false | Sets if the var is accessible across all templates. |
+| id    | string   | null     | The id of the widget used for databinding. | ✔️ |
+| value  | int  | null     | The value of the variable, can be an eval that returns a value. | ✔️ |
+| onchange  | string | null     | A string of events that will execute AFTER the value has changed. | |
+| global | bool | false | Sets if the var is accessible across all templates. | |
+| return | string | null | When the current scope is popped (ex: on back()) this creates a VAR in the new scope with an id of the string | |
 
 ## Examples
 
