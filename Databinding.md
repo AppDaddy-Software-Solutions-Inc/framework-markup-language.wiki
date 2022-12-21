@@ -77,6 +77,4 @@ As noted in the Syntax section, Data can be both traversed by appending `.elemen
 **Though not enforced, it is best practice that passed bindings and datasources be named using the single underscore `_id` prefix as a best practice.**
 
 ```xml
-<VAR id="anID{_passedinbinding}" value="theID"/>
-<TEXT value="{anID{_passedinbinding}}" style="h3" color="#7c7c7c"/>
 ```
