@@ -99,7 +99,7 @@ You now have everything setup to host and serve FML templates across all platfor
 - [Your First Template](./First-Template)
 - [Checkout the Widget Demo Library](https://fml.dev/#/assets/templates/examples/examples.xml)
 - [Understanding Widgets](./Widget-Structure)
-- [Learn Layout Strategies](./Layout-Basics)
+- [FML Layout Strategies](./Layout-Basics)
 - [Databinding Basics](./Databinding-Basics)
 - [Backend Server Configuration](./Backend-server-configuration)
 - [Compile Your Own Version](./Compile-your-own-version)
