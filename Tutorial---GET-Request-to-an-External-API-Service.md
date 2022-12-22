@@ -3,13 +3,14 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
 
 ### Result
 
+![Animation](https://fml.dev/assets/images/docs/tutorial/get/final.png)
 ## Topics Covered
 - Simple Layout and Stylization
 - Data Binding from an [input](./Input) and a [datasource](./Datasources)
 - [Events](./Event) to fire the GET datasource, clear the input and toast() the result from the API
 - Common [Evaluation](./Eval) statements
 
-## Requirements
+## Project Goals
 - Input that a user can type the name of a person 
 - Button that triggers a call to the api endpoint and clears the input
 - A GET HTTP datasource with the name as a parameter
@@ -20,7 +21,7 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
 ## Conclusion
 
 
-<details><summary>Here is the finished Template</summary>
+<details><summary>Open to View the Finished Template</summary>
 
 ```xml
 <!-- https://fml.dev/#/assets/templates/tutorial/get-request-to-an-external-api-service.xml -->
