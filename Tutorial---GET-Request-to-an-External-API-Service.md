@@ -1,20 +1,20 @@
 ## Overview
 In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) to perform a HTTP GET request using FML which will guess a persons age based on their name.
 
-### Result
-
-![Animation](https://fml.dev/assets/images/docs/tutorial/get/final.png)
-## Topics Covered
-- Simple Layout and Stylization
-- Data Binding from an [input](./Input) and a [datasource](./Datasources)
-- [Events](./Event) to fire the GET datasource, clear the input and toast() the result from the API
-- Common [Evaluation](./Eval) statements
+#### Result
+![GET Interface](https://fml.dev/assets/images/docs/tutorial/get/final.png)
 
 ## Project Goals
 - Input that a user can type the name of a person 
 - Button that triggers a call to the api endpoint and clears the input
 - A GET HTTP datasource with the name as a parameter
 - Notification of results with failure handling
+- 
+## Topics Covered
+- Simple Layout and Stylization
+- Data Binding from an [Input](./Input) and a [Datasource](./Datasources)
+- [Events](./Event) to fire the GET datasource, clear the input and toast() the result from the API
+- Common [Evaluation](./Eval) statements
 
 ## Steps
 
