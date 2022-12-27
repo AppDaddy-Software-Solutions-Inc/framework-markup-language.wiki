@@ -15,7 +15,7 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
     - [3) Wiring in the API](#3-wiring-in-the-api)
     - [4) API Handling and Integration Improvements](#4-api-handling-and-integration-improvements)
     - [5) Finishing Touches and Styling](#5-finishing-touches-and-styling)
-        - [Stylized](#stylized)
+      - [Stylized View](#stylized-view)
 - [Conclusion](#conclusion)
 
 
@@ -113,7 +113,7 @@ Now that our input has a clear description of what it requires from the user it 
 </BTN>
 ```
 
-###### Stylized
+##### Stylized View
 ![GET Interface](https://fml.dev/assets/images/docs/tutorial/get/stylize.png)
 
 ## Conclusion
