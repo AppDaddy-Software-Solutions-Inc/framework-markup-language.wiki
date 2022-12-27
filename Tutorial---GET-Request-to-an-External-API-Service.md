@@ -100,10 +100,14 @@ Lets start by adding an `onfail` attribute and a toast event for when the reques
 Functionally this works but lets make it look better by implementing a design and some small user experience finishing touches.
 
 On our inner `BOX` lets make it look more like a card with a little elevation 
-`elevation="2" shadowcolor="#11000000" shadowx="1" shadowy="1"`
+```
+elevation="2" shadowcolor="#11000000" shadowx="1" shadowy="1"
+```
 
 Our input isn't very intuitive and could use some styling so we will add a hint, set a color/width and remove the border
-`hint="Enter a name" color="{THEME.onprimary}" width="180" border="none"`
+```
+hint="Enter a name" color="{THEME.onprimary}" width="180" border="none"
+```
 
 Now that our input has a clear description of what it requires from the user it would be nice to just have a simple icon button that calls our `GET` request by removing the label and adding an `ICON` widget child. Lets also make sure the button is not enabled until the user has input a value and finally we will use event chaining to clear the input automatically after calling the request by setting the input to an empty string.
 
@@ -143,3 +147,24 @@ Now that our input has a clear description of what it requires from the user it 
 ```
 
 </details>
+
+This tutorial has utilized many core functionalities within FML to accomplish the outcome.  
+- GET datasource
+- Multiple Events: 
+  - toast()
+  - start()
+  - set() 
+- Evaluations using: 
+  - noe() 
+  - tertiary statements 
+- Databinding:
+  - Global theme values
+  - INPUT widget value
+  - GET datasource result data
+- Widgets:
+  - BOX
+  - INPUT
+  - BUTTON
+  - ICON
+- Styling and Layout
+
