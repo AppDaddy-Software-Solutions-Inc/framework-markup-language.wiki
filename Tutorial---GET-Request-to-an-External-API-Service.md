@@ -17,14 +17,15 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
     - [5) Finishing Touches and Styling](#5-finishing-touches-and-styling)
       - [Stylized View](#stylized-view)
 - [Conclusion](#conclusion)
+    - [Finished Template](#finished-template)
+    - [What we have Learned](#what-we-have-learned)
 
 
 ## Project Goals
 - Input that a user can type the name of a person 
 - Button that triggers a call to the api endpoint and clears the input
 - A GET HTTP datasource with the name as a parameter
-- Notification of results with failure handling
-- 
+- Notification of responses with failure handling
 ## Topics Covered
 - Simple Layout and Stylization
 - Data Binding from an [Input](./Input) and a [Datasource](./Datasources)
@@ -122,6 +123,10 @@ Now that our input has a clear description of what it requires from the user it 
 
 ## Conclusion
 
+We have created a working interface which uses a GET request to pass a user input and receive a response from the server to display to the user.
+
+#### Finished Template
+
 <details><summary>Open to View the Finished Template</summary>
 
 ```xml
@@ -148,6 +153,8 @@ Now that our input has a clear description of what it requires from the user it 
 
 </details>
 
+#### What we have Learned
+
 This tutorial has utilized many core functionalities within FML to accomplish the outcome.  
 - GET datasource
 - Multiple Events: 
@@ -160,7 +167,7 @@ This tutorial has utilized many core functionalities within FML to accomplish th
 - Databinding:
   - Global theme values
   - INPUT widget value
-  - GET datasource result data
+  - GET datasource response data
 - Widgets:
   - BOX
   - INPUT
