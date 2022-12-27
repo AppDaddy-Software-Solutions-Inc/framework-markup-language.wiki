@@ -17,6 +17,7 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
     - [5) Finishing Touches and Styling](#5-finishing-touches-and-styling)
       - [Stylized View](#stylized-view)
 - [Conclusion](#conclusion)
+    - [Try it yourself](#try-it-yourself)
     - [Finished Template](#finished-template)
     - [What we have Learned](#what-we-have-learned)
 
@@ -124,6 +125,9 @@ Now that our input has a clear description of what it requires from the user it 
 ## Conclusion
 
 We have created a working interface which uses a GET request to pass a user input and receive a response from the server to display to the user.
+
+#### Try it yourself
+(Demo)[https://fml.appdaddy.co/#/assets/templates/tutorial/get-request-to-an-external-api-service.xml]
 
 #### Finished Template
 
