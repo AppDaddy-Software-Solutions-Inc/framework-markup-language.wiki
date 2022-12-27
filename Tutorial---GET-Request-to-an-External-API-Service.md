@@ -13,8 +13,9 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
     - [1) Template Setup](#1-template-setup)
     - [2) Building the Interface](#2-building-the-interface)
     - [3) Wiring in the API](#3-wiring-in-the-api)
-    - [4) API handling and integration improvements](#4-api-handling-and-integration-improvements)
-    - [5) Finishing touches and styling](#5-finishing-touches-and-styling)
+    - [4) API Handling and Integration Improvements](#4-api-handling-and-integration-improvements)
+    - [5) Finishing Touches and Styling](#5-finishing-touches-and-styling)
+        - [Stylized](#stylized)
 - [Conclusion](#conclusion)
 
 
@@ -81,7 +82,7 @@ We also need to wire our button up to call the getage datasource, we can do this
 <BTN onclick="getage.start()" label="Get Age" />
 ```
 
-#### 4) API handling and integration improvements
+#### 4) API Handling and Integration Improvements
 
 The API has a few edge cases we should cover, for example if a name does not have an estimated age the API still returns a 200 OK but with an empty `age` field, or if the API returns a non 200 OK code (note: you can see what exact codes are returned with `getage.statuscode`).
 
@@ -94,7 +95,7 @@ Lets start by adding an `onfail` attribute and a toast event for when the reques
 </GET>
 ```
 
-#### 5) Finishing touches and styling
+#### 5) Finishing Touches and Styling
 
 Functionally this works but lets make it look better by implementing a design and some small user experience finishing touches.
 
@@ -111,6 +112,9 @@ Now that our input has a clear description of what it requires from the user it 
     <ICON icon="send" color="{THEME.onprimary}" size="38" />
 </BTN>
 ```
+
+###### Stylized
+![GET Interface](https://fml.dev/assets/images/docs/tutorial/get/stylize.png)
 
 ## Conclusion
 
