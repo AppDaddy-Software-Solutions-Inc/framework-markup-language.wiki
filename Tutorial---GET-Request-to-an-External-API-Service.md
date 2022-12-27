@@ -29,6 +29,7 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
 - Notification of responses with failure handling
 ## Topics Covered
 - Simple Layout and Stylization
+- [GET](./GET) Requests
 - Data Binding from an [Input](./Input) and a [Datasource](./Datasources)
 - [Events](./Event) to fire the GET datasource, clear the input and toast() the result from the API
 - Common [Evaluation](./Eval) statements
