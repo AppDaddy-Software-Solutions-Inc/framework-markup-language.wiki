@@ -131,7 +131,7 @@ We have created a working interface which uses a GET request to pass a user inpu
 
 #### Finished Template
 
-<details><summary>Open to View the Finished Template</summary>
+<details><summary>Click to View the Finished Template File</summary>
 
 ```xml
 <!-- https://fml.dev/#/assets/templates/tutorial/get-request-to-an-external-api-service.xml -->
