@@ -9,7 +9,7 @@ The [`MQTT`](./MQTT) Datasource is a direct link to Active MQ. This can be used 
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Usage
-The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Streams. It uses the same `Properties` as [`Datasource`] and ['POSTBROKER']. System wide messages can be broadcast across multiple templates by placing the MQTT broker at the root template ie. MAIN.xml. Elements in the posting body are converted to a table and can be FILTERED.
+The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Streams. It uses the same `Properties` as [`Datasources`](./Datasources.). System wide messages can be broadcast across multiple templates by placing the MQTT broker at the root template ie. MAIN.xml. Elements in the posting body are converted to a table and can be FILTERED.
 
 #### Ideals:
  - To message users, admins, and interface with active mq.
