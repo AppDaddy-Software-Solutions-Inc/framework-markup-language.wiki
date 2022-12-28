@@ -3,6 +3,7 @@
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Resources
 - [Flutter Markup Overview](./FML-Overview)
 - [Interactive Widget Examples](https://fml.dev/#/assets/templates/examples/examples.xml)
+- [Tutorials](./Tutorials)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
 - [Quick Start Guide](./Quick-Start-Guide)
