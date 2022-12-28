@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The [`PUT`](./Put) datasource widget is used to create or update data via an API endpoint using the standard HTTP PUT method. Much like [`GET`](./Get), [`PUT`](./Put) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
+The [`PUT`](./Put) datasource widget is used to create or update data via an API endpoint using the standard HTTP PUT method. Like all HTTP methods, [`PUT`](./Put) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
 ## Usage
 The [`PUT`](./Put) widget is used to make an idempotent put call and put and automatically built a data document within a [`FORM`](./Form) using `FormField` widget `id`'s and the `<FormID>.complete()` event, or put a manually built data document inside of the framework using `<id>.start()` on the datasource using bindings and xml tags. All HTTP datasources can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is *returned* from the call.
@@ -9,7 +9,7 @@ The [`PUT`](./Put) widget is used to make an idempotent put call and put and aut
 #### Ideals:
 - To create or update data via an api.
 - To receive response data after a create or update task.
-- To make an http put method call tthat is idempotent.
+- To make an http put method call that is idempotent.
 
 #### Restrictions:
 - FormField IDs will be the <tags></tags> surrounding their value when `complete()` or `save()` is called on the form.
@@ -20,7 +20,7 @@ The [`PUT`](./Put) widget is used to make an idempotent put call and put and aut
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url the data is sent to. | ✔ |
-| body            | string    | null   | The outer wrapper of the posting document |
+| body            | string    | null   | The outer wrapper of the posting document | ✔ |
 | maxrecords      | int    | 10000   | The maximum number of data rows |
 | root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
 | autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
@@ -35,9 +35,9 @@ The [`PUT`](./Put) widget is used to make an idempotent put call and put and aut
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Fires the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Fires the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -50,7 +50,7 @@ The [`PUT`](./Put) widget is used to make an idempotent put call and put and aut
 
 ## Headers
 
-The default HTTP headers for `POST`, `PUT`, `GET` and `DELETE` are as follows:
+The default HTTP headers for `POST`, `PATCH`, `PUT`, `GET` and `DELETE` are as follows:
 
 * age = '0';
 * content-encoding= 'utf8';
@@ -61,7 +61,7 @@ If the `<HEADERS>` element is specified, the defaults headers are omitted and re
 
 ###### Example #1 
 
-This example demonsstartes how to omit all headers
+This example demonstrates how to omit all headers
 
 ```xml
 <HEADERS/>
@@ -121,4 +121,5 @@ Theis example demonstrates sending a single content-type header and authorizatio
 - [DELETE](./DELETE)
 - [GET](./GET)
 - [POST](./POST)
+- [PATCH](./PATCH)
 - [Running Offline](./OFFLINE)

@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The [`POST`](./Post) datasource widget is used to create or update data via an API endpoint using the standard HTTP POST method. Much like [`GET`](./Get), [`POST`](./Post) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
+The [`POST`](./Post) datasource widget is used to create or update data via an API endpoint using the standard HTTP POST method. Like all HTTP methods, [`POST`](./Post) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
 
 ## Usage
 The [`POST`](./Post) widget is used to automatically build a posting document within a [`FORM`](./Form) using `FormField` widget `id`'s and the `<FormID>.complete()` event, or inside of the framework using `<id>.start()` on the datasource and manually building the `body` from bindings and xml tags. All HTTP datasources can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is *returned* from the call.
@@ -35,9 +35,9 @@ The [`POST`](./Post) widget is used to automatically build a posting document wi
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Fires the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Fires the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -197,3 +197,4 @@ and the following body is sent to api/users.
 - [GET](./GET)
 - [DELETE](./DELETE)
 - [PUT](./PUT)
+- [PATCH](./PATCH)

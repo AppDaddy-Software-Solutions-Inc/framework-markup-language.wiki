@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The [`GET`](./Get) datasource widget is used to retrieve bindable data from an API endpoint using a standard HTTP GET method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the [`GET`](./Get) widget and/or by setting `autoexecute` to `true`. If `autoexecute="true"`, the widget fires automatically when the [`TEMPLATE`](./Template) is first opened. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. [`GET`](./Get) widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Data can be returned as JSON or XML (default).
+The [`GET`](./Get) datasource widget is used to retrieve bindable data from an API endpoint using a standard HTTP GET method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the [`GET`](./Get) widget and/or by setting `autoexecute` to `true`. If `autoexecute="true"`, the widget fires automatically when the [`TEMPLATE`](./Template) is first opened. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. [`GET`](./Get) widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Response can be returned as JSON or XML (default).
 
 ## Usage
 The [`GET`](./Get) widget is used to return a data package to be used and bound to within the [`FRAMEWORK`](./Framework). Curly braces {} are used to denote bindable fields that return a value.  
@@ -30,9 +30,9 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Fires the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the databroker. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Fires the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -56,14 +56,14 @@ If the `<HEADERS>` element is specified, the defaults headers are omitted and re
 
 ###### Example #1 
 
-This example demonsstartes how to omit all headers
+This example demonstrates how to omit all headers
 
 ```xml
 <HEADERS/>
 ```
 ###### Example #2 
 
-Theis example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
+This example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
 
 ```xml
 <HEADERS>
@@ -113,6 +113,7 @@ A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
+- [PATCH](./PATCH)
 - [PUT](./PUT)
 - [POST](./POST)
 

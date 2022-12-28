@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/assets/images/logo-125x125.png) 
 ## Overview
 
-The [`DELETE`](./Delete) datasource widget is used to delete data via an API endpoint using the standard HTTP DELETE method.  Much like [`GET`](./Get), [`DELETE`](./Delete) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
+The [`DELETE`](./Delete) datasource widget is used to delete data via an API endpoint using the standard HTTP DELETE method.  Like all HTTP methods, [`DELETE`](./Delete) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
 
 ## Usage
@@ -34,9 +34,9 @@ The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the sp
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Fires the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the datasource. Envoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Fires the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() || Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
@@ -90,5 +90,6 @@ Theis example demonstrates sending a single content-type header and authorizatio
 ## Other Widgets You May Find Useful:
 - [GET](./GET)
 - [PUT](./PUT)
+- [PATCH](./PATCH)
 - [POST](./POST)
 

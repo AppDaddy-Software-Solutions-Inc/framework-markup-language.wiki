@@ -100,6 +100,7 @@
 ### HTTP Datasources
 - **[DELETE](./Delete)**
 - **[GET](./Get)**
+- **[PATCH](./Patch)**
 - **[POST](./Post)**
 - **[PUT](./Put)**  
 ### TCP Datasources
