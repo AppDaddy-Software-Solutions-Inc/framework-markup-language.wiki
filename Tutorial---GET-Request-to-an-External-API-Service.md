@@ -36,7 +36,10 @@ In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) t
 
 ## Steps
 #### 1) Template Setup
-As always we start by setting up our template
+As always we start by setting up our template lets give our template a title and set `linkable=true` which allows direct linking when the application is setup as a single page application. 
+
+We have also created the functional and graphical skeletons for the template adding a `<GET>` datasource and a `<BOX>` widget. The former of which we have given a few common layout attributes to, ensuring the box is the size of the screen and that its children are centered. 
+
 
 ```xml
 <FML title="Tutorial: GET Request to an External API Service" linkable="true">
@@ -49,10 +52,6 @@ As always we start by setting up our template
 
 </FML>
 ```
-
-We have given our template a title and set `linkable=true` which allows direct linking when the application is setup as a single page application. 
-
-We have also created the functional and graphical skeletons for the template adding a `<GET>` datasource and a `<BOX>` widget. The former of which we have given a few common layout attributes to, ensuring the box is the size of the screen and that its children are centered. 
 
 #### 2) Building the Interface
 
