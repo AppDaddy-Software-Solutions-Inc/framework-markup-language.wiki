@@ -132,4 +132,4 @@
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
 - [Upgrade Guide](./Upgrade-Guide)
-- [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases)
+<!-- - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/fml/releases) -->

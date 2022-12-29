@@ -57,7 +57,7 @@ We have also created the functional and graphical skeletons for the template add
 #### 2) Building the Interface
 
 We need a button and an input. Lets put them inside a row within the box we created earlier. 
-We're going to use a `<BOX layout="row">` instead of a `<ROW>` because we plan on stylizing this more later, for now though lets just set a `color` from our theme.
+We're going to use a `<BOX layout="row">` instead of a `<ROW>` because we plan on stylizing this with a `color` from our theme.
 
 ```xml
 <BOX width="300" height="110" layout="row" center="true" color="{THEME.primarycontainer}">
