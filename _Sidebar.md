@@ -107,6 +107,7 @@
 ### TCP Datasources
 - **[MQTT](./MQTT)**
 - **[SOCKET](./Socket)**
+- **[SSE](.SSE)**
 ### Hardware Datasources
 - **[CAMERA](./Camera)**
 - **[FILEPICKER](./Filepicker)**
