@@ -56,6 +56,8 @@ To manipulate custom behavior and data dynamically within the system.
 | &lt;id>.trigger()  || Triggers the 'TRIGGER' widget.  | . |
 | &lt;id>.animate(enabled)  | bool  | Animates the widget. | all |
 | &lt;id>.copy()  | bool  | Copies the value of the widget to clipboard. | all |
+| signInWithFirebase('provider','refresh')  | string, bool  | Launches a firebase login using the specified openID provider (facebook, microsoft, google). On success, the Json Web Token (Jwt) is copied to the SYSTEM.jwt bindable and placed in subsequent Authorization Headers on Http Calls. All claims in the jwt are bindable as USER.<claim>. Refresh (default=true) refreshes the current page on success. This requires firebase setup in order to work | all |
+| signInWithJwt('token','validateAge','validateSignature' 'refresh')  | string, bool, bool, bool  | Validates the Json Web Token (jwt) (if specified). The Json Web Token (Jwt) is then copied to the SYSTEM.jwt bindable and placed in subsequent Authorization Headers on Http Calls. All claims in the jwt are bindable as USER.<claim>. Refresh (default=true) refreshes the current page on success. | all |
 
 
 
