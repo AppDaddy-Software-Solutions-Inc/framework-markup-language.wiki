@@ -15,7 +15,7 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * To get started using **FML** to build your own applications, see licensing information, and more, visit **[fml.dev](https://fml.dev/#get-started)**.
 
-* For our Sample Application or Widget Examples, visit **[fml.dev](https://fml.dev/#get-started)**.
+* For our Sample Application or Widget Examples, visit **[fml.dev](https://fml.dev/#/assets/templates/examples/examples.xml)**.
 
 * For a concise overview of Flutter Markup Language, visit the **[Documentation](./Home)**.
 
