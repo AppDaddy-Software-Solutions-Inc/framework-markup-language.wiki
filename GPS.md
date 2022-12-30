@@ -32,14 +32,16 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 ## Data Bindables
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| latitude | string | The latitude of the device. |
-| longitude| string | The longitude of the device. |
-| accuracy | string | The lat/long accuracy of the reading. |
-| altitude | string | The altitude of the device. |
-| altitudeaccuracy | string | The altitude accuracy of the reading. |
-| speed  | string | The speed of the device. |
-| heading    | string | The heading of the device. |
-| epoch    | string | The epoch of the reading. |
+| latitude | double| The latitude of the device. |
+| longitude| double | The longitude of the device. |
+| accuracy | double | The lat/long accuracy of the reading. |
+| altitude | double | The altitude of the device. |
+| speed  | double| The speed of the device. |
+| speedaccuracy | double| The speed accuracy of the reading. |
+| heading    | double| The heading of the device. |
+| epoch    | int | The epoch of the reading. |
+| user    | string | User who was signed in during the gps ping |
+| username    | string | User's username who was signed in during the gps ping |
 
 ## Events
 | Name            | Type   | Description |
