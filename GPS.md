@@ -53,10 +53,35 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 ## Examples
 
 ```xml
+<FML title="MAP (example1)" linkable="true">
 
+	<INCLUDE url="assets/templates/examples/header.xml"/>
+	<INCLUDE url="assets/templates/examples/footer.xml"/>
+
+	<GPS id="gps" />
+
+	<MAP id="MAP-1" zoom="5" latitude="{gps.data.latitude}" longitude="{gps.data.longitude}">
+
+		<LAYER url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" />
+		<LAYER url="https://api.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg90?access_token=pk.eyJ1IjoiYXBwZGFkZHkiLCJhIjoiY2xibzR0aDNmMHh4cTNxbGI2N2o4a2k4MyJ9.riZsjgk7CLABuqelqyV6fg" />
+
+		<MARKER data="gps" latitude="{data.latitude}" longitude="{data.longitude}">
+			<ICON icon="gps_fixed" color="yellow"/>
+		</MARKER>
+	</MAP>
+    
+    <BOX expand="false" color="blur" width="100%">
+        <PAD all="10">
+            <TEXT value="gps.data - **lat: {gps.data.latitude} long: {gps.data.longitude}**" color="white"/>
+        </PAD>
+    </BOX>
+
+</FML>
 ```
+
 An example showing how to access the GPS data and its bindables.
 
 ### Other Widgets You May Find Useful
+- [`MAP`](./Map)
 - [`GET`](./Get)
 - [`TEXT`](./Text)
