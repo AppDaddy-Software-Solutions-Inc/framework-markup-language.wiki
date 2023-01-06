@@ -1,5 +1,7 @@
 # Overview
-This guide will have get FML engine running and setup to process user requests from all devices / platforms. We will walk through configuring the backend and then you can test it out using any/all of your favorite platforms. Afterwards you will be able to create your [first template](./First-Template) using FML on the application frontend.  
+This guide introduces the quickest way to get the FML engine running and setup to process user requests from all devices / platforms. This guide will not cover compiling your own version of the FML engine but you can do so if you're familiar with the Flutter/Dart environment already.
+
+We will walk through configuring an app and then you can test it out using any/all of your favorite platforms. Afterwards you will be able to create your [first template](./First-Template) using FML on the application frontend. 
 
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
