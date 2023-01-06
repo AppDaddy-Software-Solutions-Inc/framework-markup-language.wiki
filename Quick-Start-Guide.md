@@ -1,7 +1,7 @@
 # Overview
-This guide introduces the quickest way to get the FML engine running and setup to process user requests from all devices / platforms. This guide will not cover compiling your own version of the FML engine but you can do so if you're familiar with the Flutter/Dart environment already.
+This guide introduces the fastest way to get the FML engine running and setup on all devices / platforms. This guide will not cover compiling your own version of the FML engine but you may do so if you're familiar with the Flutter/Dart environment already.
 
-We will walk through configuring an app and then you can test it out using any/all of your favorite platforms. Afterwards you will be able to create your [first template](./First-Template) using FML on the application frontend. 
+We will walk through the backend configuration required for an app and the steps to connect to it. Afterwards you will be able to create your [first template](./First-Template) using FML. 
 
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
@@ -52,8 +52,6 @@ Open the `config.xml` file you created and paste in the following:
         <!-- <UNAUTHORIZED_PAGE      value=""/> -->
         <!-- <MIRROR_API             value=""/> -->
         <REFRESH                value="true"/>
-        <!-- <FIREBASE_API_KEY       value=""/> -->
-        <!-- <FIREBASE_AUTH_DOMAIN   value=""/> -->
     </CONFIG>
 </FML>
 ```
@@ -64,7 +62,7 @@ For fml.dev our home page template is called `home.xml` and it sits under `asset
 
 When a user first connects to your application the `HOME_PAGE` is the template file they will be served, you can place the template file anywhere within the root, but, as before, ensure it has read access permissions. Alternatively you can create an api to serve it from an end-point you choose. 
 
-You could also change the `APPLICATION_NAME` while you have the config open :)
+You should also change the `APPLICATION_NAME` while you have the config open :)
 
 > If you want more information about the configuration file [click here](./Backend-server-configuration)
 

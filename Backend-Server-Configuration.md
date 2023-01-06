@@ -61,17 +61,17 @@ Example config for `fml.dev`
         <COMPANY_LOGO       value="resources/images/logo.png" />
         <APP_ICON	    value="resources/images/icon.png" />
 		
-	<!-- Theme -->
-	<COLOR_SCHEME       value="lightblue" />
-	<BRIGHTNESS         value="light" /> <!-- dark/light/system/platform -->
-	<FONT               value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
- 
-        <!-- Page Defaults -->
-	<DEFAULT_PAGE       value="templates/home.xml" />
-	<HOME_PAGE          value="templates/home.xml" />
-	<LOGIN_PAGE         value="templates/login.xml"/>
-	
-	<REFRESH            value="true"/>
+        <!-- Theme -->
+        <COLOR_SCHEME       value="lightblue" />
+        <BRIGHTNESS         value="light" /> <!-- dark/light/system/platform -->
+        <FONT               value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
+    
+            <!-- Page Defaults -->
+        <DEFAULT_PAGE       value="templates/home.xml" />
+        <HOME_PAGE          value="templates/home.xml" />
+        <LOGIN_PAGE         value="templates/login.xml"/>
+        
+        <REFRESH            value="true"/>
     </CONFIG>
 </FML>
 ```
