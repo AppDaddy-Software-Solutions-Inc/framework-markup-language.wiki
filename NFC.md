@@ -26,30 +26,29 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 ##Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | string     | null   | The id of the widget used for databinding. |
-| method | string     | read | `Read` or `write`. |
-| enabled | bool | true | If the datasource is enabled. | |
-| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
-| onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
-| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
+| id              | string     | null   | The id of the widget used for databinding. |
+| method          | string     | read | `read` or `write` |
+| enabled         | bool       | true | If the datasource is enabled. | |
+| onsuccess       | string/Event   | null  |  events the broker will execute upon a success  |
+| onfail          | string/Event   | null  |  events the broker will execute if the read or write operation fails  |
+| autoexecute     | bool     | true   |  if the widget will fire automaticaaly when created |
 | type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| maxrecords      | int    | 1 | The maximum number of data rows |
+| maxrecords      | int    | 1 | The maximum number of data rows to retain in the `data` bindable. Works in concert with the `type` attribute |
 
 
 ## Data Bindables
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| serial || The serial number of the NFC. | |
-| payload || The payload of the NFC. | |
-| value || The value of the entire broker data packet. | |
-| url parameters** || if a url is the resulting read of the NFC, all parameters after the ? are bindable. | |
+| serial  || The serial# of the last NFC tag read. | |
+| payload || The textual contents of the last NFC tag read. | |
+| data    || If the payload is encoded as valid json or xml it is deserialized and addessable using dotnotation, otherwise a simple map of "id", "serial" and "payload" | |
 
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Starts listening. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops listening. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the NFC data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || If `method` = "read" (default), the NCF starts listening for NCF taps. If `method` = "write", the NCF starts the write operation using the NCF `body`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop()  || If `method` = "read" (default), the NCF stops listening for NCF taps. If `method` = "write", the NCF cancels the write operation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() || Clears the `data` bindable. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Examples
 
@@ -57,9 +56,14 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 <NFC id="DB1"/>
 <BOX>
 		<BOX height="80" />
-		<TEXT label="Read Result: {DB1.data.serial}"  color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.data.payload}" color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.data.99}"      color="black" size="11"/>
+		<TEXT label="Reads: {DB1.received}"  color="black" size="11"/>
+		<TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
+		<TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
+
+                <!-- This assume the NCF tag is encoded as {"books" : {"sku" : "1222345-1", "name" : "Tesla, SpaceX, and the Quest for a Fantastic Future", "author" : "Elon Musk"}} -->
+		<TEXT label="Read Result: {DB1.data.book.sku}" color="black" size="11"/>
+		<TEXT label="Read Result: {DB1.data.book.name}" color="black" size="11"/>
+		<TEXT label="Read Result: {DB1.data.book.author}" color="black" size="11"/>
 </BOX>
 ```
 An example outlining a bindable uri field called '99' in the NFC data.
