@@ -77,19 +77,19 @@ This example demonstrates how to omit all headers.
 ##### Example #1 (Sending and Receiving Messages)
 
 ```xml
-<SOCKET id="ds1" url="wss://fml.appdaddy.co/api/demo/socket/stream?bytes={fp1.data.size}" autoexecute="true"/>
-<FILEPICKER id="fp1" allow=".jpg,.png"/>
+<SOCKET id="ds1" url="wss://fml.appdaddy.co/api/demo/socket/echo" autoexecute="true"/>  
+<VAR id="mycolor" value="={ds1.connected} ? 'green' : 'red'"/> 
 
-<IMAGE url="{fp1.data.file}"/>
+<TEXT id="inbox" value="Messages # **{ds1.received}** "/>	  
+<TEXT id="inbox" value="Message # **{ds1.message}** " />	  
 
-<TEXT size="10" label="**file** : {fp1.data.name}"/>
-<TEXT size="10" label="**size** : {fp1.data.size} bytes"/>
-<TEXT size="10" label="**uploaded** : {ds1.data.message} bytes"/>
+<INPUT id="msgtosend" hint="enter your message .."/>
+<BUTTON onclick="ds1.send('{msgtosend}')" label="SEND" type="elevated" enabled="={ds1.connected} &amp;&amp; !noe({msg})"/>
 
-<LINK onclick="fp1.start()"><ICON icon="add_a_photo"/></LINK>		
-<BUSY visible="{ds1.busy}" size="50"/>
+<ICON icon="={ds1.connected} ? 'wifi' : 'signal_wifi_bad'" color="{mycolor}"/>	 
 
-<BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
+<BUTTON onclick="ds1.connect()"    label="Connect"    type="elevated" enabled="=!{ds1.connected}"/>
+<BUTTON onclick="ds1.disconnect()" label="Disconnect" type="elevated" enabled="{ds1.connected}"/>		
 ```
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example1.xml?title=Socket&nbsp;(Send&nbsp;and&nbsp;Receive))
 
