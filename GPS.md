@@ -28,16 +28,6 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
 | autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
-| latitude | double| The latitude of the device. |
-| longitude| double | The longitude of the device. |
-| accuracy | double | The lat/long accuracy of the reading. |
-| altitude | double | The altitude of the device. |
-| speed  | double| The speed of the device. |
-| speedaccuracy | double| The speed accuracy of the reading. |
-| heading    | double| The heading of the device. |
-| epoch    | int | The epoch of the reading. |
-| user    | string | User who was signed in during the gps ping |
-| username    | string | User's username who was signed in during the gps ping |
 
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
@@ -49,16 +39,16 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
 | rowcount        | int    | 0       | The number of records in `data` |
 |||||
-| latitude | double | | The latitude of the device. |
-| longitude| double | |The longitude of the device. |
-| accuracy | double | | The lat/long accuracy of the reading. |
-| altitude | double | | The altitude of the device. |
-| speed    | double | | The speed of the device. |
-| speedaccuracy | double | | The speed accuracy of the reading. |
-| heading  | double | | The heading of the device. |
-| epoch    | int    | | The epoch of the reading. |
-| user     | string | | User who was signed in during the gps ping |
-| username | string | | User's username who was signed in during the gps ping |
+| latitude | double | | The most recent point latitude |
+| longitude| double | | The most recent point longitude |
+| accuracy | double | | The most recent point latitude/longitude accuracy |
+| altitude | double | | The most recent point altitude  |
+| speed    | double | | The most recent point speed |
+| speedaccuracy | double | | The most recent point speed accuracy |
+| heading  | double | | The most recent point heading |
+| epoch    | int    | | The most recent point unix time (epoch) |
+| user     | string | | The User who is signed in during |
+| username | string | | The User's username signed in |
 
 ## Methods (Data Specific)
 | Name            | Type   | Description |
