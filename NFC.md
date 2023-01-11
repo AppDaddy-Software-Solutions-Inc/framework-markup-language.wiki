@@ -55,7 +55,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
 ## Examples
 
-### Example #1 (NFC tag body encoded as json)
+#### Example #1 (NFC tag body encoded as json)
 
 ```xml
 <NFC id="DB1"/>
@@ -73,7 +73,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 </BOX>
 ```
 
-### Example #2 (NFC tag body encoded as a uri)
+#### Example #2 (NFC tag body encoded as a uri)
 
 ```xml
 <NFC id="DB1"/>
