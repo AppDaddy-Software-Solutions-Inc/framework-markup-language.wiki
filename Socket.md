@@ -61,14 +61,8 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 
 ## Headers
 
-The default HTTP headers are as follows:
+Web sockets do not allow for HTTP `<HEADERS>` and any specified in the FML are ignored. If data needs to be passed to the endpoint whene the `SOCKET` connection is established, use standard uri parameters in the `url`
 
-* age = '0';
-* content-encoding= 'utf8';
-* content-type = "application/xml";
-* authorization = [`JWT TOKEN`](./Authentication#Create-a-JWT-Server-Side)
-
-If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
 
 ###### Example #1 
 
