@@ -29,6 +29,20 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
 | autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
 
+## Attributes
+| Name            | Type   | Description | Req      |
+|-----------------|--------|-------------|:--------:|
+| latitude | double | The most recent point latitude |
+| longitude| double | The most recent point longitude |
+| accuracy | double | The most recent point latitude/longitude accuracy |
+| altitude | double | The most recent point altitude  |
+| speed    | double | The most recent point speed |
+| speedaccuracy | double | The most recent point speed accuracy |
+| heading  | double | The most recent point heading |
+| epoch    | int    | The most recent point unix time (epoch) |
+| user     | string | The User who is signed in during |
+| username | string | The User's username signed in |
+
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -38,17 +52,6 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
 | ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
 | rowcount        | int    | 0       | The number of records in `data` |
-|||||
-| latitude | double | | The most recent point latitude |
-| longitude| double | | The most recent point longitude |
-| accuracy | double | | The most recent point latitude/longitude accuracy |
-| altitude | double | | The most recent point altitude  |
-| speed    | double | | The most recent point speed |
-| speedaccuracy | double | | The most recent point speed accuracy |
-| heading  | double | | The most recent point heading |
-| epoch    | int    | | The most recent point unix time (epoch) |
-| user     | string | | The User who is signed in during |
-| username | string | | The User's username signed in |
 
 ## Methods (Data Specific)
 | Name            | Type   | Description |
