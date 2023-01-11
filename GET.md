@@ -38,8 +38,8 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 | httpstatus      | string | null    | Returns the generic message associated with the http status code. |
 
 ## Methods (Data Specific)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
 | clear() || Clears all `data` in the list. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 | add(jsonOrXml, index) | string, int | Deserializes the jsonOrXml string and adds it to the end of the list or at position=`index` if specified | |
 | remove(index) | int | Removes the last item from the list or from position=`index` if specified | |
