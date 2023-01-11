@@ -29,7 +29,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
 | autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
 
-## Attributes (DataPoint)
+## Data Point
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | latitude | double | The most recent point latitude |
@@ -46,7 +46,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| **data**        | List of Map<`DataPoint`> |   | If the response is encoded as valid json or xml it is deserialized and addressable using [`DOTNOTATION`](./Databinding)   |
+| **data**        | List of Map<`Data Point`> |   | Addressable using [`DOTNOTATION`](./Databinding). &lt;id>.data.latitude, &lt;id>data.longitude, ... |
 | queueType       | string   | replace   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | maxrecords      | int    | 10000   | The maximum size `data` can grow to. This works in concert with `type` |
 | root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
