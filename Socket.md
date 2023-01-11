@@ -91,7 +91,7 @@ This example demonstrates how to omit all headers.
 
 <BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example1.xml?title=Socket&nbsp;(Sending&nbsp;and&nbsp;Receiving)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example2.xml?title=Socket&nbsp;(Uploading&nbsp;a&nbsp;File))
 
 ##### Example #2 (Uploading a file with progress)
 
