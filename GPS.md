@@ -27,7 +27,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | enabled | bool | true | If the datasource is enabled. | |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
-| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
+| autoexecute         | bool   | true      |  If the gps will be started automatically when the template is first opened |
 
 ## Data Point
 | Name            | Type   | Description |
