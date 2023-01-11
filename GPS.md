@@ -32,14 +32,14 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 ## Data Point
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| latitude | double | The most recent point latitude |
-| longitude| double | The most recent point longitude |
-| accuracy | double | The most recent point latitude/longitude accuracy |
-| altitude | double | The most recent point altitude  |
-| speed    | double | The most recent point speed |
-| speedaccuracy | double | The most recent point speed accuracy |
-| heading  | double | The most recent point heading |
-| epoch    | int    | The most recent point unix time (epoch) |
+| latitude | double | The gps point latitude |
+| longitude| double | The gps point longitude |
+| accuracy | double | The gps point latitude/longitude accuracy |
+| altitude | double | The gps point altitude  |
+| speed    | double | The gps point speed |
+| speedaccuracy | double | The gps point speed accuracy |
+| heading  | double | The gps point heading |
+| epoch    | int    | The gps point unix time (epoch) |
 | user     | string | The User who is signed in during |
 | username | string | The User's username signed in |
 
