@@ -26,25 +26,31 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| data      | List[]    |   | A map that contains the data received. |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| maxrecords      | int    | 10000   | The maximum number of data rows |
-| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
-| ttl         | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
-| rowcount        | int    | 0 | The number of records in the data bindable |
+| data            | List[]    |   | If the response is encoded as valid json or xml it is deserialized and addressable using [`DOTNOTATION`](./Databinding)   |
+| queue           | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
+| maxrecords      | int    | 10000   | The maximum size `data` can grow to. This works in concert with `type` |
+| root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
+| ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
+| rowcount        | int    | 0       | The number of records in `data` |
 | status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
-| statusmessage   | string | null  | Returns a status message (usually from the response on an exception ). |
-| statuscode      | string | null  | Returns the http status code. |
-| httpstatus      | string | null  | Returns the generic message associated with the http status code. |
+| statusmessage   | string | null    | Returns a status message (usually from the response on an exception ). |
+| statuscode      | string | null    | Returns the http status code. |
+| httpstatus      | string | null    | Returns the generic message associated with the http status code. |
+
+## Methods (Data Specific)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| clear() || Clears all `data` in the list. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| add(jsonOrXml, index) | string, int | Deserializes the jsonOrXml string and adds it to the end of the list or at position=`index` if specified | |
+| remove(index) | int | Removes the last item from the list or from position=`index` if specified | |
+| reverse() |  | Reverses the list | |
 
 ## Events
 
-## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | start() || Fires the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
 | stop() || Stops the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Headers
 
