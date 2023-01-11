@@ -39,6 +39,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 ## Data Bindables
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
+| received  || The number of NFC tags read. | |
 | serial  || The serial# of the last NFC tag read. | |
 | payload || The textual contents of the last NFC tag read. | |
 | data    || If the payload is encoded as valid json or xml it is deserialized and addessable using dotnotation, otherwise a simple map of "id", "serial" and "payload" | |
