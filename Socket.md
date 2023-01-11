@@ -26,7 +26,7 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 [Datasources](./Datasources)
 
 
-## Attributes
+## Attributes : [`DATASOURCE`](./Datasources)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
