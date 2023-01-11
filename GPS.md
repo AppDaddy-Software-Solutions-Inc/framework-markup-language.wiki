@@ -30,8 +30,8 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
 
 ## Attributes
-| Name            | Type   | Description | Req      |
-|-----------------|--------|-------------|:--------:|
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
 | latitude | double | The most recent point latitude |
 | longitude| double | The most recent point longitude |
 | accuracy | double | The most recent point latitude/longitude accuracy |
