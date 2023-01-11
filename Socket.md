@@ -36,7 +36,7 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 
-## Events : [`DATASOURCE`](./Datasources#Events)
+## Events : [DATASOURCE](./Datasources#Restrictions)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | start() || Opens the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
