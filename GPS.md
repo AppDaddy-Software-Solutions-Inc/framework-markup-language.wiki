@@ -20,7 +20,7 @@ The [`GPS`](./GPS) is used to access device location data from within a template
  - Accuracy of the reading depends on the device and users settings.
  - Availability of properties depends on the device and user settings.
 
-##Attributes
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding. |
@@ -48,6 +48,17 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 | root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
 | ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
 | rowcount        | int    | 0       | The number of records in `data` |
+|||||
+| latitude | double | | The latitude of the device. |
+| longitude| double | |The longitude of the device. |
+| accuracy | double | | The lat/long accuracy of the reading. |
+| altitude | double | | The altitude of the device. |
+| speed    | double | | The speed of the device. |
+| speedaccuracy | double | | The speed accuracy of the reading. |
+| heading  | double | | The heading of the device. |
+| epoch    | int    | | The epoch of the reading. |
+| user     | string | | User who was signed in during the gps ping |
+| username | string | | User's username who was signed in during the gps ping |
 
 ## Methods (Data Specific)
 | Name            | Type   | Description |
