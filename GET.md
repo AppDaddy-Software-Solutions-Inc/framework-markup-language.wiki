@@ -40,10 +40,10 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 ## Methods (Data Specific)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| clear() || Clears all `data` in the list. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
-| add(jsonOrXml, index) | string, int | Deserializes the jsonOrXml string and adds it to the end of the list or at position=`index` if specified | |
-| remove(index) | int | Removes the last item from the list or from position=`index` if specified | |
-| reverse() |  | Reverses the list | |
+| clear() || Clears `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| add(jsonOrXml, index) | string, int | Deserializes the jsonOrXml string and adds it to the end of `data` or at position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.add(jsonOrXml, index) | |
+| remove(index) | int | Removes the last item from `data` or from position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.remove(index) | |
+| reverse() |  | Reverses `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.reverse() | |
 
 ## Events
 
