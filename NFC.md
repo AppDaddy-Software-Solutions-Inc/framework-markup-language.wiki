@@ -44,7 +44,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| **data**        | List[?] |   | If the NFC tag text is encoded as valid json, xml or a url (fully qualified or partial), it is deserialized and addressable using standard [`DOTNOTATION`](./Databinding), otherwise it is a `Data Point`  |
+| **data**        | List[?] |   | If the NFC tag text is encoded as a `JSON`, `XML` or 'URL`, it is deserialized otherwise it is created as as simple a `Data Point`. Note, urls can be fully or partially qualified or simply a query string (with or without the ? seperator). In the case of url's, query parameters are deserialized. The resulting data point is addressable using standard [`DOTNOTATION`](./Databinding),  |
 | queuetype       | string   | replace   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | maxrecords      | int    | 10000   | The maximum size `data` can grow to. This works in concert with `type` |
 | root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
