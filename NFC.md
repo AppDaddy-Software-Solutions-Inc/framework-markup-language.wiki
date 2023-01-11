@@ -30,18 +30,34 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | onsuccess       | string/Event   | null  |  events the broker will execute upon a successful read or write  |
 | onfail          | string/Event   | null  |  events the broker will execute if the read or write operation fails  |
 | autoexecute     | bool     | true   |  if the NFC read/write operation will happen automatically at startup |
+| received  | int | | The number of NFC tags read. | |
+| serial  | string | | The last NFC tag serial# | |
+| payload | string | | The last NFC tag text | |
 
-
-## Data Bindables
+## Data Point
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| data    | list[map] | If the payload is encoded as valid json, xml or url it is deserialized and addressable using [`DOTNOTATION`](./Databinding), otherwise a simple map of "id", "serial" and "payload" | |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| maxrecords      | int    | 1 | The maximum number of data rows to retain in the `data` bindable. Works in concert with the `type` attribute |
-| received  | int | The number of NFC tags read. | |
-| serial  | string | The serial# of the last NFC tag read. | |
-| payload | string | The textual contents of the last NFC tag read. | |
+| id|| The NFC tag serial# | |
+| serial || The NFC tag serial# | |
+| payload || The NFC tag text | |
 
+## Attributes (Data Specific)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| **data**        | List[?] |   | If the payload is encoded as valid json, xml or url string it is deserialized and addressable using [`DOTNOTATION`](./Databinding), otherwise a `Data Point`  |
+| queueType       | string   | replace   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
+| maxrecords      | int    | 10000   | The maximum size `data` can grow to. This works in concert with `type` |
+| root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
+| ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
+| rowcount        | int    | 0       | The number of records in `data` |
+
+## Methods (Data Specific)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| clear() || Clears `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| add(jsonOrXml, index) | string, int | Deserializes the jsonOrXml string and adds it to the end of `data` or at position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.add(jsonOrXml, index) | |
+| remove(index) | int | Removes the last item from `data` or from position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.remove(index) | |
+| reverse() |  | Reverses `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.reverse() | |
 
 ## Events
 | Name            | Type   | Description |
