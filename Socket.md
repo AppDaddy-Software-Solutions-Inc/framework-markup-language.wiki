@@ -74,32 +74,43 @@ This example demonstrates how to omit all headers.
 
 ## Examples
 
+##### Example #1 (Uploading a file using a socket with progress)
 
-###### (*fig. a*)
-[A SOCKET for a filepicker displaying upload progress](#Examples)
 ```xml
-    <FILEPICKER id="attach" ondismissed="b1.set(false, visible);" onstart="b1.set(true, visible);" onsuccess="post.start();" onfail="b1.set(false, visible);"/>
+<SOCKET id="ds1" url="wss://fml.appdaddy.co/api/demo/socket/stream?bytes={fp1.data.size}" autoexecute="true"/>
+<FILEPICKER id="fp1" allow=".jpg,.png"/>
 
-    <SOCKET id="post" url="api/application/license/ws?bytes={post.bytes}" onsuccess="open('resources/templates/next.xml');b1.set(false, visible);" onfail="attach.clear();set(err, 'error decoding image, please retry or enter details manually.');b1.set(false, visible);">
-        <BODY>
-            <Application>
-                <license>0</license>
-                <document_license>
-                    <![CDATA[{attach.data.file}]]>
-                </document_license>
-            </Application>
-        </BODY>
-    </SOCKET>
+<IMAGE url="{fp1.data.file}"/>
 
-    <CENTER>
-        <BOX id="b1" visible="false" center="true" color="#40CED4D3">
-            <BUSY width="100%" height="100%"/>
-            <PAD top="20"/>
-            <TEXT size="25" value="{post.data.message}"/>
-        </BOX>
-    </CENTER>
+<TEXT size="10" label="**file** : {fp1.data.name}"/>
+<TEXT size="10" label="**size** : {fp1.data.size} bytes"/>
+<TEXT size="10" label="**uploaded** : {ds1.data.message} bytes"/>
+
+<LINK onclick="fp1.start()"><ICON icon="add_a_photo"/></LINK>		
+<BUSY visible="{ds1.busy}" size="50"/>
+
+<BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
 ```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example2.xml?title=Socket&nbsp;Example2)
 
+##### Example #2 (Uploading a file using a socket with progress)
+
+```xml
+<SOCKET id="ds1" url="wss://fml.appdaddy.co/api/demo/socket/stream?bytes={fp1.data.size}" autoexecute="true"/>
+<FILEPICKER id="fp1" allow=".jpg,.png"/>
+
+<IMAGE url="{fp1.data.file}"/>
+
+<TEXT size="10" label="**file** : {fp1.data.name}"/>
+<TEXT size="10" label="**size** : {fp1.data.size} bytes"/>
+<TEXT size="10" label="**uploaded** : {ds1.data.message} bytes"/>
+
+<LINK onclick="fp1.start()"><ICON icon="add_a_photo"/></LINK>		
+<BUSY visible="{ds1.busy}" size="50"/>
+
+<BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
+```
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example2.xml?title=Socket&nbsp;Example2)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
