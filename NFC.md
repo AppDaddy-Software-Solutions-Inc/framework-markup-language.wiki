@@ -101,7 +101,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
   <TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
   <TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
 
-  <!-- NCF tag body is encoded as a uri -->
+  <!-- NCF tag body is encoded as a simple string -->
   <!-- 1222345-1 Tesla, SpaceX, and the Quest for a Fantastic Future Elon Musk -->
   <TEXT label="Read Result: {DB1.data.serial}" color="black" size="11"/>
   <TEXT label="Read Result: {DB1.data.payload}" color="black" size="11"/>
