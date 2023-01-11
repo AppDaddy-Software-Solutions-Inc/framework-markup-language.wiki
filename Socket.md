@@ -43,9 +43,12 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Fires the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Opens the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| connect() || Opens the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.connect()  | |
+| write(message) | string | Writes the `message` to the `SOCKET`. If the message is null, the `SOCKET` `body` is used. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.write('some text to write')  | |
+| disconnect()  || Closes the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.disconnect() | |
+| stop()  || Closes the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.close() | |
+| clear() || Clears the `data` bindable. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
