@@ -91,6 +91,23 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 </BOX>
 ```
 
+#### Example #3 (NFC tag body is a simple string)
+
+```xml
+<NFC id="DB1"/>
+
+<BOX height="80" />
+  <TEXT label="Reads: {DB1.received}"  color="black" size="11"/>
+  <TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
+  <TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
+
+  <!-- NCF tag body is encoded as a uri -->
+  <!-- 1222345-1 Tesla, SpaceX, and the Quest for a Fantastic Future Elon Musk -->
+  <TEXT label="Read Result: {DB1.data.serial}" color="black" size="11"/>
+  <TEXT label="Read Result: {DB1.data.payload}" color="black" size="11"/>
+</BOX>
+```
+
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
 - [`CALC`](./Calc)
