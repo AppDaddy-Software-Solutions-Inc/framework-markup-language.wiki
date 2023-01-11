@@ -21,9 +21,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
  - NFC can only be enabled on devices with an NFC reader. 
 
-## Properties
-
-##Attributes
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string     | null   | The id of the widget used for databinding. |
@@ -32,9 +30,6 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | onsuccess       | string/Event   | null  |  events the broker will execute upon a successful read or write  |
 | onfail          | string/Event   | null  |  events the broker will execute if the read or write operation fails  |
 | autoexecute     | bool     | true   |  if the NFC read/write operation will happen automatically at startup |
-| received  | int | The number of NFC tags read. | |
-| serial  | string | The serial# of the last NFC tag read. | |
-| payload | string | The textual contents of the last NFC tag read. | |
 
 
 ## Data Bindables
@@ -43,6 +38,9 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | data    | list[map] | If the payload is encoded as valid json, xml or url it is deserialized and addressable using [`DOTNOTATION`](./Databinding), otherwise a simple map of "id", "serial" and "payload" | |
 | type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | maxrecords      | int    | 1 | The maximum number of data rows to retain in the `data` bindable. Works in concert with the `type` attribute |
+| received  | int | The number of NFC tags read. | |
+| serial  | string | The serial# of the last NFC tag read. | |
+| payload | string | The textual contents of the last NFC tag read. | |
 
 
 ## Events
