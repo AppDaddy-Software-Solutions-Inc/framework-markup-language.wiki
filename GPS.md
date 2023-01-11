@@ -66,7 +66,6 @@ The [`GPS`](./GPS) is used to access device location data from within a template
 |-----------------|--------|-------------|
 | start() || Starts the gps. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
 | stop() || Stops the gps. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the location data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Examples
 
