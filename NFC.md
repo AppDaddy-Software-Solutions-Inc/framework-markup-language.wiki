@@ -42,7 +42,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | received  || The number of NFC tags read. | |
 | serial  || The serial# of the last NFC tag read. | |
 | payload || The textual contents of the last NFC tag read. | |
-| data    || If the payload is encoded as valid json or xml it is deserialized and addessable using dotnotation, otherwise a simple map of "id", "serial" and "payload" | |
+| data    || If the payload is encoded as valid json, xml or url it is deserialized and addressable using [`DOTNOTATION`](./DOTNOTATION), otherwise a simple map of "id", "serial" and "payload" | |
 
 ## Events
 | Name            | Type   | Description |
@@ -57,17 +57,17 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
 ```xml
 <NFC id="DB1"/>
-<BOX>
-		<BOX height="80" />
-		<TEXT label="Reads: {DB1.received}"  color="black" size="11"/>
-		<TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
-		<TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
 
-                <!-- NCF tag body is encoded as a valid json string -->
-                <!-- { "books" : { "sku" : "1222345-1", "name" : "Tesla, SpaceX, and the Quest for a Fantastic Future", "author" : "Elon Musk" } } -->
-		<TEXT label="Read Result: {DB1.data.book.sku}" color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.data.book.name}" color="black" size="11"/>
-		<TEXT label="Read Result: {DB1.data.book.author}" color="black" size="11"/>
+<BOX height="80" />
+  <TEXT label="Reads: {DB1.received}"  color="black" size="11"/>
+  <TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
+  <TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
+
+  <!-- NCF tag body is encoded as a valid json string -->
+  <!-- { "books" : { "sku" : "1222345-1", "name" : "Tesla, SpaceX, and the Quest for a Fantastic Future", "author" : "Elon Musk" } } -->
+  <TEXT label="Read Result: {DB1.data.book.sku}" color="black" size="11"/>
+  <TEXT label="Read Result: {DB1.data.book.name}" color="black" size="11"/>
+  <TEXT label="Read Result: {DB1.data.book.author}" color="black" size="11"/>
 </BOX>
 ```
 An example outlining a bindable uri field called '99' in the NFC data.
