@@ -47,8 +47,8 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | &lt;id>.start() || If `method` = "read" (default), the NCF starts listening for NCF taps. If `method` = "write", the NCF starts the write operation using the NCF `body`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| &lt;id>.read() || If `method` = "read" (default), the NCF starts listening for NCF taps. If `method` = "write", this operation is ignored | |
-| &lt;id>.write(message) || If `method` = "write", the `message` passed is written to the tag. If the message is null, the NFC `body` is used. If `method` = "read", this operation is ignored | |
+| &lt;id>.read() || If `method` = "read" (default), the NCF starts listening for NCF taps. If `method` = "write", this operation is ignored. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.read()  | |
+| &lt;id>.write(message) || If `method` = "write", the `message` passed is written to the tag. If the message is null, the NFC `body` is used. If `method` = "read", this operation is ignored. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.write('some text to write')  | |
 | &lt;id>.stop()  || If `method` = "read" (default), the NCF stops listening for NCF taps. If `method` = "write", the NCF cancels the write operation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
 | &lt;id>.clear() || Clears the `data` bindable. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
