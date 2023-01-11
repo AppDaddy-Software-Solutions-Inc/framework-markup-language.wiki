@@ -42,7 +42,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 | received  | int | The number of NFC tags read. | |
 | serial  | string | The serial# of the last NFC tag read. | |
 | payload | string | The textual contents of the last NFC tag read. | |
-| data    | list | If the payload is encoded as valid json, xml or url it is deserialized and addressable using [`DOTNOTATION`](./Databinding), otherwise a simple map of "id", "serial" and "payload" | |
+| data    | list[map] | If the payload is encoded as valid json, xml or url it is deserialized and addressable using [`DOTNOTATION`](./Databinding), otherwise a simple map of "id", "serial" and "payload" | |
 
 ## Events
 | Name            | Type   | Description |
