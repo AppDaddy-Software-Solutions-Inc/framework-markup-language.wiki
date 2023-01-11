@@ -22,21 +22,20 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 #### Restrictions: 
  - A [`SOCKET`](./Socket) should only be used when interactive communication is needed between the server and client. For fewer calls or pollable options, try [`GET`](./Get) and [`POST`](./Post) datasources.
 
-## Attributes : [`DATASOURCE`](./Datasources)
+## Attributes :: [datasource](./Datasources#Attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url that opens the socket. | ✔ |
-| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
+| root            | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
 | body            | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually, or attribute when creating the body automatically via a [`FORM`](./Form) |
-| autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
-| autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
-| ttl         | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
-| tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
-| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
-| onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
+| autoexecute     | bool   | true      |   If the widget will fire when the template is first opened or on url change |
+| autoquery       | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
+| ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
+| tti             | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 
-## Events : [DATASOURCE](./Datasources#Restrictions)
+
+## Methods :: [datasource](./Datasources#Events)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | start() || Opens the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
@@ -45,15 +44,14 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 | disconnect()  || Closes the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.disconnect() | |
 | stop()  || Closes the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.close() | |
 | clear() || Clears the `data` bindable. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| rowcount        | int    | 0 | The number of records in the data bindable |
 
-## Properties : [`DATASOURCE`](./Datasources)
+## Events :: [datasource](./Datasources#Events)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| rowcount        | int    | 0 | The number of records in the data bindable |
-| status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
-| statusmessage   | string | null  | Returns a status message (usually from the response on an exception ). |
-| statuscode      | string | null  | Returns the http status code. |
-| httpstatus      | string | null  | Returns the generic message associated with the http status code. |
+| onsuccess       | string | null  |  The string of events the broker will execute upon a successful query.  |
+| onfail          | string | null  |   The string of events the broker will execute upon a failed query.  |
+
 
 ## Headers
 
