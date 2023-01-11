@@ -22,10 +22,6 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 #### Restrictions: 
  - A [`SOCKET`](./Socket) should only be used when interactive communication is needed between the server and client. For fewer calls or pollable options, try [`GET`](./Get) and [`POST`](./Post) datasources.
 
-#### Parent: 
-[Datasources](./Datasources)
-
-
 ## Attributes : [`DATASOURCE`](./Datasources)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -40,7 +36,7 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
 
-## Events
+## Events : [`DATASOURCE`](./Datasources#Events)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | start() || Opens the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
@@ -50,7 +46,7 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 | stop()  || Closes the `SOCKET`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.close() | |
 | clear() || Clears the `data` bindable. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
-## Properties
+## Properties : [`DATASOURCE`](./Datasources)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | rowcount        | int    | 0 | The number of records in the data bindable |
