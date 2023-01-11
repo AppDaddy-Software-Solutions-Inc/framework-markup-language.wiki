@@ -61,7 +61,7 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 
 ## Headers
 
-Web sockets do not allow for HTTP `<HEADERS>` and any specified in the FML are ignored. If data needs to be passed to the endpoint whene the `SOCKET` connection is established, use standard uri parameters in the `url`
+Web sockets do not allow for HTTP `<HEADERS>`. `<HEADERS>` tags are ignored. If data needs to be passed to the endpoint when the `SOCKET` connection is first established, use standard uri parameters in the `url` attribute.
 
 
 ###### Example #1 
