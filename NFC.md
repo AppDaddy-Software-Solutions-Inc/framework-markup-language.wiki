@@ -55,6 +55,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 
 ## Examples
 
+*** Example 1
 ```xml
 <NFC id="DB1"/>
 
@@ -64,13 +65,31 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
   <TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
 
   <!-- NCF tag body is encoded as a valid json string -->
-  <!-- { "books" : { "sku" : "1222345-1", "name" : "Tesla, SpaceX, and the Quest for a Fantastic Future", "author" : "Elon Musk" } } -->
+  <!-- { "book" : { "sku" : "1222345-1", "name" : "Tesla, SpaceX, and the Quest for a Fantastic Future", "author" : "Elon Musk" } } -->
   <TEXT label="Read Result: {DB1.data.book.sku}" color="black" size="11"/>
   <TEXT label="Read Result: {DB1.data.book.name}" color="black" size="11"/>
   <TEXT label="Read Result: {DB1.data.book.author}" color="black" size="11"/>
 </BOX>
 ```
-An example outlining a bindable uri field called '99' in the NFC data.
+An example where the NFC tag body is encoded with json.
+
+*** Example 1
+```xml
+<NFC id="DB1"/>
+
+<BOX height="80" />
+  <TEXT label="Reads: {DB1.received}"  color="black" size="11"/>
+  <TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
+  <TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
+
+  <!-- NCF tag body is encoded as a uri -->
+  <!-- sku=1222345-1&name=Tesla, SpaceX, and the Quest for a Fantastic Future&author=Elon Musk -->
+  <TEXT label="Read Result: {DB1.data.sku}" color="black" size="11"/>
+  <TEXT label="Read Result: {DB1.data.name}" color="black" size="11"/>
+  <TEXT label="Read Result: {DB1.data.author}" color="black" size="11"/>
+</BOX>
+```
+An example where the NFC tag body is encoded as a uri.
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
