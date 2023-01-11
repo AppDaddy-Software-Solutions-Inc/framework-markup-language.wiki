@@ -88,7 +88,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
 </BOX>
 ```
 
-#### Example #2 (NFC tag body encoded as a uri)
+#### Example #2 (NFC tag body encoded as a url query string)
 
 ```xml
 <NFC id="DB1"/>
@@ -98,7 +98,7 @@ The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC cap
   <TEXT label="Last Tag#: {DB1.serial}"  color="black" size="11"/>
   <TEXT label="Last Tag: {DB1.payload}" color="black" size="11"/>
 
-  <!-- NCF tag body is encoded as a uri -->
+  <!-- NCF tag body is encoded as a url query string -->
   <!-- sku=1222345-1&name=Tesla, SpaceX, and the Quest for a Fantastic Future&author=Elon Musk -->
   <TEXT label="Read Result: {DB1.data.sku}" color="black" size="11"/>
   <TEXT label="Read Result: {DB1.data.name}" color="black" size="11"/>
