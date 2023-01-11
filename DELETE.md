@@ -20,11 +20,8 @@ The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the sp
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url the data is sent to. | ✔ |
-| maxrecords      | int    | 10000   | The maximum number of data rows |
-| root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
 | autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
 | autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
-| ttl         | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
 | tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
