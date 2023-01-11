@@ -74,7 +74,7 @@ This example demonstrates how to omit all headers.
 
 ## Examples
 
-##### Example #1 (Uploading a file using a socket with progress)
+##### Example #1 (Sending and Receiving Messages)
 
 ```xml
 <SOCKET id="ds1" url="wss://fml.appdaddy.co/api/demo/socket/stream?bytes={fp1.data.size}" autoexecute="true"/>
@@ -91,9 +91,9 @@ This example demonstrates how to omit all headers.
 
 <BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example2.xml?title=Socket&nbsp;Example2)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example1.xml?title=Socket&nbsp;(Sending&nbsp;and&nbsp;Receiving)
 
-##### Example #2 (Uploading a file using a socket with progress)
+##### Example #2 (Uploading a file with progress)
 
 ```xml
 <SOCKET id="ds1" url="wss://fml.appdaddy.co/api/demo/socket/stream?bytes={fp1.data.size}" autoexecute="true"/>
@@ -110,7 +110,7 @@ This example demonstrates how to omit all headers.
 
 <BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example2.xml?title=Socket&nbsp;Example2)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/socket-example2.xml?title=Socket&nbsp;(Uploading&nbsp;a&nbsp;File))
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
