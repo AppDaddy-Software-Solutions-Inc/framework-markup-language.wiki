@@ -34,7 +34,7 @@ The FML Server is already pre-compiled for simplicity, move the contents to the 
 This contains the web backend engine and some crucial files used for all of our platforms.
 
 # Configure the Backend for FML
-For this guide there are a few basic requirements to get a functioning backend for FML applications.
+For this guide there are a few basic requirements to get FML applications functioning on your backend.
 
 Create a file at the root called `config.xml` (all lowercase), the config file provides all (except offline desktop) application platforms with the initial values they need to operate. The `config.xml` must have read access permissions and be served at the root, ex: `https://fml.dev/config.xml`. 
 

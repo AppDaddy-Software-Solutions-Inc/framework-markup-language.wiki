@@ -1,17 +1,127 @@
 ## Overview
-In 5 minutes you will have a FML application running on your phone, without a backend environment, completely customizable and free. 
+In 5 minutes you will have a FML application running on your phone, without a backend, completely free. 
 
-#### Prerequisites 
-- A Phone with FML App Downloaded - [Android](https://play.google.com/store/apps/details?id=co.appdaddy.fml) / [iOS](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140)
-- A [GitHub Account](https://github.com/signup)
-- A Text Editor
+#### You will need 
+- A Phone with the FML App Downloaded - [Android](https://play.google.com/store/apps/details?id=co.appdaddy.fml) / [iOS](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140)
+- A [GitHub Account](https://github.com/signup) 
 
 #### Result
 ![GitHub Backend](https://fml.dev/assets/images/docs/tutorial/github-backend/final.png)
 
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
-    - [Prerequisites](#prerequisites)
+    - [You will need](#you-will-need)
     - [Result](#result)
+- [Step 1 - Create \& Set up a GitHub Repository](#step-1---create--set-up-a-github-repository)
+- [Step 2 - Setting up GitHub Pages](#step-2---setting-up-github-pages)
+- [Step 3 - Configuring GitHub Pages Repo for FML](#step-3---configuring-github-pages-repo-for-fml)
+- [Step 4 - Creating FML Templates](#step-4---creating-fml-templates)
+- [Step 5 - Running the Application](#step-5---running-the-application)
+- [Conclusion](#conclusion)
+  - [Resources](#resources)
 
-Step 1 - Building a Backend... without a Backend...
+## Step 1 - Create & Set up a GitHub Repository
+Sign in to your GitHub account and click on your profile in the top right, click "Your repositories" then click the green new button.
+
+![Creating a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo1.png) 
+
+Fill out the name for this repo, we recommend something short and lowercase.
+
+![Naming a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo2.png) 
+
+Optional but recommended, tick the box to automatically generate a README.
+
+![Add README.md file](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo3.png) 
+
+Finally click the green "Create repository" button at the bottom.
+## Step 2 - Setting up GitHub Pages
+
+Awesome, you now have a repo for FML templates but we need to enable GitHub Pages. Go into the repo "Settings" and from the side menu click "Pages". 
+
+Under "Branch" select `main` then click "Save", you now have GitHub Pages enabled, it will take a few minutes to spin up so in the meanwhile lets configure the GitHub repo for the app.
+![Setup GitHub Pages](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-pages.png) 
+
+## Step 3 - Configuring GitHub Pages Repo for FML
+If you are familiar with GitHub we encourage you to use whatever tools you prefer, for simplicity we will just use the web interface (but we highly recommend git CLI or GitHub Desktop). 
+
+Click on the "Code" tab then click "README.md" and click the edit button (pencil icon).
+
+Paste the following in:
+
+```markdown
+# Flutter Markup Language and GitHub Pages
+Example of using GitHub Pages to test mobile FML applications and templates. 
+
+Using the FML mobile app (available on both stores)
+
+[<img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+     alt="Download it on the App Store"
+     height="48">](https://apps.apple.com/gb/app/flutter-markup-language/id1629916140)[<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
+     alt="Get it on Google Play"
+     height="48">](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US)
+     
+
+Connect to `https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/` to view the templates!
+```
+
+and before clicking "Commit Changes" make sure to replace `YOUR_GITHUB_USERNAME` and `YOUR_REPO_NAME`.
+
+After 5 minutes has passed you should be able to go to the link in the browser and see the updated README.
+
+After committing your changes click the "Code" tab again and click "Add File" > "Create new file" name the file `config.xml`.
+
+```xml
+<FML>
+    <CONFIG>
+        <APP_ICON               value="assets/logo.png"/>
+        <APPLICATION_NAME       value="GitHub Pages Mobile App"/>
+        <BRIGHTNESS             value="light"/>
+        <COLOR_SCHEME           value="purple"/>
+        <FONT                   value="Archivo Narrow"/>
+        <HOME_PAGE              value="assets/templates/home.xml"/>
+        <REFRESH                value="true"/>
+    </CONFIG>
+</FML>
+```
+
+paste this in it and click "Commit new file". To learn more about the config [click here](./Backend-Server-Configuration).
+
+
+## Step 4 - Creating FML Templates
+Lets add a couple templates starting with our homepage, from the "Code" tab click "Add file" > "Create new file". 
+
+Enter the name `assets/templates/home.xml` this will place home.xml in the assets/templates directory. 
+
+![Create Homepage Template](https://fml.dev/assets/images/docs/tutorial/github-pages/create-template.png) 
+
+Paste in home.xml
+```xml
+
+```
+
+Click "Commit new file" now we have a homepage for the application, lets add another template file with the same process but this time name it `image.xml`, make sure it goes into the same directory as before.
+
+Paste in image.xml
+```xml
+
+```
+
+## Step 5 - Running the Application
+Open the FML App on your phone, click "+ Add App", for the "Application Web Address" put the url you edited in Step 3 (`https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/`) and for the "Application Name" put any name you like, click "Connect". 
+
+Now you have connected your app, click the tile to open it!
+
+If you update your templates on GitHub the changes will be reflected within a few minutes and the app will update the next time you visit the template!
+
+## Conclusion
+How simple was that? There is lots of room to explore and experiment in FML with pure client-side features. Next try out building interfaces, navigation, events, evals or even some Datasources such as camera/filepicker. 
+
+If you are ready to put FML on your own server begin with our [Quick Start Guide](./Quick-Start-Guide).
+
+### Resources
+- [Layout Basics](./Layout-Basics)
+- [Navigation](./Navigation)
+- [Events](./Event)
+- [Evaluations](./Eval)
+- [Device Datasources](./Datasources#device-datasources) 
+- [Databinding](./Databinding)
