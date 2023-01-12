@@ -1,10 +1,6 @@
 ## Overview
 In 5 minutes you will have a FML application running on your phone, completely free, utilizing GitHub Pages as a file server. 
 
-#### You will need 
-- A Phone with the FML App Downloaded - [Android](https://play.google.com/store/apps/details?id=co.appdaddy.fml) / [iOS](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140)
-- A [GitHub Account](https://github.com/signup) 
-
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [You will need](#you-will-need)
@@ -15,6 +11,10 @@ In 5 minutes you will have a FML application running on your phone, completely f
 - [Step 5 - Running the Application](#step-5---running-the-application)
 - [Conclusion](#conclusion)
   - [Resources](#resources)
+
+#### You will need 
+- A Phone with the FML App Downloaded - [Android](https://play.google.com/store/apps/details?id=co.appdaddy.fml) / [iOS](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140)
+- A [GitHub Account](https://github.com/signup) 
 
 ## Step 1 - Create & Set up a GitHub Repository
 Sign in to your GitHub account and click on your profile in the top right, click **Your repositories** then click the green **New** button.
@@ -31,7 +31,6 @@ Optional but recommended, tick the box to automatically generate a README.
 
 Finally click the green **Create repository** button at the bottom.
 ## Step 2 - Setting up GitHub Pages
-
 Awesome, you now have a repo for FML templates but we need to enable GitHub Pages. Go into the repo **Settings** and from the side menu click **Pages**. 
 
 Under **Branch** select `main` then click **Save**, you now have GitHub Pages enabled, it will take a few minutes to spin up so in the meanwhile lets configure the GitHub repo for the app.
