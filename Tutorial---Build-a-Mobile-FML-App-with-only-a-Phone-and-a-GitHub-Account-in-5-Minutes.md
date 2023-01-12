@@ -1,17 +1,13 @@
 ## Overview
-In 5 minutes you will have a FML application running on your phone, without a backend, completely free. 
+In 5 minutes you will have a FML application running on your phone, completely free, utilizing GitHub Pages as a file server. 
 
 #### You will need 
 - A Phone with the FML App Downloaded - [Android](https://play.google.com/store/apps/details?id=co.appdaddy.fml) / [iOS](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140)
 - A [GitHub Account](https://github.com/signup) 
 
-#### Result
-![GitHub Backend](https://fml.dev/assets/images/docs/tutorial/github-backend/final.png)
-
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
     - [You will need](#you-will-need)
-    - [Result](#result)
 - [Step 1 - Create \& Set up a GitHub Repository](#step-1---create--set-up-a-github-repository)
 - [Step 2 - Setting up GitHub Pages](#step-2---setting-up-github-pages)
 - [Step 3 - Configuring GitHub Pages Repo for FML](#step-3---configuring-github-pages-repo-for-fml)
