@@ -17,7 +17,7 @@ In 5 minutes you will have a FML application running on your phone, completely f
   - [Resources](#resources)
 
 ## Step 1 - Create & Set up a GitHub Repository
-Sign in to your GitHub account and click on your profile in the top right, click "Your repositories" then click the green new button.
+Sign in to your GitHub account and click on your profile in the top right, click **Your repositories** then click the green **New** button.
 
 ![Creating a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo1.png) 
 
@@ -29,18 +29,18 @@ Optional but recommended, tick the box to automatically generate a README.
 
 ![Add README.md file](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo3.png) 
 
-Finally click the green "Create repository" button at the bottom.
+Finally click the green **Create repository** button at the bottom.
 ## Step 2 - Setting up GitHub Pages
 
-Awesome, you now have a repo for FML templates but we need to enable GitHub Pages. Go into the repo "Settings" and from the side menu click "Pages". 
+Awesome, you now have a repo for FML templates but we need to enable GitHub Pages. Go into the repo **Settings** and from the side menu click **Pages**. 
 
-Under "Branch" select `main` then click "Save", you now have GitHub Pages enabled, it will take a few minutes to spin up so in the meanwhile lets configure the GitHub repo for the app.
+Under **Branch** select `main` then click **Save**, you now have GitHub Pages enabled, it will take a few minutes to spin up so in the meanwhile lets configure the GitHub repo for the app.
 ![Setup GitHub Pages](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-pages.png) 
 
 ## Step 3 - Configuring GitHub Pages Repo for FML
 If you are familiar with GitHub we encourage you to use whatever tools you prefer, for simplicity we will just use the web interface (but we highly recommend git CLI or GitHub Desktop). 
 
-Click on the "Code" tab then click "README.md" and click the edit button (pencil icon).
+Click on the **Code** tab then click **README.md** and click the edit button (pencil icon).
 
 Paste the following in:
 
@@ -60,11 +60,11 @@ Using the FML mobile app (available on both stores)
 Connect to `https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/` to view the templates!
 ```
 
-and before clicking "Commit Changes" make sure to replace `YOUR_GITHUB_USERNAME` and `YOUR_REPO_NAME`.
+and before clicking **Commit Changes** make sure to replace `YOUR_GITHUB_USERNAME` and `YOUR_REPO_NAME`.
 
 After 5 minutes has passed you should be able to go to the link in the browser and see the updated README.
 
-After committing your changes click the "Code" tab again and click "Add File" > "Create new file" name the file `config.xml`.
+After committing your changes click the **Code** tab again and click **Add File** > **Create new file** name the file `config.xml`.
 
 ```xml
 <FML>
@@ -80,11 +80,11 @@ After committing your changes click the "Code" tab again and click "Add File" > 
 </FML>
 ```
 
-paste this in it and click "Commit new file". To learn more about the config [click here](./Backend-Server-Configuration).
+paste this in it and click **Commit new file**. To learn more about the config [click here](./Backend-Server-Configuration).
 
 
 ## Step 4 - Creating FML Templates
-Lets add a couple templates starting with our homepage, from the "Code" tab click "Add file" > "Create new file". 
+Lets add a couple templates starting with our homepage, from the **Code** tab click **Add file** > **Create new file**. 
 
 Enter the name `assets/templates/home.xml` this will place home.xml in the assets/templates directory. 
 
@@ -95,7 +95,7 @@ Paste in home.xml
 
 ```
 
-Click "Commit new file" now we have a homepage for the application, lets add another template file with the same process but this time name it `image.xml`, make sure it goes into the same directory as before.
+Click **Commit new file** now we have a homepage for the application, lets add another template file with the same process but this time name it `image.xml`, make sure it goes into the same directory as before.
 
 Paste in image.xml
 ```xml
@@ -103,7 +103,7 @@ Paste in image.xml
 ```
 
 ## Step 5 - Running the Application
-Open the FML App on your phone, click "+ Add App", for the "Application Web Address" put the url you edited in Step 3 (`https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/`) and for the "Application Name" put any name you like, click "Connect". 
+Open the FML App on your phone, click **+ Add App**, for the **Application Web Address** put the url you edited in Step 3 (`https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/`) and for the **Application Name** put any name you like, click **Connect**. 
 
 Now you have connected your app, click the tile to open it!
 
