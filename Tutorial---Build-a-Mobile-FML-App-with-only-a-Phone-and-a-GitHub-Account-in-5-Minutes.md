@@ -146,6 +146,10 @@ Paste in home.xml
             </RADIO>
     
             <PAD top="20" />
+            <TEXT value="**Border Radius**" />
+            <SLIDER id="radius" value="0" minimum="0" maximum="50" divisions="25" width="100%" editable="={hasborder}" />
+    
+            <PAD top="20" />
             <TEXT value="**Image Transformations**" />
             <VAR id="hasblur" value="=contains({checkboxinput}, 'blur')" />
             <VAR id="hasshadow" value="=contains({checkboxinput}, 'shadow')" />
@@ -155,12 +159,8 @@ Paste in home.xml
             </CHECKBOX>
 
             <PAD top="20" />
-            <TEXT value="**Image Radius**" />
-            <SLIDER id="radius" value="0" minimum="0" maximum="50" divisions="25" width="100%" />
-
-            <PAD top="20" />
             <ROW halign="end">
-                <BUTTON label="Next Step" onclick="open('assets/templates/image.xml?')" />
+                <BUTTON label="Next Step" onclick="open('assets/templates/image.xml?hasborder={hasborder}&amp;bordercolor={radiocolor}&amp;hasblur={hasblur}&amp;hasshadow={hasshadow}&amp;radius={radius}')" />
             </ROW>
         </BOX>
     </BOX>
