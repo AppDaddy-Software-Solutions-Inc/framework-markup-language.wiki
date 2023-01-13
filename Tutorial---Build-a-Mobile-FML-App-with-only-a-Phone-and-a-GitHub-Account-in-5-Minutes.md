@@ -97,7 +97,7 @@ Paste in home.xml
     <VAR id="selectedcolor" value="{THEME.colorscheme}" onchange="theme({brightness}, {selectedcolor})" />
 
     <HEADER height="48" color="{THEME.onSecondary}">
-        <POS top="6" left="25">
+        <POS top="6" left="35">
             <TEXT style="h4" label="Image Settings" />
         </POS>
     
@@ -138,11 +138,11 @@ Paste in home.xml
     
             <PAD top="20" />
             <TEXT value="**Border color**" />
-            <RADIO id="radiocolor" enabled="={hasborder}" size="30" value="#000000">
-                <OPTION value="#E61F1F" label="Red"/>
-                <OPTION value="#1818E1" label="Blue"/>
-                <OPTION value="#37A937" label="Green"/>
-                <OPTION value="#000000" label="Black"/>
+            <RADIO id="radiocolor" enabled="={hasborder}" size="30" value="black">
+                <OPTION value="redaccent" label="Red"/>
+                <OPTION value="blueaccent" label="Blue"/>
+                <OPTION value="greenaccent" label="Green"/>
+                <OPTION value="black" label="Black"/>
             </RADIO>
     
             <PAD top="20" />
@@ -179,10 +179,12 @@ Paste in image.xml
     <HEADER height="48" color="{THEME.onSecondary}">
         <POS top="12" left="5">
             <LINK onclick="back()">
-                <ICON icon="arrow_back_ios" color="{THEME.primary}" size="24" />
+                <BOX expand="false" width="60">
+                    <ICON icon="arrow_back_ios" color="{THEME.primary}" size="24" />
+                </BOX>
             </LINK>
         </POS>
-        <POS top="6" left="25">
+        <POS top="6" left="35">
             <TEXT style="h4" label="Image Upload" />
         </POS>
     
@@ -208,15 +210,24 @@ Paste in image.xml
             <TEXT style="h6" value="Choose an Image" />
         </BUTTON>	
         <PAD top="20"/>
-        <BOX height="200" width="200" layout="stack" center="true" radius="={radius} * 2"
-        elevation="={hasshadow} ? 0.1 : 0"
-        border="={hasborder} ? 'all' : 'none'" bordercolor="{radiocolor}">
-            <IMAGE url="{fp1.data.file}"/>
-            <BUSY visible="{fp1.busy}" size="50" expand="false" color="red"/>
+        <BOX height="200" width="200" layout="stack" center="true" visible="={fp1.data.file} != null"
+        elevation="={hasshadow} ? 0.1 : 0" radius="={radius} * 2"
+        border="={hasborder} ? 'all' : 'none'" bordercolor="{bordercolor}">
+            <IMAGE url="{fp1.data.file}" fit="cover" width="200" height="200" />
+            <BOX color="={hasblur} ? 'blur' : 'transparent'" />
+            <BUSY visible="{fp1.busy}" size="50" expand="false" color="red" />
         </BOX>
+        <PAD all="20" visible="false">
+            <TEXT value="hasborder: {hasborder}" />
+            <TEXT value="bordercolor: {bordercolor}" />
+            <TEXT value="hasblur: {hasblur}" />
+            <TEXT value="hasshadow: {hasshadow}" />
+            <TEXT value="radius: {radius}" />
+        </PAD>
     </BOX>
 
 </FML>
+
 ```
 
 ## Step 5 - Running the Application
