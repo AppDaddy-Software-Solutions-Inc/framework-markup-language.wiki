@@ -19,22 +19,22 @@ In 5 minutes you will have a FML application running on your phone, completely f
 ## Step 1 - Create & Set up a GitHub Repository
 Sign in to your GitHub account and click on your profile in the top right, click **Your repositories** then click the green **New** button.
 
-![Creating a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo1.png) 
+![Creating a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo1.png?v=1) 
 
 Fill out the name for this repo, we recommend something short and lowercase.
 
-![Naming a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo2.png) 
+![Naming a GitHub Repo](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo2.png?v=1) 
 
 Optional but recommended, tick the box to automatically generate a README.
 
-![Add README.md file](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo3.png) 
+![Add README.md file](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-repo3.png?v=1) 
 
 Finally click the green **Create repository** button at the bottom.
 ## Step 2 - Setting up GitHub Pages
 Awesome, you now have a repo for FML templates but we need to enable GitHub Pages. Go into the repo **Settings** and from the side menu click **Pages**. 
 
 Under **Branch** select `main` then click **Save**, you now have GitHub Pages enabled, it will take a few minutes to spin up so in the meanwhile lets configure the GitHub repo for the app.
-![Setup GitHub Pages](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-pages.png) 
+![Setup GitHub Pages](https://fml.dev/assets/images/docs/tutorial/github-pages/setup-pages.png?v=1) 
 
 ## Step 3 - Configuring GitHub Pages Repo for FML
 If you are familiar with GitHub we encourage you to use whatever tools you prefer, for simplicity we will just use the web interface (but we highly recommend git CLI or GitHub Desktop). 
@@ -87,7 +87,7 @@ Lets add a couple templates starting with our homepage, from the **Code** tab cl
 
 Enter the name `assets/templates/home.xml` this will place home.xml in the assets/templates directory. 
 
-![Create Homepage Template](https://fml.dev/assets/images/docs/tutorial/github-pages/create-template.png) 
+![Create Homepage Template](https://fml.dev/assets/images/docs/tutorial/github-pages/create-template.png?v=1) 
 
 Paste in home.xml
 ```xml
