@@ -11,6 +11,7 @@ The [`LOCAL`](./Local) Data Widget is returns the locally stored database. This 
 - [Examples](#examples)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
+
 ## Usage
 The [`SQL`](./Filter) Datasource is used to read, access, and modify a local database within a template. It uses the same `Properties` as [`Datasource`]. There are currently two accessible tables, FORMS, which stores the forms saved and completed, and POST, which stores ONLY completed forms, and all data about the postmaster including the forms body.
 

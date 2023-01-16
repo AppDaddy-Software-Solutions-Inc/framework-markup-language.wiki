@@ -3,6 +3,25 @@
 
 The [`PUT`](./Put) datasource widget is used to create or update data via an API endpoint using the standard HTTP PUT method. Like all HTTP methods, [`PUT`](./Put) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
+#### Table of Contents <!-- omit in toc -->
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes](#attributes)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Events](#events)
+- [Properties](#properties)
+- [Headers](#headers)
+        - [Example #1](#example-1)
+        - [Example #2](#example-2)
+- [Examples](#examples)
+        - [Example #1](#example-1-1)
+        - [Example #2](#example-2-1)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
+
 ## Usage
 The [`PUT`](./Put) widget is used to make an idempotent put call and put and automatically built a data document within a [`FORM`](./Form) using `FormField` widget `id`'s and the `<FormID>.complete()` event, or put a manually built data document inside of the framework using `<id>.start()` on the datasource using bindings and xml tags. All HTTP datasources can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is *returned* from the call.
   

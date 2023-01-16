@@ -3,7 +3,6 @@
 The [`HTML`](./HTML) widget renders HTML5 and CSS as native flutter widgets, as supported by the [`flutter_html`](https://pub.dev/packages/flutter_html) package. It will display on all platforms.
 
 #### Table of Contents <!-- omit in toc -->
-
 - [Overview](#overview)
 - [Usage](#usage)
     - [Ideals:](#ideals)

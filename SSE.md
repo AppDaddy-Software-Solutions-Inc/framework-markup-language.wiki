@@ -6,12 +6,17 @@ The [`SSE`](./SSE) opens a connection between the application and an API that re
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
 		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
+- [Attributes](#attributes)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Events](#events)
+- [Properties](#properties)
+- [Headers](#headers)
+				- [Example #1](#example-1)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+
 
 ## Usage
 The [`SOCKET`](./Socket) datasource is used to open a websocket within the application. [`SOCKET`](./Socket) opens a two-way interactive communication session between the user's browser and a server without the need to poll the server for a response.

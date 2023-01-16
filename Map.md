@@ -4,7 +4,6 @@
 The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can display [`MARKER`](./Marker)'s as well as one or more map [`LAYER`](./Layer)'s.
 
 #### Table of Contents <!-- omit in toc -->
-
 - [Overview](#overview)
 - [Usage](#usage)
 		- [Ideals:](#ideals)
@@ -14,6 +13,7 @@ The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](http
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
 
 ## Usage
 

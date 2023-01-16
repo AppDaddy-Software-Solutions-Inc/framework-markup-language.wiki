@@ -3,6 +3,28 @@
 
 The [`POST`](./Post) datasource widget is used to create or update data via an API endpoint using the standard HTTP POST method. Like all HTTP methods, [`POST`](./Post) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
 
+#### Table of Contents <!-- omit in toc -->
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes](#attributes)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Events](#events)
+- [Properties](#properties)
+- [Headers](#headers)
+        - [Example #1](#example-1)
+        - [Example #2](#example-2)
+- [Examples](#examples)
+        - [Example #1](#example-1-1)
+        - [(*example 2*)](#example-2-1)
+        - [(*example 3*)](#example-3)
+- [Properties](#properties-1)
+- [Examples](#examples-1)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
+
 ## Usage
 The [`POST`](./Post) widget is used to automatically build a posting document within a [`FORM`](./Form) using `FormField` widget `id`'s and the `<FormID>.complete()` event, or inside of the framework using `<id>.start()` on the datasource and manually building the `body` from bindings and xml tags. All HTTP datasources can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data that is *returned* from the call.
   

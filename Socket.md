@@ -5,13 +5,18 @@ The [`SOCKET`](./Socket) opens a websocket between the application and an API th
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
+- [Attributes :: datasource](#attributes--datasource)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Methods :: datasource](#methods--datasource)
+- [Events :: datasource](#events--datasource)
+- [Headers](#headers)
+				- [Example #1](#example-1)
 - [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
+			- [Example #1 (Sending and Receiving Messages)](#example-1-sending-and-receiving-messages)
+			- [Example #2 (Uploading a file with progress)](#example-2-uploading-a-file-with-progress)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+
 
 ## Usage
 The [`SOCKET`](./Socket) datasource is used to open a websocket within the application. [`SOCKET`](./Socket) opens a two-way interactive communication session between the user's browser and a server without the need to poll the server for a response.

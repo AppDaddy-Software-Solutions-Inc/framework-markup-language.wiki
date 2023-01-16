@@ -5,7 +5,11 @@ The [`GPS`](./GPS) Datasource returns the location services data on the device t
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Properties](#properties)
+- [Attributes](#attributes)
+- [Data Point](#data-point)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Events](#events)
 - [Examples](#examples)
 	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 

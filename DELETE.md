@@ -3,6 +3,21 @@
 
 The [`DELETE`](./Delete) datasource widget is used to delete data via an API endpoint using the standard HTTP DELETE method.  Like all HTTP methods, [`DELETE`](./Delete) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
+#### Table of Contents <!-- omit in toc -->
+- [Overview](#overview)
+- [Usage](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes](#attributes)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Events](#events)
+- [Properties](#properties)
+- [Headers](#headers)
+        - [Example #1](#example-1)
+        - [Example #2](#example-2)
+- [Examples](#examples)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the specified url. [`DELETE`](./Delete) upon succeeding can return data that can be bound using curly braces {}.  
