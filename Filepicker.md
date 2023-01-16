@@ -3,15 +3,21 @@
 The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native filepicker allowing the user to store a single or multiple files. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and stores the data within itself.
 
 #### Table of Contents <!-- omit in toc -->
-
 - [Overview](#overview)
 - [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Data Point](#data-point)
+- [Attributes (Data Specific)](#attributes-data-specific)
+- [Methods (Data Specific)](#methods-data-specific)
+- [Events](#events)
+- [Detector](#detector)
+- [Detector Attributes](#detector-attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
 
 ## Usage
 Anywhere the user needs to choose a file.
