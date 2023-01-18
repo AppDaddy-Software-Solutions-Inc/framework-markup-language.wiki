@@ -3,6 +3,12 @@ This guide introduces the fastest way to get the FML engine running and setup on
 
 We will walk through the backend configuration required for an app and the steps to connect to it. Afterwards you will be able to create your [first template](./First-Template) using FML. 
 
+If you want a quick way to get up and running without your own dns and file server, you can check out some of our quickstart guides and videos:
+
+> [LAN Cross-Platform Application in under 10 Minutes Using XAMPP and Flutter Markup Language.](./XAMPP-and-FML-Quickstart-Guide)
+
+> [Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language.](./NGROK-and-FML-Quickstart-Guide)
+
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
 - [Download the FML Server](#download-the-fml-server)
