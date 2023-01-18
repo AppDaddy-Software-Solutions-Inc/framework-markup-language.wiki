@@ -1,4 +1,4 @@
-Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language
+###Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language
 
 Today, we are going to look at how to get an application up and running on every platform in under 10 minutes (total) using Flutter Markup Language and ngrok, no code required. This will be accessible from any device with an internet connection.
 
@@ -36,7 +36,8 @@ With FML being an interpreted language, it requires a file server to serve the a
 ```ngrok http "file:///YOUR_PATH_HERE"
 In our case the command is:
 
-ngrok http "file:///C:\Users\isaac\Documents\Developer\Programs\FML_APP"```
+ngrok http "file:///C:\Users\isaac\Documents\Developer\Programs\FML_APP"
+```
 
 Remember, you can enter your folder and copy the filepath if you are unsure.
 
