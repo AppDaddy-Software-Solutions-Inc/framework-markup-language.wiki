@@ -3,21 +3,11 @@
 Today, we are going to look at how to get an application up and running on every platform in under 10 minutes (total) using Flutter Markup Language and ngrok, no code required. This will be accessible from any device with an internet connection.
 
 
-Flutter Markup Language is a simple way to build powerful applications. It works across all platforms and is interpreted rather than compiled, allowing you to instantly update and deploy applications on every platform from a single hosted project. For an overview of FML, [visit fml.dev](https://fml.dev/), [visit the wiki](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki), or check out the medium articles [An Introduction to Flutter Markup Language](https://medium.com/@isaac_66974/an-introduction-to-flutter-markup-language-defed1892458) and [Benefits and Use Cases of Flutter Markup Language.](https://medium.com/@isaac_66974/why-not-just-flutter-benefits-and-use-cases-of-flutter-markup-language-5e88aa23aeee)
-
-
-What we will cover:
-
--Setting up ngrok for an online temporary file server from your desktop.
--Serving the Flutter Markup Language (FML) files from the ngrok http server to any device via a temporary url.
--Connecting to and running the FML app on web browser over the internet.
--Connecting to and running the FML app on mobile as an application over the internet.
--Connecting to and running the FML app on desktop as an application over the internet.
--A brief overview of editing and building your own application from the FML server files.
+[![img_tag](https://image-url.png)](https://video-url.mp4)
 
 The two pieces you will need to do this are [ngrok](https://ngrok.com/), and a copy of [Flutter Markup Language](https://fml.dev/). For our purposes we are going to be working on a Windows PC and an Android device, but ngrok and FML work on Linux, Mac and iOS as well.
 
-Note: This is a solution for quick cross platform development only. Other prerequisites will be required before releasing your app to the public. Your own domain and file server can greatly improve the development experience. A self-compiled copy of FML can automatically open your app without having to link a url. This can also be configured with your own logo, icons, and app store version. Quick start local development on web or desktop is also possible without external software or file servers. LAN development is also possible by setting up your own LAN http file server. [A guide for doing this using XAMPP and apache can be found here.](https://medium.com/@TheOlajos/lan-cross-platform-application-using-xampp-and-flutter-markup-language-in-under-10-minutes-1b5151cc7525)
+Note: This is a solution for quick cross platform development only. Other prerequisites will be required before releasing your app to the public. Your own domain and file server can greatly improve the development experience. A self-compiled copy of FML can automatically open your app without having to link a url. This can also be configured with your own logo, icons, and app store version. Quick start local development on web or desktop is also possible without external software or file servers. LAN development is also possible by setting up your own LAN http file server.
 
 ## Part 1: Install and Setup ngrok
 
