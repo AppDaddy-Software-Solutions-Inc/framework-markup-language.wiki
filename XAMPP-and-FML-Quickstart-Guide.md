@@ -2,23 +2,11 @@
 
 Today, we are going to look at how to get an application up and running on every platform in under 10 minutes (total) using Flutter Markup Language and XAMPP on a LAN connection, no code required. This will be accessible from any device on your local network.
 
-
-Flutter Markup Language is a simple way to build powerful applications. It works across all platforms and is interpreted rather than compiled, allowing you to instantly update and deploy applications on every platform from a single hosted project. For an overview of FML, [visit fml.dev](https://fml.dev/), [visit the wiki](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki), or check out the medium articles [An Introduction to Flutter Markup Language](https://medium.com/@isaac_66974/an-introduction-to-flutter-markup-language-defed1892458) and [Benefits and Use Cases of Flutter Markup Language.](https://medium.com/@isaac_66974/why-not-just-flutter-benefits-and-use-cases-of-flutter-markup-language-5e88aa23aeee)
-
-
-What we will cover:
-
--Setting up XAMPP for a LAN connection.
--Configuring XAMPP to run an apache http server on your LAN network.
--Serving the Flutter Markup Language (FML) files from the XAMPP apache http server to any device on your local network using your IP address on port 8080.
--Connecting to and running the FML app on web browser over LAN.
--Running the FML app on mobile as an app store application over LAN.
--Running the FML app on desktop as an application over LAN.
--A brief overview of editing and building your own application from the FML server files.
+[![img_tag](https://image-url.png)](https://video-url.mp4)
 
 The two pieces you will need to do this are [XAMPP](https://www.apachefriends.org/), and a copy of [Flutter Markup Language](https://fml.dev/). For our purposes we are going to be working on a Windows PC and an Android device, but XAMPP and FML work on Linux, Mac and iOS as well. Part 1 will likely differ for Mac and Linux.
 
-Note: This is a solution for quick cross platform development only. Other prerequisites will be required before releasing your app to the public. Your own domain and hosted file server can greatly improve the development experience. A self-compiled copy of FML can automatically open your app without having to link a url. This can also be configured with your own logo, icons, and app store version. Quick start local development on web or desktop is also possible without external software or file servers. Temporary fully-online development is also possible by using ngrok. [A guide to ngrok setup and configuration can be found here.](https://medium.com/@TheOlajos/online-cross-platform-application-in-under-10-minutes-using-ngrok-and-flutter-markup-language-afb3fdee70cb)
+Note: This is a solution for quick cross platform development only. Other prerequisites will be required before releasing your app to the public. Your own domain and hosted file server can greatly improve the development experience. A self-compiled copy of FML can automatically open your app without having to link a url. This can also be configured with your own logo, icons, and app store version. Quick start local development on web or desktop is also possible without external software or file servers. Temporary fully-online development is also possible by using ngrok.
 
 ## Part 1: Install and Setup XAMPP
 
