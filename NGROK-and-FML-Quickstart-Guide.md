@@ -1,4 +1,4 @@
-###Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language
+### Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language
 
 Today, we are going to look at how to get an application up and running on every platform in under 10 minutes (total) using Flutter Markup Language and ngrok, no code required. This will be accessible from any device with an internet connection.
 
@@ -19,7 +19,7 @@ The two pieces you will need to do this are [ngrok](https://ngrok.com/), and a c
 
 Note: This is a solution for quick cross platform development only. Other prerequisites will be required before releasing your app to the public. Your own domain and file server can greatly improve the development experience. A self-compiled copy of FML can automatically open your app without having to link a url. This can also be configured with your own logo, icons, and app store version. Quick start local development on web or desktop is also possible without external software or file servers. LAN development is also possible by setting up your own LAN http file server. [A guide for doing this using XAMPP and apache can be found here.](https://medium.com/@TheOlajos/lan-cross-platform-application-using-xampp-and-flutter-markup-language-in-under-10-minutes-1b5151cc7525)
 
-##Part 1: Install and Setup ngrok
+## Part 1: Install and Setup ngrok
 
 With FML being an interpreted language, it requires a file server to serve the application files and templates. If you are familiar with http file serving or aren’t interested in ngrok, you can skip this step and check out the [Server Configuration Guide](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Backend-server-configuration) for your preferred solution.
 
@@ -46,9 +46,9 @@ Remember, you can enter your folder and copy the filepath if you are unsure.
 
 note: if ngrok immediately closes after opening, check for and kill any ngrok processes in the task manager, or restart your computer. If you have any other issues running ngrok, you can troubleshoot them on their website.
 
-##Part 2: Install and Link Flutter Markup Language
+## Part 2: Install and Link Flutter Markup Language
 
-#Install and Run FML for web.
+# Install and Run FML for web.
 
 1. To download fml for web, [click here to download the FML server file.](https://fml.dev/downloads/server.zip)
 
@@ -60,7 +60,7 @@ note: if ngrok immediately closes after opening, check for and kill any ngrok pr
 
 Note: each time you restart ngrok, you will receive a new url for your application.
 
-#Install FML from the app store on your device and link your app.
+# Install FML from the app store on your device and link your app.
 
 5. Download the app called Flutter Markup Language on your device from the [play store for android](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US), or from the [app store for iOS](https://apps.apple.com/ca/app/flutter-markup-language/id1629916140). This will allow you to connect to your http file server and render your application.
 
@@ -72,7 +72,7 @@ Note: each time you restart ngrok, you will receive a new url for your applicati
 
 Note: each time you restart ngrok, you will have to reconnect your application as the url will change. You can delete and reconnect your app within the FML app.
 
-#Download and link the FML desktop application
+# Download and link the FML desktop application
 
 The steps here are going to be very similar to installing for mobile.
 
@@ -84,7 +84,7 @@ Note: each time you restart ngrok, you will have to reconnect your application a
 
 There you have it, a custom application running on all platforms in under 10 minutes!
 
-##Part 3: Building Your App
+## Part 3: Building Your App
 
 FML comes with a basic app that can be edited and removed. You can see a large [library of functional examples](https://fml.dev/#/assets/templates/examples/examples.xml), the [FML website](https://fml.dev/), and [the wiki](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki) to help your development. The app starts on the main.xml file in the templates folder.
 
