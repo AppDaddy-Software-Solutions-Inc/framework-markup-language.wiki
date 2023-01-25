@@ -43,7 +43,8 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 |-----------------|--------|---------|-------------|:--------:|
 | visible          | bool | true | If the widget is visible on the screen. |
 | layout           | string | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
-| expand          | int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| expand          | box    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| shrink          | box    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
 | width           | int / %    | null   | The width of the widget. |
 | height          | int / %    | null   | The height of the widget. |
 | maxwidth           | int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
