@@ -22,7 +22,7 @@ The [`GRAYSCALE`](./Grayscale) transform converts a [`CAMERA`](./Camera), [`FILE
 ### Example #1
 This example shows how to select an image from a filepicker, maintain the original image in "fp1" and transform the chosen image using [`GRAYSCALE`](./Grayscale)
 
-#### Partial solution (important bits)
+#### Partial Example (important bits)
 
 ```xml
 <FILEPICKER id="fp1" allow=".jpg,.png">
