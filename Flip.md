@@ -2,7 +2,7 @@
 The [`FLIP`](./Flip) transform is used to transform an Image [Datasource](./Datasources). 
 
 ## Usage
-The [`FLIP`](./Flip) transform flips a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field.
+The [`FLIP`](./Flip) transform is used to flip a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field across the specified axis.
 
 #### Ideals:
 - To allow the user to flip an image vertically or horizontally
