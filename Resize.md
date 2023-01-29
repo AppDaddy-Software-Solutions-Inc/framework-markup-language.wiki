@@ -80,7 +80,7 @@ Full Example
 
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-transforms-example1.xml?title=Image&nbsp;Crop)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-transforms-example4.xml?title=Image&nbsp;Resize)
 
 ### Other Widgets You May Find Useful
 - [CROP](./Crop)
