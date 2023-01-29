@@ -21,7 +21,7 @@ The [`FLIP`](./Flip) transform is used to flip a [`CAMERA`](./Camera), [`FILEPIC
 ## Examples
 
 ### Example #1
-This example shows how to select an image from a filepicker, maintain the original image in "fp1" and transform the chosen image using [`FLIP`](./Flip) both horizonatlly and vertically.
+This example shows how to select an image from a filepicker, maintain the original image in "fp1" and transform the chosen image using the [`FLIP`](./Flip) transform across both the horizontal and vertical axis.
 
 #### Partial solution (important bits)
 
