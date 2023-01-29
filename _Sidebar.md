@@ -118,17 +118,17 @@
 
 ### Data Manipulation
 - **Data Transforms**
-  - **[CALC](./Datasources#Calc)**
-  - **[DISTINCT](./Datasources#Distinct)**
-  - **[EVAL](./Datasources#Eval)**
-  - **[FILTER](./Datasources#Filter)**
-  - **[PIVOT](./Datasources#Pivot)**
-  - **[SORT](./Datasources#Sort)**
+  - **[CALC](./Calc)**
+  - **[DISTINCT](./Distinct)**
+  - **[EVAL](./Eval)**
+  - **[FILTER](./Filter)**
+  - **[PIVOT](./Pivot)**
+  - **[SORT](./Sort)**
 - **Image Transforms**
-  - **[CROP](./Datasources#Crop)**
-  - **[FLIP](./Datasources#Flip)**
-  - **[GRAYSCALE](./Datasources#GrayScale)**
-  - **[RESIZE](./Datasources#Resize)**
+  - **[CROP](./Crop)**
+  - **[FLIP](./Flip)**
+  - **[GRAYSCALE](./GrayScale)**
+  - **[RESIZE](./Resize)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Development and Deployment
 - [Compiling a Custom Release](./Compile-your-own-version)
