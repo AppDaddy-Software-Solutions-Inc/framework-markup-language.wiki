@@ -42,52 +42,52 @@ Full Example
 
 ```xml
 <FML>
-	<!-- File Picker Data Source -->
-	<FILEPICKER id="fp1" allow=".jpg,.png">
-		<DATA id="ds1">
-			<CROP source="{fp1.data.file}" x="{x}" y="{y}" width="{w}" height="{h}"/>	
-		</DATA>
-	</FILEPICKER>
+    <!-- File Picker Data Source -->
+    <FILEPICKER id="fp1" allow=".jpg,.png">
+        <DATA id="ds1">
+            <CROP source="{fp1.data.file}" x="{x}" y="{y}" width="{w}" height="{h}"/>   
+        </DATA>
+    </FILEPICKER>
 
-	<PAD top="20"/>
+    <PAD top="20"/>
 
-	<!-- This is the original image -->
-	<TEXT size="12" label="ORIGINAL"/>
-	<BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
-		<IMAGE url="{fp1.data.file}"/>
-		<BUSY visible="{ds2.busy}" size="30"/>
-	</BOX>
-	<PAD top="10"/>
-	<TEXT size="12" label="CROPPED"/>
+    <!-- This is the original image -->
+    <TEXT size="12" label="ORIGINAL"/>
+    <BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
+        <IMAGE url="{fp1.data.file}"/>
+        <BUSY visible="{ds2.busy}" size="30"/>
+    </BOX>
+    <PAD top="10"/>
+    <TEXT size="12" label="CROPPED"/>
 
-	<!-- This is the transformed image -->
-	<BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
-		<IMAGE url="{ds1.data.file}"/>
-		<BUSY visible="{ds1.busy}" size="30"/>
-	</BOX>
+    <!-- This is the transformed image -->
+    <BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
+        <IMAGE url="{ds1.data.file}"/>
+        <BUSY visible="{ds1.busy}" size="30"/>
+    </BOX>
 
-	<PAD top="10"/>
+    <PAD top="10"/>
 
-	<ROW expand="false">
-	
-		<!-- user specified offsets --> 
-		<INPUT id="x" hint="x offset" value="0"   allow="0-9" width="60"/>
-		<PAD left="2"/>
-		<INPUT id="y" hint="y offset" value="0"   allow="0-9" width="60"/>
+    <ROW expand="false">
+    
+        <!-- user specified offsets --> 
+        <INPUT id="x" hint="x offset" value="0"   allow="0-9" width="60"/>
+        <PAD left="2"/>
+        <INPUT id="y" hint="y offset" value="0"   allow="0-9" width="60"/>
 
-		<!-- user specified width and height -->
-		<PAD left="2"/>
-		<INPUT id="w" hint="width"    value="100" allow="0-9" width="60"/>
-		<PAD left="2"/>
-		<INPUT id="h" hint="height"   value="100" allow="0-9" width="60"/>
-		
-	</ROW>
+        <!-- user specified width and height -->
+        <PAD left="2"/>
+        <INPUT id="w" hint="width"    value="100" allow="0-9" width="60"/>
+        <PAD left="2"/>
+        <INPUT id="h" hint="height"   value="100" allow="0-9" width="60"/>
+        
+    </ROW>
 
-	<PAD top="10"/>
+    <PAD top="10"/>
 
-	<LINK onclick="fp1.start()">
-		<ICON icon="add_a_photo" visible="=!{fp1.busy}"/>
-	</LINK>			
+    <LINK onclick="fp1.start()">
+        <ICON icon="add_a_photo" visible="=!{fp1.busy}"/>
+    </LINK>         
 </FML>
 ```
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-transforms-example1.xml?title=Image&nbsp;Crop)
