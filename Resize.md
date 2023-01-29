@@ -2,7 +2,7 @@
 The [`RESIZE`](./Resize) transform is used to transform an Image [Datasource](./Datasources). 
 
 ## Usage
-[`RESIZE`](./Resize) is used to take an image as an input from a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri field and resize the image using the specified width and height.
+The [`RESIZE`](./Resize) transform resizes a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field and using the specified width and height.
 
 #### Ideals:
 - To allow the user to resize an image
