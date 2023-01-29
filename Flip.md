@@ -23,7 +23,7 @@ The [`FLIP`](./Flip) transform flips a [`CAMERA`](./Camera), [`FILEPICKER`](./Fi
 ### Example #1
 This example shows how to select an image from a filepicker, maintain the original image in "fp1" and transform the chosen image using [`FLIP`](./Flip) both horizonatlly and vertically.
 
-Partial solution (important bits)
+#### Partial solution (important bits)
 
 ```xml
 <FILEPICKER id="fp1" allow=".jpg,.png">
@@ -35,8 +35,7 @@ Partial solution (important bits)
   </DATA>	
 </FILEPICKER>
 ```
-
-Full Example
+#### Full Example
 
 ```xml
 <FML>    
