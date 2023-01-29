@@ -2,7 +2,7 @@
 The [`CROP`](./Crop) transform is used to transform an Image [Datasource](./Datasources). 
 
 ## Usage
-The [`CROP`](./Crop) transform is used to crop a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field using a specified offset (x, y) position, width and height.
+The [`CROP`](./Crop) transform is used to crop a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field using a the specified offset (x, y) position, width and height.
 
 #### Ideals:
 - To allow the user to take a posrtion of an image
@@ -16,8 +16,8 @@ The [`CROP`](./Crop) transform is used to crop a [`CAMERA`](./Camera), [`FILEPIC
 | id        | string  |        | Datasource id to allow binding | ✔ |
 | source    | string  |        | The field name of the image    | ✔ |
 | enabled   | bool    | true   | If false, the transform is not applied | ✔ |
-| x         | int     |   0    | The x offset from the top right corner of the source image   | |
-| y         | int     |   0    | The y offset from the top right corner of the source image   | |
+| x         | int     |   0    | The x offset from the top left corner of the source image   | |
+| y         | int     |   0    | The y offset from the top left corner of the source image   | |
 | width     | int     |        | The width in pixels to crop from the x,y offset |  ✔ |
 | height    | int     |        | The height in pixels to crop from the x,y offset|  ✔ |
 
