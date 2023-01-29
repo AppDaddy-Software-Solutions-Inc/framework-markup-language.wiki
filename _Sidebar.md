@@ -117,7 +117,7 @@
 - **[ZEBRA](./Zebra)**
 
 ### Data Manipulation
-- **[TRANSFORM](./Datasources#Transforms)**
+- **Data Transforms**
   - **[CALC](./Datasources#Calc)**
   - **[FILTER](./Datasources#Filter)**
   - **[PIVOT](./Datasources#Pivot)**
