@@ -26,7 +26,7 @@ The [`CROP`](./Crop) transform is used to crop a [`CAMERA`](./Camera), [`FILEPIC
 ### Example #1
 This example shows how to select an image from a filepicker, mantain the original image in "fp1" and transform the chosen image using [`CROP`](./Crop).
 
-Partial solution (important bits)
+#### Partial Example (important bits)
 
 ```xml
 <FML>
@@ -38,7 +38,7 @@ Partial solution (important bits)
 </FML>
 ```
 
-Full Example
+#### Full Example
 
 ```xml
 <FML>
