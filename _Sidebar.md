@@ -121,6 +121,7 @@
   - **[CALC](./Datasources#Calc)**
   - **[FILTER](./Datasources#Filter)**
   - **[PIVOT](./Datasources#Pivot)**
+- **Image Transforms**
   - **[SORT](./Datasources#Sort)**
   - **[GRAYSCALE](./Datasources#GrayScale)**
   - **[FLIP](./Datasources#Flip)**
