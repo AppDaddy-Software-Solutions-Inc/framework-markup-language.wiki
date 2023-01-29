@@ -15,7 +15,7 @@ The [`FLIP`](./Flip) transform is used to flip a [`CAMERA`](./Camera), [`FILEPIC
 |----------|---------|---------|-------------|:---:|
 | id        | string  |        | Datasource id to allow binding | ✔ |
 | source    | string  |        | The field name of the image    | ✔ |
-| enabled   | bool    | true   | If false, the transform is not applied | ✔ |
+| enabled   | bool    | true   | If false, the transform is not applied |   |
 | axis      | string (vertical, horizontal)  |   vertical    | The axis used for flip   | |
 
 ## Examples
