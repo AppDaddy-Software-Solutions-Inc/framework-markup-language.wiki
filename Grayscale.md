@@ -27,53 +27,44 @@ This example shows how to select an image from a filepicker, maintain the origin
 ```xml
 <FILEPICKER id="fp1" allow=".jpg,.png">
   <DATA id="ds1">
-    <RESIZE source="{fp1.data.file}" width="{w}" height="{h}"/> 
+    <GREYSCALE source="{fp1.data.file}"/>   
   </DATA>
 </FILEPICKER>
 ```
 #### Full Example
 
 ```xml
-<FML>
+<FML title="IMAGE TRANSFORMS (Grayscale)" linkable="true">
+
 	<!-- File Picker Data Source -->
-	<FILEPICKER id="fp1" allow=".jpg,.png">
-		<DATA id="ds1">
-			<RESIZE source="{fp1.data.file}" width="{w}" height="{h}"/> 
-		</DATA>
-	</FILEPICKER>
+    <FILEPICKER id="fp1" allow=".jpg,.png">
+        <DATA id="ds1">
+            <GREYSCALE source="{fp1.data.file}"/>   
+        </DATA>
+    </FILEPICKER>
 
-	<PAD top="20"/>
-
+    <PAD top="20"/>
+	
 	<!-- This is the original image -->
-	<TEXT size="12" label="ORIGINAL"/>
-	<BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
-		<IMAGE url="{fp1.data.file}"/>
-		<BUSY visible="{fp1.busy}" size="30"/>
-	</BOX>
-
+    <TEXT size="12" label="ORIGINAL"/>
+    <BOX expand="false" width="200" minheight="75" border="all" pad="10" radius="5" layout="stack" center="true">
+        <IMAGE url="{fp1.data.file}"/>
+        <BUSY visible="{fp1.busy}" size="50" expand="false" color="red"/>
+    </BOX>
+    
 	<PAD top="10"/>
-
-	<!-- This is the resized image -->
-	<TEXT size="12" label="RESIZED"/>
-	<BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
-		<IMAGE url="{ds1.data.file}"/>
-		<BUSY visible="{ds1.busy}" size="30"/>
-	</BOX>
-
-	<PAD top="10"/>
-
-	<!-- user specified width and height --> 
-	<ROW expand="false">
-		<INPUT id="w" hint="width"    value="100" allow="0-9" width="60"/>
-		<PAD left="2"/>
-		<INPUT id="h" hint="height"   value="100" allow="0-9" width="60"/>
-	</ROW>
-	<PAD top="10"/>
-
-
+	
+	<!-- This is the transformed image -->
+    <TEXT size="12" label="GRAYSCALE"/>
+    <BOX expand="false" width="200" minheight="75" border="all" pad="10" radius="5" layout="stack" center="true">
+        <IMAGE url="{ds1.data.file}"/>
+        <BUSY visible="{ds1.busy}" size="50" expand="false"/>        
+    </BOX>
+    <PAD top="10"/>
+    
 	<LINK onclick="fp1.start()">
-		<ICON icon="add_a_photo" visible="=!{fp1.busy}"/>
-	</LINK>         
+        <ICON icon="add_a_photo" visible="=!{fp1.busy}"/>
+    </LINK>     
 
 </FML>
 ```
