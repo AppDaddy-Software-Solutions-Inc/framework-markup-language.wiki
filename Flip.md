@@ -85,11 +85,11 @@ This example shows how to select an image from a filepicker, maintain the origin
     </LINK>     
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-transforms-example1.xml?title=Image&nbsp;Crop)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-transforms-example2.xml?title=Image&nbsp;Flip)
 
 ### Other Widgets You May Find Useful
+- [CROP](./Crop)
 - [GRAYSCALE](./Grayscale)  
-- [FLIP](./Flip)
 - [RESIZE](./Resize)
 - [CAMERA](./Camera)
 - [FILEPICKER](./FilePicker)
