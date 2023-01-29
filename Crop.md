@@ -15,7 +15,7 @@ The [`CROP`](./Crop) transform is used to crop a [`CAMERA`](./Camera), [`FILEPIC
 |----------|---------|---------|-------------|:---:|
 | id        | string  |        | Datasource id to allow binding | ✔ |
 | source    | string  |        | The field name of the image    | ✔ |
-| enabled   | bool    | true   | If false, the transform is not applied | ✔ |
+| enabled   | bool    | true   | If false, the transform is not applied |  |
 | x         | int     |   0    | The x offset from the top left corner of the source image   | |
 | y         | int     |   0    | The y offset from the top left corner of the source image   | |
 | width     | int     |        | The width in pixels to crop from the x,y offset |  ✔ |
