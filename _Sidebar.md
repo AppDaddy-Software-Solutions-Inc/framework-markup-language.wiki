@@ -122,6 +122,8 @@
   - **[FILTER](./Datasources#Filter)**
   - **[PIVOT](./Datasources#Pivot)**
   - **[SORT](./Datasources#Sort)**
+  - **[GRAYSCALE](./Datasources#GrayScale)**
+  - **[FLIP](./Datasources#Flip)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Development and Deployment
 - [Compiling a Custom Release](./Compile-your-own-version)
