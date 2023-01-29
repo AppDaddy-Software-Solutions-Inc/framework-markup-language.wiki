@@ -62,7 +62,7 @@ This example shows how to select an image from a filepicker, maintain the origin
     
 	<PAD top="10"/>
     
-    <!-- This is the transformed image -->
+    <!-- This is the transformed image flipped vertically -->
    <TEXT size="12" label="FLIPPED (vertically)"/>
    <BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
         <IMAGE url="{ds1.data.file}"/>
@@ -71,7 +71,7 @@ This example shows how to select an image from a filepicker, maintain the origin
     
     <PAD top="10"/>
     
-    <!-- This is the transformed image -->
+    <!-- This is the transformed image flipped horizonatally -->
     <TEXT size="12" label="FLIPPED (horizontally)"/>
     <BOX expand="false" width="200" border="all" pad="10" radius="5" layout="stack" center="true">
         <IMAGE url="{ds2.data.file}"/>
