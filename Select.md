@@ -23,12 +23,12 @@ Allows a user to select from a list of values, this list can be searchable with 
 
 #### Restrictions:
 - If populating the `SELECT` from a Datasource using `data=` ensure to have exactly one `OPTION` child with bindings matching the data.
-- If given a hard list of OPTIONS not from a datasource, ensure you have value="" set on the select to the starting value you prefer.
+
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id    | string   | null     | The id of the widget used for databinding. | |
-| value   | string   | null     | The value of the Select on startup. Must be set to an existing option when not populating options from a datasource. |
+| value   | string   | null     | The value of the Select on startup. |
 | defaultvalue   | string   | null     | The value of the SELECT if no value is entered upon posting. | |
 | data | string   | null     | The Datasource that populates the `OPTION` | |
 | width    | int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
