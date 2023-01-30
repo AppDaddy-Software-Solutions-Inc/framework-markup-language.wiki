@@ -1,4 +1,4 @@
-The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] and [`CLOCK.`] are used to access these bindings. 
+The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] [`STASH`] [`GLOBAL`] and [`CLOCK.`] are used to access these bindings. 
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -22,6 +22,8 @@ To access variables defined by the software.
 
 #### Restrictions:
 - `USER.` are custom mapped vars and can contain whatever the developer has specified. 
+- `GLOBAL.` are custom mapped widgets in the global.xml file in the root and can contain whatever the developer has specified. 
+- `STASH.` are custom mapped key value pairs set using the stash() event, and can contain whatever the developer has specified. 
 - `CLOCK.` only ticks if it is being listened for by a binding or other widget.
 
 ## SYSTEM Types
