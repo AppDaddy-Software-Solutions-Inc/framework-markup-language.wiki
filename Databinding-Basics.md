@@ -10,9 +10,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Referencing data can be as simple as {id.data.element} if the required data is at the specified `root` of your datatable. If an element is 3 levels deep in a tree from the root, the data can be bound to using {id.data.node.node.node}, with `node` being the element name of each xml node. We can use this dot notation to traverse nested data structures and retrieve the needed information, or simply narrow down the structure by specifying the `root` on the `DATA` widget, which can also be dot notation.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databindings can only be made within a scope, they will look up and down the widget tree for the nearest ancestor to bind to within their local FRAMEWORK. If they do not find something to bind to they will listen as long as they are alive for the ancestor with the correct id to exist.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databindings can only be made within a scope, they will look up and down the widget tree for the nearest ancestor to bind to within their local FRAMEWORK. If they do not find something to bind to they will listen as long as they are alive for the ancestor with the correct id to exist. To bind to another scope such as the SYSTEM, APP, GLOBAL, or CONFIG levels, you must prefix the binding with one of the Global Binding Prefixes or scoped widget ids. This is in the form of {SCOPE.id.attribute}.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding has a few restrictions on top of the scope. One of which is that ids must be unique within their defined scope in order to bind properly. This includes instantiated id's passed in using the `url` and `open()` event, as well as global variables set up using the `set('varname', 'true')` event. The second main restriction of databinding is that it can only listen for changes to attributes that are bindable. Almost all attributes are bindable, unless otherwise specified.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding has a few restrictions on top of the scope. One of which is that ids must be unique within their defined scope in order to bind properly. This includes instantiated id's passed in using the `url` and `open()` event, as well as global widgets set up using the GLOBAL.xml file. The second main restriction of databinding is that it can only listen for changes to attributes that are bindable. Almost all attributes are bindable, unless otherwise specified.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding mixed with a GET and an iterable WIDGET can also populate a widget, or reproduce multiple prototype WIDGETS from a set of data such as TABLE or LIST.
 
@@ -55,7 +55,7 @@ Two TEXT widgets reflecting their values.
 ```xml
 <FML>
     <BOX id="card1" width="600" height="300" elevation="10" padding="50" color="blue">
-       <BUTTON onclick="card1.set('green', 'color')">
+       <BUTTON onclick="card1.color.set('green')">
     </BOX>
 </FML>
 ```
