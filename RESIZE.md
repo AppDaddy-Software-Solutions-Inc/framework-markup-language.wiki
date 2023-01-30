@@ -14,7 +14,8 @@ The [`RESIZE`](./Resize) transform resizes a [`CAMERA`](./Camera), [`FILEPICKER`
 | Name     | Type    | Default | Description | Req |
 |----------|---------|---------|-------------|:---:|
 | id        | string  |        | Datasource id to allow binding | ✔ |
-| source    | string  |        | The field name of the image    | ✔ |
+| source    | string  |        | The field name of the image source. This can also be a bound {} value   | ✔ |
+| target    | string  |        | The field name of the image target. If omitted, it uses the source field (overwrite) |  |
 | enabled   | bool    | true   | If false, the transform is not applied |  |
 | width     | int     |        | The resized width in pixels |  ✔ |
 | height    | int     |        | The resized height in pixels|  ✔ |
