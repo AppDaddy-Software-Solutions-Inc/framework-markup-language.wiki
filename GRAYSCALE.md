@@ -14,7 +14,8 @@ The [`GRAYSCALE`](./Grayscale) transform converts a [`CAMERA`](./Camera), [`FILE
 | Name     | Type    | Default | Description | Req |
 |----------|---------|---------|-------------|:---:|
 | id        | string  |        | Datasource id to allow binding | ✔ |
-| source    | string  |        | The field name of the image    | ✔ |
+| source    | string  |        | The field name of the image source. This can also be a bound {} value   | ✔ |
+| target    | string  |        | The field name of the image target. If omitted, it uses the source field (overwrite) |  |
 | enabled   | bool    | true   | If false, the transform is not applied |  |
 
 ## Examples
