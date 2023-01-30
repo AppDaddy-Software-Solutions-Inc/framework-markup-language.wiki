@@ -26,7 +26,7 @@ You can further implement this traversal by using the indexed syntax denoted wit
 | STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
 | TEMPLATE | TEMPLATE refers to the outer most FML tags and it's attributes. | {TEMPLATE.version} | 
 | this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
-| GLOBAL | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. | {__globalbroker.data.element} |
+| GLOBAL | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. | {GLOBAL.id.attribute} |
 | \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** | {_passedid.value} or {_passedbroker.data.element} |
 
 
