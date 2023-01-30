@@ -8,7 +8,7 @@
 
 ## Syntax and Style
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding is denoted with `{id.attribute}`. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, `data` or `this` keyword, or [Global Binding Name](./Global-Bindings). Once bound, a binding will infer its own data type such as a string or int based on it's sources value.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding is denoted with `{id.attribute}`, or in the case of outer level bindings, `{SCOPE.id.attribute}`. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, `data` or `this` keyword, or [Global Binding Name](./Global-Bindings). Once bound, a binding will infer its own data type such as a string or int based on it's sources value, and can be checked and altered using events.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the binding is noted as simply `{id}`, the widgets `value` will always be the attribute bound to. If the binding contains the keyword `data` as the first or second term such as `{id.data.attribute}` or `{data.attribute}` (if within an internally scoped widget such as [`LIST`](./List)), the binding will always be referring to a [Datasource](./Datasource) or Data Widget's internal data. Data based widgets can be traversed throughout their tree structure by chaining elements together such as {id.data.element1.element2.element3}.
 
@@ -26,7 +26,7 @@ You can further implement this traversal by using the indexed syntax denoted wit
 | STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
 | TEMPLATE | TEMPLATE refers to the outer most FML tags and it's attributes. | {TEMPLATE.version} | 
 | this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
-| \~any globally declared id\~ | A developer can declare a VAR or Datasource globally. Therefore care must be taken NOT to use these id's anywhere within the app to avoid confusion. **It is recommended that global id's start with a double underscore.** | {__globalbroker.data.element} |
+| GLOBAL | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. | {__globalbroker.data.element} |
 | \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** | {_passedid.value} or {_passedbroker.data.element} |
 
 
@@ -47,9 +47,7 @@ You can further implement this traversal by using the indexed syntax denoted wit
 
 ## Global Binding and Declaration
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Global bindings can be created from a few instances. The first is from an existing table, such as `SYSTEM` or `USER` as discussed in [Global Bindings](./Global-Bindings). The second is through setting the attribute of a Datasource `global="true"`, and the third is calling a set('value', 'attribute', `global`) event, with the `global` parameter being true. 
-
-**Though not enforced, it is best practice that globally declared [vars](./Variable) or Datasources be named using the double underscore `__id` prefix as a best practice.**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Global widgets can be created using the GLOBAL.xml config file, and referenced with the prefix `GLOBAL.`. Other global bindings can also exist from preset names, such as `SYSTEM` or `USER` as discussed in [Global Bindings](./Global-Bindings). 
 
 ```xml
 ``` 
@@ -58,6 +56,8 @@ You can further implement this traversal by using the indexed syntax denoted wit
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Datasources can be created and bound to using the `data` keyword. If you are binding from within widgets that do not take in a data source to create elements such as SELECT, TABLE and LIST, no id. is required infront of the data keyword as the id. will automatically be that of the datasource and its index for the created OPTION, ITEM or CELL. In the case of binding to a datasource outside of these widgets, the id of the source will be required in the form of `{id.data.element}`.
 
 As noted in the Syntax section, Data can be both traversed by appending `.element` and bound to positionally if it is a repeating element using the index notation `:` after the data or element call. These can be mixed and matched to effectively bind to any element within a data structure such as `{id.data:2.element:3.subelement}`, with the initial traversal starting at the `root` element as specified on the datasources attribute.
+
+Datasources can be accessed and manipulated globally if declared withing GLOBAL.xml.
 
 ```xml
 ```
