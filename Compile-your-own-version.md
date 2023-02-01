@@ -11,7 +11,7 @@ This was done on Windows 11 running Ubuntu 20.04 through wsl2 with Flutter 3.3.1
 1. create a directory to download flutter or cd to one
 `mkdir -p $HOME/Downloads && cd "$_"`
 
-2. go to https://docs.flutter.dev/development/tools/sdk/releases?tab=linux and copy the link to the version you want then download with wget, example:
+2. to download the Flutter SDK go to https://docs.flutter.dev/development/tools/sdk/releases?tab=linux and copy the link to the version you want then download with wget, example:
 `wget https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.3.10-stable.tar.xz`
 
 3. create a directory for applications or cd to one
