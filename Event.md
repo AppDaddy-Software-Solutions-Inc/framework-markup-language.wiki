@@ -70,7 +70,7 @@ A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.
 ```xml
 <FML id="temp1">
 	<VAR id="test" value="3">
-	<BUTTON onclick="set('test', '4'); continue('error', 'Continue?', 'Did you want to test?');(close('temp1'))">
+	<BUTTON onclick="test.set(4);continue('error', 'Continue?', 'Did you want to test?');temp1.close('');'">
 </FML>
 ```
  
