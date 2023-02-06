@@ -45,11 +45,12 @@ Anywhere the user needs to choose a file.
 ## Data Point
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| file || The base64 string representing the file. | |
+| file || A pointer to the selected file. For performance reasons, file reads are deferred. File are read if they are refernced in an IMAGE url or when posted as part of the datasource body. Files in a datasource body are rendered as Base64 encoded DataUri's| |
 | name || The name of the image file specified by the device. | |
 | type || The mimeType of the file. | |
 | size || The size of the file. | |
 | extension || The extension type of the file. | |
+| text || The file text. use thios for displaying a file in an <INPUT/> or <TEXT/> widget display. | |
 
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
