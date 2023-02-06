@@ -45,12 +45,12 @@ Anywhere the user needs to choose a file.
 ## Data Point
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| file || A pointer to the selected file. For performance reasons, file reads are deferred. File are read if they are refernced in an IMAGE url or when posted as part of the datasource body. Files in a datasource body are rendered as Base64 encoded DataUri's| |
+| file || A pointer to the selected file. For performance reasons, file reads are deferred until the file contents are requested. This happens in the case where a selected image file is shown in an IMAGE widget, or when the file is uploaded as part of a [`DATASOURCE`](./Datasource) posting body. Files poinbters are rendered as Base64 encoded DataUri's| |
 | name || The name of the image file specified by the device. | |
 | type || The mimeType of the file. | |
 | size || The size of the file. | |
 | extension || The extension type of the file. | |
-| text || The file text. use thios for displaying a file in an <INPUT/> or <TEXT/> widget display. | |
+| text || The file text. Used when displaying a file in an [`TEXT`](./Text) or [`INPUT`](./Input) widget for example. | |
 
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
