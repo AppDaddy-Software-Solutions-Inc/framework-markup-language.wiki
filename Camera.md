@@ -95,7 +95,7 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 	<!--CAMERA-->
 	<COL halign="center">
 
-		<BUTTON onclick="c1.set(true,'visible');c1.stop();">
+		<BUTTON onclick="c1.start();">
 			<BOX expand="false" border="all" bordercolor="=!noe({c1.data.file}) ? green : 'red'" pad="20">
 				<ICON icon="camera" visible="=noe({c1.data.file})"/>
 				<IMAGE url="{c1.data.file}" visible="=!noe({c1.data.file})"/>
@@ -106,9 +106,9 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 	</COL>
 	<INPUT id="F20060" visible="false" post="true" value="={c1.data.file}"/>
         <!--CAMERA MUST be in the outer most level of the stack to appear full screen-->
-	<CAMERA id="c1" visible="false" onsuccess="c1.set(false, 'visible');c1.stop();" onfail="toast('Camera error, please retry')" enabled="{c1.visible}">
+	<CAMERA id="c1" visible="false" togglevisible="true" onsuccess="c1.stop();" onfail="toast('Camera error, please retry')">
 		<POS right="0">
-			<BUTTON onclick="c1.set(false, 'visible');c1.stop();">
+			<BUTTON onclick="c1.stop();">
 				<ICON icon="close" color="white"/>
 			</BUTTON>
 		</POS>
