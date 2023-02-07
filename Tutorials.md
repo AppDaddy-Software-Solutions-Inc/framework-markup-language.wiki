@@ -1,5 +1,16 @@
 ## Collection of Tutorials 
 
+For content, videos, questions, and more you can follow our social links:
+
+[Subscribe to us on YouTube](https://www.youtube.com/channel/UC96zHGCBQT_yklB1cKgR0qQ?sub_confirmation=1)
+
+[Follow us on Medium](https://medium.com/@TheOlajos)
+
+[Join Our Discord]()
+
+And don't forget to Star this GitHub repo!
+
+
 #### Wiki Tutorials
 - [GET Request from a Public API Service](./Tutorial---GET-Request-to-an-External-API-Service)
 
