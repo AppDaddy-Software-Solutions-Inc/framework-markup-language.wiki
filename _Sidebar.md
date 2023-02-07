@@ -29,6 +29,7 @@
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
+- [Style Guide](./Style-Guide)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
 ### Interactive Widgets
