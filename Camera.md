@@ -36,6 +36,7 @@ Any
 | onsuccess | string | n/a | [Event](./Event) string to execute on success | |
 | onfail | string | n/a | [Event](./Event) string to execute on fail | |
 | oninitialized | string | n/a | [Event](./Event) string to execute on initialization | |
+| togglevisible | bool | false | If the visibility is set when the start() stop() events are called. | |
 
 ## Data Point
 | Name            | Type   | Description |
