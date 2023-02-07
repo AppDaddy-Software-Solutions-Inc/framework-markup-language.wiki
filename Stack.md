@@ -31,6 +31,8 @@ To create a widget overlay layout design, see [examples](#examples) below.
 | visible   | bool     | true   | Setting the widgets visibility. |
 | width      | int / %  | 100% | The width of the stack. |
 | height       |  Int / % | 100% |  The height of the stack. |
+| expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| shrink          | bool    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
 
 
 ## Positioned

@@ -46,11 +46,12 @@ Anywhere the user needs to choose a file.
 ## Data Point
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| file || The base64 string representing the file. | |
+| file || A pointer to the selected file. For performance reasons, file reads are deferred until the file contents are requested. This happens in the case where a selected image file is shown in an IMAGE widget, or when the file is uploaded as part of a [`DATASOURCE`](./Datasources) posting body. Files poinbters are rendered as Base64 encoded DataUri's| |
 | name || The name of the image file specified by the device. | |
 | type || The mimeType of the file. | |
 | size || The size of the file. | |
 | extension || The extension type of the file. | |
+| text || The file text. Used when displaying a file in an [`TEXT`](./Text) or [`INPUT`](./Input) widget for example. | |
 
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |

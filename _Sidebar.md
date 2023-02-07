@@ -29,6 +29,7 @@
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
+- [Style Guide](./Style-Guide)
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
 ### Interactive Widgets
@@ -117,11 +118,18 @@
 - **[ZEBRA](./Zebra)**
 
 ### Data Manipulation
-- **[TRANSFORM](./Datasources#Transforms)**
-  - **[CALC](./Datasources#Calc)**
-  - **[FILTER](./Datasources#Filter)**
-  - **[PIVOT](./Datasources#Pivot)**
-  - **[SORT](./Datasources#Sort)**
+- **Data Transforms**
+  - **[CALC](./Calc)**
+  - **[DISTINCT](./Distinct)**
+  - **[EVAL](./Eval)**
+  - **[FILTER](./Filter)**
+  - **[PIVOT](./Pivot)**
+  - **[SORT](./Sort)**
+- **Image Transforms**
+  - **[CROP](./Crop)**
+  - **[FLIP](./Flip)**
+  - **[GRAYSCALE](./GrayScale)**
+  - **[RESIZE](./Resize)**
 
 # ![logo](https://fml.dev/assets/images/logo-25x25.png) Development and Deployment
 - [Compiling a Custom Release](./Compile-your-own-version)

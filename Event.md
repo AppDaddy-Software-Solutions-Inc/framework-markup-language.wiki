@@ -29,7 +29,7 @@ To manipulate custom behavior and data dynamically within the system.
 ## Event Types
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
-| &lt;id>.set(value, attribute)  | dynamic, attribute  | Sets the value of a widgets attribute, if blank it sets value=. | all |
+| &lt;id>.attribute.set(value)  | dynamic  | Sets the value of a widgets attribute, if no attribute is given it sets the value attribute. | all |
 | &lt;id>.save(complete)  | bool   | saves the form locally or to the api if possible. If no id is given, it will save the first form found walking up the widget tree.| 'id' |
 | &lt;id>.complete()  | string   | completes a form, table, list or grid.  If no id is given, it will complete() the first widget found walking up the widget tree. | n/a |
 | export('format', raw)  | string, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
@@ -70,7 +70,7 @@ A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.
 ```xml
 <FML id="temp1">
 	<VAR id="test" value="3">
-	<BUTTON onclick="set('test', '4'); continue('error', 'Continue?', 'Did you want to test?');(close('temp1'))">
+	<BUTTON onclick="test.set(4);continue('error', 'Continue?', 'Did you want to test?');temp1.close('');'">
 </FML>
 ```
  

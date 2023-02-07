@@ -35,6 +35,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 | halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
 | valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
 | expand        | bool | true | If true will size to parent on the horizontal axis, if false shrink to children |
+| shrink          | bool    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
 | wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
 
 ## Alignment Attributes
