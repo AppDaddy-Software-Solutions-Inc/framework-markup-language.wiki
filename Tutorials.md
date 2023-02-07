@@ -6,7 +6,7 @@ For content, videos, questions, and more you can follow our social links:
 
 [Follow us on Medium](https://medium.com/@TheOlajos)
 
-[Join Our Discord]()
+[Join Our Discord](https://discord.gg/NEXAXmNXTZ)
 
 And don't forget to Star this GitHub repo!
 
