@@ -2,7 +2,7 @@
 
 Welcome to the Flutter Markup Language style guide. This guide will help you make the best decisions when writing your code in FML. This is designed to be a general overview, and in depth examples of styling for things like databinding, evals, events, and more can be found in their respective wikis.
 
-##Widgets and Attributes
+## Widgets and Attributes
 
 When defining a widget as an element name, the widget element name should be written in `UPPERCASE`.
 ```xml
@@ -44,7 +44,7 @@ When defining an id for a widget, it is recommended to use `lowerCamelCase`
 <TEXT id="BODYTXT" />
 ```
 
-##Event Strings
+## Event Strings
 
 Events can either be called on specific id's, different scopes, specific attributes, or allowed to walk up the tree with no id. The syntax is:
 `event()`, `id.event()`, `id.attribute.event()` and can be appended with SCOPE if the id exists within a scope. 
@@ -57,7 +57,7 @@ Events should be written in lowercase(), with attributes that are Booleans writt
 <VAR id="var1" onchange="Alert('warning', 'This is an alert')"/>
 ```
 
-##Evaluations
+## Evaluations
 
 Evaluations are always denoted with `=`, and evaluation functions should be written in `lowercase`.
 ```xml
@@ -96,7 +96,7 @@ Ternary statements cannot mix return types, they must be an event, a string, a b
 <INPUT value="Hello" color="=noe({this})?'green':this.color.set('blue')"/>
 ```
 
-##Databinding Style
+## Databinding Style
 
 When defining Databindings, the general syntax is `{SCOPE.id.attribute}`.
 
@@ -125,7 +125,7 @@ The case of the binding should match that of the widgets case.
 <TEXT value="{BodyVar}"/>
 ```
 
-##Binding to returned Data
+## Binding to returned Data
 
 When binding to data, the element you are binding to should match the case of the returned document.
 ```xml
