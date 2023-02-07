@@ -7,6 +7,7 @@ The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native 
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
+- [Attributes](#attributes)
 - [Data Point](#data-point)
 - [Attributes (Data Specific)](#attributes-data-specific)
 - [Methods (Data Specific)](#methods-data-specific)
@@ -26,10 +27,10 @@ Anywhere the user needs to choose a file.
 - For selecting and including files that can be any format, including images.
 
 #### Restrictions:
-- You should never use an `evaluation` or `event` the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
+- You should never use an `evaluation` or `event` on the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
 - In order to include the file in a [`FORM`](./Form), a hidden [`INPUT`](./Input) bound to the [`FILEPICKER`](./Filepicker) value should be used.
 
-##Attributes
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding. |
