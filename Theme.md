@@ -93,7 +93,7 @@ brightness| "light" / "dark"
                   <PADDING all="4">
                       <ICON id="brightness-icon" icon="brightness_6" size="28" color="={brightness} == 'light' ? 'amber' : 'bluegrey'"/>
                   </PADDING>
-                  <LINK onclick="{brightness} == 'light' ? set('brightness', 'dark');animate('switch'); : set('brightness', 'light');animate('switch');">
+                  <LINK onclick="{brightness} == 'light' ? brightness.set('dark');animate('switch'); : brightness.set('light');animate('switch');">
                       <BOX width="50" height="24" layout="stack" center="true">
                           <POSITIONED left="0">
                               <BOX width="50" height="20" radius="99" color="={brightness} == 'light' ? 'yellow' : '{THEME.surfacevariant}'"/>
@@ -118,7 +118,7 @@ brightness| "light" / "dark"
                   <LIST data="COLORS">
                       <ITEM>
                           <PADDING all="1">
-                              <BUTTON type="={selectedcolor} == {data.color} ? 'elevated' : 'outlined'" onclick="set('selectedcolor', {data.color})" height="26">
+                              <BUTTON type="={selectedcolor} == {data.color} ? 'elevated' : 'outlined'" onclick="selectedcolor.set({data.color})" height="26">
                                   <BOX width="110" height="26" layout="row" valign="center" halign="between">
                                       <BOX color="{data.color}" height="20" width="32" radius="24" />
                                       <TEXT value="{data.color}" color="={selectedcolor} == {data.color} ? {brightness} == 'light' ? 'white' : 'black' : ''" />
@@ -140,7 +140,7 @@ brightness| "light" / "dark"
                   </SELECT>
                   <INPUT id="icolor" hint="color" value="#000FFF" />
                   <THEME primary="{icolor}">
-                      <BUTTON type="elevated" onclick="{ibrightness} == 'light' || {ibrightness} == 'dark' ? set('selectedcolor', {icolor});set('brightness', {ibrightness}); : toast('brightness must be light or dark');" label="call theme('{ibrightness}','{icolor}')"/>
+                      <BUTTON type="elevated" onclick="{ibrightness} == 'light' || {ibrightness} == 'dark' ? selectedcolor.set({icolor});brightness.set({ibrightness}); : toast('brightness must be light or dark');" label="call theme('{ibrightness}','{icolor}')"/>
                   </THEME>
 
               </BOX>

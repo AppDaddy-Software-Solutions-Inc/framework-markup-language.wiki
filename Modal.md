@@ -43,7 +43,7 @@ So weighing the options:
         <BOX color="#F0F0F0" width="370" height="120" center="true" radius="8">
             <PADDING all="10" halign="end" valign="center" >
                 <BUTTON id="policybtn" visible="true" label="Please view and accept our policy to submit" onclick="m1.open()"/>
-                <BUTTON id="submitbtn" enabled="false" label="Submit" onclick="toast('submitted');policybtn.set(true, visible);submitbtn.set(false, enabled);"/>
+                <BUTTON id="submitbtn" enabled="false" label="Submit" onclick="toast('submitted');policybtn.visible.set(true);submitbtn.enabled.set(false);"/>
             </PADDING>
         </BOX>
     </CENTER>
@@ -53,7 +53,7 @@ So weighing the options:
             <TEXT id="policy">Some Policy</TEXT>
             <ROW halign="around">
                 <BUTTON label="Cancel" onclick="m1.close()"/>
-                <BUTTON label="Agree" onclick="m1.close();policybtn.set(false, visible);submitbtn.set(true, enabled);"/>
+                <BUTTON label="Agree" onclick="m1.close();policybtn.visible.set(false);submitbtn.enabled.set(true);"/>
             </ROW>
         </BOX>
     </MODAL>
