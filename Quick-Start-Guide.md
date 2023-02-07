@@ -5,9 +5,9 @@ We will walk through the backend configuration required for an app and the steps
 
 If you want a quick way to get up and running without your own dns and file server, you can check out some of our quickstart guides and videos:
 
-> [LAN Cross-Platform Application in under 10 Minutes Using XAMPP and Flutter Markup Language.](./XAMPP-and-FML-Quickstart-Guide)
+> [LAN Cross-Platform Application in under 10 Minutes Using XAMPP and Flutter Markup Language.](https://medium.com/@TheOlajos/lan-cross-platform-application-using-xampp-and-flutter-markup-language-in-under-10-minutes-1b5151cc7525)
 
-> [Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language.](./NGROK-and-FML-Quickstart-Guide)
+> [Online Cross Platform Application in Under 10 Minutes Using ngrok and Flutter Markup Language.](https://medium.com/@TheOlajos/online-cross-platform-application-in-under-10-minutes-using-ngrok-and-flutter-markup-language-afb3fdee70cb)
 
 ### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
