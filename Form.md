@@ -44,6 +44,15 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 |-----------------|--------|---------|-------------|:--------:|
 | dirty  | bool   | false   | If the form is marked as dirty by its fields. Can be set and observed manually by using {id.dirty}.  | . |
 
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| save()          |        | Saves the form to the local hive for later processing. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.save() | |
+| complete()      |        | Completes the form and fires ll poost brokers to submit the infomation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.complete() | |
+| clear()      |        | Clears all input fields in the form. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| validate()      |        | Validates the form. Stops the event stream if validatiuon fails. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.validate() | |
+
+
 ## Examples
 
 
