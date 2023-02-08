@@ -42,7 +42,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
 | autoplay | bool  | false  | Start animation on page load | |
 
-## Methods (Data Specific)
+## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | start()         |        | Starts the an animation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
