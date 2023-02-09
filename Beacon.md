@@ -10,7 +10,7 @@ The [`BEACON`](./BEACON) widget is used to read and display beacon data on any B
 
 #### Restrictions: 
 
- - BEACON can only be enabled on devices capable of Bluetooth LE.
+ - BEACON detection can only be used on devices capable of Bluetooth LE.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
