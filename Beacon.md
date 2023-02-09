@@ -58,11 +58,8 @@ The [`BEACON`](./BEACON) widget is used to read and display beacon data on any B
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || If `method` = "read" (default), the NCF starts listening for NCF taps. If `method` = "write", the NCF starts the write operation using the NCF `body`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| read() || If `method` = "read" (default), the NCF starts listening for NCF taps. If `method` = "write", this operation is ignored. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.read()  | |
-| write(message) | string | If `method` = "write", the `message` passed is written to the tag. If the message is null, the NFC `body` is used. If `method` = "read", this operation is ignored. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.write('some text to write')  | |
-| stop()  || If `method` = "read" (default), the NCF stops listening for NCF taps. If `method` = "write", the NCF cancels the write operation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the `data` bindable. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| start() || Starts listening for beacons that are withing range and meet the specified minor, major and distance criteria (if specified). Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start()| |
+| stop()  || Starts listening for beacons. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
 
 ## Examples
 
