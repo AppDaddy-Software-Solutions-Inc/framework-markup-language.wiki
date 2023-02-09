@@ -5,7 +5,7 @@ The [`BEACON`](./BEACON) datasource widget is used to listen for IBeacon and Alt
 The [`BEACON`](./BEACON) widget is used to read and display beacon data on any Bluetooth enabled device.
 
 #### Ideals:
- - [`BEACON`](./BEACON) detection can be restricted to only include those beacons matcghing the specified minor or major numbers or by the distance fields. Beacons beyond the speicfied distance are ignored.
+ - [`BEACON`](./BEACON) detection can be restricted major, minor and/or distance. 
  - [`BEACON`](./BEACON)s detected are ordered based on their proximity. Beacons which are closest to you appear first in the list. Distance is a rough approximation and is calculated using the **rssi** signal strength and the published **power** setting. 
 
 #### Restrictions: 
