@@ -6,7 +6,7 @@ The [`BEACON`](./BEACON) widget is used to read and display beacon data on any B
 
 #### Ideals:
  - [`BEACON`](./BEACON) detection can be restricted to only include those beacons matcghing the specified minor or major numbers or by the distance fields. Beacons beyond the speicfied distance are ignored.
- - [`BEACON`]'s(./BEACON) detected on each subsequent scan are order nearset-to-furthest based on their calulauted distance reslative to thero signal strength. The closes beacon will always be first in the **data** list bindable.
+ - [`BEACON`](./BEACON)s detected are ordered based on their proximity. Beacons which are closest to you appear first in the list. Distance is a rough approximation and is calculated using the **rssi** signal strength and the published **power** setting. 
 
 #### Restrictions: 
 
