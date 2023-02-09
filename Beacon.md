@@ -1,8 +1,8 @@
 ## Overview  <!-- omit in toc -->
-The [`BEACON`](./BEACON) Datasource is used to listen for IBeacon and AltBeacon signals.
+The [`BEACON`](./BEACON) datasource widget is used to listen for IBeacon and AltBeacon signals.
 
 ## Usage
-The [`BEACON`](./BEACON) is used to read and display beacon data on any Bluetooth enabled device.
+The [`BEACON`](./BEACON) widget is used to read and display beacon data on any Bluetooth enabled device.
 
 #### Ideals:
  - [`BEACON`](./BEACON) detection can be restricted to only include those beacons matcghing the specified minor or major numbers or by the distance fields. Beacons beyond the speicfied distance are ignored.
