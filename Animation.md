@@ -42,7 +42,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
 | autoplay | bool  | false  | Start animation on page load | |
 | axis     | string (horizontal, vertical)  | horizontal  | for `flip` animations, the axis to flip | |
-| anchor   | string(rightTop, rightCenter, rightBottom, rightTop, centerTop, center, centerBottom, , leftTop, leftCenter, leftBottom)  | center  | for `flip` animations, the anchor point of the flip | |
+| anchor   | string(topLeft, centerLeft, bottomLeft, topCenter, center, bottomCenter, topRight, centerRight, bottomRight) | center | for `flip` animations, the anchor point of the flip | |
 
 ## Methods
 | Name            | Type   | Description |
