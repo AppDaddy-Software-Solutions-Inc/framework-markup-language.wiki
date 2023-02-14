@@ -41,6 +41,8 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 | transition | string  | linear  | The animation transition curve | |
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
 | autoplay | bool  | false  | Start animation on page load | |
+| axis     | string (horizontal, vertical)  | horizontal  | for `flip` animations, the axis to flip | |
+| anchor   | string(rightTop, rightCenter, rightBottom, rightTop, centerTop, center, centerBottom, , leftTop, leftCenter, leftBottom)  | center  | for `flip` animations, the anchor point of the flip | |
 
 ## Methods
 | Name            | Type   | Description |
@@ -51,6 +53,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 ### Transition Types
 `rotate`
 `fade`
+`flip`
 `scale`
 `slide`
 
