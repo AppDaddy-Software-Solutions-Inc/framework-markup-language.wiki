@@ -26,12 +26,14 @@ The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Stream
 ## MQTT Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string | null   | The id of the widget used for data binding. |
-| enabled         | bool   | true   | broker is enabled |
+| id              | string       | null     | The id of the widget used for databinding. | ✔ |
 | subscriptions   | string, string, ... | null | A comma seperated list of subscription names to connect to |✔ |
 | username        | string | null | Username credentials to use for connection |
 | password        | string | null | Password credentials to use for connection |
-
+| autoexecute     | bool         | true     |   If the widget will fire when the template is first opened or on url change |
+| status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
+| statusmessage   | string | null    | Returns a status message (usually from the response on an exception ). |
+| statuscode      | string | null    | Returns the http status code. |
 
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
