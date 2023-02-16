@@ -46,6 +46,9 @@ The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Stream
 |-----------------|--------|---------|-------------|:--------:|
 | onmessage       | string | null  | The string of events the broker will execute on each and every message received |
 | onsuccess       | string | null  | The string of events the broker will execute when the connection is closed. |
+| onconnected     | string | null  | The string of events the broker will execute when the connection is successfully opened |
+| ondisconnected  | string | null  | The string of events the broker will execute when the connection is successfully closed |
+| onerror         | string | null  | The string of events the broker will execute when a connection error is detected |
 
 ## Examples
 ```xml
