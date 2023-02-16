@@ -41,6 +41,12 @@ The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Stream
 | remove(index) | int | Removes the last item from `data` or from position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.remove(index) | |
 | reverse() |  | Reverses `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.reverse() | |
 
+## Events :: [datasource](./Datasources#Events)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| onmessage       | string | null  | The string of events the broker will execute on each and every message received |
+| onsuccess       | string | null  | The string of events the broker will execute when the connection is closed. |
+
 ## Examples
 ```xml
 <MQTT id="DB1" method="read" url=":61614/chat" type="append"/> <!--This is a subscription listening to the chat topic-->
