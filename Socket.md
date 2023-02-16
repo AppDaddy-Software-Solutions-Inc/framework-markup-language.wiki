@@ -73,6 +73,9 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 | onmessage       | string | null  | The string of events the broker will execute on each and every message received |
 | onsuccess       | string | null  | The string of events the broker will execute when the socket is closed and the close code is 1000. |
 | onfail          | string | null  | The string of events the broker will execute when the socket is closed and the close code is not 1000.  |
+| onconnected     | string | null  | The string of events the broker will execute when the connection is successfully opened |
+| ondisconnected  | string | null  | The string of events the broker will execute when the connection is successfully closed |
+| onerror         | string | null  | The string of events the broker will execute when a connection error is detected |
 
 
 ## Headers
