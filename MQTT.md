@@ -28,7 +28,7 @@ The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Stream
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the widget used for data binding. |
 | enabled         | bool   | true   | broker is enabled |
-| subscriptions   | string, string, ... | null | A comma seperated list of subscription names to connect to |
+| subscriptions   | string, string, ... | null | A comma seperated list of subscription names to connect to |✔ |
 | username        | string | null | Username credentials to use for connection |
 | password        | string | null | Password credentials to use for connection |
 
