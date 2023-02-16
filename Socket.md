@@ -70,8 +70,9 @@ The [`SOCKET`](./Socket) datasource is used to open a websocket within the appli
 ## Events :: [datasource](./Datasources#Events)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| onsuccess       | string | null  |  The string of events the broker will execute upon a successful query.  |
-| onfail          | string | null  |   The string of events the broker will execute upon a failed query.  |
+| onmessage       | string | null  | The string of events the broker will execute on each and every message received |
+| onsuccess       | string | null  | The string of events the broker will execute when the socket is closed and the close code is 1000. |
+| onfail          | string | null  | The string of events the broker will execute when the socket is closed and the close code is not 1000.  |
 
 
 ## Headers
