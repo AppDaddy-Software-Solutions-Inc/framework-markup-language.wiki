@@ -23,6 +23,16 @@ The [`MQTT`] Datasource is used to listen to, read, and write to ActiveMQ Stream
  - A user must be connected to the network to be subscribed.
 - Body and Topic are the only automatically added bindables.
 
+## MQTT Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| id              | string | null   | The id of the widget used for data binding. |
+| enabled         | bool   | true   | broker is enabled |
+| subscriptions   | string, string, ... | null | A comma seperated list of subscription names to connect to |
+| username        | string | null | Username credentials to use for connection |
+| password        | string | null | Password credentials to use for connection |
+
+
 ## Attributes (Data Specific)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
