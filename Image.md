@@ -45,7 +45,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-example1.xml?title=Image&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=image-example1.xml&amp;title=Image&nbsp;Example1)
 
 ![Image w/ Text](https://fml.dev/assets/images/docs/image.png)
 
@@ -75,7 +75,7 @@ Graphic result of different `fit` attribute values
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/image-example2.xml?title=Image&nbsp;Example2)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=image-example2.xml&amp;title=Image&nbsp;Example2)
 
 ![Image Rotation](https://fml.dev/assets/images/docs/image-rotate.gif)
 

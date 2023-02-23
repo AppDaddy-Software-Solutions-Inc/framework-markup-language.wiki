@@ -113,7 +113,7 @@ A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchab
 ![Example](https://fml.dev/assets/images/docs/select.png)
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/select-example1.xml?title=Select&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=select-example1.xml&amp;title=Select&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)

@@ -144,4 +144,4 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 ![Image Example of SPAN](https://fml.dev/assets/images/docs/SPAN-figa.png)
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/text-example1.xml?title=Text&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=text-example1.xml&amp;title=Text&nbsp;Example1)

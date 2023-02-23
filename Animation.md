@@ -170,7 +170,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
     </SCROLLER>
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/animation-example1.xml?title=Animation&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=animation-example1.xml&amp;title=Animation&nbsp;Example1)
 
 ![Animation](https://fml.dev/assets/images/docs/animation.gif)
 

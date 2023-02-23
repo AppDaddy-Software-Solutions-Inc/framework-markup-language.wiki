@@ -89,7 +89,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ---
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/button-example1.xml?title=Button&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=button-example1.xml&amp;title=Button&nbsp;Example1)
 
 ### Other Links You May Find Useful:
 - [Event](./Event)

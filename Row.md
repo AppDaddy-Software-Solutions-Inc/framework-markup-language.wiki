@@ -114,7 +114,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 <!-- ![Wrapping Row](https://fml.dev/assets/images/docs/row-wrap.png) -->
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/row-example1.xml?title=Row&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=row-example1.xml&amp;title=Row&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)

@@ -57,7 +57,7 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 ### Scribble Signature
 ![Scribble Signature](https://fml.dev/assets/images/docs/scribble.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/scribble-example1.xml?title=Scribble&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=scribble-example1.xml&amp;title=Scribble&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)

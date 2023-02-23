@@ -56,7 +56,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/menu-example1.xml?title=Menu&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=menu-example1.xml&amp;title=Menu&nbsp;Example1)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)

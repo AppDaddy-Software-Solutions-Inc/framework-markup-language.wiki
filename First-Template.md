@@ -244,7 +244,7 @@ And now for some final styling to match the colors. In a full app we would use t
 
 There we have it! There is some fine tuning that can be done to get the layout pixel perfect in comparison to the flutter version, yet we see the quick and simple ability to estimate and choose everything on the fly using [FML](https://fml.dev/).
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/assets/templates/examples/counter-app.xml?title=Counter&nbsp;App&nbsp;in&nbsp;FML)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=counter-app.xml&amp;title=Counter&nbsp;App&nbsp;in&nbsp;FML)
 
 <br/>
 <br/>
