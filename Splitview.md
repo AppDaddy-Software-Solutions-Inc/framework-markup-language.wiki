@@ -191,7 +191,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 ![Splitview Treeview/Tabview Example](https://fml.dev/assets/images/docs/splitview-tabview.png)
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=splitview-example1.xml&amp;title=Splitview&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/splitview-example1.xml&amp;title=Splitview&nbsp;Example1)
 ## Other Widgets You May Find Useful:
 - [`TREEVIEW`](./Treeview)
 - [`TABVIEW`](./Tabview)

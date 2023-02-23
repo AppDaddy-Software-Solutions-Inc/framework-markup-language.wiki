@@ -49,7 +49,7 @@ The [`MARKER`](./Marker) widget is an input widget for [`MAP`](./Map) that conta
 </MAP>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=map-example1.xml&amp;title=Map&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/map-example1.xml&amp;title=Map&nbsp;Example1)
 
 
 ## Other Widgets You May Find Useful:

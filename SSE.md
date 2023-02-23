@@ -104,7 +104,7 @@ This example demonstrates how to omit all headers.
 <SSE id="sse1" autoexecute="true" url="https://sse.dev/test" messagetypes="put,post,message"/>
 <TEXT label="=todate({sse1.data.now})"/>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=sse-example1.xml&amp;title=Server&nbsp;Side&nbsp;Events&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/sse-example1.xml&amp;title=Server&nbsp;Side&nbsp;Events&nbsp;Example1)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)

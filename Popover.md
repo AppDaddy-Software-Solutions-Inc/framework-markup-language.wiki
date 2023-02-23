@@ -73,7 +73,7 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 Using a popover to allow for multiple similar options 
 ![POPOVER](https://fml.dev/assets/images/docs/popover.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=popover-example1.xml&amp;title=Popover&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/popover-example1.xml&amp;title=Popover&nbsp;Example1)
 
 ### Other Widgets You May Find Useful
 - [`BUTTON`](./Button) 

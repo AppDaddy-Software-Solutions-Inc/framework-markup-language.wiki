@@ -81,7 +81,7 @@ Full Example
 
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=image-transforms-example4.xml&amp;title=Image&nbsp;Resize)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-transforms-example4.xml&amp;title=Image&nbsp;Resize)
 
 ### Other Widgets You May Find Useful
 - [CROP](./Crop)

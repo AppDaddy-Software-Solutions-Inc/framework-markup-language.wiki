@@ -106,7 +106,7 @@ A `RADIO` populated by a [`DATA`](./Datasources#Data) Datasource
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=radio-example1.xml&amp;title=Radio&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/radio-example1.xml&amp;title=Radio&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [Checkbox](./Checkbox)

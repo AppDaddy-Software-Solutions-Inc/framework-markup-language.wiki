@@ -62,4 +62,4 @@ So weighing the options:
 ![Modal](https://fml.dev/assets/images/docs/modal.gif)
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=modal-example1.xml&amp;title=Modal&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/modal-example1.xml&amp;title=Modal&nbsp;Example1)

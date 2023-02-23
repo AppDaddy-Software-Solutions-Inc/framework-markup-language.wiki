@@ -64,7 +64,7 @@ An XML example of a [`INCLUDE`](./Include) being used to include color bindings.
 ###### (*img. a*)
 ![INCLUDE Example](https://fml.dev/assets/images/docs/include.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=include-example1.xml&amp;title=Include&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/include-example1.xml&amp;title=Include&nbsp;Example1)
 
 ###### (*fig. b*)
 An XML example of a [`INCLUDE`](./Include) being used to include a visual footer.

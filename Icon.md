@@ -50,7 +50,7 @@ An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).
 ###### (*img. a*)
 ![Icon Example](https://fml.dev/assets/images/docs/ICON-figa.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=icon-example1.xml&amp;title=Icon&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/icon-example1.xml&amp;title=Icon&nbsp;Example1)
 ## Other Widgets You May Find Useful:
 - [`BUTTON`](./Button)
 - [`TOOLTIP`](./Tooltip)

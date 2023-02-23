@@ -64,7 +64,7 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=column-example1.xml&amp;title=Column&nbsp;Example1)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/column-example1.xml&amp;title=Column&nbsp;Example1)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
