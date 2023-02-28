@@ -30,7 +30,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string  | null   | The id used for databinding | |
-| direction       | string (vertical | horizontal)  | horizontal  | The spliview orientation (top/bottom or left/right) | |
+| direction       | string (vertical, horizontal)  | horizontal  | The spliview orientation (top/bottom or left/right) | |
 | width           | double  | null   | The initial left pane size when direction is "horizontal". Overrides ratio. Can be a percentage (ex. 25%) | |
 | height          | double  | null   | The initial top pane size when direction is "vertical". Overrides ratio. Can be a percentage (ex. 25%) | |
 | ratio           | double (0.0 - 1.0)  | 0.5    | The initial percentage size of top/left view realive to the bottom/right view | |
