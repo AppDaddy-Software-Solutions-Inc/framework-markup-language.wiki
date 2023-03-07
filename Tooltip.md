@@ -36,7 +36,7 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | modal           | boolean | false | If the tooltip should display as a modal window with a background mask |
 | timeout         | int     | 0 | The timeout in milliseconds before the modal automatically closes |
 | distance        | int     | 10 | The distance the tooltip is from the target |
-| openMethod      | string  | tap (mouse), longpress (no mouse) | The preferred method of oepning/closing the tooltip. Values are `hover`, `tap`, `longpress` and `manual` |
+| openMethod      | string  | tap (mouse), longpress (no mouse) | The preferred method of opening/closing the tooltip. Values are `hover`, `tap`, `longpress` and `manual` |
 
 ## Methods
 | Name            | Type   | Description |
