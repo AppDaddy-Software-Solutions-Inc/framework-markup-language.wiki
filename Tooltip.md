@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TOOLTIP`](./Tooltip) wraps widget(s) and creates a mouseover area around it. This area when hovered brings up a `TOOLTIP` box that is configurable with text.
+The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area around it. The `TOOLTIP` can contain other widgets and is displayed based on the `openMethod` property specified.
 
 #### Table of Contents
 
@@ -16,21 +16,22 @@ The [`TOOLTIP`](./Tooltip) wraps widget(s) and creates a mouseover area around i
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
-- To display text based information about an element when tapped or hovered over.
+- To display information about an element. Can be trigger by hover (default on mouse attached devices, on tap, on longpress (default on mobile) or manually using Open() and close() methods.
 
 #### Ideals:
-- When a small amount of extra text information can aide the user.
+- When additinal information is required
 - Tooltip is not as commonly used on mobile devices.
 
 #### Restrictions:
-- `TOOLTIP` cannot take anything other than a short string. 
-- Consider using [`MODAL`] or an `alert()`/`continue()` event to display more complex/important information.
+- `TOOLTIP` has been revised to V2 which allows for widget content. Tooltip V1 is still supported and used when the tooltip has a "label" attribute.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
-| label | string     | null   | The text displayed in the tooltip. |
+| id              | string | null    | The id of the widget used for databinding. |
+| label           | string | null    | The text displayed in the tooltip.         |
+
+![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
 
 ## Examples
 
