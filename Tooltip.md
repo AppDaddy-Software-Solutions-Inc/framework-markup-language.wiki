@@ -31,6 +31,8 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | id              | string | null    | The id of the widget used for databinding. |
 | label           | string | null    | The text displayed in the tooltip.         |
 
+###### (*img. a*)
+![Tooltip Placement]
 ![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
 
 ## Examples
@@ -55,10 +57,6 @@ A [`TOOLTIP`] around an [`ICON`].
 	</CENTER>
 </FML>
 ```
-
-###### (*img. a*)
-![Tooltip Example](https://fml.dev/assets/images/docs/tooltip.png)
-
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/tooltip-example1.xml&amp;title=Tooltip&nbsp;Example1)
 
