@@ -38,6 +38,12 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | distance        | int     | 10 | The distance the tooltip is from the target |
 | openMethod      | string  | tap (mouse), longpress (no mouse) | The preferred method of oepning/closing the tooltip. Values are `hover`, `tap`, `longpress` and `manual` |
 
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| open()          |        | Opens the tooltip. Invoked in using &lt;id>.open() | |
+| close()         |        | Closes the tooltip. Invoked in using &lt;id>.close() | |
+
 ###### (*Preferred Placement*)
 ![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
 
