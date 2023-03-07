@@ -44,7 +44,7 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | open()          |        | Opens the tooltip. Invoked in using &lt;id>.open() | |
 | close()         |        | Closes the tooltip. Invoked in using &lt;id>.close() | |
 
-## Tooltip Position `position`
+## Tooltip Position
 ![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
 
 ## Examples
