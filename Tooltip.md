@@ -29,7 +29,14 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null    | The id of the widget used for databinding. |
-| label           | string | null    | The text displayed in the tooltip.         |
+| color           | string | null    | The color of the tooltip background        |
+| padding, pad    | int    | 14      | The padding between the tooltip background edges and the content |
+| radius          | int    | 8       | The background corner rounding radius |
+| position        | string | rightCenter | The prefrred position of the tooltip. See below |
+| modal           | boolean | false | If the tooltip should display as a modal window with a background mask |
+| timeout         | int     | 0 | The timeout in milliseconds before the modal automatically closes |
+| distance        | int     | 10 | The distance the tooltip is from the target |
+| openMethod      | string  | tap (mouse), longpress (no mouse) | The preferred method of oepning/closing the tooltip. Values are `hover`, `tap`, `longpress` and `manual` |
 
 ###### (*Preferred Placement*)
 ![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
@@ -41,9 +48,9 @@ A [`TOOLTIP`] around an [`ICON`].
 ```xml
 <FML>
 	<CENTER>
-		<COLUMN>
+		<COLUMN expand="false">
 			<ICON icon="mood" color="yellow">
-				<TIP id="tip" pad="15" position="topcenter">	
+				<TIP id="tip" pad="15" position="leftend" distance="20">	
 					<COLUMN expand="false">
 						<ICON icon="close" color="yellow"/>
 						<TEXT value="hello world" size="18"/>
@@ -58,7 +65,4 @@ A [`TOOLTIP`] around an [`ICON`].
 ```
 
 ![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/tooltip-example1.xml&amp;title=Tooltip&nbsp;Example1)
-
-## Other Widgets You May Find Useful:
-- [`ICON`](./Icon)
 
