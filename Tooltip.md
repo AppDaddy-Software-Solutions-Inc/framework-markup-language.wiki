@@ -39,13 +39,23 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 A [`TOOLTIP`] around an [`ICON`].   
 ```xml
 <FML>
-    <CENTER>
-        <TEXT size="18" bold="true">Mouse Over or Tap me</TEXT>
-        <PAD all="10" />
-        <TOOLTIP label="Hello World">
-            <ICON icon="mood" size="50" color="amber"/>
-        </TOOLTIP>
-    </CENTER>
+        <CENTER>
+	<COLUMN>
+		<ICON icon="mood" color="red">
+			<TIP id="tip" pad="15" openMethod="yellow">	
+				<COLUMN expand="false">
+					<ICON icon="close" color="yellow"/>
+					<ICON icon="close" color="green"/>
+					<ICON icon="close" color="red"/>
+					<ICON icon="close" color="blue"/>
+					<TEXT value="hello world" size="18"/>
+				</COLUMN>
+			</TIP>
+		</ICON>
+		<BUTTON onclick="tip.open()"><TEXT value="OPEN"/></BUTTON>
+		<BUTTON onclick="tip.close()"><TEXT value="CLOSE"/></BUTTON>
+	</COLUMN>
+        </CENTER>
 </FML>
 
 ```
