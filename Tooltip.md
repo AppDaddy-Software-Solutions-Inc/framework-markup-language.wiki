@@ -31,8 +31,7 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | id              | string | null    | The id of the widget used for databinding. |
 | label           | string | null    | The text displayed in the tooltip.         |
 
-###### (*img. a*)
-![Tooltip Placement]
+###### (*Preferred Placement*)
 ![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
 
 ## Examples
