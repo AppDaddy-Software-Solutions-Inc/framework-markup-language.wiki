@@ -50,7 +50,7 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 ## Examples
 
 ###### (*fig. a*)
-A [`TOOLTIP`] around an [`ICON`].   
+A [`TOOLTIP`] within an [`ICON`].   
 ```xml
 <FML>
 	<CENTER>
