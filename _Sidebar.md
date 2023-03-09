@@ -5,15 +5,15 @@
 - [Interactive Widget Examples + FMLPad](https://pad.fml.dev/)
 - [Tutorials](./Tutorials)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Basics
+# ![logo](https://fml.dev/assets/images/logo-25x25.png) Using FML
+### Basics
 - [Quick Start Guide](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 - [Your First Template](./First-Template)
 
-
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Setup & Services
+### Setup & Services
 - [Navigation](./Navigation)
 - [Authentication](./Authentication)
 - [Server Configuration](./Backend-server-configuration)
@@ -22,8 +22,7 @@
 - [Janitor Service](./Janitor)
 - [Mirror Service](./Mirror)
 
-
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Scripting & Syntax
+### Scripting & Syntax
 - [Databinding](./Databinding)
 - [Global Bindings](./Global-Bindings)
 - [Events](./Event)
