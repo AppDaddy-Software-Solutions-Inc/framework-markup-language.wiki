@@ -46,10 +46,8 @@
 - **[SELECT](./Select)**
 - **[SWITCH](./Switch)**
 - **[SLIDER](./Slider)**
-- **[TOOLTIP](./Tooltip)**
 
 ### Display Widgets
-- **[ANIMATION](./Animation)**
 - **[BUSY](./Busy)**
 - **[HTML](./HTML)**
 - **[ICON](./Icon)**
@@ -74,6 +72,20 @@
 - **[STACK](./Stack)**
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
+
+### Widget Extensions
+#### Animation
+- **[ANIMATE](./Animation)**
+- **[FADE](./Animation)**
+- **[FLIP](./Animation)**
+- **[ROTATE](./Animation)**
+- **[SCALE](./Animation)**
+- **[SIZE](./Animation)**
+- **[SLIDE](./Animation)**
+- **[TRANSFORM](./Animation)**
+- **[TWEEN](./Animation)**
+#### Tooltip
+- **[TOOLTIP](./Tooltip)**
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
