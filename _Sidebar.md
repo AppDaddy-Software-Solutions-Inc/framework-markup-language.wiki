@@ -73,16 +73,17 @@
 - **[TREEVIEW](./Treeview)**
 
 ### Widget Extensions
+- **[Overview](./Widget-Extensions)**
 #### Animation
 - **[ANIMATE](./Animation)**
-- **[FADE](./Animation)**
-- **[FLIP](./Animation)**
-- **[ROTATE](./Animation)**
-- **[SCALE](./Animation)**
-- **[SIZE](./Animation)**
-- **[SLIDE](./Animation)**
-- **[TRANSFORM](./Animation)**
-- **[TWEEN](./Animation)**
+- **[FADE](./Fade-Animation)**
+- **[FLIP](./Flip-Animation)**
+- **[ROTATE](./Rotate-Animation)**
+- **[SCALE](./Scale-Animation)**
+- **[SIZE](./Size-Animation)**
+- **[SLIDE](./Slide-Animation)**
+- **[TRANSFORM](./Transform-Animation)**
+- **[TWEEN](./Tween-Animation)**
 #### Tooltip
 - **[TOOLTIP](./Tooltip)**
 
