@@ -33,7 +33,7 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | arrow           | boolean | true    | If the tooltip bubble show include the callout arrow |
 | padding, pad    | int     | 14      | The padding between the tooltip background edges and the content |
 | radius          | int     | 8       | The background corner rounding radius |
-| position        | string  | rightCenter | The prefrrred position of the tooltip. See `Tooltip Position` below |
+| position        | string  | rightCenter | The preferred position of the tooltip. See `Tooltip Position` below |
 | modal           | boolean | false   | If the tooltip should display as a modal window with a background mask |
 | timeout         | int     | 0       | The timeout in milliseconds before the modal automatically closes |
 | distance        | int     | 10      | The distance the tooltip is from the target |
