@@ -118,7 +118,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
 ```
 ![Collapsed List](https://fml.dev/assets/images/docs/list-collapsed.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/list-example2.xml&amp;title=List&nbsp;Example2)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example2.xml)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
