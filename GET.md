@@ -32,76 +32,12 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 #### Restrictions:
 - [`GET`](./Get) must return valid xml or json.
 
-## Attributes
+## Attributes :: [HttpDataSource](./HttpDataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string       | null     | The id of the widget used for databinding. | ✔ |
-| url             | string       | null     | The url the data is sent to. | ✔ |
-| autoexecute     | bool         | true     |   If the widget will fire when the template is first opened or on url change |
-| autoquery       | int(s,m,h)   | 0s | If set the broker fires on a timer set by the autoquery | | |
-| refresh         | boolean | false     | If set to true, a UUID is appended to the query string on each and every call forcing the browser to requery rather than retrieving the file from cache | |
-| tti             | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
-| onsuccess       | string | null  |  The string of events the broker will execute upon a successful query.  |
-| onfail          | string | null  |   The string of events the broker will execute upon a failed query.  |
-| status          | string | `idle`  | The status of the broker, returns `error`, `success` or `idle`. |
-| statusmessage   | string | null    | Returns a status message (usually from the response on an exception ). |
-| statuscode      | string | null    | Returns the http status code. |
-| httpstatus      | string | null    | Returns the generic message associated with the http status code. |
-
-## Attributes (Data Specific)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| **data**        | List of `item` where `item` is a Map<String, String> or another List of `item` |   | If the response is encoded as valid json or xml it is deserialized and addressable using [`DOTNOTATION`](./Databinding)   |
-| queueType       | string   | replace   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| maxrecords      | int    | 10000   | The maximum size `data` can grow to. This works in concert with `queueType` above |
-| root            | string   | |   The root tag that defines the repeatable items in `data`. This can be a nested field. If not specified, the list is segmented by the first repeatable element found in the data set  |
-| ttl             | int(s,m,h)   | 0s       |   `Time to Live` caches data in the local persistent `HIVE` database for the period specified. This saves requerying data that changes infrequently  |
-| rowcount        | int    | 0       | The number of records in `data` |
-
-## Methods (Data Specific)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| clear() || Clears `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
-| add(jsonOrXml, index) | string, int | Deserializes the jsonOrXml string and adds it to the end of `data` or at position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.add(jsonOrXml, index) | |
-| remove(index) | int | Removes the last item from `data` or from position `index` if specified. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.remove(index) | |
-| reverse() |  | Reverses `data`. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.reverse() | |
-
-## Events
-
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| start() || Fires the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-
-## Headers
-
-The default HTTP headers for [`POST`](./Post), [`PUT`](./Put), [`GET`](./Get) and [`DELETE`](./Delete) are as follows:
-
-* age = '0';
-* content-encoding= 'utf8';
-* content-type = "application/xml";
-* authorization = [`JWT TOKEN`](./Authentication#Create-a-JWT-Server-Side)
-
-If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
-
-###### Example #1 
-
-This example demonstrates how to omit all headers
-
-```xml
-<HEADERS/>
-```
-###### Example #2 
-
-This example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
-
-```xml
-<HEADERS>
-  <HEADER id="content-type" value="application/json"/>
-  <HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
-</HEADERS>
-
-```
+| autoexecute     | bool       | true     |   If the widget will fire when the template is first opened or on url change |
+| autoquery       | int(s,m,h) | 0s | If set the broker fires on a timer set by the autoquery | | |
+| refresh         | boolean    | false     | If set to true, a UUID is appended to the query string on each and every call forcing the browser to requery rather than retrieving the file from cache | |
 
 ## Examples
 
