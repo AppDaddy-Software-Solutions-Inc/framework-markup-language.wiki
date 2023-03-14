@@ -24,11 +24,9 @@ Drawer allows for more widget real-estate without leaving, permanently obstructi
 - Only 1 drawer can be in the open position at a time
 - `DRAWER` must be a direct child of the `TEMPLATE`
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. | ✔️ |
-| visible | bool  | true  | Whether or not you can click the link. | |
 | side | string  | null  | The event the link activates on click/tap | ✔️ |
 | handle | bool  | false  | handle indicating a drawer and can be used to drag | |
 | size | string  | 100%  | The max size a drawer can open to | |
