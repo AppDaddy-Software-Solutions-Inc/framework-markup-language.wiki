@@ -23,11 +23,9 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 #### Restrictions:
 - Pager allows the user to go back and forward, if you need a solution that does not allow the user to go back consider programmatically hiding sections or using multiple templates and manipulating the [`NAVIGATION`](./Navigation) stack
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | string   | null   | The id of the pager used for calling the `page()` event.  | ✔ |
-| visible | string  | 'false'  | The type of form being used.| |
 | pager | bool  | true  | Shows/Hides the dots page indicator on the bottom | |
 | initialpage | int  | 1  | The page to start on when the template is opened | |
 
