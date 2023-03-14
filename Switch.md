@@ -23,7 +23,6 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the switch |✔|
 | value | bool | false | defaults to false if not set in template, true shows an on switch, false shows an off switch | |
 
 ## Example
