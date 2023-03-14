@@ -27,16 +27,11 @@ Allows a user to select from a list of values, this list can be searchable with 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   |      | The id of the widget used for databinding. | |
-| value   | string   |      | The value of the widget on startup. |
 | tags   | string   |      | A comma seperated list of tags to use when searching |
-| defaultvalue   | string   |      | The value of the SELECT if no value is entered upon posting. | |
 | data | string   |      | The Datasource that populates the `OPTION` | |
 | width    | int   |      | The width of the select. The default is the size of the largest `OPTION` child | |
 | onchange   | string   |      | The EVENT string to be executed when the SELECT is changed. | |
-| typeahead  | bool   |      | If the `SELECT` is searchable by typing | |
 | inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |
-| addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Datasource |
 
 ## Examples
 ###### (*fig. a*)
