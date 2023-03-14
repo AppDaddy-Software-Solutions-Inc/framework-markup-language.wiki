@@ -24,7 +24,7 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 - Breadcrumb text does not wrap.
 - Takes up a lot of horizontal space, consider a [`BUTTON`](./Button)'s `onclick="back()"` event for navigating in vertical layouts.
 
-## Breadcrumb Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | height          | int    | 25      | The height of the breadcrumb bar |
