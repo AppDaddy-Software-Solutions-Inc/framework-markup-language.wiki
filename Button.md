@@ -42,7 +42,7 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 ##### Children:
 Any- build a custom button, by default children will be centered in an expandable row.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) ^^ (inherited attributes) ^^
+## Attributes :: [VisibleWidget](./VisibleWidget) <sup> (inherited attributes) </sup>
 
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
