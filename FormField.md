@@ -21,10 +21,6 @@ The base class from which all widgets that can be used to collect data inside or
 | error | bool   | false   |   Set to true to display error border and text.  ||
 | errortext | string | '' |   The error text displayed below the widget when `error` is true.  ||
 
-## Events
-
-| Name            | Description |
-|-----------------|-------------|
 
 ### Other Links You May Find Useful:
 - [Form](./Form)
