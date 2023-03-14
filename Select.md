@@ -27,20 +27,13 @@ Allows a user to select from a list of values, this list can be searchable with 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. | |
-| value   | string   | null     | The value of the Select on startup. |
-| defaultvalue   | string   | null     | The value of the SELECT if no value is entered upon posting. | |
 | data | string   | null     | The Datasource that populates the `OPTION` | |
 | width    | int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
 | onchange   | string   | null     | The EVENT string to be executed when the SELECT is changed. | |
-| post   | bool   | null     | If the document will post. True will post even when visibility is false, false will never post, null will post when visible. | |
-| typeahead  | bool   | null     | If the `SELECT` is searchable by typing | |
 | inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |
 | addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Datasource |
 | editable    | bool   | true     | Can the user change the value of the select. | |
 | enabled   | bool   | true     | If the user can interact with the select. | |
-| mandatory   | bool  | false     | If true  `FORM`s will alarm you if this value is empty and prevent submission. | |
-| visible   | bool  | true     | The visibility of the widget, if this is false the form will not submit the value unless `post` is set to true. | |
 
 ## Examples
 ###### (*fig. a*)
