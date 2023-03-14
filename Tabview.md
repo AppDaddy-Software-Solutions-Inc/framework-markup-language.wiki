@@ -27,11 +27,9 @@ When you want to have multiple pages that a user can switch between without havi
 - Having a lot of tabs open will use a lot of system resources.
 
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | string   | null   | The Id of the form used for databinding  |  |
-| visible | bool  | true | If the widget is visible | |
 | tabbar  | bool   | true   | Whether or not to show the tabs and tab bar  |  |
 | tabbutton | bool  | true | Whether or not to show a dropdown of all the tabs in a collapsable popover | |
 
