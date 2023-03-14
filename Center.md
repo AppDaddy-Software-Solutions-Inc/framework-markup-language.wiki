@@ -25,11 +25,9 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 - If there are no constraints imposed by the parent, [`CENTER`](./Center) will walk up the tree and use constraints of the closest parent, with the screen size being the highest level.
 - If a widget has siblings, consider using the `center` attribute on [`BOX`](./Box), `ROW`(./Row) or `COLUMN`(./Column).
 
-## Center Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
-| visible             | bool| true | If the widget is visible. It is inherited from the base ['WIDGET']|
 
 ## Examples
 
