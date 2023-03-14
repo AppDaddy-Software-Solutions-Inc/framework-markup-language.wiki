@@ -5,7 +5,7 @@ The base class for all HTTP data sources.
 ## Attributes :: [DataSource](./DataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| url             | string | null     | The url the data is sent to. | ✔ |
+| url             | string | null     | The url of the remote source / destination | ✔ |
 | autoexecute         | bool   | true      |   If the widget will fire when the template is first opened or on url change |
 | autoquery | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
 | tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
