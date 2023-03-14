@@ -64,7 +64,7 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 ```
 ![Links](https://fml.dev/assets/images/docs/link.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/link-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/link-example1.xml)
 
 ### Other Widget(s) You May Find Useful:
 - [BUTTON](./Button)
