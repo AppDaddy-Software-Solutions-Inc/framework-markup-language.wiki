@@ -23,11 +23,9 @@ The `FOOTER` widget is a specialized type of `STACK` that is a direct child of `
 - `FOOTER` will not paint if it is not a direct child of the `TEMPLATE`
 - `FOOTER` is wraps its children with `STACK` not (the more common) `COLUMN` 
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
-| visible  | bool   | true     | The number of pixels from the top of the STACK's parent. |
 | color | color   | null     | The color of the widgets background. |
 | height | int   | int  | The height of the widget . |
 
