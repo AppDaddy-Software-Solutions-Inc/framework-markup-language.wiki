@@ -44,8 +44,7 @@ The [`EXPANDED`](./Expanded) widget is used as a direct child of either [`ROW`](
 #### Children:
 Any
 
-## Widget Attributes
-
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | flex | int | 1 | Sets the flex ratio, see [(*fig. 2*)](#fig-2) | |
