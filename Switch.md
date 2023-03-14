@@ -36,7 +36,7 @@ Bind to the value directly by the id `sw` or do `sw.value` to determine the `SWI
 
 ![Off](https://fml.dev/assets/images/docs/switchoff.png) ![On](https://fml.dev/assets/images/docs/switchon.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/switch-example1.xml&amp;title=Switch&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/switch-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [BUTTON](./Button)
