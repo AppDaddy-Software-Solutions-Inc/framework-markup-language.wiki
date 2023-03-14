@@ -32,8 +32,6 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id        | string    | null  | The id of the widget for binding | |
-| value     | num       | n/a   | The initial and current value |✔️|
 | minimum   | num       | n/a   | The minimum value the slider goes down to |✔️|
 | maximum   | num       | n/a   | The maximum value the slider goes up to |✔️|
 | divisions | num       | null  | How many divisions within the min-max range there should be |
