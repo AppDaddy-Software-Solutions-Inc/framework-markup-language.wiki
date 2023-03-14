@@ -29,18 +29,11 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | string     | null   | The id of the widget used for data binding. |
-| mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
-| editable       |  Bool | true   |  Sets whether or not the user can check the box. |
-| enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
 | data        | string   | null   | The Datasource id tied to the widgets data-bindings. See [Datasources](./Datasources). |
 | value        | List   | []   | Hold the current options selected list of the checkbox, can not be preset  |
 | width        | int / %   | null   | The width of the widgets text field. |
-| post       | bool   | null   | Allows the field to be posted when visibility on the widget or its parent is false. If it is false it will never post the value. If left as null, it will post if visible. |
 | onchange | string | n/a | declares events to be called on change | |
 | layout | string | column | Orientation to layout the options, recommended not to use 'row' | |
-<!-- | size        | int   | null   | The size of the checkbox options icon. | -->
-<!-- | color        | string   | null   | The color of the checkbox options icon | -->
 
 ## Examples
 
