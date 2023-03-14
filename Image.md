@@ -19,7 +19,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 -`IMAGE` will size to its actual size by default, it will not expand to its parent but it will shrink to fit rather than overflow.
 -The `IMAGE` once loaded will remain in memory until the application reloads.
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id    | string   | null     | The id of the widget used for databinding. |
