@@ -26,30 +26,14 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 #### Restrictions:
 - A [SELECT](./Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string | n/a | id of the input, required for referencing |✔|
 | value | string | null | The current value of the input field | |
 | default | string | n/a | A default value to give the input field if value is null | |
-| hint  | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
 | onchange | event | null | The string of events executed on value change. | |
 | onfocuslost | event | null | The string of events executed when focus is lost. | |
-
-
-
-## FormField Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| mandatory | bool | false | requires the field to be filled out in a form | |
-| onchange | string | n/a | declares events to be called on change | |
-| post | bool | true | control if the field will be part of a forms posting documents | |
-| enabled | bool | true | when set to false greys the field to show its disabled | |
-| editable | bool | true | allows/prevents the field being edited if a value is set | |
-| error | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
-| errortext | string | null | The hint text that is displayed inside the input, and above when a value is entered. | |
-
-
 
 ## Entry Attributes
 | Name    | Type    | Default | Description | Req |
