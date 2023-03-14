@@ -31,7 +31,7 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 #### Children:
 `ITEM` ([*fig. a*](#fig-a))
 
-## Widget (`POPOVER`) Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
