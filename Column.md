@@ -28,7 +28,7 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| width      | int / %  | null | The width of the column, overrides expand |
+| width      | int / %  | | The width of the column, overrides expand |
 | height       |  Int / % | match children  | The height of the row |
 | center             | bool |  false | Centers on both axis |
 | halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
