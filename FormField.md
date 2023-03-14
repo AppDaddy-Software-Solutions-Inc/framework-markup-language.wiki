@@ -15,7 +15,7 @@ The base class from which all widgets that can be used to collect data inside or
 ## Attributes (if part of a parent `FORM`)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| post    | bool    | Post when visible. | Whether or not the widget will post to a postbroker. 'true' will always post even when visible="false", 'false' will never post. |
+| post    | bool    | true | Whether or not the widget will post to a postbroker. 'true' will always post even when visible="false", 'false' will never post. |
 | mandatory | bool  | false | Pops an alarm if the field is blank when `complete()` is called when in a form. ||
 | alarming  | bool   | false |   If the field has an alarm that is being triggered.  ||
 | error | bool   | false   |   Set to true to display error border and text.  ||
