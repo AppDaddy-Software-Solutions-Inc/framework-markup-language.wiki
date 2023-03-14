@@ -67,7 +67,6 @@ The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a ran
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | type | string | "bar" | Sets the series type bar/line/pie |✔|
-| id | string | n/a | The id of the series, must be unique to the chart |✔|
 | name | string | n/a | The display name of the series in the legend |✔|
 | data | string | n/a | Data for the series from a Datasource |✔|
 | x | Map | n/a | Binding to 'x' values from the Datasource's data rows |✔|
