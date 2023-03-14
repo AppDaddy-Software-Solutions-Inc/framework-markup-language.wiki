@@ -24,11 +24,9 @@ The [`HTML`](./HTML) widget renders HTML5 and CSS as native flutter widgets, as 
 - [`HTML`](./Html) will expand to fill its parent.
 - [`HTML`](./Html)'s value must be within CDATA.
 
-## HTML Attributes
+## Attributes (if part of a parent `FORM`)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
-| visible         | bool   | true   | The visibility of the widget.|
 
 ## Examples
 
