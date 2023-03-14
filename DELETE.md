@@ -30,7 +30,7 @@ The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the sp
 - Data returned from a [`DELETE`](./Delete) call must be valid xml or json.
 - [`DELETE`](./Delete) removes both the tag and the value of data, up to the entire document depending on the configuration of the API. If removing the values of a data package is desired, a [`POST`](./Post) or [`PUT`](./Put) can be used.
 
-## Attributes
+## Attributes :: [HttpDataSource](./HttpDataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
