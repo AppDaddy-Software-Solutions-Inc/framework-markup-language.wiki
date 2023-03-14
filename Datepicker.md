@@ -28,7 +28,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 - The format is independent of the type, a `type` of `datetime` will still output the `format` if it is set.
 - The input and output formats will always be the same. If required to be different, using [`evals`](./eval) such as `todate()` and other methods of data manipulation is required.
 
-## Functional Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id   | string   | null   | The id of the widget used for databinding. |
@@ -41,7 +41,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 | oldest | string | ''  | The oldest date available when picking from the calendar. |
 
 
-##FormField Attributes
+## FormField Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | post | bool   | Post when visible. | Whether or not the widget will post to a postbroker. 'true' will always post even when visible="false", 'false' will never post. |
