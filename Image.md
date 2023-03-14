@@ -44,7 +44,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-example1.xml&amp;title=Image&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
 
 ![Image w/ Text](https://fml.dev/assets/images/docs/image.png)
 
