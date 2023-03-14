@@ -22,10 +22,9 @@ To create space around or within widgets and reduce crowding
 #### Restrictions:
 - Wrapping multiple children will layout within a `COLUMN` and pad around that column.
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
 | all   | int  | null     | The padding created on all sides of the widgets child. |
 | left   | int  | null     | The padded space created on the left of the widget. |
 | right   | int   | null     | The padded space created on the right of the widget. |
