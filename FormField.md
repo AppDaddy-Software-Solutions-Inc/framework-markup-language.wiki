@@ -1,8 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The base class from which all widgets that can be used to collect data inside or outsode of a fork are derrived
 
-## Attributes
-
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
 | visible       | bool      | true |                | Widget is visible or hidden                                           | |
