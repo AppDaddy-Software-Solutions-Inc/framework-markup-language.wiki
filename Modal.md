@@ -15,7 +15,6 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 
 | Name   | Type    | Req |
 |--------|---------|:---:|
-| id     | int     |  ✔  |
 | title  | string  |     |
 | width  | int / % |     |
 | height | int / % |     |
