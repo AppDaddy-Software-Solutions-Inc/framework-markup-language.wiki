@@ -34,7 +34,7 @@ The [`PATCH`](./Patch) widget is used to make selective change to and endpoint a
 ## Attributes :: [HttpDataSource](./HttpDataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| body            | string    | null   | The outer wrapper of the posting document | ✔ |
+| body            | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually, or attribute when creating the body automatically via a [`FORM`](./Form) |
 
 ## Methods :: [HttpDataSource](./HttpDataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
