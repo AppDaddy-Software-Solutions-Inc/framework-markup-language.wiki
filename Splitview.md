@@ -26,10 +26,9 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 - `VIEWS` in `SPLITVIEW` will always be resizable based on ratio of one to the other. 
 - If using a `TABVIEW` in one of the views, `open()` events, regardless of the scope they are called in, will open a new tab rather than a new page framework.
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string  | null   | The id used for databinding | |
 | direction       | string (vertical, horizontal)  | horizontal  | The spliview orientation (top/bottom or left/right) | |
 | width           | double  | null   | The initial left pane size when direction is "horizontal". Overrides ratio. Can be a percentage (ex. 25%) | |
 | height          | double  | null   | The initial top pane size when direction is "vertical". Overrides ratio. Can be a percentage (ex. 25%) | |
