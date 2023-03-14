@@ -24,7 +24,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Row Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding |
