@@ -1,8 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The Visible Widget base class from which all widgets that display on screen inherit from.
 
-## Attributes
-
+## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
 | visible       | bool      | true |                | Widget is visible or hidden                                           | |
