@@ -20,12 +20,11 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 - Do not use a `SWITCH` where by default the value should be null
 - `SWITCH` can only have a true/false state
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string | n/a | id of the switch |✔|
 | value | bool | false | defaults to false if not set in template, true shows an on switch, false shows an off switch | |
-| enabled | bool | true | enables the switch to be user intractable | |
 
 ## Example
 ```dart
