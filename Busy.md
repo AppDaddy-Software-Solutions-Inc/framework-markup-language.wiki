@@ -53,7 +53,8 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
     <BUSY id="b1" visible="false"/>
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/busy-example1.xml&amp;title=Busy&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/busy-example1.xml)
+
 ###### (*img. a*)
 ![Busy Example](https://fml.dev/assets/images/docs/BUSY-figa.png)
 
