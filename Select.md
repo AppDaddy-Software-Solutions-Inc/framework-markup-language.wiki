@@ -30,7 +30,6 @@ Allows a user to select from a list of values, this list can be searchable with 
 | data | string   | null     | The Datasource that populates the `OPTION` | |
 | width    | int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
 | onchange   | string   | null     | The EVENT string to be executed when the SELECT is changed. | |
-| inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |
 | addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Datasource |
 | editable    | bool   | true     | Can the user change the value of the select. | |
 | enabled   | bool   | true     | If the user can interact with the select. | |
