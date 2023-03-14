@@ -15,7 +15,7 @@ The `LIST` widget displays an ordered column of widgets that is more efficient a
       - [Collapsed List](#collapsed-list)
 - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
-### Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data | string | n/a| Iterates the `ITEM` for each datarow | |
