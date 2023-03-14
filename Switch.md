@@ -26,7 +26,6 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 | id | string | n/a | id of the switch |✔|
 | value | bool | false | defaults to false if not set in template, true shows an on switch, false shows an off switch | |
 | enabled | bool | true | enables the switch to be user intractable | |
-| visible | bool | true | visibility of the switch | |
 
 ## Example
 ```dart
