@@ -31,7 +31,6 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id   | string   | null   | The id of the widget used for databinding. |
 | value | string | null |  The value passed into the field. |
 | default | string | null |   The value if `Value` is null.  |
 | type | string | 'date'  | Whether or not the widget will post to a postbroker. 'True' will always post even when visible="false", 'false' will never post. |
