@@ -27,11 +27,9 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 - [`BUSY`](./Busy) will block interaction with its underlying siblings if in a stack, and therefore must always be set correctly.
 - [`BUSY`](./Busy) will expand to fill its parent.
 
-## Busy Attributes
+## Attributes (if part of a parent `FORM`)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
-| visible         | bool   | true   | The visibility of the widget.|
 | size | int | 20 | The size of the busy spinner.|
 | expand          | int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | width           | int / %    | null   | The width of the widget. |
