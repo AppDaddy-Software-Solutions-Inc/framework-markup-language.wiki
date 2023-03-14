@@ -24,11 +24,9 @@ To create a widget overlay layout design, see [examples](#examples) below.
 - Consider using `ROW` and `COLUMN` with `PADDING` for most layout scenarios that do not require overlay of widgets.
 - Widgets in `STACK` can only be positioned with `POSITIONED` or `CENTER`.
 
-### Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | string   | null     | The id of the widget used for databinding. |
-| visible   | bool     | true   | Setting the widgets visibility. |
 | width      | int / %  | 100% | The width of the stack. |
 | height       |  Int / % | 100% |  The height of the stack. |
 | expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
@@ -41,7 +39,6 @@ To create a widget overlay layout design, see [examples](#examples) below.
 ### Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
 | top  | string   | null     | The number of pixels from the top of the `STACK` |
 | left  | string   | null     | The number of pixels from the left of the `STACK` |
 | right  | string   | null     | The number of pixels from the right of the `STACK` |
