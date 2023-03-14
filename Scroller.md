@@ -47,7 +47,7 @@ The [`SCROLL`](./Scroller) widget creates a directional scrollable area for its 
     </BOX>
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/scroller-example1.xml&amp;title=Scroller&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/scroller-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
