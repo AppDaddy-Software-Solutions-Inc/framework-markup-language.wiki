@@ -28,10 +28,9 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 #### Restrictions:
 - Avoid animating widgets for the sake of animating, animating an interaction that is unimportant can draw the user from the main focus of the application
 
-## Attributes
+## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. | ✔️ |
 | visible | bool  | true  | Whether or not you can click the link. | |
 | type | string  | null  | The animation/transition type | ✔️ |
 | repeat | int  | 1 | How many times to loop the animation | |
