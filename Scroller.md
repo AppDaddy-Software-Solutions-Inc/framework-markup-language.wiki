@@ -22,10 +22,9 @@ The [`SCROLL`](./Scroller) widget creates a directional scrollable area for its 
 #### Restrictions:
 - Avoid nesting too many scrollers or the UX will be frustrating.
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id   | string   | null   | The ID of the widget used for databinding.  | . |
 | layout | string   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
 | scrollbar | bool  | null  | Shows a scrollbar over the scroller. If true, it will show all the time, if null, it will show only when scrolling and if false its hidden | |
 | onscrolltoend             | string | null | Triggers an event the first time a user scrolls to the bottom, useful for Terms and Conditions |
