@@ -23,7 +23,7 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 - `HEADER` will not paint if it is not a direct child of the `TEMPLATE`
 - `HEADER` is wraps its children with `STACK` not (the more common) `COLUMN` 
 
-## Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id    | string   | null     | The id of the widget used for databinding. |
