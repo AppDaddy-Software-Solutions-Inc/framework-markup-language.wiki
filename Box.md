@@ -123,7 +123,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
     </SCROLLER>
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/box-example2.xml&amp;title=Box&nbsp;Example2)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example2.xml)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
