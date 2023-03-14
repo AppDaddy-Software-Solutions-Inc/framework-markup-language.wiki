@@ -29,7 +29,6 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the input, required for referencing |✔|
 | onchange | event | null | The string of events executed on value change. | |
 | onfocuslost | event | null | The string of events executed when focus is lost. | |
 
