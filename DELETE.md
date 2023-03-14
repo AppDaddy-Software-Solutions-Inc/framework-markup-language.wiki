@@ -31,8 +31,13 @@ The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the sp
 - [`DELETE`](./Delete) removes both the tag and the value of data, up to the entire document depending on the configuration of the API. If removing the values of a data package is desired, a [`POST`](./Post) or [`PUT`](./Put) can be used.
 
 ## Attributes :: [HttpDataSource](./HttpDataSource) (inherited attributes)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| body            | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually, or attribute when creating the body automatically via a [`FORM`](./Form) |
 
 ## Methods :: [HttpDataSource](./HttpDataSource) (inherited attributes)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
 
 ## Examples
 
