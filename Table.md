@@ -40,10 +40,9 @@ Any layout widget or directly as the child of the template
   - Table (Row) Data `<TD>` / `<CELL>`
 - Table Footer `<TF>`
 
-## `<TABLE>` Widget Attributes
-
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
@@ -61,45 +60,40 @@ Any layout widget or directly as the child of the template
 | scrollbuttons | bool 		| false | Shows the buttons to scroll the table | |
 | scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
 
-### `<TR>` Table Row Widget Attributes
+### `<TR>` Table Row Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the rows | |
 | visible | bool | true | visibility of the rows | |
 | color 		| Color 	| Theme | Background color of rows  | |
 | selectedcolor | Color 	| Theme | Color of selected row(s) | |
 | bordercolor 	| Color 	| Theme | Color of row borders | |
 
-### `<TH>` Table Header Widget Attributes
+### `<TH>` Table Header Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the rows | |
 | height | int | n/a | Height of the table header | |
 | color 		| Color 	| Theme | Background color of header row  | |
 | borderwidth | int 	| 1 | Header row border width | |
 | bordercolor 	| Color 	| Theme | Color of row borders | |
 
-#### `<TD>` Table Header Cell Widget Attributes
+#### `<TD>` Table Header Cell Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the table header cell | |
 | sort | string | n/a | data fieldname tied to the Table Row Cell in the same column, to specify a data type to sort postfix a comma `,` and then a data type (`string`/`numeric`/`datetime`) [see example](#examples) | ✔* |
 | width | int | n/a | Width of the table header cell | |
 | color 		| Color 	| Theme | Background color of header cell  | |
 > **only required if you want column sort controls to work*
 
-### `<TF>` Table Header Widget Attributes
+### `<TF>` Table Header Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the rows | |
 | visible | bool | true | visibility of the rows | |
 | color 		| Color 	| Theme | Background color of footer row  | |
 | height | int 	| n/a | Height of the table footer | |
 
-#### `<TD>` Table Row Cell Widget Attributes
+#### `<TD>` Table Row Cell Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | id of the table header cell | |
 | borderwidth | int 	| 1 | Cell border width | |
 | color 		| Color 	| Theme | Background color of row cell  | |
 | bordercolor 	| Color 	| Theme | Color of cell borders | |
