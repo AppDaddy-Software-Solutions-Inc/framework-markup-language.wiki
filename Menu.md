@@ -13,7 +13,7 @@ The `MENU` widget displays a responsive full screen tiled menu.
 - [Examples](#examples)
 - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
-### Menu Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
