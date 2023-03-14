@@ -22,7 +22,6 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
 | url | string  | null  | The url the image will be retrieved from. |
 | opacity | int | null | The opacity of the image. |
 | width | int/% | null | The width of the image. |
