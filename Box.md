@@ -36,17 +36,12 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string   | null   | The id of the widget used for [Databinding](./Databinding-Basics). |
-
-## Layout Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| visible          | bool | true | If the widget is visible on the screen. |
+| id              | string   |    | The id of the widget used for [Databinding](./Databinding-Basics). |
 | layout           | string | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
 | expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | shrink          | bool    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
-| width           | int / %    | null   | The width of the widget. |
-| height          | int / %    | null   | The height of the widget. |
+| width           | int / %    | | The width of the widget. |
+| height          | int / %    | | The height of the widget. |
 | maxwidth           | int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
 | maxheight          | int   |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minwidth           | int    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
