@@ -101,7 +101,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 
 ![Example](https://fml.dev/assets/images/docs/pager.gif)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/pager-example1.xml&amp;title=Pager&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/pager-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
