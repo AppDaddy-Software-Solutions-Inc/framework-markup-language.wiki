@@ -27,8 +27,7 @@ The [`CHART`](#Overview) framework element displays a graphical representation o
 		- [Grouped & Stacked Bar Series](#grouped--stacked-bar-series)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-## Chart Attributes
-
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string | n/a | id of the chart |✔|
