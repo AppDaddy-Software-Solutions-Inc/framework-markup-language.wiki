@@ -30,11 +30,9 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 - If not using nested `NODE`s in the `TREEVIEW` use a `LIST` widget instead.
 - `TREEVIEW` is only intended to provide text and/or an icon to be clicked/tapped, for more customization use a `LIST`.
 
-## Treeview and Node Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | string   | null   | The Id of the form used for databinding.  | . |
-| visible | bool  | true | If the widget is visible.| |
 | expandedicon | string | null | The icon on `NODE`(s) if expanded == true.| |
 | icon | string | null | The icon on `NODE`(s) if expanded == false. | |
 | color | string | true | The color of each `icon` and `expandedicon`.| |
