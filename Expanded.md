@@ -143,7 +143,7 @@ You can compare this to the above image example [(*fig. 1*)](#fig-1) with a 1/1/
 Template: [(*fig. 3*)](#fig-3)
 ![EXPANDED to fill row](https://fml.dev/assets/images/docs/EXPANDED-FIG3.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/expanded-example1.xml&amp;title=Expanded&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/expanded-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
