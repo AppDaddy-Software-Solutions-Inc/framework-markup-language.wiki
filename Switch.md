@@ -20,8 +20,7 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 - Do not use a `SWITCH` where by default the value should be null
 - `SWITCH` can only have a true/false state
 
-## Widget Attributes
-
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string | n/a | id of the switch |✔|
