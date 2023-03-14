@@ -26,7 +26,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 #### Restrictions:
 - A [SELECT](./Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
 
-## Functional Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string | n/a | id of the input, required for referencing |✔|
