@@ -77,38 +77,6 @@ The [`DELETE`](./Delete) widget is used to send an HTTP DELETE message to the sp
 | statuscode      | string | null  | Returns the http status code. |
 | httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
-## Headers
-
-The default HTTP headers for [`POST`](./Post), [`PUT`](./Put), [`GET`](./Get) and [`DELETE`](./Delete) are as follows:
-
-* age = '0';
-* content-encoding= 'utf8';
-* content-type = "application/xml";
-* authorization = [`JWT TOKEN`](./Authentication#Create-a-JWT-Server-Side)
-
-If the `<HEADERS>` element is specified, the defaults headers are omitted and replaced with those specified.
-
-###### Example #1 
-
-This example demonstrates how to omit all headers
-
-```xml
-<HEADERS/>
-```
-###### Example #2 
-
-Theis example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
-
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/delete-example1.xml&amp;title=DELETE&nbsp;Example1)
-
-```xml
-<HEADERS>
-  <HEADER id="content-type" value="application/json"/>
-  <HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
-</HEADERS>
-
-```
-
 ## Examples
 
 ```xml
