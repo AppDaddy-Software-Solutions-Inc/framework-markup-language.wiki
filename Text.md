@@ -40,8 +40,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 #### Children:
 - n/a
 
-## Text Widget Parameters
-
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req | Span |
 |---------|---------|---------|-------------|-----|:----:|
 | id              | string   | null   | The id of the widget used for [Databinding](./Databinding-Basics). | | x |
