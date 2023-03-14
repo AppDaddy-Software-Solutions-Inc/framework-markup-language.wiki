@@ -21,10 +21,9 @@ The [`GESTURE`](./Gesture) widget creates a interactable wrapper around a widget
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
 
-## Attributes
+## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
 | enabled | bool  | 'true'  | Whether or not you can interact with the gesture. |
 | onclick | string  | null  | The event the gesture triggers on click/tap |
 | onrightclick | string  | null  | The event the gesture triggers on a right click |
