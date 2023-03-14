@@ -30,7 +30,6 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for data binding. |
-| visible   | bool     | true   | Setting the widgets visibility. |
 | mandatory      | bool     | false   | Alerts a user when trying to submit a form without checking the widget. |
 | editable       |  Bool | true   |  Sets whether or not the user can check the box. |
 | enabled       | bool  | true   | Greys out the widget, as well as setting editable to false|
