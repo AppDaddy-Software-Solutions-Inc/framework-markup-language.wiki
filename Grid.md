@@ -37,8 +37,7 @@ Any
 #### Children:
 [`ITEM`](#Widget-(`ITEM`)-Attributes)
 
-## Widget (`GRID`) Attributes
-
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data | URL | n/a | Data source | |
