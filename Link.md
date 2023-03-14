@@ -23,10 +23,9 @@ The [`LINK`](./Link) widget creates a clickable wrapper around a widget.
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
 
-## Attributes
+## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
 | enabled | bool  | 'true'  | Whether or not you can click the link. |
 | hint | string  | null  | hint text indicating what the link will do |
 | url | string  | null  | The url the link activates on click/tap |
