@@ -44,7 +44,7 @@ An XML example of an [`ICON`](./Icon) centered with a [`BOX`](./Box).
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/center-example1.xml&amp;title=Center&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/center-example1.xml)
 
 ###### (*img. a*)
 ![Center Example](https://fml.dev/assets/images/docs/CENTER-figa.png)
