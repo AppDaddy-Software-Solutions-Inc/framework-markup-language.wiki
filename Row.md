@@ -27,7 +27,6 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | string     | null   | The id of the widget used for databinding |
 | width      | int / %  | null | The width of the row, overrides expand |
 | height       |  Int / % | match children  | The height of the row |
 | center             | bool |  false | Centers on both axis |
