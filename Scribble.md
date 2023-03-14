@@ -23,7 +23,7 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 #### Restrictions:
 - `SCRIBBLE` only produces as a UTF8 Base64 string value.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
