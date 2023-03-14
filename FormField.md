@@ -5,6 +5,9 @@ The base class from which all widgets that can be used to collect data inside or
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
 | visible | bool   | true |                 | Widget is visible or hidden. Hidden fields that are part of a form are not posted unless the `post` attribute is true                                                   | |
+| hint | string | '' |   The hint text displayed within the widget when the value is blank.  ||
+| editable  | bool  | true |   If the field is editable. Allows for highlighting of text and focus of the field.  ||
+| enabled  | bool  | true |   If the field is editable and has styling to denote disabled, as well as blocks focus. ||
 
 
 ## Attributes (if part of a parent `FORM`)
