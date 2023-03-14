@@ -42,7 +42,7 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
     </HEADER>
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/breadcrumb-example1.xml)
+![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/breadcrumb-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [`HEADER`](./Header)
