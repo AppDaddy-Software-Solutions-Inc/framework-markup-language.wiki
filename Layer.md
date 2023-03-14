@@ -39,7 +39,7 @@ The [`LAYER`](./Layer) widget defines a map tile layer for the [`MAP`](./Map).
 </MAP>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/map-example1.xml&amp;title=Map&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/map-example1.xml)
 
 
 ## Other Widgets You May Find Useful:
