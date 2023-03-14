@@ -275,7 +275,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 	<SERIES stack="2" group="4" name="Bar Series 6" type="bar" data="DB1" x="{data.x}" y="{data.y2}" color="lightgreen" stroke="1" />
 </CHART>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/chart-example7.xml&amp;title=Chart&nbsp;Example7)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/chart-example7.xml)
 
 ## Other Widgets You May Find Useful:
 - [XAXIS/YAXIS](#Axis-Attributes)
