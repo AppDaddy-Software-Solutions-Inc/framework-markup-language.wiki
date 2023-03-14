@@ -25,7 +25,6 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id          | string     | null   | The id of the widget used for data binding. |
 | data        | string   | null   | The Datasource to populate the `OPTION`s with. See [Datasources](./Datasources). |
 | value        | string | null | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | width        | int / %   | null   | The width of the widget. |
