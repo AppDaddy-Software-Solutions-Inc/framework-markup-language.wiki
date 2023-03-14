@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The ase class from which all widgets inherit
+The ase class for all widgets
 
 ## Attributes
 | Name    | Type   | Req | Default          | Description                                                                   |
