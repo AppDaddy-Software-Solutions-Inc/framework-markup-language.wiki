@@ -43,7 +43,6 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 Any- build a custom button, by default children will be centered in an expandable row.
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
-
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
 | type    | string |  ✔  | text       | Button styles: flat / raised / outline / icon / fab                            |
