@@ -30,8 +30,6 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string | n/a | id of the input, required for referencing |✔|
-| value | string | null | The current value of the input field | |
-| default | string | n/a | A default value to give the input field if value is null | |
 | onchange | event | null | The string of events executed on value change. | |
 | onfocuslost | event | null | The string of events executed when focus is lost. | |
 
