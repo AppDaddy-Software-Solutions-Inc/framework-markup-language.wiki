@@ -24,7 +24,7 @@ The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](http
 #### Restrictions:
 - [`MAP`](./Map) will reload [`MARKER`](./Marker)'s when data droven markers change. 
 
-## Map Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:--------:|
 | zoom            | int    | 16      | The initial zoom level of the map view: 1 - 20.       |
