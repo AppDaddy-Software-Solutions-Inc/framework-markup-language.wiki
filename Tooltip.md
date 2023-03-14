@@ -25,10 +25,9 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 #### Restrictions:
 - `TOOLTIP` has been revised to V2 which allows for widget content. Tooltip V1 is still supported and used when the tooltip has a "label" attribute.
 
-## Attributes
+## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string  | null    | The id of the widget used for databinding. |
 | color           | string  | null    | The color of the tooltip background        |
 | arrow           | boolean | true    | If the tooltip bubble show include the callout arrow |
 | padding, pad    | int     | 14      | The padding between the tooltip background edges and the content |
