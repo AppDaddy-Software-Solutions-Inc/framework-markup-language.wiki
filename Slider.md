@@ -29,7 +29,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 - Sliders always have an initial value, ensure that where employing Slider you expect and account for that
 - Slider divisions should always divide to a whole number given the range, see [fig.a](#fig-a)
 
-## Attributes
+## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id        | string    | null  | The id of the widget for binding | |
