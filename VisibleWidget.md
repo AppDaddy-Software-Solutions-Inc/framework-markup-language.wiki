@@ -12,10 +12,10 @@ The Visible Widget base class from which all widgets that display on screen inhe
 
 ## Events
 
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| onscreen(e)     |        | Event string "e" to execute when the button appears on screen. See attributes `visibleArea`, `visibleHeight` and `visibleWidth`| |
-| offscreen(e)    |        | Event string "e" to execute when the button moves off the screen. See attributes `visibleArea`, `visibleHeight` and `visibleWidth`| |
+| Name            | Description |
+|-----------------|-------------|
+| onscreen(e)     | Event string "e" to execute when the button appears on screen. See attributes `visibleArea`, `visibleHeight` and `visibleWidth`| |
+| offscreen(e)    | Event string "e" to execute when the button moves off the screen. See attributes `visibleArea`, `visibleHeight` and `visibleWidth`| |
 
 ### Other Links You May Find Useful:
 - [Event](./Event)
