@@ -22,7 +22,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 - For multiple selections use the [`SELECT`](./Select) widget.
 - A user can only select one `OPTION` within the `RADIO` at a time.
 
-##Attributes
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for data binding. |
