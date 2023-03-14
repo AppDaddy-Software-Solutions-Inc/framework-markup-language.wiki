@@ -67,7 +67,7 @@ When you want to have multiple pages that a user can switch between without havi
 ![Example](https://fml.dev/assets/images/docs/treeview-tabview.png)
 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/tabview-example1.xml&amp;title=Tabview&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/tabview-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [`TREEVIEW`](./Treeview)
