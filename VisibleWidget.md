@@ -5,9 +5,10 @@ The Visible Widget base class from which all widgets that display on screen inhe
 
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
-| visibleArea | int    |     |                 | Percent (0-100) of widget that is visible on screen                        |
-| visibleHeight | int    |     |                | Percent (0-100) of the widget's height that is visible on screen          |
-| visibleWidth | int    |     |                | Percent (0-100) of the widget's width that is visible on screen            |
+| visible       | bool      | true |                | Widget is visible or hidden                                           | |
+| visibleArea   | double    |      |                | Percent (0-100) of widget that is visible on screen                        |
+| visibleHeight | double    |      |                | Percent (0-100) of the widget's height that is visible on screen          |
+| visibleWidth  | double    |      |                | Percent (0-100) of the widget's width that is visible on screen            |
 
 ## Events
 
