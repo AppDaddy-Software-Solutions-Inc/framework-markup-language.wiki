@@ -26,7 +26,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 #### Children:
 `OPTION` which takes a `value` and a `label` see the [Example](#examples) for use.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for data binding. |
