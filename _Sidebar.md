@@ -1,11 +1,11 @@
-![logo](https://fml.dev/assets/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/assets/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/assets/images/wiki-faq.png) [Faq's](./FAQ)
+![logo](https://fml.dev/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/images/wiki-faq.png) [Faq's](./FAQ)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Resources
+# ![logo](https://fml.dev/images/logo-25x25.png) Resources
 - [Flutter Markup Overview](./FML-Overview)
 - [Interactive Widget Examples + FMLPad](https://pad.fml.dev/)
 - [Tutorials](./Tutorials)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Using FML
+# ![logo](https://fml.dev/images/logo-25x25.png) Using FML
 ### Basics
 - [Quick Start Guide](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
@@ -30,7 +30,7 @@
 - [Themes](./Theme)
 - [Style Guide](./Style-Guide)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Widgets
+# ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
@@ -106,7 +106,7 @@
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Data
+# ![logo](https://fml.dev/images/logo-25x25.png) Data
 - **[Overview](./Datasources)**
 ### Static Datasources
 - **[DATA](./Data)**
@@ -144,7 +144,7 @@
   - **[GRAYSCALE](./GrayScale)**
   - **[RESIZE](./Resize)**
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Development and Deployment
+# ![logo](https://fml.dev/images/logo-25x25.png) Development and Deployment
 - [Compiling a Custom Release](./Compile-your-own-version)
 - [Using an Existing Release](./Existing-Release)
 - [Web Deployment](./Web-Deployment)
@@ -152,6 +152,6 @@
 - [iOS Deployment](./iOS-Deployment)
 - [Desktop Deployment](./Desktop-Deployment)
 
-# ![logo](https://fml.dev/assets/images/logo-25x25.png) Versions and Changelog
+# ![logo](https://fml.dev/images/logo-25x25.png) Versions and Changelog
 - [Upgrade Guide](./Upgrade-Guide)
 - [Releases](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/releases)

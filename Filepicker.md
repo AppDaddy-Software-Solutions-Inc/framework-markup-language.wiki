@@ -115,7 +115,7 @@ An example of [`FILEPICKER`](./Filepicker) tied to a button.
 ###### (*fig. a*)
 
 
-![FilepickerExample](https://fml.dev/assets/images/docs/FILE-figa.png)
+![FilepickerExample](https://fml.dev/images/docs/FILE-figa.png)
 ###### (*img. a*)
 
 ## Other Widgets You May Find Useful:

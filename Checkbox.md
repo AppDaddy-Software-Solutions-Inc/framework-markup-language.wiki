@@ -9,7 +9,7 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
     - [Children:](#children)
-- [Checkbox Attributes](#checkbox-attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -37,7 +37,7 @@ A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variabl
 
 ## Examples
 
-![Checkbox](https://fml.dev/assets/images/docs/checkbox.png)
+![Checkbox](https://fml.dev/images/docs/checkbox.png)
 
 ```xml
 <COL valign="center" halign="between">

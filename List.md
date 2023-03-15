@@ -4,16 +4,15 @@
 The `LIST` widget displays an ordered column of widgets that is more efficient at building and displaying items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a [Datasource](./Datasources) on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
 ##### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Attributes](#attributes)
-- [Usage:](#usage)
-  - [Ideals:](#ideals)
-  - [Restrictions and Caveats](#restrictions-and-caveats)
-    - [Child(ren):](#children)
-- [Examples](#examples)
-      - [List](#list)
-      - [Collapsed List](#collapsed-list)
-- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
+  - [Usage:](#usage)
+    - [Ideals:](#ideals)
+    - [Restrictions and Caveats](#restrictions-and-caveats)
+      - [Child(ren):](#children)
+  - [Examples](#examples)
+        - [List](#list)
+        - [Collapsed List](#collapsed-list)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
@@ -81,7 +80,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
     </COLUMN>
 </FML>
 ```
-![Dynamic List](https://fml.dev/assets/images/docs/list.png)
+![Dynamic List](https://fml.dev/images/docs/list.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example1.xml)
 
@@ -116,7 +115,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
     </COLUMN>
 </FML>
 ```
-![Collapsed List](https://fml.dev/assets/images/docs/list-collapsed.png)
+![Collapsed List](https://fml.dev/images/docs/list-collapsed.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example2.xml)
 

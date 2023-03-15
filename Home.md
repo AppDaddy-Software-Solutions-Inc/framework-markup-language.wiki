@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 # Flutter Markup Language
 
 Welcome to the **Flutter Markup Language** wiki! Here you can find specific documentation and examples outlining the usage of **FML**, its widgets, syntax and the solutions it enables while building your own application(s). 

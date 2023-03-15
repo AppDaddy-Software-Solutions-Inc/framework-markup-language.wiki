@@ -2,7 +2,7 @@
 In this tutorial we will be integrating an open api (🙌 thanks to ageify.io) to perform a HTTP GET request using FML which will guess a persons age based on their name.
 
 #### Result
-![GET Interface](https://fml.dev/assets/images/docs/tutorial/get/final.png)
+![GET Interface](https://fml.dev/images/docs/tutorial/get/final.png)
 
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
@@ -121,7 +121,7 @@ Now that our input has a clear description of what it requires from the user it 
 ```
 
 ##### Stylized View
-![GET Interface](https://fml.dev/assets/images/docs/tutorial/get/stylize.png)
+![GET Interface](https://fml.dev/images/docs/tutorial/get/stylize.png)
 
 ## Conclusion
 

@@ -8,7 +8,7 @@ The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](http
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Map Attributes](#map-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
 				- [(*img. a*)](#img-a)
@@ -70,7 +70,7 @@ The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](http
 ###### (*fig. a*)
 An XML example with the initial camera position set to the users [`GPS`]() location, and two data driven [`MARKER`](./Marker) points.
 
-![Map Example](https://fml.dev/assets/images/docs/MAP-figa.png)
+![Map Example](https://fml.dev/images/docs/MAP-figa.png)
 ###### (*img. a*)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/map-example1.xml)

@@ -8,7 +8,7 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
   - [Tabview example inside a Splitview opening tabs from a Treeview](#tabview-example-inside-a-splitview-opening-tabs-from-a-treeview)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
@@ -64,7 +64,7 @@ When you want to have multiple pages that a user can switch between without havi
 </FML>
 ```
 
-![Example](https://fml.dev/assets/images/docs/treeview-tabview.png)
+![Example](https://fml.dev/images/docs/treeview-tabview.png)
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/tabview-example1.xml)

@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
 The base class for all data sources.
 

@@ -34,7 +34,7 @@ The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
 ```
 Bind to the value directly by the id `sw` or do `sw.value` to determine the `SWITCH`'s current bool value.
 
-![Off](https://fml.dev/assets/images/docs/switchoff.png) ![On](https://fml.dev/assets/images/docs/switchon.png)
+![Off](https://fml.dev/images/docs/switchoff.png) ![On](https://fml.dev/images/docs/switchon.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/switch-example1.xml)
 

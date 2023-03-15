@@ -2,7 +2,7 @@
 The [`CHART`](#Overview) framework element displays a graphical representation of a dataset. 
 
 #### Table of Contents <!-- omit in toc -->
-- [Chart Attributes](#chart-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 	- [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
@@ -24,7 +24,7 @@ The [`CHART`](#Overview) framework element displays a graphical representation o
 		- [Combination Bar Series](#combination-bar-series)
 		- [Grouped Bar Series](#grouped-bar-series)
 		- [Stacked Bar Series](#stacked-bar-series)
-		- [Grouped & Stacked Bar Series](#grouped--stacked-bar-series)
+		- [Grouped \& Stacked Bar Series](#grouped--stacked-bar-series)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
@@ -177,7 +177,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 -----
 
 ### Pie Series Examples
-![Pie Series](https://fml.dev/assets/images/docs/chartpie.png)
+![Pie Series](https://fml.dev/images/docs/chartpie.png)
 ```xml
 <CHART id="testchart" type="pie" showlegend="bottom">
 	<XAXIS type="category" title="Month" />
@@ -190,7 +190,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 -----
 
 ### Line Series Examples
-![Line Series](https://fml.dev/assets/images/docs/chartline.png)
+![Line Series](https://fml.dev/images/docs/chartline.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
 	<XAXIS type="category" title="Month" />
@@ -207,7 +207,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 ### Bar Series Examples
 
 #### Bar Series
-![Bar Series](https://fml.dev/assets/images/docs/chartbar.png)
+![Bar Series](https://fml.dev/images/docs/chartbar.png)
 ```xml
 	<CHART id="examplechart" showlegend="false">
 		<XAXIS type="time" format="yyyy/MM/dd" title="Date"/>
@@ -220,7 +220,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 -----
 
 #### Combination Bar Series
-![Combination Series](https://fml.dev/assets/images/docs/chartcombination.png)
+![Combination Series](https://fml.dev/images/docs/chartcombination.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
 	<XAXIS type="numeric" title="Month" />
@@ -234,7 +234,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 -----
 
 #### Grouped Bar Series
-![Grouped Bar Series](https://fml.dev/assets/images/docs/chartgroupedbar.png)
+![Grouped Bar Series](https://fml.dev/images/docs/chartgroupedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="false">
 	<XAXIS type="time" format="yyyy/MM/dd" title="Date" labelrotation="-45" />
@@ -248,7 +248,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 -----
 
 #### Stacked Bar Series
-![Stacked Bar Series](https://fml.dev/assets/images/docs/chartstackedbar.png)
+![Stacked Bar Series](https://fml.dev/images/docs/chartstackedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
 	<XAXIS type="category" format="yyyy/MM/dd" title="Date" labelrotation="-45" />
@@ -262,7 +262,7 @@ You can also bind to the selected series id with the data field key: `series` ex
 -----
 
 #### Grouped & Stacked Bar Series
-![Grouped Stacked Bar Series](https://fml.dev/assets/images/docs/chartgroupedstackedbar.png)
+![Grouped Stacked Bar Series](https://fml.dev/images/docs/chartgroupedstackedbar.png)
 ```xml
 <CHART id="examplechart" showlegend="true">
 	<XAXIS type="category" title="Month" />

@@ -8,7 +8,7 @@ The [`CENTER`](./Center) widget centers its child within its parent. If the pare
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Center Attributes](#center-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -47,7 +47,7 @@ An XML example of an [`ICON`](./Icon) centered with a [`BOX`](./Box).
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/center-example1.xml)
 
 ###### (*img. a*)
-![Center Example](https://fml.dev/assets/images/docs/CENTER-figa.png)
+![Center Example](https://fml.dev/images/docs/CENTER-figa.png)
 
 
 ## Other Widgets You May Find Useful:

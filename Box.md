@@ -7,18 +7,15 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Data Attributes](#data-attributes)
-- [Layout Attributes](#layout-attributes)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Decoration Attributes](#decoration-attributes)
-				- [** `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
+        - [\*\* `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
 - [Examples](#examples)
-				- [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)
-				- [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
+        - [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)
+        - [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-- [Examples](#examples)
 
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
@@ -84,7 +81,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
     </CENTER>
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
 
 ###### (*a dynamically sized box with children in a wrapping row*)
 ```xml

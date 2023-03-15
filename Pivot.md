@@ -228,7 +228,7 @@ All examples will use this example data from this Datasource endpoint: `api.web/
 ```
 
 ###### (*img. a*)
-![Pivot](https://fml.dev/assets/images/docs/PIVOT-FIGA.png)
+![Pivot](https://fml.dev/images/docs/PIVOT-FIGA.png)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)

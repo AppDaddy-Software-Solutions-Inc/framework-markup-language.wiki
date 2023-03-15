@@ -7,7 +7,7 @@ The [`HTML`](./HTML) widget renders HTML5 and CSS as native flutter widgets, as 
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [HTML Attributes](#html-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -74,7 +74,7 @@ An XML example of a [`HTML`](./HTML).
 </FML>
 ```
 ###### (*img. a*)
-![HTML Example](https://fml.dev/assets/images/docs/HTML-figa.png)
+![HTML Example](https://fml.dev/images/docs/HTML-figa.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/html-example1.xml)
 

@@ -10,10 +10,10 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 		- [Restrictions:](#restrictions)
 - [Attributes](#attributes)
 - [Properties](#properties)
+- [Methods](#methods)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
+				- [(*Form*)](#form)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -97,7 +97,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 An example of a form that can both save and retrieve data.
 
 ###### (*Form*)
-![Simple FORM example](https://fml.dev/assets/images/docs/FORM-figa.png)
+![Simple FORM example](https://fml.dev/images/docs/FORM-figa.png)
 
 
 ## Other Widgets You May Find Useful:

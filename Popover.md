@@ -6,7 +6,7 @@ The [`POPOVER`](./Popover) widget allows a user to open and display a popover op
     - [Ideals:](#ideals)
     - [Design Restrictions:](#design-restrictions)
     - [Children:](#children)
-- [Widget (`POPOVER`) Attributes](#widget-popover-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Child (`ITEM`) Widget Attributes](#child-item-widget-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
@@ -71,7 +71,7 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 
 ###### (*img. a*)
 Using a popover to allow for multiple similar options 
-![POPOVER](https://fml.dev/assets/images/docs/popover.png)
+![POPOVER](https://fml.dev/images/docs/popover.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/popover-example1.xml)
 

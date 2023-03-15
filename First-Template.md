@@ -57,7 +57,7 @@ Lets then add the [`HEADER`](./Header) with centered [`TEXT`](./Text).
 </FML>
 ```
 
-![Header With Centered Text](https://fml.dev/assets/images/docs/first-template-1.png)
+![Header With Centered Text](https://fml.dev/images/docs/first-template-1.png)
 
 <br/>
 <br/>
@@ -86,7 +86,7 @@ And now the remaining [`TEXT`](./Text) for the [`COLUMN`](./Column), the [`BUTTO
 </FML>
 ```
 
-![Remaining Text](https://fml.dev/assets/images/docs/first-template-2.png)
+![Remaining Text](https://fml.dev/images/docs/first-template-2.png)
 
 <br/>
 <br/>
@@ -143,7 +143,7 @@ Next, we add the [`ICON`](./Icon) to our [`BUTTON`](./Button) from the [Flutter 
 </FML>
 ```
 
-![Added Icon](https://fml.dev/assets/images/docs/first-template-3.png)
+![Added Icon](https://fml.dev/images/docs/first-template-3.png)
 
 <br/>
 <br/>
@@ -173,7 +173,7 @@ Before we implement our functional component, lets get the sizing correct by adj
 </FML>
 ```
 
-![Adjusted Height](https://fml.dev/assets/images/docs/first-template-4.png)
+![Adjusted Height](https://fml.dev/images/docs/first-template-4.png)
 
 <br/>
 <br/>
@@ -205,7 +205,7 @@ Now to create the increments! We will use the `<id>.set()` [event](./Event) to s
 </FML>
 ```
 
-![Added Function](https://fml.dev/assets/images/docs/first-template-5.png)
+![Added Function](https://fml.dev/images/docs/first-template-5.png)
 
 <br/>
 <br/>
@@ -237,14 +237,14 @@ And now for some final styling to match the colors. In a full app we would use t
 </FML>
 ```
 
-![The Final Template](https://fml.dev/assets/images/docs/first-template-6.png)
+![The Final Template](https://fml.dev/images/docs/first-template-6.png)
 
 <br/>
 <br/>
 
 There we have it! There is some fine tuning that can be done to get the layout pixel perfect in comparison to the flutter version, yet we see the quick and simple ability to estimate and choose everything on the fly using [FML](https://fml.dev/).
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/counter-app.xml&amp;title=Counter&nbsp;App&nbsp;in&nbsp;FML)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/counter-app.xml&amp;title=Counter&nbsp;App&nbsp;in&nbsp;FML)
 
 <br/>
 <br/>

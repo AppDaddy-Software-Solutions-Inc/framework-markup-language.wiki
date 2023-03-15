@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
 The `DATA` datasource widget can be used standalone to store static data. I can also be linked to another datasource element directly by specifying the source datasource by is `id` in its `data` attribute or indirectly by nested it inside of another datasource. When its parent's data (if specified) changes, that data is fed to the `DATA` datasource automatically and transformed and aggregated accordingly.
 
@@ -119,7 +119,7 @@ The following snippet demonstrates a static `DATA` element used to store informa
     <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
 </COLUMN>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/data-example1.xml&amp;title=Data&nbsp;Example1)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/data-example1.xml&amp;title=Data&nbsp;Example1)
 
 ### Example #2
 

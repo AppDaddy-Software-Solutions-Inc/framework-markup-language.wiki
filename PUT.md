@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
 
 The [`PUT`](./Put) datasource widget is used to create or update data via an API endpoint using the standard HTTP PUT method. Like all HTTP methods, [`PUT`](./Put) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
@@ -8,17 +8,11 @@ The [`PUT`](./Put) datasource widget is used to create or update data via an API
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Properties](#properties)
-- [Headers](#headers)
+- [Attributes :: HttpDataSource (inherited attributes)](#attributes--httpdatasource-inherited-attributes)
+- [Methods :: HttpDataSource (inherited attributes)](#methods--httpdatasource-inherited-attributes)
+- [Examples](#examples)
         - [Example #1](#example-1)
         - [Example #2](#example-2)
-- [Examples](#examples)
-        - [Example #1](#example-1-1)
-        - [Example #2](#example-2-1)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 
@@ -80,7 +74,7 @@ The [`PUT`](./Put) widget is used to make an idempotent put call and put and aut
 <BUTTON text="Submit" onclick="P2.start()"/>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/put-example1.xml&amp;title=PUT&nbsp;Example1)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/put-example1.xml&amp;title=PUT&nbsp;Example1)
 
 
 ## Other Widgets You May Find Useful:

@@ -8,6 +8,7 @@ The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets wit
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -35,7 +36,7 @@ A [`RADIO`](./Radio) is for when a user input requires a single selection from a
 
 ## Examples
 
-![Radio](https://fml.dev/assets/images/docs/radio.png)
+![Radio](https://fml.dev/images/docs/radio.png)
 ```xml
 <RADIO id="radio" size="30" value="#0000FF">
     <OPTION value="#FF0000" label="Red"/>

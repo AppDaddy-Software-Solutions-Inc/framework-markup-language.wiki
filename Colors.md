@@ -3,7 +3,7 @@
 
 ### Predefined colors
 
-![Predefined Colors](https://fml.dev/assets/images/docs/COLORS-figA.png)
+![Predefined Colors](https://fml.dev/images/docs/COLORS-figA.png)
 | | | | | |
 | ------------- | - | - | - | - |
 | red | redaccent | | teal | tealaccent |

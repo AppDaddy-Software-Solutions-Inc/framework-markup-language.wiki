@@ -9,7 +9,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Treeview and Node Attributes](#treeview-and-node-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Node Exclusive Attributes](#node-exclusive-attributes)
 - [Examples](#examples)
   - [Treeview example inside a Splitview opening tabs within a Tabview](#treeview-example-inside-a-splitview-opening-tabs-within-a-tabview)
@@ -75,7 +75,7 @@ The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links.
 </FML>
 ```
 
-![Example](https://fml.dev/assets/images/docs/treeview-tabview.png)
+![Example](https://fml.dev/images/docs/treeview-tabview.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/treeview-example1.xml)
 

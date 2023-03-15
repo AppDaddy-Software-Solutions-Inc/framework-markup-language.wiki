@@ -9,7 +9,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -52,7 +52,7 @@ The [`SLIDER`](./Slider) creates a user interactable sliding interface for quick
 ```
 
 ###### (*img. a*)
-![Slider Example](https://fml.dev/assets/images/docs/slider.png)
+![Slider Example](https://fml.dev/images/docs/slider.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/slider-example1.xml)
 

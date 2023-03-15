@@ -271,7 +271,7 @@ All examples will use this dataset
 ```
 
 ###### (*Image Example*)
-![Table](https://fml.dev/assets/images/docs/tablenonpaged.png)
+![Table](https://fml.dev/images/docs/tablenonpaged.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
 

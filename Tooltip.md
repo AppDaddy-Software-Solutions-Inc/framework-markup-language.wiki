@@ -5,15 +5,15 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 #### Table of Contents
 
 - [Overview](#overview)
-    - [Table of Contents](#table-of-contents)
+		- [Table of Contents](#table-of-contents)
 - [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
+- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
+- [Methods](#methods)
+- [Tooltip Position](#tooltip-position)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+				- [(*fig. a*)](#fig-a)
 
 ## Usage
 - To display information about an element. Can be trigger by hover (default on mouse attached devices, on tap, on longpress (default on mobile) or manually using Open() and close() methods.
@@ -45,7 +45,7 @@ The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area 
 | close()         |        | Closes the tooltip. Invoked in using &lt;id>.close() | |
 
 ## Tooltip Position
-![Tooltip](https://fml.dev/assets/images/docs/tooltip_placement.png)
+![Tooltip](https://fml.dev/images/docs/tooltip_placement.png)
 
 ## Examples
 

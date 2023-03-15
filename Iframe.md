@@ -9,12 +9,10 @@ The [`IFRAME`](./Iframe) widget renders an inline frame within the widget across
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Busy Attributes](#center-attributes)
+- [Attributes](#attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -52,7 +50,7 @@ An XML example of a [`IFRAME`](./Iframe) displaying a banking portal within the 
 </FML>
 ```
 ###### (*img. a*)
-![HTML Example](https://fml.dev/assets/images/docs/HTML-figa.png)
+![HTML Example](https://fml.dev/images/docs/HTML-figa.png)
 
 
 ## Other Widgets You May Find Useful:

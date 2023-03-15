@@ -8,7 +8,7 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
   - [Splitview showing scrollto() event integration between views](#splitview-showing-scrollto-event-integration-between-views)
   - [Splitview containing a Treeview and a Tabview](#splitview-containing-a-treeview-and-a-tabview)
@@ -38,7 +38,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 ## Examples
 
 ### Splitview showing scrollto() event integration between views
-![Splitview scrollto() Example](https://fml.dev/assets/images/docs/splitview-scrollto.gif)
+![Splitview scrollto() Example](https://fml.dev/images/docs/splitview-scrollto.gif)
 <details><summary>Show Splitview Scrolling Template</summary>
 
 ```xml
@@ -189,7 +189,7 @@ Splitview serves as a powerful layout tool, (given enough horizontal space exist
 </details>
 
 ### Splitview containing a Treeview and a Tabview
-![Splitview Treeview/Tabview Example](https://fml.dev/assets/images/docs/splitview-tabview.png)
+![Splitview Treeview/Tabview Example](https://fml.dev/images/docs/splitview-tabview.png)
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/splitview-example1.xml)

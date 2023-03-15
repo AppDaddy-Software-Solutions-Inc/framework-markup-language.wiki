@@ -4,14 +4,13 @@
 The `MENU` widget displays a responsive full screen tiled menu. 
 
 ##### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Menu Attributes](#menu-attributes)
-- [Item Attributes](#item-attributes)
-- [Usage](#usage)
-- [Ideals:](#ideals)
-- [Restrictions](#restrictions)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
+  - [Item Attributes](#item-attributes)
+  - [Usage](#usage)
+  - [Ideals:](#ideals)
+  - [Restrictions](#restrictions)
+  - [Examples](#examples)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
@@ -42,7 +41,7 @@ You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate throu
 
 ### Examples
 
-![Menu w/ Hardcoded Items](https://fml.dev/assets/images/docs/menu.png)
+![Menu w/ Hardcoded Items](https://fml.dev/images/docs/menu.png)
 
 ```xml
 <FML>

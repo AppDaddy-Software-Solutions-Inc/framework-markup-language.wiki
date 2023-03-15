@@ -10,7 +10,7 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
       - [Children:](#children)
-- [Attributes](#attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
         - [(*Text Button*)](#text-button)
         - [(*Elevated Button*)](#elevated-button)
@@ -57,7 +57,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ###### (*Text Button*)
 
-![Text Button](https://fml.dev/assets/images/docs/buttontext.png)
+![Text Button](https://fml.dev/images/docs/buttontext.png)
 ```xml
 <BUTTON label="Text Button" onclick="toast('Clicked!')" radius="36" color="purple" />
 ```
@@ -66,7 +66,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ###### (*Elevated Button*)
 
-![Elevated Button](https://fml.dev/assets/images/docs/buttonelevated.png)
+![Elevated Button](https://fml.dev/images/docs/buttonelevated.png)
 ```xml
 <BUTTON id="elevatedbtn" type="elevated" onclick="elevatedbtn.color.set('random');" radius="36" color="random">
     <ICON icon="border_color" color="white" />
@@ -78,7 +78,7 @@ Any- build a custom button, by default children will be centered in an expandabl
 
 ###### (*Outlined Button*)
 
-![Outlined Button](https://fml.dev/assets/images/docs/buttonoutlined.png)
+![Outlined Button](https://fml.dev/images/docs/buttonoutlined.png)
 ```xml
 <BUTTON id="outlinedbtn" type="outlined" onclick="{outlinedbtn.type} == 'outlined' ? outlinedbtn.type.set('elevated') : outlinedbtn.type.set('outlined')" radius="36" color="green">
     <ICON icon="keyboard_arrow_right" color="lightgreen" />

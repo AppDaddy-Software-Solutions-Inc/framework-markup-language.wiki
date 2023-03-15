@@ -7,8 +7,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Functional Attributes](#functional-attributes)
-- [FormField Attributes](#formfield-attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Entry Attributes](#entry-attributes)
 - [Style Attributes](#style-attributes)
 - [Examples](#examples)
@@ -77,7 +76,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ``` 
 
 ###### (*img. a*)
-![INPUT Example](https://fml.dev/assets/images/docs/INPUT-figa.png)
+![INPUT Example](https://fml.dev/images/docs/INPUT-figa.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/input-example1.xml)
 

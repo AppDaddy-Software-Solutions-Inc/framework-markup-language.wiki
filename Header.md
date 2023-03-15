@@ -6,9 +6,9 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 
 - [Overview](#overview)
 - [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+    - [Ideals:](#ideals)
+    - [Restrictions:](#restrictions)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -63,7 +63,7 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 </FML>
 ``` 
 
-![Example](https://fml.dev/assets/images/docs/header.gif)
+![Example](https://fml.dev/images/docs/header.gif)
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)

@@ -8,7 +8,7 @@ The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the u
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Bindables](#bindables)
 - [Children](#children)
 - [Examples](#examples)
@@ -99,7 +99,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 </FML>
 ```
 
-![Example](https://fml.dev/assets/images/docs/pager.gif)
+![Example](https://fml.dev/images/docs/pager.gif)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/pager-example1.xml)
 

@@ -8,10 +8,9 @@ The [`TYPEAHEAD`](./TypeAhead) widget creates a dropdown that can contain hardco
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
-        - [(*fig. b*)](#fig-b)
         - [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -90,7 +89,7 @@ A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searc
 </FML>
 ```
 ###### (*img. b*)
-![Example](https://fml.dev/assets/images/docs/typeahead.png)
+![Example](https://fml.dev/images/docs/typeahead.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/select-example1.xml)
 

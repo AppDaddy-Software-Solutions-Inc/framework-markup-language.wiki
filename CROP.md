@@ -91,7 +91,7 @@ This example shows how to select an image from a filepicker, mantain the origina
     </LINK>         
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-transforms-example1.xml&amp;title=Image&nbsp;Crop)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-transforms-example1.xml&amp;title=Image&nbsp;Crop)
 
 ### Other Widgets You May Find Useful
 - [FLIP](./Flip)

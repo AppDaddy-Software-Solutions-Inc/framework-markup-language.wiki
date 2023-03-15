@@ -8,7 +8,7 @@ The [`ROW`](./Row) widget returns a row with expanding width in the x direction.
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Row Attributes](#row-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Alignment Attributes](#alignment-attributes)
 - [Examples](#examples)
   - [Row example](#row-example)
@@ -66,7 +66,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
     </BOX>
 </FML>
 ```
-![Row](https://fml.dev/assets/images/docs/row.png)
+![Row](https://fml.dev/images/docs/row.png)
 
 ### Row with `wrap="true"`
 
@@ -108,8 +108,8 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
     </BOX>
 </FML>
 ```
-![Row](https://fml.dev/assets/images/docs/row.gif)
-<!-- ![Wrapping Row](https://fml.dev/assets/images/docs/row-wrap.png) -->
+![Row](https://fml.dev/images/docs/row.gif)
+<!-- ![Wrapping Row](https://fml.dev/images/docs/row-wrap.png) -->
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example1.xml)

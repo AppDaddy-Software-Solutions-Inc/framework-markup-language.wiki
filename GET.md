@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
 
 The [`GET`](./Get) datasource widget is used to retrieve bindable data from an API endpoint using a standard HTTP GET method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the [`GET`](./Get) widget and/or by setting `autoexecute` to `true`. If `autoexecute="true"`, the widget fires automatically when the [`TEMPLATE`](./Template) is first opened. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. [`GET`](./Get) widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Response can be returned as JSON or XML (default).
@@ -8,15 +8,9 @@ The [`GET`](./Get) datasource widget is used to retrieve bindable data from an A
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Headers](#headers)
-				- [Example #1](#example-1)
-				- [Example #2](#example-2)
+- [Attributes :: HttpDataSource (inherited attributes)](#attributes--httpdatasource-inherited-attributes)
 - [Examples](#examples)
-				- [Example #1](#example-1-1)
+				- [Example #1](#example-1)
 				- [*fig. a*](#fig-a)
 				- [(*fig. b*)](#fig-b)
 				- [(*fig. c*)](#fig-c)
@@ -75,7 +69,7 @@ The data the [`GET`](./Get) is expecting.
 
 A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and a [`BUTTON`](./Button) calling the `start()` event. 
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/get-example1.xml&amp;title=GET&nbsp;Example1)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/get-example1.xml&amp;title=GET&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)

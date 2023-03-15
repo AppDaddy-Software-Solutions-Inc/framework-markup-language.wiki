@@ -69,7 +69,7 @@ This example shows how to select an image from a filepicker, maintain the origin
 
 </FML>
 ```
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-transforms-example3.xml&amp;title=Image&nbsp;Grayscale)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-transforms-example3.xml&amp;title=Image&nbsp;Grayscale)
 
 ### Other Widgets You May Find Useful
 - [CROP](./Crop)

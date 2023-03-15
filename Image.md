@@ -6,7 +6,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 
 - [Overview](#overview)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
     - [Image with text](#image-with-text)
     - [Image Fit](#image-fit)
@@ -46,11 +46,11 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
 
-![Image w/ Text](https://fml.dev/assets/images/docs/image.png)
+![Image w/ Text](https://fml.dev/images/docs/image.png)
 
 #### Image Fit
 Graphic result of different `fit` attribute values 
-![Image Fit](https://fml.dev/assets/images/docs/image-fit.png)
+![Image Fit](https://fml.dev/images/docs/image-fit.png)
 
 #### Image Rotation
 ```xml
@@ -74,9 +74,9 @@ Graphic result of different `fit` attribute values
 </FML>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-example2.xml&amp;title=Image&nbsp;Example2)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/image-example2.xml&amp;title=Image&nbsp;Example2)
 
-![Image Rotation](https://fml.dev/assets/images/docs/image-rotate.gif)
+![Image Rotation](https://fml.dev/images/docs/image-rotate.gif)
 
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)

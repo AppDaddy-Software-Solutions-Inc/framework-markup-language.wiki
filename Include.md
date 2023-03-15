@@ -62,9 +62,9 @@ An XML example of a [`INCLUDE`](./Include) being used to include color bindings.
 </FML>
 ```
 ###### (*img. a*)
-![INCLUDE Example](https://fml.dev/assets/images/docs/include.png)
+![INCLUDE Example](https://fml.dev/images/docs/include.png)
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/include-example1.xml&amp;title=Include&nbsp;Example1)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/include-example1.xml&amp;title=Include&nbsp;Example1)
 
 ###### (*fig. b*)
 An XML example of a [`INCLUDE`](./Include) being used to include a visual footer.
@@ -92,7 +92,7 @@ An XML example of a [`INCLUDE`](./Include) being used to include a visual footer
 </FML>
 ```
 ###### (*img. b*)
-![INCLUDE Example](https://fml.dev/assets/images/docs/INCLUDE-figa.png)
+![INCLUDE Example](https://fml.dev/images/docs/INCLUDE-figa.png)
 
 
 ## Other Widgets You May Find Useful:

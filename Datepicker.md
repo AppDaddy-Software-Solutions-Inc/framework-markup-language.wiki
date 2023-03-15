@@ -8,7 +8,7 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 - [Usage](#usage)
 		- [Ideals:](#ideals)
 		- [Restrictions:](#restrictions)
-- [Functional Attributes](#functional-attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Style Attributes](#style-attributes)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
@@ -60,10 +60,10 @@ A [`DATEPICKER`] that is opened.
 ```
 
 ###### (*img. a*)
-![Datepicker Example](https://fml.dev/assets/images/docs/DATEPICKER-figa.png)
+![Datepicker Example](https://fml.dev/images/docs/DATEPICKER-figa.png)
 
 ###### (*img. b*)
-![Timepicker Example](https://fml.dev/assets/images/docs/DATEPICKER-figb.png)
+![Timepicker Example](https://fml.dev/images/docs/DATEPICKER-figb.png)
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example1.xml)

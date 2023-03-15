@@ -9,8 +9,8 @@ The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Events](#events)
+- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
+- [Methods](#methods)
   - [Transition Types](#transition-types)
   - [Transition Curves](#transition-curves)
 - [Examples](#examples)
@@ -171,7 +171,7 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/animation-example1.xml)
 
-![Animation](https://fml.dev/assets/images/docs/animation.gif)
+![Animation](https://fml.dev/images/docs/animation.gif)
 
 ### Other Widget(s) You May Find Useful:
 - [Events](./Event)

@@ -77,7 +77,7 @@ You should also change the `APPLICATION_NAME` while you have the config open :)
 Enter the address of your web server, it will run the application in the browser on any device, just like https://fml.dev does.
 
 ## Mobile
-![Connect from mobile](https://fml.dev/assets/images/docs/connect-to-an-application.png)
+![Connect from mobile](https://fml.dev/images/docs/connect-to-an-application.png)
 ### Android
 You can download the apk from our website [here](https://fml.dev/downloads/fml.apk) or download our Android application from the [Play Store](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en&gl=US) and from the portal you can input the backend server address. (or try ours, https://fml.dev)
 ### iOS
@@ -96,7 +96,7 @@ The `config.xml` is stored locally within `data > flutter_assets > assets` and i
 
 Notice that when referencing local templates within the Offline Desktop Application `file://` is prepended onto the url.
 
-![Offline Application Assets](https://fml.dev/assets/images/docs/offline-app-assets.png)
+![Offline Application Assets](https://fml.dev/images/docs/offline-app-assets.png)
 
 # Conclusion
 You now have everything setup to host and serve FML templates across all platforms. We recommend using the links below which explain using Flutter Markup Language to build applications from templates.

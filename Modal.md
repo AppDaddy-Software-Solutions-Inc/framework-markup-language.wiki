@@ -3,13 +3,12 @@
 The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and closed. 
 
 ##### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Attributes](#attributes)
-  - [Usage](#usage)
-    - [Ideals:](#ideals)
-- [Restrictions](#restrictions)
-- [Examples](#examples)
-      - [Template](#template)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
+    - [Usage](#usage)
+      - [Ideals:](#ideals)
+  - [Restrictions](#restrictions)
+  - [Examples](#examples)
+        - [Template](#template)
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
@@ -58,6 +57,6 @@ So weighing the options:
     </MODAL>
 </FML>
 ```
-![Modal](https://fml.dev/assets/images/docs/modal.gif)
+![Modal](https://fml.dev/images/docs/modal.gif)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/modal-example1.xml)

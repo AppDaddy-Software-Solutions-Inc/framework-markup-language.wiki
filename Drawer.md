@@ -8,7 +8,7 @@ The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
   - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -73,7 +73,7 @@ This Drawer playground lets you get a feel for how drawers work because they are
     </POS> 
 </FML>
 ```
-![Drawer](https://fml.dev/assets/images/docs/drawers.gif)
+![Drawer](https://fml.dev/images/docs/drawers.gif)
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/drawer-example1.xml)

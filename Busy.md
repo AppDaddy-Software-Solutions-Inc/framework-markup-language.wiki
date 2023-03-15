@@ -8,7 +8,7 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Busy Attributes](#busy-attributes)
+- [Attributes (if part of a parent `FORM`)](#attributes-if-part-of-a-parent-form)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -56,7 +56,7 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/busy-example1.xml)
 
 ###### (*img. a*)
-![Busy Example](https://fml.dev/assets/images/docs/BUSY-figa.png)
+![Busy Example](https://fml.dev/images/docs/BUSY-figa.png)
 
 ###### (*fig. b*)
 ```xml
@@ -69,7 +69,7 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 </FML>
 ```
 ###### (*img. b*)
-![Busy Example](https://fml.dev/assets/images/docs/busy.gif)
+![Busy Example](https://fml.dev/images/docs/busy.gif)
 
 
 ## Other Widgets You May Find Useful:

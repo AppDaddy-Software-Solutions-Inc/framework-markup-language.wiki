@@ -7,7 +7,7 @@ The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*img. a*)](#img-a)
@@ -46,7 +46,7 @@ An [`ICON`](./Icon) inside of a [`BUTTON`](./Button).
 ```  
 
 ###### (*img. a*)
-![Icon Example](https://fml.dev/assets/images/docs/ICON-figa.png)
+![Icon Example](https://fml.dev/images/docs/ICON-figa.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example1.xml)
 ## Other Widgets You May Find Useful:

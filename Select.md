@@ -8,7 +8,7 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded [`
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
         - [(*fig. b*)](#fig-b)
@@ -102,7 +102,7 @@ A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchab
 </FML>
 ```
 ###### (*img. b*)
-![Example](https://fml.dev/assets/images/docs/select.png)
+![Example](https://fml.dev/images/docs/select.png)
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/select-example1.xml)

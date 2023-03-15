@@ -7,7 +7,7 @@ The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in bot
     - [Restrictions:](#restrictions)
     - [Parent:](#parent)
     - [Children:](#children)
-- [Widget (`GRID`) Attributes](#widget-grid-attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Widget (`ITEM`) Attributes](#widget-item-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
@@ -98,13 +98,13 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ```
 
 ###### (*img. a*)
-![GRID w/ Datasource](https://fml.dev/assets/images/docs/GRID-FIGA.png)
+![GRID w/ Datasource](https://fml.dev/images/docs/GRID-FIGA.png)
 
 ###### (*img. b*)
-![GRID w/ Datasource](https://fml.dev/assets/images/docs/GRID-FIGB.png)
+![GRID w/ Datasource](https://fml.dev/images/docs/GRID-FIGB.png)
 
 ###### (*img. c*)
-![GRID w/ Datasource](https://fml.dev/assets/images/docs/GRID-FIGC.png)
+![GRID w/ Datasource](https://fml.dev/images/docs/GRID-FIGC.png)
 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example1.xml)

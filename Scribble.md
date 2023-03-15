@@ -8,7 +8,7 @@ The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and 
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
   - [Scribble with a `POST`](#scribble-with-a-post)
   - [Scribble Signature](#scribble-signature)
@@ -53,7 +53,7 @@ The `SCRIBBLE` widget is used to provide a drawing canvas for items such as sign
 </FML>
 ```
 ### Scribble Signature
-![Scribble Signature](https://fml.dev/assets/images/docs/scribble.png)
+![Scribble Signature](https://fml.dev/images/docs/scribble.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/scribble-example1.xml)
 

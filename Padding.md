@@ -8,7 +8,7 @@ The [`PADDING`](./Padding) widget is used as a positioning tool to create an off
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
+- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -45,7 +45,7 @@ To create space around or within widgets and reduce crowding
 </FML>
 ```
 
-![Example](https://fml.dev/assets/images/docs/padding.png)
+![Example](https://fml.dev/images/docs/padding.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/padding-example1.xml)
 

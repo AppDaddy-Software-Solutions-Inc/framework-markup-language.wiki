@@ -122,10 +122,10 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 ```
 
 ###### (*Camera*)
-![Camera tied to an image and link](https://fml.dev/assets/images/docs/CAMERA-figa.png)
+![Camera tied to an image and link](https://fml.dev/images/docs/CAMERA-figa.png)
 
 ###### (*QR Code Reader*)
-![Camera interface](https://fml.dev/assets/images/docs/CAMERA-figb.png)
+![Camera interface](https://fml.dev/images/docs/CAMERA-figb.png)
 
 
 ### Other Widgets You May Find Useful

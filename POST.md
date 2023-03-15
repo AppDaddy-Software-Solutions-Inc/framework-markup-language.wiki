@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
 
 The [`POST`](./Post) datasource widget is used to create or update data via an API endpoint using the standard HTTP POST method. Like all HTTP methods, [`POST`](./Post) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
@@ -8,19 +8,13 @@ The [`POST`](./Post) datasource widget is used to create or update data via an A
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Properties](#properties)
-- [Headers](#headers)
-        - [Example #1](#example-1)
-        - [Example #2](#example-2)
+- [Attributes :: HttpDataSource (inherited attributes)](#attributes--httpdatasource-inherited-attributes)
+- [Methods :: HttpDataSource (inherited attributes)](#methods--httpdatasource-inherited-attributes)
 - [Examples](#examples)
-        - [Example #1](#example-1-1)
-        - [(*example 2*)](#example-2-1)
+        - [Example #1](#example-1)
+        - [(*example 2*)](#example-2)
         - [(*example 3*)](#example-3)
-- [Properties](#properties-1)
+- [Properties](#properties)
 - [Examples](#examples-1)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
@@ -159,7 +153,7 @@ and the following body is sent to api/users.
 </FORM>
 ```
 
-![logo](https://fml.dev/assets/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/post-example1.xml&amp;title=POST&nbsp;Example1)
+![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/post-example1.xml&amp;title=POST&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [GET](./GET)

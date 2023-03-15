@@ -1,4 +1,4 @@
-![logo](https://fml.dev/assets/images/logo-125x125.png) 
+![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
 
 The [`DELETE`](./Delete) datasource widget is used to delete data via an API endpoint using the standard HTTP DELETE method.  Like all HTTP methods, [`DELETE`](./Delete) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
@@ -8,14 +8,8 @@ The [`DELETE`](./Delete) datasource widget is used to delete data via an API end
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Properties](#properties)
-- [Headers](#headers)
-        - [Example #1](#example-1)
-        - [Example #2](#example-2)
+- [Attributes :: HttpDataSource (inherited attributes)](#attributes--httpdatasource-inherited-attributes)
+- [Methods :: HttpDataSource (inherited attributes)](#methods--httpdatasource-inherited-attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
