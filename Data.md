@@ -119,7 +119,8 @@ The following snippet demonstrates a static `DATA` element used to store informa
     <TEXT label="Month 2 in datasource MONTHS is {MONTHS.data:1.month}" />
 </COLUMN>
 ```
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/data-example1.xml&amp;title=Data&nbsp;Example1)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/data-example1.xml)
 
 ### Example #2
 
