@@ -28,7 +28,8 @@ A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based 
    <TEXT size="14" label="Export Session Log"/>
 </BUTTON>
 ```
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/log-example1.xml&amp;title=Log&nbsp;Example1)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/log-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [Databinding](./Databinding-Basics)
