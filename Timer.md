@@ -38,7 +38,7 @@ The `TIMER` widget is used to fire a set of events after an elapsed period of ti
 ```
 
 
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/timer-example1.xml&amp;title=Timer&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/timer-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [Databinding](./Databinding-Basics)
