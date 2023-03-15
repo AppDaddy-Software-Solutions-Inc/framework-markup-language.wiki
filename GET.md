@@ -69,7 +69,7 @@ The data the [`GET`](./Get) is expecting.
 
 A [`TEXT`](./Text) widget reporting the status of the [`GET`](./Get) widget, and a [`BUTTON`](./Button) calling the `start()` event. 
 
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/get-example1.xml&amp;title=GET&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/get-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [DELETE](./DELETE)
