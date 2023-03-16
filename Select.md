@@ -47,63 +47,6 @@ A `SELECT` populated with hardcoded `OPTION`s
 	</ROW>
 </FML>
 ```
-###### (*fig. b*)
-A `SELECT` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
-```xml
-<FML>
-    <ROW center="true">
-        <SELECT id="monthselector" data="MONTHS" typeahead="true">
-            <OPTION value="{data.month}" label="{data.month}"/>
-        </SELECT>
-	</ROW>
-
-	<DATA id="MONTHS" root="ROWS.ROW">
-        <VALUE>
-            <![CDATA[<ROWS>
-                <ROW>
-                    <month>January</month>
-                </ROW>
-                <ROW>
-                    <month>February</month>
-                </ROW>
-                <ROW>
-                    <month>March</month>
-                </ROW>
-                <ROW>
-                    <month>April</month>
-                </ROW>
-                <ROW>
-                    <month>May</month>
-                </ROW>
-                <ROW>
-                    <month>June</month>
-                </ROW>
-                <ROW>
-                    <month>July</month>
-                </ROW>
-                <ROW>
-                    <month>August</month>
-                </ROW>
-                <ROW>
-                    <month>September</month>
-                </ROW>
-                <ROW>
-                    <month>October</month>
-                </ROW>
-                <ROW>
-                    <month>November</month>
-                </ROW>
-                <ROW>
-                    <month>December</month>
-                </ROW>
-            </ROWS>]]>
-        </VALUE>
-    </DATA>
-</FML>
-```
-###### (*img. b*)
-![Example](https://fml.dev/images/docs/select.png)
-
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/select-example1.xml)
 
