@@ -81,7 +81,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
     </CENTER>
 </FML>
 ```
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
 
 ###### (*a dynamically sized box with children in a wrapping row*)
 ```xml

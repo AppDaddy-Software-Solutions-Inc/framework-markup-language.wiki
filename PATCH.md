@@ -71,7 +71,7 @@ The [`PATCH`](./Patch) widget is used to make selective change to and endpoint a
 <BUTTON text="Submit" onclick="P2.start()"/>
 ```
 
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/patch-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/patch-example1.xml)
 
 
 ## Other Widgets You May Find Useful:

@@ -153,7 +153,7 @@ and the following body is sent to api/users.
 </FORM>
 ```
 
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/post-example1.xml&amp;title=POST&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/post-example1.xml&amp;title=POST&nbsp;Example1)
 
 ## Other Widgets You May Find Useful:
 - [GET](./GET)

@@ -74,7 +74,7 @@ The [`PUT`](./Put) widget is used to make an idempotent put call and put and aut
 <BUTTON text="Submit" onclick="P2.start()"/>
 ```
 
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/put-example1.xml&amp;title=PUT&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/put-example1.xml&amp;title=PUT&nbsp;Example1)
 
 
 ## Other Widgets You May Find Useful:

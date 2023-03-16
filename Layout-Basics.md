@@ -116,7 +116,7 @@ As you can see, layout in FML is expandable, customizable, and ultimately cross-
 
 ![halign](https://fml.dev/images/docs/row-alignment.png)
 
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/layout-basics-example1.xml&amp;title=Layout&nbsp;Basics&nbsp;Example1)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/layout-basics-example1.xml&amp;title=Layout&nbsp;Basics&nbsp;Example1)
 
 #### Column layout `valign` alignment:
 

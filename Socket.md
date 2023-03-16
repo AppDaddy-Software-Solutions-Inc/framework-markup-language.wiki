@@ -110,7 +110,7 @@ This example demonstrates how to omit all headers.
 <BUTTON onclick="ds1.connect()"    label="Connect"    type="elevated" enabled="=!{ds1.connected}"/>
 <BUTTON onclick="ds1.disconnect()" label="Disconnect" type="elevated" enabled="{ds1.connected}"/>		
 ```
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/socket-example1.xml&amp;title=Socket&nbsp;(Send&nbsp;and&nbsp;Receive))
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/socket-example1.xml&amp;title=Socket&nbsp;(Send&nbsp;and&nbsp;Receive))
 
 ##### Example #2 (Uploading a file with progress)
 
@@ -129,7 +129,7 @@ This example demonstrates how to omit all headers.
 
 <BUTTON onclick="ds1.send('{fp1.data.file}');" label="UPLOAD the IMAGE!" type="elevated" enabled="=!{ds1.busy}"/>		
 ```
-![logo](https://fml.dev/images/wiki-show-example.png) [See it in Action](https://fml.dev/#/fmlpad/fmlpad.xml?example=fmlpad/examples/socket-example2.xml&amp;title=Socket&nbsp;(Uploading&nbsp;a&nbsp;File))
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/socket-example2.xml&amp;title=Socket&nbsp;(Uploading&nbsp;a&nbsp;File))
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
