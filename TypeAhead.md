@@ -91,7 +91,7 @@ A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searc
 ###### (*img. b*)
 ![Example](https://fml.dev/images/docs/typeahead.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/select-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/typeahead-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
