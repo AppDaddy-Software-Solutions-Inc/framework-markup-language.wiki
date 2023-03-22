@@ -2,7 +2,7 @@ Guide Coming soon!
 
 # **WIP**
 
-### iOS
+## iOS
 
 #### Precompile
 
@@ -14,7 +14,7 @@ The GoogleService-Info.plist goes here: `ios/Runner/GoogleService-Info.plist`
 
 *If you don't wish to use firebase you can remove all the `firebase*` packages from pubspec.yaml + any code utilizing them and avoid this step altogether*
 
-### Linux
+## Linux
 
 How to download, compile, build and run the FML application on Linux.
 
