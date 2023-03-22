@@ -7,7 +7,7 @@ Guide Coming soon!
 ### Precompile
 
 #### Firebase
-In order to build you need to follow Google's firebase integrations ios-setup **steps 2 & 3**:
+In order to build you need to follow Google's Firebase integrations ios-setup **steps 2 & 3**:
 https://firebase.google.com/docs/ios/setup
 
 The GoogleService-Info.plist goes here: `ios/Runner/GoogleService-Info.plist`
