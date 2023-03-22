@@ -4,9 +4,9 @@ Guide Coming soon!
 
 ## iOS
 
-#### Precompile
+### Precompile
 
-##### Firebase
+#### Firebase
 If you want to use the firebase integrations you need to follow **steps 2 & 3** below to build:
 https://firebase.google.com/docs/ios/setup
 
