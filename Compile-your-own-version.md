@@ -2,6 +2,18 @@ Guide Coming soon!
 
 # **WIP**
 
+### iOS
+
+#### Precompile
+
+##### Firebase
+If you want to use the firebase integrations you need to follow **steps 2 & 3** below to build:
+https://firebase.google.com/docs/ios/setup
+
+The GoogleService-Info.plist goes here: `ios/Runner/GoogleService-Info.plist`
+
+*If you don't wish to use firebase you can remove all the `firebase*` packages from pubspec.yaml + any code utilizing them and avoid this step altogether*
+
 ### Linux
 
 How to download, compile, build and run the FML application on Linux.
