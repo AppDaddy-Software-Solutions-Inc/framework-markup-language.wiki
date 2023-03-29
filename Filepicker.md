@@ -39,7 +39,7 @@ Anywhere the user needs to choose a file.
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | ondismissed    | string/Event   | null  |  The string of events the broker will execute upon dismissal of its picker window.  |
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
-| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
+| autoexecute         | bool   | false      |  If the widget will fire when the template is first opened or on url change |
 | type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | maxrecords      | int    | 1 | The maximum number of data rows |
    
