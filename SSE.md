@@ -36,7 +36,7 @@ The [`SSE`](./SSE) datasource is used to accept server-sent events within the ap
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | url             | string | null     | The url that opens the server side event connection. | ✔ |
-| messageTypes    | string | "message" | A comma seperated string specifying the valid message types to trap. |  |
+| events    | string | "message" | A comma seperated string specifying the valid event types to trap. |  |
 | autoexecute     | bool   | true      |   If the widget will fire when the template is first opened or on url change |
 | tti        | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
