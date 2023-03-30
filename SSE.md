@@ -19,13 +19,13 @@ The [`SSE`](./SSE) opens a connection between the application and an API that re
 
 
 ## Usage
-The [`SOCKET`](./Socket) datasource is used to open a websocket within the application. [`SOCKET`](./Socket) opens a two-way interactive communication session between the user's browser and a server without the need to poll the server for a response.
+The [`SSE`](./SSE) datasource is used to accept server-sent events within the application. [`SSE`](./SSE) opens a one way communication session from the server to the client(s) (users) without the need to poll the server, essentially becoming a listener.
 
 #### Ideals:
- - [`SSE`](./SSE) can be used to open a uni-directional channel between the user's browser and a server.
+ - [`SSE`](./SSE) should be used to open mono-directional channel between the client browser and a server to receive broadcast events.
 
 #### Restrictions: 
- - A [`SSE`](./SSE) should only be used when interactive communication is needed between the server and client. For fewer calls or pollable options, try [`GET`](./Get) and [`POST`](./Post) datasources.
+ - A [`SSE`](./SSE) is intended for one way calla, if you need bi-directional consider a [`WebSocket`](./SOCKET) or a HTTP method for sending from client to server such as [`GET`](./Get) / [`POST`](./Post) datasources.
 
 #### Parent: 
 [Datasources](./Datasources)
@@ -108,4 +108,6 @@ This example demonstrates how to omit all headers.
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
+- [`GET`](./GET)
+- [`POST`](./POST)
 - [`WEBSOCKET`](./WebSocket)
