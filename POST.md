@@ -61,7 +61,7 @@ This example demonstrates a simple posting to an endpoint using the data collect
 <INPUT id="age"/>
 <INPUT id="gender"/>
 
-<BUTTON onclick="P1.post()" label="Submit!"/>
+<BUTTON onclick="P1.fire()" label="Submit!"/>
 ```
 The following posting body is sent to api/users.
 
