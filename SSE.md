@@ -25,7 +25,7 @@ The [`SSE`](./SSE) datasource is used to accept server-sent events within the ap
  - [`SSE`](./SSE) should be used to open mono-directional channel between the client browser and a server to receive broadcast events.
 
 #### Restrictions: 
- - A [`SSE`](./SSE) is intended for one way calla, if you need bi-directional consider a [`WebSocket`](./SOCKET) or a HTTP method for sending from client to server such as [`GET`](./Get) / [`POST`](./Post) datasources.
+ - A [`SSE`](./SSE) is intended for one way communication, if you need bi-directional consider a [`WebSocket`](./SOCKET) or a HTTP method for sending from client to server such as [`GET`](./Get) / [`POST`](./Post) datasources.
 
 #### Parent: 
 [Datasources](./Datasources)
