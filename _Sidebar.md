@@ -43,9 +43,9 @@
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
 - **[SELECT](./Select)**
-- **[TYPEAHEAD](./TypeAhead)**
-- **[SWITCH](./Switch)**
 - **[SLIDER](./Slider)**
+- **[SWITCH](./Switch)**
+- **[TYPEAHEAD](./TypeAhead)**
 
 ### Display Widgets
 - **[BUSY](./Busy)**
