@@ -37,13 +37,13 @@ Allows a user to select from a list of values, this list can be searchable with 
 A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
 ```xml
 <FML>
-	<GET id="MONTHS" root="ROWS.ROW" url="https://pad.fml.dev/templates/examples/data/months.xml>
-        <COL center="true">
-             <TEXT value="Typeahead"/>        
-             <TYPEAHEAD id="monthselector" data="MONTHS">
-                <OPTION value="{data.month}" label="LABEL: {data.month}" tags="{data.num}, {data.month}"/>
-            </TYPEAHEAD>
-        </COL>
+	<GET id="MONTHS" root="ROWS.ROW" url="https://pad.fml.dev/templates/examples/data/monthdata.xml"/>
+	<COL center="true">
+			<TEXT value="Typeahead"/>        
+			<TYPEAHEAD id="monthselector" data="MONTHS">
+			<OPTION value="{data.num}" label="LABEL: {data.month}" tags="{data.num}, {data.month}"/>
+		</TYPEAHEAD>
+	</COL>
 </FML>
 ```
 ###### (*img. b*)
