@@ -41,7 +41,7 @@ A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searc
 	<COL center="true">
 			<TEXT value="Typeahead"/>        
 			<TYPEAHEAD id="monthselector" data="MONTHS">
-			<OPTION value="{data.num}" label="LABEL: {data.month}" tags="{data.num}, {data.month}"/>
+			<OPTION value="{data.num}" label="{data.month}" tags="{data.num}, {data.month}"/>
 		</TYPEAHEAD>
 	</COL>
 </FML>
