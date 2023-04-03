@@ -45,7 +45,7 @@
 - **[SELECT](./Select)**
 - **[SLIDER](./Slider)**
 - **[SWITCH](./Switch)**
-- **[TYPEAHEAD](./TypeAhead)**
+- **[TYPEAHEAD](./Typeahead)**
 
 ### Display Widgets
 - **[BUSY](./Busy)**
