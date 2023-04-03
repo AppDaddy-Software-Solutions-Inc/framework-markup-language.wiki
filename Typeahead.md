@@ -39,8 +39,8 @@ A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searc
 <FML>
 	<GET id="MONTHS" root="ROWS.ROW" url="https://pad.fml.dev/templates/examples/data/monthdata.xml"/>
 	<COL center="true">
-			<TEXT value="Typeahead"/>        
-			<TYPEAHEAD id="monthselector" data="MONTHS">
+		<TEXT value="Typeahead"/>        
+		<TYPEAHEAD id="monthselector" data="MONTHS">
 			<OPTION value="{data.num}" label="{data.month}" tags="{data.num}, {data.month}"/>
 		</TYPEAHEAD>
 	</COL>
