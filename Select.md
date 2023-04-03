@@ -11,8 +11,6 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded [`
 - [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. b*)](#img-b)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -53,6 +51,7 @@ A `SELECT` populated with hardcoded `OPTION`s
 ## Other Widgets You May Find Useful:
 - [`FORM`](./Form)
 - [`INPUT`](./Input)
+- [`TYPEAHEAD`](./Typeahead)
 - [`CHECKBOX`](./Checkbox)
 - [`RADIO`](./Radio)
 - [Datasources](./Datasources)

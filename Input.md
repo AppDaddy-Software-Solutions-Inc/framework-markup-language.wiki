@@ -84,3 +84,4 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 - [`ALARM`](./Alarm)
 - [`FORM`](./Form)
 - [`SELECT`](./Select)
+- [`TYPEAHEAD`](./Typeahead)
