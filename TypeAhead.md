@@ -11,7 +11,7 @@ The [`TYPEAHEAD`](./TypeAhead) widget creates a dropdown that can contain hardco
 - [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
-        - [(*img. b*)](#img-b)
+        - [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
@@ -46,8 +46,8 @@ A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searc
 	</COL>
 </FML>
 ```
-###### (*img. b*)
-![Example](https://fml.dev/images/docs/typeahead.png)
+###### (*img. a*)
+![Example](https://fml.dev/images/docs/typeahead.gif)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/typeahead-example1.xml)
 
