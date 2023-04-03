@@ -1,17 +1,17 @@
 ## Overview
 
-The [`TYPEAHEAD`](./TypeAhead) widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. 
+The [`TYPEAHEAD`](./Typeahead) widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. 
 
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
 - [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
+		- [Ideals:](#ideals)
+		- [Restrictions:](#restrictions)
 - [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
 - [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
+				- [(*fig. a*)](#fig-a)
+				- [(*img. a*)](#img-a)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
