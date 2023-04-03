@@ -39,13 +39,13 @@ To create a widget overlay layout design, see [examples](#examples) below.
 ### Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| top  | string   | null     | The number of pixels from the top of the `STACK` |
-| left  | string   | null     | The number of pixels from the left of the `STACK` |
-| right  | string   | null     | The number of pixels from the right of the `STACK` |
-| bottom  | string   | null     | The number of pixels from the bottom of the `STACK` |
-| xoffset | string   | null     | The amount of offset on the x axis from the center of the `STACK` |
-| yoffset  | string   | null     | The amount of offset on the y axis from the center of the `STACK` |
-| depth | string   | null     | Override the render order of the widget in the stack. |
+| top  | int   | null     | The number of pixels from the top of the `STACK` |
+| left  | int   | null     | The number of pixels from the left of the `STACK` |
+| right  | int   | null     | The number of pixels from the right of the `STACK` |
+| bottom  | int   | null     | The number of pixels from the bottom of the `STACK` |
+| xoffset | int   | null     | The amount of offset on the x axis from the center of the `STACK` |
+| yoffset  | int   | null     | The amount of offset on the y axis from the center of the `STACK` |
+| depth | int   | null     | Override the render order of the widget in the stack. |
 
 > a `depth="2"` will render before a `depth="3"` regardless of the order in the template effectively layering the widget with `depth="3"` overtop.
 ## Examples
