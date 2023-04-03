@@ -49,6 +49,7 @@
 
 ### Display Widgets
 - **[BUSY](./Busy)**
+- **[DRAWER](./Drawer)**
 - **[HTML](./HTML)**
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
@@ -60,7 +61,6 @@
 - **[BOX](./Box)**
 - **[CENTER](./Center)**
 - **[COLUMN](./Column)**
-- **[DRAWER](./Drawer)**
 - **[EXPANDED](./Expanded)**
 - **[FOOTER](./Footer)**
 - **[HEADER](./Header)**
