@@ -45,6 +45,7 @@
 - **[SELECT](./Select)**
 - **[SLIDER](./Slider)**
 - **[SWITCH](./Switch)**
+- **[TOOLTIP](./Tooltip)**
 - **[TYPEAHEAD](./Typeahead)**
 
 ### Display Widgets
@@ -85,8 +86,6 @@
 - **[SLIDE](./Slide-Animation)**
 - **[TRANSFORM](./Transform-Animation)**
 - **[TWEEN](./Tween-Animation)**
-#### Tooltip
-- **[TOOLTIP](./Tooltip)**
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
