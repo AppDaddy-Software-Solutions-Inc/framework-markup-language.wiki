@@ -1,7 +1,7 @@
 # Overview
 This guide introduces the fastest way to get the FML engine running and setup on all devices / platforms. This guide will not cover compiling your own version of the FML engine but you may do so if you're familiar with the Flutter/Dart environment already.
 
-** If you want to try FML out without any set up or downloads first, we have created [FMLPad](https://pad.fml.dev) allowing you to try the language online **
+**If you want to try FML out without any set up or downloads first, we have created [FMLPad](https://pad.fml.dev) allowing you to try the language online**
 
 We will walk through the backend configuration required for an app and the steps to connect to it. Afterwards you will be able to create your [first template](./First-Template) using FML. 
 
