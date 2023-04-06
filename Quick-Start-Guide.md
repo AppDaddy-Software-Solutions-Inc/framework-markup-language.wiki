@@ -90,13 +90,13 @@ You can download the .exe from our website [here](https://fml.dev/downloads/wind
 ### MacOS
 You can download the .dmg from our website [here](https://fml.dev/downloads/macos.zip) (coming soon)
 ### Offline Desktop Application
-Currently only supported on Windows, download [here](https://fml.dev/downloads/windows-local.zip)
+Currently only supported on Windows, download [here](https://fml.dev/downloads/windows.zip)
 
 The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. 
 
-The `config.xml` is stored locally within `data > flutter_assets > assets` and is pre-configured to retrieve the `HOME_PAGE` from `value="file://templates/localtemplate.xml"` (assets/templates). 
+The `config.xml` is stored locally within `data > flutter_assets > assets` and is pre-configured to retrieve the `HOME_PAGE` from `value="file://sample"` (assets/templates). We also have a copy of fmlpad you can access locally with the address `file://fmlpad`
 
-Notice that when referencing local templates within the Offline Desktop Application `file://` is prepended onto the url.
+Notice that when referencing local templates within the Offline Desktop Application `file://` must be prepended onto the url.
 
 ![Offline Application Assets](https://fml.dev/images/docs/offline-app-assets.png)
 
