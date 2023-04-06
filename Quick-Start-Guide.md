@@ -94,7 +94,7 @@ Currently only supported on Windows, download [here](https://fml.dev/downloads/w
 
 The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. 
 
-The `config.xml` is stored locally within `data > flutter_assets > assets` and is pre-configured to retrieve the `HOME_PAGE` from `value="file://sample"` (assets/templates). We also have a copy of fmlpad you can access locally with the address `file://fmlpad`
+The `config.xml` is stored locally and retrieved from a file:// url. Try out our packaged offline apps by clicking "+ Add App" and in the "Application Address" field enter `file://sample` or `file://fmlpad`.
 
 Notice that when referencing local templates within the Offline Desktop Application `file://` must be prepended onto the url.
 
