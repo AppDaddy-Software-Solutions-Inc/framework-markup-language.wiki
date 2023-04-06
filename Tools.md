@@ -1,3 +1,6 @@
-[VS Code FML Extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)
+[Flutter SDK](https://docs.flutter.dev/development/tools/sdk/releases)
 
-<a href="vscode:extension/appdaddy-software-solutions-inc.flutter-markup-language">Install</a>
+[Official FML VS Code Extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)
+
+[VS Code](https://code.visualstudio.com/download)
+
