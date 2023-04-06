@@ -1,3 +1,5 @@
+**Want to try FML out without any set up or downloads? We have created [FMLPad](https://pad.fml.dev) allowing you to try the language online**
+
 # Overview
 This guide introduces the fastest way to get the FML engine running and setup on all devices / platforms. This guide will not cover compiling your own version of the FML engine but you may do so if you're familiar with the Flutter/Dart environment already.
 
