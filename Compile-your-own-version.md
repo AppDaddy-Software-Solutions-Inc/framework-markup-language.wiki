@@ -1,5 +1,3 @@
-Guide Coming soon!
-
 # **WIP**
 
 ## iOS
