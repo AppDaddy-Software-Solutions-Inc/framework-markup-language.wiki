@@ -146,7 +146,7 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Development and Deployment
 - [Compiling a Custom Release](./Compile-your-own-version)
-- [Using an Existing Release](./Existing-Release)
+- [Tools](./Tools)
 - [Web Deployment](./Web-Deployment)
 - [Android Deployment](./Android-Deployment)
 - [iOS Deployment](./iOS-Deployment)
