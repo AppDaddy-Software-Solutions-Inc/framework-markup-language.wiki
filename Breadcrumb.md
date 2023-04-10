@@ -44,7 +44,7 @@ Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/breadcrumb-example1.xml)
 
-*Note: Since breadcrumb keeps track of your navigation history within FML and the examples are only 1 FML navigation deep you will only see 1 crumb. To illustrate the breadcrumbs better here is what a 4 deep navigation looks like:
+*Note: Since breadcrumb keeps track of your navigation history within the FML app, and the examples are only 1 depth, you will only see 1 crumb. To illustrate the breadcrumbs better here is what a navigation with a depth of 4 looks like:
 ![Breadcrumb Example](https://fml.dev/images/docs/breadcrumb.png)
 
 ## Other Widgets You May Find Useful:
