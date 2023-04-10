@@ -5,7 +5,7 @@ Example (requires values be in the stash, see events to stash values)
 ```xml
 <STASH id="STASH" autoexecute="true" />
 <ROW valign="end">
-	<TEXT style="h3" color="{THEME.primary}" >Stash</TEXT>
+	<TEXT style="h3" color="{THEME.primary}">Stash</TEXT>
 	<PAD left="12" bottom="6">
 		<TEXT size="18" color="{THEME.primary}">({SYSTEM.domain})</TEXT>
 	</PAD>
