@@ -3,6 +3,9 @@
 Example (requires values be in the stash, see events to stash values)
 
 ```xml
+<!-- Stash Datasource returns all stash data values -->
+<!-- Stash values are local to devices and stored within each individual application -->
+<!-- To add or remove stash values use the stash() event -->
 <STASH id="STASH" autoexecute="true" />
 <ROW valign="end">
 	<TEXT style="h3" color="{THEME.primary}">Stash</TEXT>
@@ -12,6 +15,7 @@ Example (requires values be in the stash, see events to stash values)
 </ROW>
 <PAD top="30" />
 <BOX height="={SYSTEM.screenheight} - 250">
+<!-- Using a Data UI Widget we can display all the values of the STASH datasource by binding to its 2 data fields, `key` and `value` -->
 	<TABLE id="stashtabl" data="STASH">
 		<TH> <!-- Table Header -->
 			<TD sort="key">
