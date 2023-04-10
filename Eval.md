@@ -60,6 +60,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 ## Functions
 | Name            | Type   | Description | 
 |-----------------|--------|-------------|
+| case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | string  |  Attempts to match the binding value to a case value and returns a value from that case |
 | noe(value)    | string  |  true if the value is null or empty. |
 | number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
 | round(value, precision, pad)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
