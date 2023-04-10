@@ -4,7 +4,6 @@ Example (requires values be in the stash, see events to stash values)
 
 ```xml
 <STASH id="STASH" autoexecute="true" />
-<SCROLLER>
 <ROW valign="end">
 	<TEXT style="h3" color="{THEME.primary}" >Stash</TEXT>
 	<PAD left="12" bottom="6">
