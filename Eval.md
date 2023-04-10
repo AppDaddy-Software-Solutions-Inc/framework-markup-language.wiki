@@ -77,6 +77,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
 | toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
+| toDate(value, input format, output format) | date(string/int) | Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' | 
 | toLower(value)  | string  | Converts the value to lowercase. |
 | toUpper(value)  | string |   Converts the value to uppercase. |
 | truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
