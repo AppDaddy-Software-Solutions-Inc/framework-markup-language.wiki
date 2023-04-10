@@ -1,6 +1,6 @@
 
 
-Example (requires values be in the stash, see events to stash values)
+Example (requires values be in the stash, see [stash() event](./Event#event-types) for adding a key-value pair to the stash)
 
 ```xml
 <!-- Stash Datasource returns all stash data values -->
