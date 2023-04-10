@@ -2,4 +2,4 @@
 
 #### Can I try FML out without downloading anything?
 
-Yes, use our online tool [FmlPad](https://pad.fml.dev), this allows you to test the language in real-time!
+Yes, use the online [FmlPad](https://pad.fml.dev) tool, it allows you to test in real-time within a browser!
