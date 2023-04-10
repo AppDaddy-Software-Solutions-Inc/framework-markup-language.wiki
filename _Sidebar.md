@@ -111,6 +111,7 @@
 - **[DATA](./Data)**
 - **[LOCAL](./Local)**
 - **[LOG](./Log)**
+- **[STASH](./Stash)**
 ### HTTP Datasources
 - **[DELETE](./Delete)**
 - **[GET](./Get)**
