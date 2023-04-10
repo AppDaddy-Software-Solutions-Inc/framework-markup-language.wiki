@@ -61,25 +61,25 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | Name            | Type   | Description | 
 |-----------------|--------|-------------|
 | case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | string  |  Attempts to match the binding value to a case value and returns a value from that case |
-| noe(value)    | string  |  true if the value is null or empty. |
-| number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
-| round(value, precision, pad)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
-| mod(value, divisor)    | double, int, int  |  Returns the modulus of the value. |
-| floor(value)  | int  |  Returns the largest integer less than or equal to the value. |
 | ceil(value)    | int   | Returns the largest integer greater than or equal to the value. |
-| isNumeric(value)  | any  |  Returns true if the value is numeric. |
-| isnull(value)  | any | Returns true if the value is null. |
 | contains(value, string pattern)    | string, String   | Returns true if the value contains the string pattern. |
-| startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
+| cos  | n/a  | The cosine. |
 | endsWith(value, string pattern)    | string, String   | Returns true if the value ends with the string pattern. |
+| floor(value)  | int  |  Returns the largest integer less than or equal to the value. |
+| isnull(value)  | any | Returns true if the value is null. |
+| isnullorempty(val)/noe(val)    | string  |  true if the value is null or empty. |
+| isNumeric(value)  | any  |  Returns true if the value is numeric. |
+| mod(value, divisor)    | double, int, int  |  Returns the modulus of the value. |
+| number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
+| pi  | n/a | The value pi. |
+| round(value, precision, pad)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| sin  | n/a |  The sin. |
+| startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
+| substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
+| toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
 | toLower(value)  | string  | Converts the value to lowercase. |
 | toUpper(value)  | string |   Converts the value to uppercase. |
-| toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
-| sin  | n/a |  The sin. |
-| cos  | n/a  | The cosine. |
-| pi  | n/a | The value pi. |
+| truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 
 ## Examples
 
