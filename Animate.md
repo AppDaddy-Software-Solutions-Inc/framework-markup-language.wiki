@@ -20,15 +20,17 @@ The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations to a 
 [🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
 
 ## Usage
-Animations are triggered by [`Events`](./Event) (`animate(animationname);`) or `autoplay=true`. Animations will tick until stop() is called, or they reach their intended final position.
+Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until stop() is called, or they reach their intended final position. Animations can be called in two ways. Calling id.animate() of the Animations parent will animate the widget's first animation child if an animation ID is not specified such as id.animate('animationid'). If the id is that of the animation, it will have the same effect.
 
 #### Ideals:
-- To sync multiple Animations to the same animate() call. 
+- To sync multiple Animations to the same animate() call. Animations when running simultaneously should always be part of an ANIMATE widget to preserve overhead.
 
 #### Restrictions:
 - ANIMATE should be used when there is one animation or transition child acting on a widget. For example FADE and SIZE.
 - ANIMATE, Like TOOLTIP is a child of the widget it affects, and can only take other Animations as it's children.
 - ANIMATE always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
+- ANIMATE will do nothing if not given children.
+- Animations should never be given to a widget if not used, as they add overhead to that widget.
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
