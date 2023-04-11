@@ -11,7 +11,7 @@ The [`TABLE`](./Table) widget is a datatable that sections data in cells contain
 	- [`<TR>` Table Row Widget Attributes](#tr-table-row-widget-attributes)
 	- [`<TH>` Table Header Widget Attributes](#th-table-header-widget-attributes)
 		- [`<TD>` Table Header Cell Widget Attributes](#td-table-header-cell-widget-attributes)
-	- [`<TF>` Table Header Widget Attributes](#tf-table-header-widget-attributes)
+	- [`<TF>` Table Footer Widget Attributes](#tf-table-header-widget-attributes)
 		- [`<TD>` Table Row Cell Widget Attributes](#td-table-row-cell-widget-attributes)
 - [Examples](#examples)
 				- [(*Table Template*)](#table-template)
@@ -84,7 +84,7 @@ Any layout widget or directly as the child of the template
 | color 		| Color 	| Theme | Background color of header cell  | |
 > **only required if you want column sort controls to work*
 
-### `<TF>` Table Header Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+### `<TF>` Table Footer Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | visible | bool | true | visibility of the rows | |
