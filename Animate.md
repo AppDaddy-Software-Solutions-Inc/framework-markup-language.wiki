@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
+The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations to a widget that are synced to the same controller and animate() event call. 
 > *Currently FML has transition based animations
 
 #### Table of Contents <!-- omit in toc -->
@@ -20,34 +20,31 @@ The [`ANIMATION`](./Animation) widget adds animations/transitions to children.
 [🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
 
 ## Usage
-Animations are triggered by [`Events`](./Event) (`animate(animationname, enabled?);`) or `autoplay=true`, they can improve the user experience and enhance the design.
+Animations are triggered by [`Events`](./Event) (`animate(animationname);`) or `autoplay=true`, they can improve the user experience and enhance the design.
 
 #### Ideals:
 - Animate widgets when they need to change and it would be abrupt to the user if it happened without a transition
 
 #### Restrictions:
-- Avoid animating widgets for the sake of animating, animating an interaction that is unimportant can draw the user from the main focus of the application
+- ANIMATE should be used when there is one animation or transition child acting on a widget. For example FADE and SIZE.
+- A
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| visible | bool  | true  | Whether or not you can click the link. | |
-| type | string  | null  | The animation/transition type | ✔️ |
-| repeat | int  | 1 | How many times to loop the animation | |
-| reverse | bool  | false  | Play animation in reverse when repeating | |
-| from | double  | 0  | Start value, min 0, max 1| |
-| to | double  | 1  | End value, max 1 min 0 | |
+| duration | double  | 0  | Start value, min 0, max 1. Where the animation starts| |
+| value | double  | 1  | End value, max 1 min 0 | |
 | transition | string  | linear  | The animation transition curve | |
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
 | autoplay | bool  | false  | Start animation on page load | |
 | axis     | string (horizontal, vertical)  | horizontal  | for `flip` animations, the axis to flip | |
-| anchor   | string(topLeft, centerLeft, bottomLeft, topCenter, center, bottomCenter, topRight, centerRight, bottomRight) | center | for `flip` animations, the anchor point of the flip | |
+| runonce | bool | false | If the animation should only run a single time when animate() is called or autoplay is triggered. Subsequent animate() calls will not run once this has triggered. | |
 
 ## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start()         |        | Starts the an animation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop()          |        | Stops the an animation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| animate()         |        | Plays the animation in its current direction. If it has completed, it will  | |
+| animate()         |        | Plays the animation in its current direction. If it has completed, it will  | |
 
 ### Transition Types
 `rotate`
