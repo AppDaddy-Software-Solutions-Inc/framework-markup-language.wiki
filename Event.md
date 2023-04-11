@@ -37,7 +37,7 @@ To manipulate custom behavior and data dynamically within the system.
 | showtemplate()  | | exports the current template to a file | |
 | showdebug()  | | displays the debug option menu | |
 | clearlog()  | | clears the error log | |
-| stash(key, value) | string, dynamic | Writes the given `key=value` pair to the persistent cache `HIVE`. This value is bindable and can be retrieved by by the application using syntax binging, {STASH.<key>}
+| stash(key, value) | string, dynamic | Writes the given `key=value` pair to the persistent cache `HIVE`. This value is bindable and can be retrieved by by the application using syntax binding, {STASH.<key>}
 | scroll('Direction', Pixels)  | string, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
 | back()  | string   |  pops the current page off the navigation stack  | n/a |
 | refresh()  | string   | refreshes the current page, for data refresh use `id.start()` | n/a |
