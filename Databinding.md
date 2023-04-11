@@ -38,9 +38,9 @@ You can further implement this traversal by using the indexed syntax denoted wit
 
 ```
 
-## Widget Attributes and the `this` Keyword
+## Widget Attributes, the `data`, `parent`, and `this` Keywords
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Binding to a widgets attribute is done through the `{id.attribute}` binding syntax. When a widget is created, if an `id` is not specified, it will generate its own unique random id. These widgets can be referred to by id or by using the keyword `this` in place of the id. Like `{id}`, `{this}` will replace the binding with the `value` of the widget unless preceded by an attribute. Using this allows for widgets do change their `color`, `size`, `error`, etc without the error prone method of repeating individual id's throughout the widget. When a widget contains a data attribute, such as GET, INPUT, or DETECTOR, anything within this data packet is referred to using `{id.data.element}` and can be drilled down into if nested by appending `.elementname}` to the binding.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Binding to a widgets attribute is done through the `{id.attribute}` binding syntax. When a widget is created, if an `id` is not specified, it will generate its own unique random id. These widgets can be referred to by id or by using the keyword `this` in place of the id. Like `{id}`, `{this}` will replace the binding with the `value` of the widget unless preceded by an attribute. The `{parent}` keyword as of version 2.0.0 will do this as well, but the value will be that of the parent of the widget using the keyword. Using this and parent allows for widgets do change their `color`, `size`, `error`, etc without the error prone method of repeating individual id's, or parent id's throughout the widget tree. When a widget contains a data attribute, such as GET, INPUT, or DETECTOR, anything within this data packet is referred to using `{id.data.element}` and can be drilled down into if nested by appending `.elementname}` to the binding.
 
 ```xml
 ``` 
