@@ -20,38 +20,34 @@ The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations to a 
 [🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
 
 ## Usage
-Animations are triggered by [`Events`](./Event) (`animate(animationname);`) or `autoplay=true`, they can improve the user experience and enhance the design.
+Animations are triggered by [`Events`](./Event) (`animate(animationname);`) or `autoplay=true`. Animations will tick until stop() is called, or they reach their intended final position.
 
 #### Ideals:
-- Animate widgets when they need to change and it would be abrupt to the user if it happened without a transition
+- To sync multiple Animations to the same animate() call. 
 
 #### Restrictions:
 - ANIMATE should be used when there is one animation or transition child acting on a widget. For example FADE and SIZE.
-- A
+- ANIMATE, Like TOOLTIP is a child of the widget it affects, and can only take other Animations as it's children.
+- ANIMATE always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| duration | double  | 0  | Start value, min 0, max 1. Where the animation starts| |
-| value | double  | 1  | End value, max 1 min 0 | |
-| transition | string  | linear  | The animation transition curve | |
+| curve | string  | linear  | The animation curve for all of the children.| |
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
-| autoplay | bool  | false  | Start animation on page load | |
-| axis     | string (horizontal, vertical)  | horizontal  | for `flip` animations, the axis to flip | |
+| autoplay | bool  | false  | Start animation upon building the widget. | |
 | runonce | bool | false | If the animation should only run a single time when animate() is called or autoplay is triggered. Subsequent animate() calls will not run once this has triggered. | |
+| onstart | event | | The event string that triggers when the animation is called to play in either direction. | |
+| oncomplete | event | | The event string that triggers when the animation completes in the forward direction. | |
+| ondismiss | event | | The event string that triggers when the animation completes in the reverse direction. | |
 
 ## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| animate()         |        | Plays the animation in its current direction. If it has completed, it will  | |
-| animate()         |        | Plays the animation in its current direction. If it has completed, it will  | |
-
-### Transition Types
-`rotate`
-`fade`
-`flip`
-`scale`
-`slide`
+| animate()         |        | Plays the animation in its current direction, at its current position. If it has completed, animate() will reverse the animation direction.  | |
+| start()         |        | Alternate call of animate(). | |
+| stop()         |        | Stops the animation at its current position. | |
+| reset()         |        | Resets the animation to 0. | |
 
 ### Transition Curves
 `linear`
@@ -99,72 +95,28 @@ Animations are triggered by [`Events`](./Event) (`animate(animationname);`) or `
 ## Examples
 
 ```xml
-<FML>
-    <VAR id="flashing" value="false" />
-    <VAR id="isclosed" value="false" />
-
-    <SCROLLER>
-        <BOX height="100" width="300" center="true">
-            <ANIMATION id="scaleanim" type="scale" repeat="2" reverse="true" from="1" to="0.85" transition="elasticInOut" duration="100">	
-                <BUTTON enabled="{toggleenabled}" onclick="animate('scaleanim', true);animate('slidebounceanim', true);animate('slideeaseanim', true);animate('fadeanim', !{flashing});flashing.set(!{flashing});animate('slideanim', true);animate('rotateanim', true);wait('{rotateanim.duration}ms');isclosed.set(!{isclosed});" type="outlined" radius="72" color="purple">
-                    <BOX height="72" width="42" center="true">
-                        <ICON icon="animation" color="purple" size="36"/>
-                    </BOX>
-                </BUTTON>
-            </ANIMATION>
-        </BOX>
-        <BOX height="50" width="300" center="true" radius="20">
-            <LINK onclick="animate('slidebounceanim', true);">
-                <BOX height="20" width="280" color="#EEEEEE">
-                    <ANIMATION id="slidebounceanim" type="slide" repeat="2" reverse="true" from="0" to="1" transition="bounceOut" x="13" y="0" duration="1000">	<!-- x: (280 - 20) / 20 = 13 -->
-                        <BOX height="20" width="20" color="blue" radius="20" />
-                    </ANIMATION>
-                </BOX>
-            </LINK> 
-        </BOX>
-        <BOX height="50" width="300" center="true" radius="20">
-            <LINK onclick="animate('slideeaseanim', true);">
-                <BOX height="20" width="280" color="#EEEEEE">
-                    <ANIMATION id="slideeaseanim" type="slide" repeat="2" reverse="true" from="1" to="0" transition="easeInOut" x="13" y="0" duration="1000"> <!-- x: (280 - 20) / 20 = 13 -->
-                        <BOX height="20" width="20" color="blueaccent" radius="20" />
-                    </ANIMATION>
-                </BOX>
-            </LINK>
-        </BOX>
-
-        <ROW>
-            <PADDING all="20">
-                <BOX width="100" height="100" center="true" radius="100" color="#F7F6F5" layout="stack">
-                    <ANIMATION id="fadeanim" type="fade" repeat="0" reverse="true" from="1.0" to="0" duration="1000">
-                        <BOX width="64" height="64" color="blur" center="true">
-                            <ICON icon="star" color="amber" size="64" />
-                        </BOX>
-                    </ANIMATION>
-                    <LINK onclick="animate('fadeanim', !{flashing});flashing.set(!{flashing});">
-                        <ICON icon="star" color="orange" size="48" />
+<BOX width="100" height="100" halign="end" radius="10" color="#F5F5F7">
+    <BOX height="50" width="50"  layout="stack">
+        <CENTER>
+            <ICON icon="keyboard_arrow_right" size="36" color="black" />
+        </CENTER>
+        <CENTER>
+            
+                    <LINK onclick="i1.animate();">
+                        
+                        <ICON id="i1" icon="keyboard_arrow_left" size="36" color="black" >
+                            <!--Using from and to attributes, we can control the values of individual animations-->
+                            <ANIMATE id="a1" curve="linear" duration="500">
+                                    <!--SLIDE uses an x,y offset for from and to-->
+                                <SLIDE to="0.2,0" from="0,0"/>
+                                <ROTATE from="0.5" to="0"/>  
+                                </ANIMATE>
+                        </ICON>
                     </LINK>
-                </BOX>
-            </PADDING>
 
-            <PADDING all="20">
-                <BOX width="100" height="100" halign="end" radius="10" color="#F5F5F7">
-                    <BOX height="50" width="50"  layout="stack">
-                        <CENTER>
-                            <ICON icon="keyboard_arrow_right" size="36" color="black" />
-                        </CENTER>
-                        <CENTER>
-                            <ANIMATION id="slideanim" type="slide" repeat="1"  from="={isclosed} == true ? 0 : 0.15" to="={isclosed} == true ? 0.15 : 0" transition="linear" duration="500">
-                                <ANIMATION id="rotateanim" type="rotate" repeat="1" from="={isclosed} == true ? 0.5 : 0" to="={isclosed} == true ? 0 : 0.5" transition="linear" duration="500">	
-                                    <LINK onclick="animate('slideanim', true);animate('rotateanim', true);wait('{rotateanim.duration}ms');isclosed.set(!{isclosed});"><ICON icon="keyboard_arrow_left" size="36" color="black" /></LINK> <!-- x: (280 - 20) / 20 = 13 -->
-                                </ANIMATION>
-                            </ANIMATION>
-                        </CENTER>
-                    </BOX>
-                </BOX>
-            </PADDING>
-        </ROW>
-    </SCROLLER>
-</FML>
+        </CENTER> 
+    </BOX>
+</BOX>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/animation-example1.xml)
 
