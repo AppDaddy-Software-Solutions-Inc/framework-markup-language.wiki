@@ -77,7 +77,7 @@
 ### Widget Extensions
 - **[Overview](./Widget-Extensions)**
 #### Animation
-- **[ANIMATE](./Animation)**
+- **[ANIMATE](./Animate)**
 - **[FADE](./Fade-Animation)**
 - **[FLIP](./Flip-Animation)**
 - **[ROTATE](./Rotate-Animation)**
