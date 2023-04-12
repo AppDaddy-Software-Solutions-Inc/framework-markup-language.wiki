@@ -1,6 +1,8 @@
 ## Overview
 
-The [`EVENT`](./Event)s are positional arguments that can be chained together and bound to data or widgets. [`EVENT`](./Event)s are used in trigger parameters such as onclick and oncomplete, as well as being called within `[Evaluation](./Eval)` statements. When an event acts on a widget, the event is called using id.event(parameters) if it manipulates a widget, or event(parameters) if it acts within the framework as a whole.
+The [`EVENT`](./Event)s are positional arguments that can be chained together (using ;) and bound to data or widgets. [`EVENT`](./Event)s are used in trigger parameters such as onclick and oncomplete, as well as being called within `[Evaluation](./Eval)` statements. When an event acts on a widget, the event is called using id.event(parameters); if it manipulates a widget, id.attribute.event(parameters); if it acts on an attrubute directly (such as set), or simply event(parameters); if it acts within the framework as a whole.
+
+Events, like databinding, can interact with their own caller or it's parent (parent as of 2.0.0) using the this.event() caller, and parent.event() caller opposed to using the set ID's.
 
 #### Table of Contents <!-- omit in toc -->
 
