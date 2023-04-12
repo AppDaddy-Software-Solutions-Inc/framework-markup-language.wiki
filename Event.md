@@ -4,7 +4,7 @@ The [`EVENT`](./Event)s are positional arguments that can be chained together (u
 
 Events, like databinding, can interact with their own caller or it's parent (parent as of 2.0.0) using the this.event() caller, and parent.event() caller opposed to using the set ID's.
 
-Events automatically evaluate non string parameters, so an eval can be passed directly to an event if not wrapping '' such as id.visible.set(!{id.visible}).
+Events automatically evaluate non string parameters, so an eval can be passed directly to an event if not wrapped in 'single quotes' such as id.visible.set(!{id.visible}).
 
 #### Table of Contents <!-- omit in toc -->
 
