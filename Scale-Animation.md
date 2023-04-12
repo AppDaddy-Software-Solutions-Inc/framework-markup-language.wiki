@@ -1,6 +1,6 @@
 ## Overview
 
-The [`SCALE`](./Scale-Animation) widget allows a user to animate between scales of a widget and its children by a factor of its original size. To animate the size of a widget without affecting its children, or independantly in the x and y dimensions, see [SIZE](./Size-Animation).
+The [`SCALE`](./Scale-Animation) widget allows a user to animate between scales of a widget and its children by a factor of its original size. To animate the size of a widget without affecting its children, or independently in the x and y dimensions, see [SIZE](./Size-Animation).
 
 #### Table of Contents <!-- omit in toc -->
 
