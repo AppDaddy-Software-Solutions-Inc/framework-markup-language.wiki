@@ -74,9 +74,7 @@
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
 
-### Widget Extensions
-- **[Overview](./Widget-Extensions)**
-#### Animation
+### Animation Widgets
 - **[ANIMATE](./Animate)**
 - **[FADE](./Fade-Animation)**
 - **[FLIP](./Flip-Animation)**
