@@ -30,6 +30,7 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 ## Attributes (if part of a parent `FORM`)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
+| visible | bool | **false** | The visibility of the busy spinner.|
 | size | int | 20 | The size of the busy spinner.|
 | expand          | int    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | width           | int / %    | null   | The width of the widget. |
