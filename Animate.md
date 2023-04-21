@@ -97,28 +97,25 @@ Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <a
 ## Examples
 
 ```xml
-<BOX width="100" height="100" halign="end" radius="10" color="#F5F5F7">
-    <BOX height="50" width="50"  layout="stack">
-        <CENTER>
-            <ICON icon="keyboard_arrow_right" size="36" color="black" />
-        </CENTER>
-        <CENTER>
-            
-                    <LINK onclick="i1.animate();">
-                        
-                        <ICON id="i1" icon="keyboard_arrow_left" size="36" color="black" >
-                            <!--Using from and to attributes, we can control the values of individual animations-->
-                            <ANIMATE id="a1" curve="linear" duration="500">
-                                    <!--SLIDE uses an x,y offset for from and to-->
-                                <SLIDE to="0.2,0" from="0,0"/>
-                                <ROTATE from="0.5" to="0"/>  
-                                </ANIMATE>
-                        </ICON>
-                    </LINK>
-
-        </CENTER> 
+    <BOX width="100" height="100" halign="end" radius="10" color="#F5F5F7">
+        <BOX height="50" width="50" layout="stack">
+            <CENTER>
+                <ICON icon="keyboard_arrow_right" size="36" color="black" />
+            </CENTER>
+            <CENTER>
+                <BUTTON onclick="i1.animate();">
+                    <ICON id="i1" icon="keyboard_arrow_left" size="36" color="black">
+                        <!--Using from and to attributes, we can control the values of individual animations-->
+                        <ANIMATE id="a1" curve="linear" duration="500">
+                            <!--SLIDE uses an x,y offset for from and to-->
+                            <SLIDE to="0.2,0" from="0,0"/>
+                            <ROTATE from="0.5" to="0"/>
+                        </ANIMATE>
+                    </ICON>
+                </BUTTON>
+            </CENTER>
+        </BOX>
     </BOX>
-</BOX>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/animation-example1.xml)
 
