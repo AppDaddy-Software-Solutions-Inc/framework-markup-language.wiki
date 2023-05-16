@@ -36,12 +36,12 @@ When defining an attribute as an element, such as <value/>, it should be written
 </TEXT>
 ```
 
-When defining an id for a widget, it is recommended to use `lowerCamelCase`
+When defining an id for a widget, it is recommended to use `lowerCamelCase`. Never use a hyphen/dash `-`.
 ```xml
 <!--DO-->
 <TEXT id="bodyTxt" />
 <!--DON'T-->
-<TEXT id="BODYTXT" />
+<TEXT id="body-txt" />
 ```
 
 ## Event Strings
