@@ -105,6 +105,13 @@ The [`SERIES`](#Series-Attributes) outputs a dataset plotting its X and Y data p
 | format | string | n/a | ISO 8601 (only for `XAXIS` when date/time/datetime) | |
 | labelrotation | int | 0 | Rotate the tick labels | |
 | title | string | "" | Give the axis a title | |
+| min | datetime/num | n/a | Sets the minimum value the axis will show | | 
+| max | datetime/num | n/a | Sets the maximum value the axis will show | | 
+| interval | (datetime/num) | n/a | Suggests the interval between ticks | |
+| labelvisible | bool | true | Show/hide the axis tick labels | |
+| labelsize | int | 12 | fontsize of the axis tick labels | |
+| truncate | bool| false | (*only Y Axis) Allows the axis to start at a number based on the chart data instead of 0 (zero) | |
+
 
 ### Usage
 The [`XAXIS`](#Axis-Attributes)/[`YAXIS`](#Axis-Attributes) are required children of [`CHART`](#Overview), it conveys the scope of the data within the chart to the user by giving visual control over how [`SERIES`](#Series-Attributes) data is plotted in relation to the axes.
