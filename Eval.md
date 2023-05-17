@@ -66,19 +66,26 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | cos  | n/a  | The cosine. |
 | endsWith(value, string pattern)    | string, String   | Returns true if the value ends with the string pattern. |
 | floor(value)  | int  |  Returns the largest integer less than or equal to the value. |
+| if(value, valueTrue, valueFalse)  | any | Returns value ? valueTrue : valueFalse |
+| isbool/isboolean(value)  | any | Returns true if the value is true/false. |
 | isnull(value)  | any | Returns true if the value is null. |
-| isnullorempty(val)/noe(val)    | string  |  true if the value is null or empty. |
+| isnullorempty(val)/noe(val)    | string  | true if the value is null or empty. |
 | isNumeric(value)  | any  |  Returns true if the value is numeric. |
-| mod(value, divisor)    | double, int, int  |  Returns the modulus of the value. |
+| join(value, [string1..string9])  | String  | Join/Concatenate up to 10 strings together. |
+| length(value) | int | Measure the length of the value string. |
+| mod(value, divisor)    | double, int, int  | Returns the modulus of the value. |
 | number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
+| nvl(value, defaultvalue) | any | If value is null replace value with defaultvalue. |
 | pi  | n/a | The value pi. |
+| replace(value, pattern, replacewith) | String | Replace all pattern matched value within a string value with a replace value |
 | round(value, precision, pad)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| sin  | n/a |  The sin. |
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
 | toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
 | toDate(value, input format, output format) | date(string/int) | Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' | 
 | toLower(value)  | string  | Converts the value to lowercase. |
+| toNumber(value) / tonum(value) | Num | Change a string value to a number |
+| toString(value) / tostr(value) | String | Change a value to a string |
 | toUpper(value)  | string |   Converts the value to uppercase. |
 | truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 
