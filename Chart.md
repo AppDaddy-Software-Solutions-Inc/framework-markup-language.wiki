@@ -15,6 +15,10 @@ The [`CHART`](#Overview) framework element displays a graphical representation o
 	- [Usage](#usage-2)
 		- [Ideals:](#ideals-2)
 		- [Restrictions:](#restrictions-2)
+- [Label Attributes](#label-attributes)
+	- [Usage](#usage-3)
+		- [Ideals:](#ideals-3)
+		- [Restrictions:](#restrictions-3)
 - [DataPoint Selection Binding](#datapoint-selection-binding)
 - [Examples](#examples)
 	- [Pie Series Examples](#pie-series-examples)
@@ -33,6 +37,7 @@ The [`CHART`](#Overview) framework element displays a graphical representation o
 | id | string | n/a | id of the chart |✔|
 | type | string | n/a | pie/cartesian, only required for pie charts | |
 | showlegend | string | bottom | display legend (can be set false) top / bottom /left / right | |
+| legendsize | int | 16(?) | sets the size of the legend text | |
 | horizontal | bool | false | Swap the orientation of the axis (not for pie charts) | |
 | animated | bool | false | animates the chart | |
 
@@ -59,6 +64,7 @@ The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a ran
 
 #### Children:
 - [XAXIS/YAXIS](#Axis-Attributes)
+- [LABEL](#Label-Attributes)
 - [SERIES](#Series-Attributes)
 - [POSITIONED](./Stack#positioned)
 
@@ -122,10 +128,41 @@ The [`XAXIS`](#Axis-Attributes)/[`YAXIS`](#Axis-Attributes) are required childre
 #### Restrictions: 
 > `YAXIS` must be numeric `type="numeric"`.
 > `XAXIS` with a type of date / time / datetime must have datetime ISO 8601 formatted point data (ie: 2021-11-21T21:21:21) See [examples](#bar-series).
-## DataPoint Selection Binding
-You can bind to the selected point data which updates each time a user selects a new data point by: `{mychartid.selected.mydatafieldkey}`
 
-You can also bind to the selected series id with the data field key: `series` ex: `{mychartid.selected.series}` 
+## Label Attributes
+
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| color | Color | transparent | color of the label range | |
+| anchor | string | center | placement on the cross axis: start/end/center | |
+| position | string | auto | placement on the main axis auto/inside/outside/margin | |
+| direction | string | auto | label direction horizontal/vertical/auto | | 
+| label | string | '' | Center label text | | 
+| labelcolor | Color | theme | Color of the label text | |
+| labelsize | int | 12 | Size of the label text | |
+| startlabel | string | '' | Start label text | | 
+| endlabel | string | '' | End label text | | 
+| x | num/datetime | n/a | x axis point of a label | |
+| x1 | num/datetime | n/a | x axis start range of a label | |
+| x2 | num/datetime | n/a | x axis end range of a label | |
+| y | num | n/a | y axis point of a label | |
+| y1 | num | n/a | y axis start range of a label | |
+| y2 | num | n/a | y axis end range of a label | |
+
+
+### Usage
+[`LABEL`](#Label-Attributes)s are optional children of [`CHART`](#Overview), they draw a label on the chart, it serves the purpsoe of annotating a point or range from the chart axis. If you supply a range on an axis it will can highlight the range, it can also be used to add additional information about a chart [`AXIS`](#Axis-Attributes).
+
+#### Ideals:
+ - Use [`LABEL`](#Label-Attributes)s to highlight an section of the chart or to add additional axis information, they can be derived from a databroker like axis ticks which can be useful for providing more information along an axis.
+
+#### Restrictions: 
+> A label is axis bound and can only contain plot values for x or x1 + x2 or y or y1 + y2.
+
+## DataPoint Selection Binding
+You can bind to the selected point data which updates each time a user selects a new data point by: `{mychartid.selected.mydatafieldkeyfromadatasource}`
+
+You can also bind to point values with `{mychartid.selected._id/_x/_y/_label}` as long as the name doesn't collide with the datasource data keys.
 
 ## Examples
 

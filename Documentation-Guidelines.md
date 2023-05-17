@@ -4,6 +4,7 @@
    - Preview: `Ctrl`+`Shift`+`K`+`V`
    - TOC: `Ctrl`+`Shift`+`P` type 'Markdown' > _Update Table of Contents_
 - Github Markdown Guide - https://guides.github.com/features/mastering-markdown/
+- git CMD/BASH: `git pull`, `git add .`, `git commit -m 'Update-Git'`, `git push`
 
 ## Policies, Principles and Syntax
 - Denote `ELEMENTS` with all uppercase and wrap with the ``` ` ``` code tag
