@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`PIVOT`](./Pivot) is a child of [Datasources](./Datasources), it is useful for manipulating the data to a more singular / understandable format that focuses on the field you pivot around.
+The [`PIVOT`](./Pivot) is a child of [Datasources](./Datasources), it is useful for manipulating the data to a more singular / understandable format that focuses on 2 fields that share a data point you pivot around.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
