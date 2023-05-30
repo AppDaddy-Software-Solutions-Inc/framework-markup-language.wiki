@@ -32,6 +32,7 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 | autoexecute     | bool       | true     |   If the widget will fire when the template is first opened or on url change |
 | autoquery       | int(s,m,h) | 0s | If set the broker fires on a timer set by the autoquery | | |
 | refresh         | boolean    | false     | If set to true, a UUID is appended to the query string on each and every call forcing the browser to requery rather than retrieving the file from cache | |
+| rowcount        | int    | n/a | The number of records in the data bindable |
 
 ## Examples
 
