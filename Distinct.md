@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`DISTINCT`](./Distinct) is a child of [Datasources](./Datasources) that returns only rows that contain a unique/distinct source value.
+The [`DISTINCT`](./Distinct) is a child of [Datasources](./Datasources) that returns only rows that contain a unique/distinct field value.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
