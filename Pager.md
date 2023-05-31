@@ -83,17 +83,17 @@ Pages are really nice for separating sections in a intuitive and definitive way,
                 <BOX layout="row" expand="false">
                     <TEXT value="Go to: " />
                     <PADDING left="5" />
-                    <LINK onclick="page(1)"><TEXT color="blue" value="_1_" /></LINK>
+                    <LINK onclick="p1.page(1)"><TEXT color="blue" value="_1_" /></LINK>
                     <PADDING left="5" />
-                    <LINK onclick="page(2)"><TEXT color="blue" value="_2_" /></LINK>
+                    <LINK onclick="p1.page(2)"><TEXT color="blue" value="_2_" /></LINK>
                     <PADDING left="5" />
-                    <LINK onclick="page(3)"><TEXT color="blue" value="_3_" /></LINK>
+                    <LINK onclick="p1.page(3)"><TEXT color="blue" value="_3_" /></LINK>
                     <PADDING left="5" />
-                    <LINK onclick="page(4)"><TEXT color="blue" value="_4_" /></LINK>
+                    <LINK onclick="p1.page(4)"><TEXT color="blue" value="_4_" /></LINK>
                 </BOX>
             </BOX>
-            <TOOLTIP label="Next Page"><BUTTON label="›" onclick="page('next')" /></TOOLTIP>
-            <TOOLTIP label="Last Page"><BUTTON label="»" onclick="page('last')" /></TOOLTIP>
+            <TOOLTIP label="Next Page"><BUTTON label="›" onclick="p1.page('next')" /></TOOLTIP>
+            <TOOLTIP label="Last Page"><BUTTON label="»" onclick="p1.page('last')" /></TOOLTIP>
         </BOX>
     </POS>
 </FML>
