@@ -37,6 +37,13 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 ## Children
 `PAGER` contains `PAGE`s which acts as a wrapper around the content, see examples below
 
+## Pager Events
+| Name            | Type   | Default | Description |
+|-----------------|--------|---------|-------------|
+| page  | int/string | null | sets the page to an int/'next'/'previous'/first'/'last' |
+
+> Checkout the examples below to see how to programmatically change the page!
+
 ## Examples
 
 ```xml
