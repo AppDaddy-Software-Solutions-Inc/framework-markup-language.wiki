@@ -305,6 +305,40 @@ Everyone datarow that contains a <POPULATION /> field will be counted
 
 </details>
 
+
+###### (*fig. 8*) 
+Using the total, we get an added field to each row to count the unique occurrences of each. In this case we will use `COUNTRY` and add a target field `COUNTRYCOUNT`:
+```xml
+<DATA id="fig7" autoexecute="false">
+	<CALC target="COUNTRYCOUNT" source="COUNTRY" operation="total"/>
+</DATA>
+```
+
+<details><summary>Show fig. 8 `Datasource`</summary>
+
+```xml
+<DATA>
+	<ROW>
+		<POPULATION>1780000</POPULATION>
+		<COUNTRY>Canada</COUNTRY>
+                <COUNTRYCOUNT>2</COUNTRYCOUNT>
+	</ROW>
+	<ROW>
+		<POPULATION>990000</POPULATION>
+		<COUNTRY>Canada</COUNTRY>
+                <COUNTRYCOUNT>2</COUNTRYCOUNT>
+	</ROW>
+	<ROW>
+		<POPULATION>2930000</POPULATION>
+		<COUNTRY>Italy</COUNTRY>
+                <COUNTRYCOUNT>1</COUNTRYCOUNT>
+	</ROW>
+</DATA>
+```
+
+</details>
+
+
 ###### (*fig. 7*) 
 Using `Datasource id="fig6"` [fig. 6](#fig-6) as the starting point for `Datasource id="fig7"`, we will expand upon those datarows using sequenced operations.
 Combining sequences of operations allows you to use previous `CALC`s within a later operation as shown below.
@@ -351,37 +385,7 @@ Combining sequences of operations allows you to use previous `CALC`s within a la
 </DATA>
 ```
 
-###### (*fig. 8*) 
-Using the total, we get an added field to each row to count the unique occurrences of each. In this case we will use `COUNTRY` and add a target field `COUNTRYCOUNT`:
-```xml
-<DATA id="fig7" autoexecute="false">
-	<CALC target="COUNTRYCOUNT" source="COUNTRY" operation="total"/>
-</DATA>
-```
 
-<details><summary>Show fig. 8 `Datasource`</summary>
-
-```xml
-<DATA>
-	<ROW>
-		<POPULATION>1780000</POPULATION>
-		<COUNTRY>Canada</COUNTRY>
-                <COUNTRYCOUNT>2</COUNTRYCOUNT>
-	</ROW>
-	<ROW>
-		<POPULATION>990000</POPULATION>
-		<COUNTRY>Canada</COUNTRY>
-                <COUNTRYCOUNT>2</COUNTRYCOUNT>
-	</ROW>
-	<ROW>
-		<POPULATION>2930000</POPULATION>
-		<COUNTRY>Italy</COUNTRY>
-                <COUNTRYCOUNT>1</COUNTRYCOUNT>
-	</ROW>
-</DATA>
-```
-
-</details>
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
