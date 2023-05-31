@@ -30,8 +30,6 @@ The base class for all HTTP data sources.
 | statuscode      | string | null  | Returns the http status code. |
 | httpstatus      | string | null  | Returns the generic message associated with the http status code. |
 
-## [Data](./DataSourceData)
-
 ## Headers
 
 The default HTTP headers for [`POST`](./Post), [`PUT`](./Put), [`GET`](./Get) and [`DELETE`](./Delete) are as follows:
