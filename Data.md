@@ -1,6 +1,6 @@
 ![logo](https://fml.dev/images/logo-125x125.png) 
 ## Overview
-The `DATA` datasource widget can be used standalone to store static data. I can also be linked to another datasource element directly by specifying the source datasource by is `id` in its `data` attribute or indirectly by nested it inside of another datasource. When its parent's data (if specified) changes, that data is fed to the `DATA` datasource automatically and transformed and aggregated accordingly.
+The `DATA` datasource widget can be used standalone to store static data. It can also be linked to another datasource element directly by specifying the source datasource by is `id` in its `value` attribute or indirectly by nested it inside of another datasource. When its parent's data (if specified) changes, that data is fed to the `DATA` datasource automatically and transformed and aggregated accordingly.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -17,12 +17,15 @@ The `DATA` datasource widget can be used standalone to store static data. I can 
 The `DATA` datasource widget is used to extract a set or subset of data from its parent datasource and transform that data through the use of the [`TRANSFORM`](./TRANSFORM) widget. Data can also be aggregated based on the `type` attribute.
 
 #### Ideals:
- - to manipulate data.
+ - to further manipulate data.
+ - To access data from widgets such as `SELECT` and pass it to data iterable widgets such as `LIST`
+ - To create a subset of another datasource with transforms, avoiding additional network calls.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string   | null   | The id of the widget used for databinding. | ✔ |
+| value | JSON, XML or ID.data binding | null   | The value of the widget. Is automatically assigned as the parents value if a child of another Datasource |  |
 | type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | maxrecords      | int    | 10000   | The maximum number of data rows |
 | root          | string   | transparent    |   The root tag that the broker will look in data returned. This can be a nested field  |
@@ -146,4 +149,20 @@ This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's ch
             <FILTER filter="'{OEE_CATEGORY}' == 'Effective Time ( OEE1 )'" />
         </DATA>
     </GET>
+```
+
+### Example #3
+
+This DATA Datasource accesses the nested element once a select option has been chosen.
+
+````xml
+     <DATA id="userjetdata" value="{userselect.data}" root="jets"/>
+
+     <TYPEAHEAD id="userselect" data="userdata" hint="Search by name, tail number, or icao" onchange="trackerdata.start();aircraftinfo.start();">
+         <OPTION value="{data.firstName} {data.lastName}"/>
+     </TYPEAHEAD>
+
+     <SELECT data="userjetdata" hint="Select a Jet" addempty="false" onchange="trackerdata.start();aircraftinfo.start();">
+	 <OPTION value="{data.tailNumber}"/>
+     </SELECT>
 ```
