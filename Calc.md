@@ -306,7 +306,9 @@ Everyone datarow that contains a <POPULATION /> field will be counted
 </details>
 
 
-###### (*fig. 8*) 
+###### (*fig. 7*) 
+
+`total`
 Using the total, we get an added field to each row to count the unique occurrences of each. In this case we will use `COUNTRY` and add a target field `COUNTRYCOUNT`:
 ```xml
 <DATA id="fig7" autoexecute="false">
@@ -314,7 +316,7 @@ Using the total, we get an added field to each row to count the unique occurrenc
 </DATA>
 ```
 
-<details><summary>Show fig. 8 `Datasource`</summary>
+<details><summary>Show fig. 7 `Datasource`</summary>
 
 ```xml
 <DATA>
@@ -339,18 +341,18 @@ Using the total, we get an added field to each row to count the unique occurrenc
 </details>
 
 
-###### (*fig. 7*) 
+###### (*fig. 8*) 
 Using `Datasource id="fig6"` [fig. 6](#fig-6) as the starting point for `Datasource id="fig7"`, we will expand upon those datarows using sequenced operations.
 Combining sequences of operations allows you to use previous `CALC`s within a later operation as shown below.
 ```xml
-<DATA id="fig7" value="{fig6.data}" autoexecute="false">
+<DATA id="fig8" value="{fig6.data}" autoexecute="false">
 	<CALC target="GROWTH_20PERCENT_W_INFLUX" source="{GROWTH_20PERCENT} + 135500" operation="EVAL" />
 	<CALC target="GROWTH_PERCENTAGE_INC_INFLUX" source="(({GROWTH_20PERCENT_W_INFLUX} / {POPULATION}) - 1) * 100" operation="EVAL" precision="2" />
 	<CALC target="AVERAGE_PERCENTAGE_GROWTH_INC_INFLUX" source="GROWTH_PERCENTAGE_INC_INFLUX" operation="avg" precision="0"/>
 </DATA>
 ```
 
-<details><summary>Show fig. 7 `Datasource`</summary>
+<details><summary>Show fig. 8 `Datasource`</summary>
 
 ```xml
 <DATA>
