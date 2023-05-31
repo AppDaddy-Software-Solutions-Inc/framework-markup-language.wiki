@@ -343,8 +343,7 @@ Using the total, we get an added field to each row to count the unique occurrenc
 Using `Datasource id="fig6"` [fig. 6](#fig-6) as the starting point for `Datasource id="fig7"`, we will expand upon those datarows using sequenced operations.
 Combining sequences of operations allows you to use previous `CALC`s within a later operation as shown below.
 ```xml
-<DATA id="fig7" autoexecute="false">
-	<URL><![CDATA[Datasource://fig6]]></URL>
+<DATA id="fig7" value="{fig6.data}" autoexecute="false">
 	<CALC target="GROWTH_20PERCENT_W_INFLUX" source="{GROWTH_20PERCENT} + 135500" operation="EVAL" />
 	<CALC target="GROWTH_PERCENTAGE_INC_INFLUX" source="(({GROWTH_20PERCENT_W_INFLUX} / {POPULATION}) - 1) * 100" operation="EVAL" precision="2" />
 	<CALC target="AVERAGE_PERCENTAGE_GROWTH_INC_INFLUX" source="GROWTH_PERCENTAGE_INC_INFLUX" operation="avg" precision="0"/>
