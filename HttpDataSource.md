@@ -48,19 +48,17 @@ If the `<HEADERS>` element is specified, the defaults headers are omitted and re
 This example demonstrates how to omit all headers
 
 ```xml
-<HEADERS/>
+<HEADER/>
 ```
 ###### Example #2 
 
-Theis example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
+This example demonstrates sending a single content-type header and authorization header set to the current [`Json Web Token`](./Authentication#Create-a-JWT-Server-Side)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/delete-example1.xml&amp;title=DELETE&nbsp;Example1)
 
 ```xml
-<HEADERS>
-  <HEADER id="content-type" value="application/json"/>
-  <HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
-</HEADERS>
+<HEADER id="content-type" value="application/json"/>
+<HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
 
 ```
 ## Other Widgets You May Find Useful:
