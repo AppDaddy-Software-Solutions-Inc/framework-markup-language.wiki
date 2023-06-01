@@ -34,7 +34,7 @@ None
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | field | string | "" | the field name to check distinct values against | ✔ |
-| enabled | bool | "true" | boolean expression to (en/dis)able filter | ✔ |
+| enabled | bool | "true" | boolean expression to (en/dis)able the datasource | ✔ |
 
 ## Examples
 
