@@ -21,7 +21,28 @@ The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations toget
 [🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
 
 ## Usage
-Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until stop() is called, or they reach their intended final position. Animations can be called in two ways. Calling id.animate() of the Animations parent will animate the widget's first animation child if an animation ID is not specified such as id.animate('animationid'). If the id is that of the animation, it will have the same effect.
+Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until stop() is called, or they reach their intended final position. Animations can be called in three ways. Calling id.animate(), with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as id.animate('animationid'). If the prefix id is that of the animation, such as animationid.animate() it will call that animation directly and animate the parent.
+
+## Children
+Animation children such as [FADE](./Fade), [SLIDE](./Slide) and [TWEEN](./Tween) can be supplied as the individual animate, or given as children to the ANIMATE widget to sync them together.
+
+```xml
+<BUTTON id="scalebtn" enabled="{toggleenabled}" onclick="scalebtn.animate();" type="outlined" radius="72" color="purple">
+     <!--Animations are given in order, SCALE will happen when no animationid is supplied-->
+     <!--Single animations can be given as children to viewable widgets and will act individually-->
+     <SCALE from="1" to="0.85" curve="elasticInOut" oncomplete="a2.animate()" ondismiss="a2.animate()"/>
+
+     <!--Multiple animations can be given as children to ANIMATE and will act in unison-->
+     <ANIMATE id="a2" curve="linear" duration="500" oncomplete="this.animate()">
+          <!--SLIDE and ROTATE will happen together with the call of a2-->
+          <SLIDE to="0.2,0" from="0,0"/>
+          <ROTATE from="0.5" to="0"/>
+     </ANIMATE>
+     <BOX height="72" width="42" center="true">
+          <ICON icon="animation" color="purple" size="36"/>
+     </BOX>
+</BUTTON>
+```
 
 #### Ideals:
 - To sync multiple Animations to the same animate() call. Animations when running simultaneously should always be part of an ANIMATE widget to preserve overhead.
