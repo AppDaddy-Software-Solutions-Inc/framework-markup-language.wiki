@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations to a that are synced to the same controller and animate() event call. When using individual animations such as SLIDE as direct children of widgets, they will each act as their own separate animation. When ANIMATE has children such as SLIDE and FLIP, they are compounded to act synchronously together on the animate() call.
+The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations together, syncing with an animate() event call. When using individual animations such as SLIDE as direct children of widgets, they will each act as their own separate animation. When ANIMATE has children such as SLIDE and FLIP, they are compounded to act synchronously together on the animate() call.
 
 > *Currently FML has transition based animations
 
