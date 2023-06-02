@@ -98,6 +98,7 @@
 - **[TABLE](./Table)**
 
 ### Utility Widgets
+- **[ALARM](./Alarm)**
 - **[FORM](./Form)**
 - **[INCLUDE](./Include)**
 - **[TEMPLATE](./Template)**
