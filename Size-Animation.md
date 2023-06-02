@@ -1,6 +1,8 @@
 ## Overview
 
-The [`SIZE`](./Size-Animation) widget allows a user to animate between sizes of a widget in the x or y directions while leaving the children to determine their own size. To animate the scale of a widget and its children at once, see [SCALE](./Scale-Animation). It is important that the widget SIZE is applied to does not have a size. 
+The [`SIZE`](./Size-Animation) widget allows a user to animate between sizes of a widget in the x or y directions while leaving the children to determine their own size. To animate the scale of a widget and its children at once, see [SCALE](./Scale-Animation). 
+
+It is important that the widget SIZE is applied to does not have a given fixed constraint (such as width or height) in the dimension you are trying to alter. 
 
 
 #### Table of Contents <!-- omit in toc -->
