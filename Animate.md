@@ -1,6 +1,7 @@
 ## Overview
 
-The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations to a widget that are synced to the same controller and animate() event call. 
+The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations to a that are synced to the same controller and animate() event call. When using individual animations such as SLIDE as direct children of widgets, they will each act as their own separate animation. When ANIMATE has children such as SLIDE and FLIP, they are compounded to act synchronously together on the animate() call.
+
 > *Currently FML has transition based animations
 
 #### Table of Contents <!-- omit in toc -->
@@ -26,11 +27,12 @@ Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <a
 - To sync multiple Animations to the same animate() call. Animations when running simultaneously should always be part of an ANIMATE widget to preserve overhead.
 
 #### Restrictions:
-- ANIMATE should be used when there is one animation or transition child acting on a widget. For example FADE and SIZE.
+- ANIMATE should be used when there are multiple animation or transition children acting in unison on a widget. For example FADE and SIZE.
 - ANIMATE, Like TOOLTIP is a child of the widget it affects, and can only take other Animations as it's children.
 - ANIMATE always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
 - ANIMATE will do nothing if not given children.
-- Animations should never be given to a widget if not used, as they add overhead to that widget.
+- Animations should never be given to a widget if not used.
+- If only single transition effects are desired per animate() call, use them directly instead of ANIMATE.
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
@@ -98,22 +100,19 @@ Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <a
 
 ```xml
     <BOX width="100" height="100" halign="end" radius="10" color="#F5F5F7">
-        <BOX height="50" width="50" layout="stack">
-            <CENTER>
+        <BOX height="50" width="50" layout="stack" center="true">
                 <ICON icon="keyboard_arrow_right" size="36" color="black" />
-            </CENTER>
-            <CENTER>
                 <BUTTON onclick="i1.animate();">
                     <ICON id="i1" icon="keyboard_arrow_left" size="36" color="black">
                         <!--Using from and to attributes, we can control the values of individual animations-->
                         <ANIMATE id="a1" curve="linear" duration="500">
                             <!--SLIDE uses an x,y offset for from and to-->
+                            <!--SLIDE and ROTATE will  happen in unison-->
                             <SLIDE to="0.2,0" from="0,0"/>
                             <ROTATE from="0.5" to="0"/>
                         </ANIMATE>
                     </ICON>
                 </BUTTON>
-            </CENTER>
         </BOX>
     </BOX>
 ```
