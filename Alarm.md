@@ -1,6 +1,6 @@
 ## Overview  <!-- omit in toc -->
 
-[`ALARM`](./Alarm) is used in [`FORM`](./Form) to monitoring user input and enable validation and/or feedback in real-time.
+[`ALARM`](./Alarm) is used in [`FORM`](./Form) to monitor user input and enable validation and/or feedback in real-time. For simple or individual cases, the `error` and `errortext` attributes can be used on the FormField.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
