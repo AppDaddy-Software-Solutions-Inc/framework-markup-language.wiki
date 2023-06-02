@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations together, syncing with an animate() event call. When using individual animations such as SLIDE as direct children of widgets, they will each act as their own separate animation. When ANIMATE has children such as SLIDE and FLIP, they are compounded to act synchronously together on the animate() call.
+The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [`SLIDE`](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When [`ANIMATE`](./Animate) is used, when supplied children such as [SLIDE](./Slide) and [`FLIP`](./Flip), they are compounded to act synchronously together on the animate() call.
 
 > *Currently FML has transition based animations
 
@@ -21,10 +21,10 @@ The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations toget
 [🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
 
 ## Usage
-Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until stop() is called, or they reach their intended final position. Animations can be called in three ways. Calling id.animate(), with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as id.animate('animationid'). If the prefix id is that of the animation, such as animationid.animate() it will call that animation directly and animate the parent.
+Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
 
 ## Children
-Animation children such as [FADE](./Fade), [SLIDE](./Slide) and [TWEEN](./Tween) can be supplied as the individual animate, or given as children to the ANIMATE widget to sync them together.
+Animation children such as [`FADE`](./Fade), [`SLIDE`](./Slide) and [`TWEEN`](./Tween) can be supplied as the individual animation, or given as children to the [`ANIMATE`](./Animate) widget to sync them together.
 
 ```xml
 <BUTTON id="scalebtn" enabled="{toggleenabled}" onclick="scalebtn.animate();" type="outlined" radius="72" color="purple">
@@ -45,15 +45,15 @@ Animation children such as [FADE](./Fade), [SLIDE](./Slide) and [TWEEN](./Tween)
 ```
 
 #### Ideals:
-- To sync multiple Animations to the same animate() call. Animations when running simultaneously should always be part of an ANIMATE widget to preserve overhead.
+- To sync multiple Animations to the same `animate()` call. Animations when running simultaneously should always be part of an `ANIMATE` widget to preserve overhead, rather than using events and timers to trigger them in order.
 
 #### Restrictions:
-- ANIMATE should be used when there are multiple animation or transition children acting in unison on a widget. For example FADE and SIZE.
-- ANIMATE, Like TOOLTIP is a child of the widget it affects, and can only take other Animations as it's children.
-- ANIMATE always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
-- ANIMATE will do nothing if not given children.
+- [`ANIMATE`](./Animate) should be used when there are multiple animation or transition children acting in unison on a widget. For example [`FADE`](./Fade) and [`SIZE`](./Size).
+- [`ANIMATE`](./Animate), Like [`TOOLTIP`](./Tooltip) is a child of the widget it affects, and can only take other Animations as it's children.
+- [`ANIMATE`](./animate) always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
+- [`ANIMATE`](./Animate) will do nothing if not given children.
 - Animations should never be given to a widget if not used.
-- If only single transition effects are desired per animate() call, use them directly instead of ANIMATE.
+- If only single transition effects are desired per `animate()` call, use them directly instead of [`ANIMATE`].
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
