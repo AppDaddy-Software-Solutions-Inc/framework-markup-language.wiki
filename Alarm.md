@@ -1,10 +1,6 @@
 ## Overview  <!-- omit in toc -->
-THIS WIDGET IS IN REDEVELOPMENT
 
-`ALARM` is used in `FORM` to monitoring user input and enable validation and/or feedback in real-time.
-
-### **NOTE**:
-**`Alarm` is currently ongoing a overhaul and has been deprecated for the time being, some features may not work as described below**
+[`ALARM`](./Alarm) is used in [`FORM`](./Form) to monitoring user input and enable validation and/or feedback in real-time.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -18,10 +14,10 @@ THIS WIDGET IS IN REDEVELOPMENT
 
    
 ## Usage
-Alarms are great for guiding user input within and including the `FORM`. You can indicate to a user when an invalid/notable input has been entered and the user can take action based on that feedback. It can also be used to add a pre-emptive level of validity to forms on the client side.
+Alarms are great for guiding user input within and including the [`FORM`](./Form). You can indicate to a user when an invalid/notable value has been entered and the user can take action based on that feedback. It can also be used to add a pre-emptive level of validity to forms on the client side.
 
 #### Ideals:
-Use 1 alarm for each UI visual you want to display, a parent can have multiple alarms and they can be as simple or as complex as you choose but the check to see if the alarm is going off will only be able to resolve true/false. 
+Alarms are used to indicate incorrect values within a FormField. Any field can have multiple alarms, but will only display one error text from the first ALARM in order of declaration. 
 
 #### Restrictions: 
 Alarms (within a parent) and the parent itself must have unique ids
@@ -43,7 +39,9 @@ n/a
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | id | string |   n/a  | id of the Alarm for referencing | ✔ |
-| value | string |   n/a  | Eval to trigger the alarm | ✔ |
+| error | bool |   n/a  | Eval to trigger the alarm | ✔ |
+| errortext | string |   n/a  | The error text to display when the alarm is sounding | ✔ |
+| value | String |   n/a  | the value of the parent. This allows the {this} keyword to be used on the alarm | ✔ |
 
 ## Examples
 
@@ -51,60 +49,14 @@ n/a
 ```xml
 <FML>
     <FORM>
-        <PADDING all="20">
-            <BOX color="#66356974" width="318" expand="false">
-                <TEXT size="12" weight="bold">Enter your name</TEXT>
-                <INPUT id="input1" mandatory="true" enabled="true">
-                    <ALARM id="namelength">
-                        <![CDATA[=(length({input1}) < 2)]]>
-                    </ALARM>
-                </INPUT>
-                <PADDING top="10" />
-                <VAR id="length" value="=length({input1})" />
-                <BOX height="20" width="300">
-                    <TEXT size="12" weight="bold" color="orange" label="You need to enter a name longer than 1 character" visible="={input1.alarm} == 'namelength'" />
-                </BOX>
-            </BOX>
-            <BOX color="#66356974" expand="false">
-                <TEXT size="12" weight="bold">Choose a primary office</TEXT>
-                <SELECT id="input2" mandatory="true" enabled="true" value="Kingston" visible="{input1.alarm} != ''">
-                    <ALARM id="sameoffice" value="={input2} == {input3}"/>
-                    <OPTION></OPTION>
-                    <OPTION>London</OPTION>
-                    <OPTION>Atlanta</OPTION>
-                    <OPTION>Kingston</OPTION>
-                </SELECT>
-                <BOX height="20" width="300">
-                    <TEXT size="12" weight="bold" color="orange" label="You can't have the same primary and secondary offices" visible="={input2.alarm} == 'sameoffice')" />
-                </BOX>
-            </BOX>
-            <BOX color="#66356974" expand="false">
-                <TEXT size="12" weight="bold" visible="={input1.alarm} != ''">Choose a secondary office</TEXT>
-                <SELECT id="input3" mandatory="true" enabled="true" value="">
-                    <ALARM id="sameoffice" value="={input2} == {input3}" />
-                    <OPTION></OPTION>
-                    <OPTION>London</OPTION>
-                    <OPTION>Atlanta</OPTION>
-                    <OPTION>Kingston</OPTION>
-                </SELECT>
-                <BOX height="20" width="300">
-                    <TEXT size="12" weight="bold" color="orange" label="You can't have the same secondary and primary offices" visible="={input3.alarm} == 'sameoffice')" />
-                </BOX>
-            </BOX>
-            <BOX color="#66356974" expand="false">
-                <TEXT>input1 alarm: {input1.alarm}</TEXT>
-                <TEXT>input2 alarm: {input2.alarm}</TEXT>
-                <TEXT>input3 alarm: {input3.alarm}</TEXT>
-                <TEXT>input1 alarming: {input1.alarming}</TEXT>
-                <TEXT>input2 alarming: {input2.alarming}</TEXT>
-                <TEXT>input3 alarming: {input3.alarming}</TEXT>
-            </BOX>
-            <BOX color="#66356974" expand="false">
-                <BUTTON onclick="" label="submit">
+        <TYPEAHEAD id="typeahead2">
+		<ALARM error="={this}=='yes'" errortext="This field is yes"/>
+		<ALARM error="={this}=='no'" errortext="This field is no"/>
 
-                </BUTTON>
-            </BOX>
-        </PADDING>
+		<OPTION value="yes"/>
+		<OPTION value="no"/>
+		<OPTION value="clear"/>
+	 </TYPEAHEAD>
     </FORM>
 </FML>
 ```
