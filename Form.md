@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FORM`](./Form) widget wraps its children in a specialized container that allows [`POST`](./Post) to interact with it's children. [`FORM`](./Form) adds additional behaviors to `FormField` children as well as automatically builds a [`POST`](./Post) `body` using the `FormField`'s `id`s and `value`s.
+The [`FORM`](./Form) widget wraps its children in a specialized box that allows [`POST`](./Post), datasources, and events such as `validate()`, `complete()` and `save()` to interact with it's children in bulk. [`FORM`](./Form) adds additional behaviors to `FormField` children as well as automatically building a [`POST`](./Post) `body`, and filling the fields based on returned data from Datasources using the `FormField`'s `id`s and `value`s. Using the autobuilding to post a FORM also allows for additional metadata to be included as attributes on the posting body.
 
 #### Table of Contents <!-- omit in toc -->
 
@@ -34,7 +34,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 | post | string | null | The `POST` widget that will be used to build the body of the form and send the data.| |
 | type | string  | 'false'  | The type of form being used.| |
 | mandatory | bool  | false  | If this form will pop an alert if not filled.| |
-| gps | bool  | false  | Submits a users gps location with the form if enabled.| |
+| geocode | bool  | false  | Submits a users gps location on each field with the form if enabled.| |
 | oncomplete | string/Event  | null  | Shows a scrollbar over the scroller.| |
 | onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
 | showexception | bool  | true  | If the system alert will pop on an exception.| |
@@ -48,7 +48,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | save()          |        | Saves the form to the local hive for later processing. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.save() | |
-| complete()      |        | Completes the form and fires ll poost brokers to submit the infomation. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.complete() | |
+| complete()      |        | Completes the form and fires the post brokers to submit field data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.complete() | |
 | clear()      |        | Clears all input fields in the form. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 | validate()      |        | Validates the form. Stops the event stream if validatiuon fails. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.validate() | |
 
@@ -59,42 +59,69 @@ The [`FORM`](./Form) widget wraps its children in a specialized container that a
 ```xml
    <FML>
    
-	<POST id="post" onsuccess="toast('Check Saved', '5');back();" url="api/posttestdata" root="Row"/>
-	<GET id="formdata" url="api/gettestdata"/>
-	
-	<FORM post="post" id="form">
+	<POST id="post" url="resources/formdata.xml"/>
+	<GET id="data" url="resources/formdata.xml"/>
 
-		<COL>
-		
-		<TEXT label="Amount" size="16" weight="bold"/>
-		<ROW left="15" valign="center" visible="{F20014:0}">
-		
-			<SLIDER id="FIELD2" color="blue" minimum="0" maximum="3" divisions="3" value="={formdata.data.FIELD2} ?? 0" width="300" range="false"/>
-			<BOX bordercolor="={FIELD2} == 0 ? 'green' : {FIELD2} == 1 ? 'yellow' : {FIELD2} == 2 ? 'orange' : {FIELD2} == 3 ? 'red' : 'black'" center="true" borderwidth="2" border="all" radius="25" width="40" height="40">
-				<TEXT value="{FIELD2}" size="25"/>
-			</BOX>
+	<FORM id="form" halign="start" mandatory="true" data="data" post="post" geocode="true">
 
-		</ROW>
-		
-		<CHECK id="FIELD3" value="{formdata.data.FIELD3}">
-			<OPTION  value="false" label="N/A"/>
-		</CHECK>
-		
-		<BOX height="30"/>
-		
-		<BUTTON onclick="complete();" radius="8">
-			<BOX halign="center" elevation="4" valign="center" width="43%" height="50" color="#162066">
-				<ROW halign="center" valign="center" height="100%">
-					<Text label="Save" bold="true" color="white" size="17"/>
-				</ROW>
-			</BOX>
-		</BUTTON>
-		</COL>
+			<INPUT id="input1">
+				<ALARM error="={input1}=='b'" errortext="This field is b"/>
+			</INPUT>
+
+			<DATEPICKER id="date2">
+				<ALARM error="={date2}=='5/29/2023'" errortext="This date is unacceptable"/>
+			</DATEPICKER>
+
+			<SELECT id="select2">
+
+				<ALARM id="almno" error="={select2}=='no'" errortext="This field is no"/>
+				<ALARM id="almyes" error="={select2}=='yes'" errortext="This field is yes"/>
+				<OPTION value="yes"/>
+				<OPTION value="no"/>
+				<OPTION value="clear"/>
+			</SELECT>
+
+			<TYPEAHEAD id="typeahead2">
+				<ALARM error="={typeahead2}=='yes'" errortext="This field is yes"/>
+				<ALARM error="={typeahead2}=='no'" errortext="This field is no"/>
+				<OPTION value="yes"/>
+				<OPTION value="no"/>
+				<OPTION value="clear"/>
+			</TYPEAHEAD>
+			
+			<RADIO id="r1">
+				<ALARM error="={r1}=='no'" errortext="This field is no"/>
+				<OPTION value="yes"/>
+				<OPTION value="no"/>
+			</RADIO>
+			
+			<CHECK id="c1">
+				<ALARM error="={c1:0}=='no'" errortext="no was selected first"/>
+				<OPTION value="yes"/>
+				<OPTION value="no"/>
+			</CHECK>
+
+			<BTN label="Complete" onclick="form.complete()"/>
 	</FORM>
 </FML>
 ```
 ###### (*fig. a*)
-An example of a form that can both save and retrieve data.
+An example of a form that can both save and retrieve data. All fields are made to be mandatory, and posting will be blocked if not filled out.
+
+```xml
+<FORM>
+  <input1 type="INPUT">value is here</input1>
+  <date2 type="DATEPICKER">5/30/2023</date2>
+  <select2 type="SELECT" latitude="43.653226" longitude="-79.3831843" altitude="0" epoch="1685719239559" time="2023-06-02 11:20:39.559">clear</select2>
+  <typeahead2 type="TYPEAHEAD">clear</typeahead2>
+  <r1 type="RADIO">no</r1>
+  <c1 type="CHECK" latitude="43.653226" longitude="-79.3831843" altitude="0" epoch="1685719240223" time="2023-06-02 11:20:40.223">no</c1>
+</FORM>
+```
+
+###### (*fig. a*)
+An example of a the automatic built posting body using complete(). The data body must contain the element names that match the ID's
+
 
 ###### (*Form*)
 ![Simple FORM example](https://fml.dev/images/docs/FORM-figa.png)
