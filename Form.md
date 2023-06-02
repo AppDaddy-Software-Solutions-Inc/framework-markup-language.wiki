@@ -124,7 +124,7 @@ An example of a the automatic built posting body using complete(). The data body
 
 
 ###### (*Form*)
-![Simple FORM example](https://fml.dev/images/docs/FORM-figa.png)
+![Simple FORM example](https://fml.dev/images/docs/FORM-figb.png)
 
 
 ## Other Widgets You May Find Useful:
