@@ -98,25 +98,23 @@ For starting and controlling the animation, see [ANIMATE](./Animate). Fade ticks
 ## Examples
 
 ```xml
-<LINK onclick="p1.set({data.url})">
-    <BOX center="true" color="=endswith({dbExample.url},{data.url}) ? {THEME.inverseprimary} : {THEME.oninversesurface}" elevation="0.1" id="flipcard"
-        layout="stack"
-        opacity="0.8" pad="10" radius="3">
-        <FLIP duration="600" id="cardflip" />
-        <CENTER>
-            <SCROLLER>
-                <TEXT size="12" value="{data.description}" />
-            </SCROLLER>
-        </CENTER>
-        <CENTER>
-            <COL expand="false" halign="center">
-                <ICON color="{data.color}" icon="{data.icon}" />
-                <TEXT size="12" value="{data.title}" />
-            </COL>
-        </CENTER>
-
-    </BOX>
-</LINK>
+<STACK>
+     <BOX center="true" expand="false" color="blue" elevation="0.1" id="flipcard" layout="stack" opacity="0.8" pad="10" radius="3">
+          <FLIP duration="600" id="cardflip" />
+          <BOX color="green" center="true">
+               <TEXT size="12" value="There is a description here" />
+          </BOX>
+          <BOX color="green" center="true">
+               <ICON color="black" icon="save" />
+               <TEXT size="12" value="Title here" />
+          </BOX>
+     </BOX>
+     <POS right="8" top="8">
+          <LINK onclick="flipcard.animate()">
+               <ICON color="#47C4FB" icon="info_outline" size="20" />
+          </LINK>
+     </POS>
+</STACK>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/animation-example1.xml)
 
