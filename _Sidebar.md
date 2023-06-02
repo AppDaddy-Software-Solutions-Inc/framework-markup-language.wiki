@@ -34,18 +34,20 @@
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
-- **[CHECKBOX](./Checkbox)**
-- **[DATEPICKER](./Datepicker)**
 - **[GESTURE](./Gesture)**
-- **[INPUT](./Input)**
 - **[LINK](./Link)**
 - **[POPOVER](./Popover)**
-- **[RADIO](./Radio)**
-- **[SCRIBBLE](./Scribble)**
-- **[SELECT](./Select)**
 - **[SLIDER](./Slider)**
 - **[SWITCH](./Switch)**
 - **[TOOLTIP](./Tooltip)**
+
+#### Form Fields
+- **[CHECKBOX](./Checkbox)**
+- **[DATEPICKER](./Datepicker)**
+- **[INPUT](./Input)**
+- **[RADIO](./Radio)**
+- **[SCRIBBLE](./Scribble)**
+- **[SELECT](./Select)**
 - **[TYPEAHEAD](./Typeahead)**
 
 ### Display Widgets
