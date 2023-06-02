@@ -104,7 +104,7 @@ For starting and controlling the animation, see [ANIMATE](./Animate). SLIDE will
     <BOX height="20" width="280" radius="20" color="#EEEEEE">
         <ICON id="slideease" icon="lens" size="20" color="blue">
             <!--We can also call the id of the animation.animate(), or this.animate()-->
-            <SLIDE id="anim" curve="bouncein" from="-0.46,0" to="0.46,0" duration="1000" oncomplete="this.animate()"/>
+            <SLIDE id="anim" curve="bouncein" from="0,0" to="13,0" duration="1000" oncomplete="this.animate()"/>
         </ICON>
     </BOX>
 </LINK>
