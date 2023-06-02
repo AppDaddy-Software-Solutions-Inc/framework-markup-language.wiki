@@ -35,9 +35,10 @@ The [`POPOVER`](./Popover) creates a button wherever you place it and clicking t
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| enabled | bool | true | Popover interactable | |
 | label | string | "" | Open button label | |
-| icon | icon | more_vert | Open button icon |✔|
+| icon | icon | more_vert | Open button icon | |
+| enabled | bool | true | Popover interactable | |
+| data | datasource id | n/a | Populate the Popover from a datasource | |
 | color | color | grey | Color of icon/label | |
 
 ## Child (`ITEM`) Widget Attributes
