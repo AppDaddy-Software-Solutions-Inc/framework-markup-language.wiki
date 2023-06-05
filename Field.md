@@ -34,11 +34,11 @@ The [`FIELD`](./Field) widget creates an empty value container to be added into 
 | errortext | String | null | The error text displayed when the fields `error` is true. | |
 | value | String | null | The value of the field. | |
 | defaultvalue | String | null | The value of the field if no fill data or value is set. | |
-| mandatory | bool | null | If the value must not be null. | |
-| post | bool | null | If the field will post to the FORM. | |
-| alarming | bool | null | If field has an alarm going off, at the widget, alarm, or FORM level. | |
-| dirty | bool | null | If the fields value has been saved. | |
-| touched | bool | null | If the field has been touched by the user. | |
+| mandatory | bool | false | If the value must not be null, the field will trigger an error when trying to validate, complete, or save the form.| |
+| post | bool | true | If the field will post to the FORM. | |
+| alarming | bool | false | If field has an alarm going off, at the widget, alarm, or FORM level. | |
+| dirty | bool | false | If the fields value has been saved. | |
+| touched | bool | false | If the field has been touched by the user. | |
 
 ## Examples
 
