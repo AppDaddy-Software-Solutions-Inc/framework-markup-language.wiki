@@ -65,38 +65,38 @@ The [`FORM`](./Form) widget wraps its children in a specialized box that allows 
 	<FORM id="form" halign="start" mandatory="true" data="data" post="post" geocode="true">
 
 			<INPUT id="input1">
-				<ALARM error="={input1}=='b'" errortext="This field is b"/>
+				<ALARM error="={this}=='b'" errortext="This field is b"/>
 			</INPUT>
 
 			<DATEPICKER id="date2">
-				<ALARM error="={date2}=='5/29/2023'" errortext="This date is unacceptable"/>
+				<ALARM error="={this}=='5/29/2023'" errortext="This date is unacceptable"/>
 			</DATEPICKER>
 
 			<SELECT id="select2">
 
-				<ALARM id="almno" error="={select2}=='no'" errortext="This field is no"/>
-				<ALARM id="almyes" error="={select2}=='yes'" errortext="This field is yes"/>
+				<ALARM id="almno" error="={this}=='no'" errortext="This field is no"/>
+				<ALARM id="almyes" error="={this}=='yes'" errortext="This field is yes"/>
 				<OPTION value="yes"/>
 				<OPTION value="no"/>
 				<OPTION value="clear"/>
 			</SELECT>
 
 			<TYPEAHEAD id="typeahead2">
-				<ALARM error="={typeahead2}=='yes'" errortext="This field is yes"/>
-				<ALARM error="={typeahead2}=='no'" errortext="This field is no"/>
+				<ALARM error="={this}=='yes'" errortext="This field is yes"/>
+				<ALARM error="={this}=='no'" errortext="This field is no"/>
 				<OPTION value="yes"/>
 				<OPTION value="no"/>
 				<OPTION value="clear"/>
 			</TYPEAHEAD>
 			
 			<RADIO id="r1">
-				<ALARM error="={r1}=='no'" errortext="This field is no"/>
+				<ALARM error="={this}=='no'" errortext="This field is no"/>
 				<OPTION value="yes"/>
 				<OPTION value="no"/>
 			</RADIO>
 			
 			<CHECK id="c1">
-				<ALARM error="={c1:0}=='no'" errortext="no was selected first"/>
+				<ALARM error="={this:0}=='no'" errortext="no was selected first"/>
 				<OPTION value="yes"/>
 				<OPTION value="no"/>
 			</CHECK>
