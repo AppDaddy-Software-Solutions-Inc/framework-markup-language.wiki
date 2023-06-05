@@ -46,10 +46,6 @@ The [`FIELD`](./Field) widget creates an empty value container to be added into 
 A field taking in data to be posted. 
 ```xml
 ``` 
-
-###### (*img. a*)
-![INPUT Example](https://fml.dev/images/docs/INPUT-figa.png)
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/input-example1.xml)
 
 ### Other Pages You May Find Useful:
