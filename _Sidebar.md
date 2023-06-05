@@ -41,10 +41,12 @@
 - **[SWITCH](./Switch)**
 - **[TOOLTIP](./Tooltip)**
 
-#### Form Fields
+#### Form and FormFields
+- **[ALARM](./Alarm)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
 - **[FIELD](./Field)**
+- **[FORM](./Form)**
 - **[INPUT](./Input)**
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
@@ -99,8 +101,6 @@
 - **[TABLE](./Table)**
 
 ### Utility Widgets
-- **[ALARM](./Alarm)**
-- **[FORM](./Form)**
 - **[INCLUDE](./Include)**
 - **[TEMPLATE](./Template)**
 - **[TIMER](./Timer)**
