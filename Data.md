@@ -134,19 +134,19 @@ This DATA Datasource accesses the nested TEMPLATE root inside of the SELECT's ch
         <HEADER/>
 
         <DATA id="OEE2GET_CATEGORY_SCHEDULED_TIME">
-            <FILTER filter="'{OEE_CATEGORY}' == 'Scheduled Time'" />
+            <FILTER filter="'{data.OEE_CATEGORY}' == 'Scheduled Time'" />
         </DATA>
 
         <DATA id="OEE2GET_CATEGORY_AVAILABLE_TIME">
-            <FILTER filter="'{OEE_CATEGORY}' == 'Available Time ( as % of 100% )'" />
+            <FILTER filter="'{data.OEE_CATEGORY}' == 'Available Time ( as % of 100% )'" />
         </DATA>
         
         <DATA id="OEE2GET_CATEGORY_OPERATING_TIME">
-            <FILTER filter="'{OEE_CATEGORY}' == 'Operating Time ( as % of 100% )'" />
+            <FILTER filter="'{data.OEE_CATEGORY}' == 'Operating Time ( as % of 100% )'" />
         </DATA>
         
         <DATA id="OEE2GET_CATEGORY_EFFECTIVE_TIME">
-            <FILTER filter="'{OEE_CATEGORY}' == 'Effective Time ( OEE1 )'" />
+            <FILTER filter="'{data.OEE_CATEGORY}' == 'Effective Time ( OEE1 )'" />
         </DATA>
     </GET>
 ```
