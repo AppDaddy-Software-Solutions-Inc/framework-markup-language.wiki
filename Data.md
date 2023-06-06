@@ -37,6 +37,8 @@ The `DATA` datasource widget is used to extract a set or subset of data from its
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | clear() || Clears the databroker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| add(value, index) || Adds a value to the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| remove(index) || Removes a value form the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
