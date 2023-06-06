@@ -17,15 +17,15 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 | title  | string  |   n/a   |     |
 | width  | int / % | shrinks |     |
 | height | int / % | shrinks |     |
-<!-- | x      | int     | n/a     |     |
-| y      | int     | n/a     |     |
-| color  | color   | transparent |     | -->
 | resizable   | bool |  true  |     |
 | draggable   | bool |  true  |     |
 | modal       | bool |  true  |     |
 | closable    | bool |  true  |     |
 | dismissible | bool |  true  |     |
 
+<!-- | x      | int     | n/a     |     |
+| y      | int     | n/a     |     |
+| color  | color   | transparent |     | -->
 
 #### Usage
 Generally we discourage using modals, there are some negative UX tropes associated but there are real cases where it is a great option, below in the [example](#examples) we demonstrate where a user may need to agree to a policy before continuing. 
