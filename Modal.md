@@ -12,11 +12,19 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
-| Name   | Type    | Req |
-|--------|---------|:---:|
-| title  | string  |     |
-| width  | int / % |     |
-| height | int / % |     |
+| Name   | Type    | Default | Req |
+|--------|---------|---------|:---:|
+| title  | string  |   n/a   |     |
+| width  | int / % | shrinks |     |
+| height | int / % | shrinks |     |
+<!-- | x      | int     | n/a     |     |
+| y      | int     | n/a     |     |
+| color  | color   | transparent |     | -->
+| resizable   | bool |  true  |     |
+| draggable   | bool |  true  |     |
+| modal       | bool |  true  |     |
+| closable    | bool |  true  |     |
+| dismissible | bool |  true  |     |
 
 
 #### Usage
