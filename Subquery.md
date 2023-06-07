@@ -53,7 +53,6 @@ The [`SUBQUERY`](./Subquery) is useful for combining data that requires subqueri
 
 	</GET>
         <TEXT value="data 1: {trackerdata.data:0.jeff.AirportName}" color="black"/>
-</FML>
 ```
 
 ### Other Widgets You May Find Useful
