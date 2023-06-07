@@ -66,11 +66,10 @@
 - **[CENTER](./Center)**
 - **[COLUMN](./Column)**
 - **[DRAWER](./Drawer)**
-- **[EXPANDED](./Expanded)**
 - **[FOOTER](./Footer)**
 - **[HEADER](./Header)**
 - **[MODAL](./Modal)**
-- **[PADDING](./Padding)**
+- **[PAD](./Padding)**
 - **[PAGER](./Pager)**
 - **[ROW](./Row)**
 - **[SCROLLER](./Scroller)**
