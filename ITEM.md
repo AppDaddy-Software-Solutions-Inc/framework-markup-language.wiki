@@ -1,4 +1,4 @@
-# List Widget <!-- omit in toc -->
+# List Item Widget <!-- omit in toc -->
 
 ### Overview
 The `ITEM` widget is the leaf node of the `LIST` and is used to encapsulate other FML widgets.
