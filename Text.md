@@ -41,7 +41,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 - n/a
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
-###### *Note* the attributes shared by span as well marked with a ✅
+###### *Note the attributes shared by span* (marked with a ✅)
 | Name    | Type    | Default | Description | `<SPAN>` |
 |---------|---------|---------|-------------|:----:|
 | width           | int / %    | null   | The width of the widget. | ✅ |
