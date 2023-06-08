@@ -22,9 +22,9 @@ The `ITEM` widget is the child node of a [`LIST`](./LIST) and is used to encapsu
 ## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| select(<index>) |        | Selects the item at index = <index> and sets the LISTs data to this item's data | |
-| deselect(<index>) |        | Deselects the item at index = <index> and sets the LISTs data to NULL | |
-| clear()         |        | Clears any selected item and sets the LIST's data to NULL | |
+| <id>.select(<index>)   |        | Selects the item at index = <index> and sets the LISTs data to this item's data | |
+| <id>.deselect(<index>) |        | Deselects the item at index = <index> and sets the LISTs data to NULL | |
+| <id>.clear()           |        | Clears any selected item and sets the LIST's data to NULL | |
 
 ### Examples
 
