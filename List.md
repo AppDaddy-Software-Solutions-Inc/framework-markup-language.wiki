@@ -32,7 +32,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
 - A `LIST` is built solely out of `ITEM` wrapper children
 
 ##### Child(ren):
-- `ITEM`
+- [`ITEM`](./LISTITEM)  
 ### Examples
 ###### List
 ```xml
@@ -121,7 +121,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
-- [`LIST ITEM`](./LISTITEM)  
+- [`ITEM`](./LISTITEM)  
 - [`COLUMN`](./COLUMN)  
 - [`ROW`](./Row)
 - [`SCROLLER`](./Scroller)  
