@@ -43,33 +43,33 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req | Span |
 |---------|---------|---------|-------------|-----|:----:|
-| width           | int / %    | null   | The width of the widget. | | x |
+| width           | int / %    | null   | The width of the widget. | | ✅ |
 | label/value | string |  | The text string, which can also be put directly inside the element | | |
 | theme | string | default | The theme of the text, default / primary / accent | | |
 | style | string | bodytext2 | The style of the text, see [(*Theming and Styling*)](#style-and-theme-examples) for options | | |
-| font | string | Roboto | The font used for the text. Most [Google Fonts](https://fonts.google.com/) can be used (case sensitive) | | x |
-| size | int | follows theme.style | font size | | x |
-| color | Color | follows theme.style | font color | | x |
-| halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | | x |
-| valign | string | none | Specifies the vertical line alignment of the text: baseline, middle, sub, super, top, bottom, texttop, textbottom, | | x |
-| selectable| bool | false | If the text can be selected by the user | | |
-| bold | boolean | follows theme.style | bold font | | x |
-| italic | boolean | follows theme.style | italic font | | x |
-| underline | boolean | follows theme.style | underline font | | x |
-| elevation | int | 0 | adds shadow to the text | | x |
-| shadowx | int | 2 | the x offset of the shadow | | x |
-| shadowy | int | 2 | the y offset of the shadow | | x |
-| shadowcolor | Color | Opaque Grey | the color of the shadow | | x |
-| weight | int | 2 | the y offset of the shadow | | x |
-| decoration | string | null | The attribute controlling the decoration: underline, strikethrough, overline. | | x |
-| decorationweight | double | null | The decoration weight. | | x |
-| decorationcolor | Color | black | the color of the decoration | | x |
-| decorationstyle | string | none | Specifies the style of text decorations: none, left, right, center, justify. | | x |
+| font | string | Roboto | The font used for the text. Most [Google Fonts](https://fonts.google.com/) can be used (case sensitive) | | ✅ |
+| size | int | follows theme.style | font size | | ✅ |
+| color | Color | follows theme.style | font color | | ✅ |
+| halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | | ✅ |
+| valign | string | none | Specifies the vertical line alignment of the text: baseline, middle, sub, super, top, bottom, texttop, textbottom, | | ✅ |
+| selectable| bool | false | If the text can be selected by the user | | ✅ |
+| bold | boolean | follows theme.style | bold font | | ✅ |
+| italic | boolean | follows theme.style | italic font | | ✅ |
+| underline | boolean | follows theme.style | underline font | | ✅ |
+| elevation | int | 0 | adds shadow to the text | | ✅ |
+| shadowx | int | 2 | the x offset of the shadow | | ✅ |
+| shadowy | int | 2 | the y offset of the shadow | | ✅ |
+| shadowcolor | Color | Opaque Grey | the color of the shadow | | ✅ |
+| weight | int | 2 | the y offset of the shadow | | ✅ |
+| decoration | string | null | The attribute controlling the decoration: underline, strikethrough, overline. | | ✅ |
+| decorationweight | double | null | The decoration weight. | | ✅ |
+| decorationcolor | Color | black | the color of the decoration | | ✅ |
+| decorationstyle | string | none | Specifies the style of text decorations: none, left, right, center, justify. | | ✅ |
 | raw | bool | false | If the text will use inline markdown styling or not. | | |
-| wordspace | double | 1.0 | Sets the space between words. | | x |
-| letterspace | double |  1.0 | Sets the space between individual characters. | | x |
-| lineheight | double | 1.0 | Specifies the height of each line independent of the font. | | x |
-| overflow | string | wrap | Specifies the overflow behavior of text: wrap, ellipses, fade , clip. | | x |
+| wordspace | double | 1.0 | Sets the space between words. | | ✅ |
+| letterspace | double |  1.0 | Sets the space between individual characters. | | ✅ |
+| lineheight | double | 1.0 | Specifies the height of each line independent of the font. | | ✅ |
+| overflow | string | wrap | Specifies the overflow behavior of text: wrap, ellipses, fade , clip. | | ✅ |
 
 ## Inline Styling Parameters
 
