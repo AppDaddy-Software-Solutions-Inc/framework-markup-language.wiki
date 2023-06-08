@@ -24,9 +24,10 @@ The `ITEM` widget is the leaf node of the `LIST` and is used to encapsulate othe
 ###### List
 ```xml
 <FML>
-
+  <!-- Data Source -->
   <GET id="trackerdata" url="resources/planedata.json"/> 
 
+  <!-- List -->
   <LIST height="500" id="planelist" data="trackerdata" flex="1" selectable="true">
      <ITEM pad="8" color="={this.selected} ? 'green' : 'grey'" selected="={this.index} == 0">
 	<TXT value="Departure: {data.estDepartureAirport}" style="h6"/>
