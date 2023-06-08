@@ -11,7 +11,7 @@ The `ITEM` widget is the leaf node of the `LIST` and is used to encapsulate othe
 - [Examples](#examples)
 - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data       | string  | n/a     | The data associated with each item in the list | |
