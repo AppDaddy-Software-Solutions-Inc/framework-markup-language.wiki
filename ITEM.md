@@ -20,11 +20,11 @@ The `ITEM` widget is the child node of a [`LIST`](./LIST) and is used to encapsu
 | selectable | bool    | true    | Indicated the item can be selected | |
 
 ## Methods
-| Name            | Type   | Description |
+| Name            | Parameter Type   | Description |
 |-----------------|--------|-------------|
-| <id>.select(<index>)   |        | Selects the item at index = <index> and sets the LISTs data to this item's data | |
-| <id>.deselect(<index>) |        | Deselects the item at index = <index> and sets the LISTs data to NULL | |
-| <id>.clear()           |        | Clears any selected item and sets the LIST's data to NULL | |
+| select(index)   |   int     | Selects the item (if deselected) at the specified index and sets the LISTs data to this item's data. Invoked in any  [`EVENT`](./EVENT)) string using <id>.select(index) | |
+| deselect(index) |   int     | Deselects (if selected) the item at the sepcified index and sets the LISTs data to NULL. Invoked in any  [`EVENT`](./EVENT)) string using <id>.deselect(index) | |
+| clear()           |        | Clears any selected item and sets the LIST's data to NULL. Invoked in any  [`EVENT`](./EVENT)) string using <id>.clear() | |
 
 ### Examples
 
