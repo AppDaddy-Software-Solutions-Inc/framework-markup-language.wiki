@@ -17,7 +17,7 @@ The `LIST` widget displays an ordered column of widgets that is more efficient a
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data | string | n/a| Iterates the `ITEM` for each datarow | |
+| data     | string | n/a| The id of the [DATASOURCE](./Datasources) if the list is derrived from an external source | |
 | collapsed | bool | false| If set to true creates a collapsed list | |
 
 
