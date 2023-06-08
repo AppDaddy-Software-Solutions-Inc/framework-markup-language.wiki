@@ -41,7 +41,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 - n/a
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
-| Name    | Type    | Default | Description | Span |
+| Name    | Type    | Default | Description | `<SPAN>` |
 |---------|---------|---------|-------------|:----:|
 | width           | int / %    | null   | The width of the widget. | ✅ |
 | label/value | string |  | The text string, which can also be put directly inside the element | |
