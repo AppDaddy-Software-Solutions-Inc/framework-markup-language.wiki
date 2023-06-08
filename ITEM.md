@@ -19,6 +19,13 @@ The `ITEM` widget is the child node of a [`LIST`](./LIST) and is used to encapsu
 | selected   | bool    | false   | Toggles true/false when a user clicks on the item | |
 | selectable | bool    | true    | Indicated the item can be selected | |
 
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| select(<index>) |        | Selects the item at index = <index> and sets the LISTs data to this item's data | |
+| deselect(<index>) |        | Deselects the item at index = <index> and sets the LISTs data to NULL | |
+| clear()         |        | Clears any selected item and sets the LIST's data to NULL | |
+
 ### Examples
 
 ###### List
