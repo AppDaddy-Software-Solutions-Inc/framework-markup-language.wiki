@@ -52,6 +52,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 | color | Color | follows theme.style | font color | | x |
 | halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | | x |
 | valign | string | none | Specifies the vertical line alignment of the text: baseline, middle, sub, super, top, bottom, texttop, textbottom, | | x |
+| selectable| bool | false | If the text can be selected by the user | | |
 | bold | boolean | follows theme.style | bold font | | x |
 | italic | boolean | follows theme.style | italic font | | x |
 | underline | boolean | follows theme.style | underline font | | x |
