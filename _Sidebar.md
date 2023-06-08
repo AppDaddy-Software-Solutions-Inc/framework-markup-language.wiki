@@ -23,12 +23,13 @@
 - [Mirror Service](./Mirror)
 
 ### Scripting & Syntax
+- [Code Style Guide](./Style-Guide)
+- [Colors](./Colors)
 - [Databinding](./Databinding)
 - [Global Bindings](./Global-Bindings)
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
-- [Style Guide](./Style-Guide)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 ### Interactive Widgets
