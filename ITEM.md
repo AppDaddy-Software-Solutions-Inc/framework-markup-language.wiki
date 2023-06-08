@@ -4,12 +4,12 @@
 The `ITEM` widget is the leaf node of the `LIST` and is used to encapsulate other FML widgets.
 
 ##### Table of Contents <!-- omit in toc -->
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-  - [Usage:](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions and Caveats](#restrictions-and-caveats)
-  - [Examples](#examples)
-  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+- [Attributes](#attributes--visiblewidget-inherited-attributes)
+- [Usage:](#usage)
+- [Ideals:](#ideals)
+- [Restrictions and Caveats](#restrictions-and-caveats)
+- [Examples](#examples)
+- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
