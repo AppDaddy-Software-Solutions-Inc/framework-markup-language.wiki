@@ -20,7 +20,7 @@ The `LIST` widget displays an ordered column of widgets that is more efficient a
 | data     | string | n/a| The id of the [DATASOURCE](./Datasources) if the list is derrived from an external source | |
 | collapsed | bool | false| If set to true creates a collapsed list | |
 | selectable | bool | false| If set to true, the list is selectable much like | |
-| reversed | bool | false| if the list scrolls and builds from bottom up | |
+| reverse | bool | false| if the list scrolls and builds from bottom up | |
 | direction | string | 'vertical' | The direction of the list, 'vertical' or 'horizontal'. | |
 
 
