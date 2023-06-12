@@ -70,7 +70,7 @@
 - **[FOOTER](./Footer)**
 - **[HEADER](./Header)**
 - **[MODAL](./Modal)**
-- **[PAD](./Padding)**
+- **[PADDING](./Padding)**
 - **[PAGER](./Pager)**
 - **[ROW](./Row)**
 - **[SCROLLER](./Scroller)**
