@@ -29,9 +29,9 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Attributes (layout) :: [VisibleWidget](./VisibleWidget)
+## Attributes (layout) :: [LayoutWidget](./LayoutWidget)
 
-## Attributes (alignment) :: [VisibleWidget](./VisibleWidget)
+## Attributes (alignment) :: [LayoutWidget](./LayoutWidget)
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
