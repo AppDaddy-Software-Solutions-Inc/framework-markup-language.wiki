@@ -37,10 +37,10 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 | expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | width           | int / %    | | The width of the widget. |
 | height          | int / %    | | The height of the widget. |
-| maxwidth           | int    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
-| maxheight          | int   |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
-| minwidth           | int    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
-| minheight          | int    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+| maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | int / %  |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
+| minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
+| minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 | center             | bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
 | halign             | string | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
 | valign             | string | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
