@@ -31,8 +31,8 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 ## Attributes :: [BOX](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| layout          | static | row     | Fixed Layout. cannot be changed |
-| expand          | bool   | true    | If the widget expands to fill its parent in the horzontal axis, or shrink to fit its children. |
+| layout          | static | column| Children are arranged vertically |
+| expand          | bool   | true    | If the widget expands to fill its parent in the horizontal axis, or shrink to fit its children. |
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
