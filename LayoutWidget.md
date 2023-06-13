@@ -1,6 +1,6 @@
 ## Inherits :: [VisibleWidget](./VisibleWidget)
 
-## Attributes
+## Attributes (layout)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | width           | int / %    | | The width of the widget. |
@@ -10,12 +10,16 @@
 | minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 
-## Alignment Attributes
+## Attributes (alignment)
 | Name            | Primary Attribute  | Description |
 |-----------------|-------------|:--------|
 | start           | halign, valign     | Aligns children at the start end of the axis. |
 | end             | halign, valign | Aligns children at the end of the axis. |
 | center          | halign, valign  | Aligns children in the center end of the axis. |
+
+## Attributes (spacing)
+| Name            | Primary Attribute  | Description |
+|-----------------|-------------|:--------|
 | between         | halign  |  Places the free space evenly between the children along the horizontal axis. |
 | around          | halign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the horizontal axis.|
 | evenly        | halign   | Places the free space evenly between the children as well as before and after the first and last child along the horizontal axis. |
