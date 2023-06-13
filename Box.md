@@ -125,6 +125,6 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [ROW](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW)
-- [COLUMN](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN)
-- [STACK](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/STACK)
+- [ROW](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
+- [COLUMN](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
+- [STACK](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack)
