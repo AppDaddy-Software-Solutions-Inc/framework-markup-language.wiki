@@ -1,4 +1,4 @@
-## ROW :: [BOX](./Box)
+## Inheritence
 
 Inherits from [BOX](./Box)
 
