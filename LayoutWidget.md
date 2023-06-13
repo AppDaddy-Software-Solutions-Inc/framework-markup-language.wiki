@@ -1,4 +1,4 @@
-## :: [VisibleWidget](./VisibleWidget)
+## LayoutWidget :: [VisibleWidget](./VisibleWidget)
 
 ## Attributes (layout)
 | Name            | Type   | Default | Description | Req      |
