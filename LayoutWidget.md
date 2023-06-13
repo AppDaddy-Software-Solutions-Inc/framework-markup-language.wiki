@@ -28,7 +28,7 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [BOX](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/BOX)
-- [ROW](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/ROW)
-- [COLUMN](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/COLUMN)
-- [STACK](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/STACK)
+- [BOX](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box)
+- [ROW](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
+- [COLUMN](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
+- [STACK](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Stack)
