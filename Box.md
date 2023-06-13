@@ -1,3 +1,6 @@
+## LayoutWidget :: [LayoutWidget](./LayoutWidget)
+
+Inherits from [LayoutWidget](./LayoutWidget)
 
 ## Overview
 
