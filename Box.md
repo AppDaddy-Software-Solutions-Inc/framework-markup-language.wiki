@@ -1,4 +1,4 @@
-## Box :: [LayoutWidget](./LayoutWidget)
+## [Box] :: [LayoutWidget](./LayoutWidget)
 
 Inherits from [LayoutWidget](./LayoutWidget)
 
