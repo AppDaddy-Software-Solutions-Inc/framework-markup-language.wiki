@@ -1,5 +1,7 @@
 ## Box :: [LayoutWidget](./LayoutWidget)
 
+Inherits from [LayoutWidget](./LayoutWidget)
+
 ## Overview
 
 The `BOX` widget is the most common widget used. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
