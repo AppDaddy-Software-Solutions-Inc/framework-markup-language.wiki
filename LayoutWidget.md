@@ -1,4 +1,6 @@
-## Attributes :: [VisibleWidget](./VisibleWidget)
+## Inherits :: [VisibleWidget](./VisibleWidget)
+
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | width           | int / %    | | The width of the widget. |
