@@ -29,7 +29,11 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Attributes :: [Box](./Box)
+## Attributes (layout) :: [BOX](./Box)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| layout          | static | column| Children are arranged vertically |
+
 
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
