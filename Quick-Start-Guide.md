@@ -98,6 +98,8 @@ The `config.xml` is stored locally and retrieved from a file:// url. Try out our
 
 Notice that when referencing local templates within the Offline Desktop Application `file://` must be prepended onto the url.
 
+> Mobile is not offcially supported but can be accessed by prepending `file://applications`
+
 ![Offline Application Assets](https://fml.dev/images/docs/offline-app-assets.png)
 
 # Conclusion
