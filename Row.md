@@ -1,6 +1,6 @@
 ## Row :: [LayoutWidget](./LayoutWidget)
 
-Inherits from [LayoutWidget](./LayoutWidget)
+Inherits from [BOX](./Box)
 
 ## Overview
 
