@@ -28,7 +28,7 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Attributes :: [Box](./Box)
+## Attributes :: [BOX](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout          | string | row| Fixed Layout. cannot be changed |
