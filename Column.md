@@ -1,3 +1,7 @@
+## Column :: [LayoutWidget](./LayoutWidget)
+
+Inherits from [LayoutWidget](./LayoutWidget)
+
 ## Overview
 
 The [`COLUMN/COL`](./Column) widget returns a column that lays its children out vertically. [`COL`](./Column), like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
