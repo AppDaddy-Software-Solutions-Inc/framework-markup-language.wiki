@@ -1,3 +1,7 @@
+## Inheritence
+
+Inherits from [BOX](./Box)
+
 ## Overview
 
 The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allowing you to layout children on top of each other such as [`TEXT`](./Text) over an [`IMAGE`](./Image).
@@ -24,14 +28,7 @@ To create a widget overlay layout design, see [examples](#examples) below.
 - Consider using `ROW` and `COLUMN` with `PADDING` for most layout scenarios that do not require overlay of widgets.
 - Widgets in `STACK` can only be positioned with `POSITIONED` or `CENTER`.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| width      | int / %  | 100% | The width of the stack. |
-| height       |  Int / % | 100% |  The height of the stack. |
-| expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
-| shrink          | bool    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
-
+## Attributes :: [BOX](./Box)
 
 ## Positioned
 `POSITIONED`/`POS` Positions widgets a distance from the edge(s) of a `STACK` or offset from the center, can also be used to dictate a `depth` depth to manually describe the order of layers within the parent `STACK`.  
@@ -111,6 +108,7 @@ In the below example `STACK` is used to create a custom header which is `POSITIO
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [`CENTER`](./Center)
 - [`BOX`](./Box)
+- [`ROW`](./Row)
+- [`COLUMN`](./Column)
 
