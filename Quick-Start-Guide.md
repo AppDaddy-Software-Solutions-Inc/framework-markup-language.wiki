@@ -89,16 +89,15 @@ Without compiling the code the only option for iOS devices is to download our iO
 You can download the .exe from our website [here](https://fml.dev/downloads/windows.zip)
 ### MacOS
 You can download the .dmg from our website [here](https://fml.dev/downloads/macos.zip) (coming soon)
-### Offline Desktop Application
-Currently only supported on Windows, download [here](https://fml.dev/downloads/windows.zip)
+### Offline Applications
+Currently only officially supported on Windows, download [here](https://fml.dev/downloads/windows.zip)
+Offline applications allow you to modify the template file on your local device (which is why desktop is the only current fully supported platform). This means you do not have to have a network file server. We also provide the following prepackaged offline applications packaged with our mobile platforms as well.
 
-The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. 
+> The offline application runs from a template stored on the local system and can exclusively use local templates or a hybrid of offline and templates from a web url. 
 
-The `config.xml` is stored locally and retrieved from a file:// url. Try out our packaged offline apps by clicking "+ Add App" and in the "Application Address" field enter `file://sample` or `file://fmlpad`.
+The `config.xml` is stored locally and retrieved from a file:// url. Try out our packaged offline apps by clicking "+ Add App" and in the "Application Address" field enter `file://applications/sample` or `file://applications/fmlpad`.
 
 Notice that when referencing local templates within the Offline Desktop Application `file://` must be prepended onto the url.
-
-> Mobile is not offcially supported but can be accessed by prepending `file://applications`
 
 ![Offline Application Assets](https://fml.dev/images/docs/offline-app-assets.png)
 
