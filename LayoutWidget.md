@@ -22,7 +22,7 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [BOX](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/BOX)
-- [ROW](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW)
-- [COLUMN](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN)
-- [STACK](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/STACK)
+- [BOX](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/BOX)
+- [ROW](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/ROW)
+- [COLUMN](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/COLUMN)
+- [STACK](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/LayoutWidget/STACK)
