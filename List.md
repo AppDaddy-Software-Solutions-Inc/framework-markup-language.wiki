@@ -32,7 +32,7 @@ List provides a simple way to layout multiple items, collapsed lists will minimi
 - A `collapsed=true` `LIST` is best for items that are large that you want to take up less space
 
 #### Restrictions and Caveats 
-- A `LIST` is built solely out of [`ITEM`](./Box)   wrapper children
+- A `LIST` is built solely out of [`ITEM`](./Box) wrapper children. The `ITEM` is simly a [`BOX`](./Box) by another name
 
 ##### Child(ren):
 - [`ITEM`](./Box)  
