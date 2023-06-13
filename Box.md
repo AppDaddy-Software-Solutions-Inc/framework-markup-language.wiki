@@ -33,13 +33,13 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 - If `layout="row"` or `layout="col"`, the [`EXPAND`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/EXPAND) widget can be used as a child of `BOX`.
 - If the `BOX` widget is not given a size constraint it will grow as large as its parent, if not given a width and/or height and `expand="false"`, the widget will shrink to its largest child.
 
-## Attributes :: [LayoutWidget](./LayoutWidget) (inherited attributes)
+## Attributes (layout) :: [LayoutWidget](./LayoutWidget)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout           | string | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
 | expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 
-## Decoration Attributes
+## Attributes (decoration)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | border | string | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom, none.  |
