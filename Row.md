@@ -12,7 +12,7 @@ The [`ROW`](./Row) widget returns a row with expanding width in the x direction.
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
+- [Attributes :: Box (inherited attributes)](#attributes--box-inherited-attributes)
 - [Alignment Attributes](#alignment-attributes)
 - [Examples](#examples)
   - [Row example](#row-example)
@@ -28,12 +28,10 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Attributes (layout) :: [BOX](./Box)
+## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout          | string | row| Fixed Layout. cannot be changed |
-
-## Attributes (decoration) :: [BOX](./Box)
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
