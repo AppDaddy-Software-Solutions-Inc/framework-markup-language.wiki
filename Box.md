@@ -35,11 +35,6 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 |-----------------|--------|---------|-------------|:--------:|
 | layout           | string | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
 | expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
-| center             | bool |  false | The widgets children will be centered. `halign` and `valign` override this in their respective directions. |
-| halign             | string | start | The horizontal alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| valign             | string | start | The vertical alignment of the children. In all cases this can be 'start', 'top', 'end', 'bottom', 'center'. |
-| wrap               | bool| false | If the children will wrap in the main axis direction instead of overflow when laid out in a row or column. |
-| pad    | string Ints | 0 | Inner padding between the edge of the box and its children. Can be ints representing `all`, `horizontal, vertical` or `t,r,l,b`. |
 
 ## Decoration Attributes
 | Name            | Type   | Default | Description | Req      |
