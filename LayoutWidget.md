@@ -1,4 +1,4 @@
-## Inherits :: [VisibleWidget](./VisibleWidget)
+# Inherits from [VisibleWidget](./VisibleWidget)
 
 ## Attributes (layout)
 | Name            | Type   | Default | Description | Req      |
