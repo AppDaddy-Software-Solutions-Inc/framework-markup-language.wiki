@@ -1,5 +1,5 @@
 ## LayoutWidget :: [VisibleWidget](./VisibleWidget)
-Inheritence
+Inherits from [VisibleWidget](./VisibleWidget)
 
 ## Attributes (layout)
 | Name            | Type   | Default | Description | Req      |
