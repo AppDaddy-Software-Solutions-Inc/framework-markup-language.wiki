@@ -1,3 +1,7 @@
+## Row :: [LayoutWidget](./LayoutWidget)
+
+Inherits from [LayoutWidget](./LayoutWidget)
+
 ## Overview
 
 The [`ROW`](./Row) widget returns a row with expanding width in the x direction. [`ROW`](./Row) and [`COLUMN`](./Column) both have specialized alignment properties along their respective main-axis.
@@ -24,27 +28,12 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes (Inherited) :: [LayoutWidget](./LayoutWidget)
+
+## Attributes (layout)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| width      | int / %  | null | The width of the row, overrides expand |
-| height       |  Int / % | match children  | The height of the row |
-| center             | bool |  false | Centers on both axis |
-| halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| expand        | bool | true | If true will size to parent on the horizontal axis, if false shrink to children |
-| shrink          | bool    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
 | wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
-
-## Alignment Attributes
-| Name            | Primary Attribute  | Description |
-|-----------------|-------------|:--------|
-| start              | halign, valign     | Aligns children at the start end of the axis. |
-| end   | halign, valign | Aligns children at the end of the axis. |
-| center      |halign, valign  | Aligns children in the center end of the axis. |
-| between       | halign  |  Places the free space evenly between the children along the horizontal axis. |
-| around       | halign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the horizontal axis.|
-| evenly        | halign   | Places the free space evenly between the children as well as before and after the first and last child along the horizontal axis. |
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
