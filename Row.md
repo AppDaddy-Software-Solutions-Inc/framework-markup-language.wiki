@@ -1,4 +1,4 @@
-## Row :: [LayoutWidget](./LayoutWidget)
+## ROW :: [BOX](./Box)
 
 Inherits from [BOX](./Box)
 
@@ -30,10 +30,12 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 
 ## Attributes (Inherited) :: [LayoutWidget](./LayoutWidget)
 
-## Attributes (layout)
+## Attributes (layout) :: [BOX](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
+| layout          | string | row| Fixed Layout. cannot be changed |
+
+## Attributes (decoration) :: [BOX](./Box)
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
