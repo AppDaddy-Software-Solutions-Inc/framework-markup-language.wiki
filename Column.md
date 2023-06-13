@@ -29,27 +29,9 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| width      | int / %  | | The width of the column, overrides expand |
-| height       |  Int / % | match children  | The height of the row |
-| center             | bool |  false | Centers on both axis |
-| halign             | string | start | The horizontal alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| valign             | string | start | The vertical alignment of the children. See [Alignment Attributes](#alignment-attributes) |
-| expand        | bool | true | If true will size to parent on the vertical axis, if false shrink to children |
-| shrink          | bool    | false | The reversed bool value of expand. This allows for a simple syntax to override the default of expand (true), instead of `expand=false` putting `shrink` will effectively do the same. |
-| wrap        | bool | false | If the children grow past the width of the row it will wrap them below |
+## Attributes (layout) :: [VisibleWidget](./VisibleWidget)
 
-## Alignment Attributes
-| Name            | Primary Attribute  | Description |
-|-----------------|-------------|:--------|
-| start              | halign, valign     | Aligns children at the start end of the axis. |
-| end   | halign, valign | Aligns children at the end of the axis. |
-| center      |halign, valign  | Aligns children in the center end of the axis. |
-| between       | halign  |  Places the free space evenly between the children along the horizontal axis. |
-| around       | halign   | Places the free space evenly between the children as well as half of that space before and after the first and last child along the horizontal axis.|
-| evenly        | halign   | Places the free space evenly between the children as well as before and after the first and last child along the horizontal axis. |
+## Attributes (alignment) :: [VisibleWidget](./VisibleWidget)
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
