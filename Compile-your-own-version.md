@@ -32,8 +32,11 @@ This was done on Windows 11 running Ubuntu 20.04 through wsl2 with Flutter 3.10.
 `tar xfv $HOME/Downloads/$(ls -d $HOME/Downloads/flutter*.tar.xz | xargs basename)`
 
 5. add the sdk path and update it
+
 `cd`
+
 `echo -e "\n# Flutter\nexport PATH=\$HOME/Applications/flutter/bin:\$PATH" >> $HOME/.bashrc`
+
 `source $HOME/.bashrc`
 
 6. ensure the flutter path works
