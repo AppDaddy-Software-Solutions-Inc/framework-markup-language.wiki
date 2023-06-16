@@ -77,7 +77,8 @@ The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a ran
 | data | string | n/a | Data for the series from a Datasource |✔|
 | x | Map | n/a | Binding to 'x' values from the Datasource's data rows |✔|
 | y | Map | n/a | Binding to 'y' values from the Datasource's data rows |✔|
-| label | string | "" | Label for pie/bar series, can be bound to the Datasource or a custom eval| |
+| label | string | y value | Label for pie/bar series, can be bound to the Datasource or a custom eval | |
+| labeled | bool | true | If set to false prevents all labels from showing | |
 | color | Color | preset | Colors the series | |
 | stroke | int | varies | Sets the size of the line on a `line` series | |
 | radius | int | varies | Sets the size of the plot point on a `line` series | |
