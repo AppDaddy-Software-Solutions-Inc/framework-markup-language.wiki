@@ -28,7 +28,7 @@ Pages are really nice for separating sections in a intuitive and definitive way,
 |-----------------|--------|---------|-------------|:--------:|
 | pager | bool  | true  | Shows/Hides the dots page indicator on the bottom | |
 | initialpage | int  | 1  | The page to start on when the template is opened | |
-| transition | string  | slide  | slide/jump, slide animates to the page, jump instantly shows the page | |
+| transition | string  | slide  | `slide` / `jump`, slide animates to the page, jump instantly shows the page | |
 
 ## Bindables
 | Name            | Type   | Default | Description |
