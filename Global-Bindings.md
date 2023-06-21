@@ -39,6 +39,7 @@ To access variables defined by the software.
 | hour | int | Will return the hour. |
 | minute | int | Will return the minute. |
 | second | int   | Will return the second. |
+| epoch| int   | Will return the current epoch |
 
 ## CLOCK Types
 | Name            | Type   | Description |
