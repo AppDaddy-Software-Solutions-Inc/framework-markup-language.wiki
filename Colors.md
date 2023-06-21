@@ -23,15 +23,15 @@
 You can also define colors by hex value
 
 #### Html
-`#FF0000`
+`#RRGGBBAA`
 
 #### Standard Hex
 `0xFF0000`
 
 #### Alpha/Opacity
-To set opacity for a color we prefix the hex code with another value that spans from 0% opacity(00) - 100% opacity(FF)
-`#AAFF0000`
-`0xAAFF0000`
+To set opacity for a color we suffix the hex code with another value that spans from 0% opacity(00) - 100% opacity(FF) and prefix the 24 bit value.
+`#RRGGBBAA`
+`0xAARRGGBB`
 
 Here are the codes for each 10% interval.
 
