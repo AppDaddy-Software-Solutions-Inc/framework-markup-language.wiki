@@ -41,7 +41,7 @@ To access variables defined by the software.
 | second | int   | Will return the second. |
 | epoch| int   | Will return the current epoch |
 
-## CLOCK Types
+## CLOCK Types (*untested)
 | Name            | Type   | Description |
 |-----------------|--------|:-------------:|
 | year  | int | Will return the number of years the clock has been ticking for. |
