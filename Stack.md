@@ -5,7 +5,7 @@ The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allo
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-- [Inheritance](#inheritance)
+    - [Inheritance](#inheritance)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -15,7 +15,7 @@ The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allo
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-## Inheritance
+#### Inheritance
 
 Inherits from [BOX](./Box)
 
