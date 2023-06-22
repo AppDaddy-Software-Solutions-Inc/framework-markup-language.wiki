@@ -5,7 +5,7 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-    - [Inheritence](#inheritence)
+    - [Inheritance](#inheritance)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -14,7 +14,7 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
         - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-#### Inheritence
+#### Inheritance
 
 Inherits from [BOX](./Box)
 

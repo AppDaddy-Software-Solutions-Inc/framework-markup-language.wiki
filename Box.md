@@ -5,7 +5,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-    - [Inheritence](#inheritence)
+    - [Inheritance](#inheritance)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -17,7 +17,7 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
         - [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-#### Inheritence
+#### Inheritance
 
 Inherits from [LayoutWidget](./LayoutWidget)
 
