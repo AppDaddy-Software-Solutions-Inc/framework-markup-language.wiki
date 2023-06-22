@@ -5,7 +5,7 @@ The [`ROW`](./Row) widget returns a row with expanding width in the x direction.
 #### Table of Contents <!-- omit in toc -->
 
 - [Overview](#overview)
-    - [Inheritance](#inheritance)
+  - [Inheritance](#inheritance)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
