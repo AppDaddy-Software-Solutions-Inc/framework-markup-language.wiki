@@ -15,7 +15,7 @@ The [`ROW`](./Row) widget returns a row with expanding width in the x direction.
   - [Row with `wrap="true"`](#row-with-wraptrue)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-#### Inheritance
+### Inheritance
 
 Inherits from [BOX](./Box)
 
