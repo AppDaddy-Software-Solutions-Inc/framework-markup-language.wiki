@@ -1,9 +1,9 @@
 ## Overview  <!-- omit in toc -->
 
-FML is backend independent, with a few very basic requirements needed for integration. FML does require a backend* at least once to serve template files, at which point it will cache them for uninterrupted offline capability. 
+FML is backend independent, with a few very basic requirements needed for integration. FML generally uses a backend*, at least once to serve template files, at which point it will cache them for uninterrupted offline capability. 
 
 *<sub>
-One exception, FML Applications can be ran without a backend (and fully offline) but only as a standard desktop application. You can see our examples built into the windows/mac versions by adding an application using the address `file://applications/test` or `file://applications/fmlpad` with templates provided from the local files. A hybrid solution can also be utilized, providing local templates to a desktop application that can also use apis/templates from a backend across a network.
+One exception, FML Applications can be ran without a backend (and fully offline) but only as a stand-alone application and the template files must be included within the initial download. You can see our examples built into the windows/mac/android/ios versions by adding an application using the address `file://applications/sample` or `file://applications/fmlpad` with templates provided from the local files. At any point a local template can tell the  application to call apis/templates from a backend across a network, this way you can start creating/using applications without having a backend initially.
 </sub>
 
 ## Table of Contents <!-- omit in toc -->
