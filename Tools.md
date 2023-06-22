@@ -1,6 +1,6 @@
 
 # Template Editing
-- [VS Code](https://code.visualstudio.com/download)
+- [VS Code](https://code.visualstudio.com/download) (recommended, however use any text editor you wish)
 
 #### Extensions for Building Templates
 - [**Official FML VS Code Extension**](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)
