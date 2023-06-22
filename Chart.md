@@ -83,6 +83,9 @@ The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a ran
 | radius | int | varies | Sets the size of the plot point on a `line` series | |
 | stack | string | none | Identifier for which stack the series belongs to (stacked bar only) | |
 | group | string | none | Identifier for which group the series belongs to (grouped bar only) | |
+| showline | bool | true | Shows the line, can be set to false to make a plot series (line series only) | |
+| showpoints | bool | true | Shows the points, can be set to false for a smooth line (line series only) | |
+| showarea | bool | false | Graphically highlights the area below the line (line series only) | |
 
 ### Usage
 The [`SERIES`](#Series-Attributes) outputs a dataset plotting its X and Y data points within a [`CHART`](#Overview) element. It has multiple settings to configure how it graphs the visual data for both cartesian and pie charts. When using multiple series within a cartesian chart they will be placed as layers with the first `SERIES` being the bottom layer and the last `SERIES` being the top layer. Aside from some restrictions you can use multiple `SERIES` in the same `CHART` and the `SERIES` `type` can be mixed as well, for example you could have a line series over a bar series.
