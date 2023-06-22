@@ -3,7 +3,7 @@
 - [VS Code](https://code.visualstudio.com/download) (recommended with our extension, however you can use any text editor you wish)
 
 #### Extensions for Building Templates
-- [**FML VS Code Extension (Offcial)**](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)
+- [**FML VS Code Extension (Official)**](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)
 - [XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml)
 - [XML Toolkit](https://marketplace.visualstudio.com/items?itemName=SAPOSS.xml-toolkit)
 - [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
