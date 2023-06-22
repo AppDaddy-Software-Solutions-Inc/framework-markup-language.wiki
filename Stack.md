@@ -8,11 +8,12 @@ The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allo
 
 #### Table of Contents <!-- omit in toc -->
 
+- [Inheritence](#inheritence)
 - [Overview](#overview)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
+- [Attributes :: BOX](#attributes--box)
 - [Positioned](#positioned)
   - [Attributes](#attributes)
 - [Examples](#examples)

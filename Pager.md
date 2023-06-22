@@ -11,6 +11,7 @@ The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the u
 - [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
 - [Bindables](#bindables)
 - [Children](#children)
+- [Pager Events](#pager-events)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 

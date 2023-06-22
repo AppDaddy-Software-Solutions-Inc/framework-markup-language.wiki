@@ -8,11 +8,8 @@ The [`FIELD`](./Field) widget creates an empty value container to be added into 
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
 - [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Entry Attributes](#entry-attributes)
-- [Style Attributes](#style-attributes)
 - [Examples](#examples)
         - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
   - [Other Pages You May Find Useful:](#other-pages-you-may-find-useful)
 
 ## Usage

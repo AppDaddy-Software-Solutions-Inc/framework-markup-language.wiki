@@ -13,6 +13,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized box that allows 
 - [Methods](#methods)
 - [Examples](#examples)
 				- [(*fig. a*)](#fig-a)
+				- [(*fig. a*)](#fig-a-1)
 				- [(*Form*)](#form)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 

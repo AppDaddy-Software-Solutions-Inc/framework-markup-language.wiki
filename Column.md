@@ -8,12 +8,12 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 
 #### Table of Contents <!-- omit in toc -->
 
+- [Inheritence](#inheritence)
 - [Overview](#overview)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Alignment Attributes](#alignment-attributes)
+- [Attributes :: BOX](#attributes--box)
 - [Examples](#examples)
         - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)

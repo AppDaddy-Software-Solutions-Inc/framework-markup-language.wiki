@@ -8,12 +8,12 @@ The [`ROW`](./Row) widget returns a row with expanding width in the x direction.
 
 #### Table of Contents <!-- omit in toc -->
 
+- [Inheritence](#inheritence)
 - [Overview](#overview)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes :: Box (inherited attributes)](#attributes--box-inherited-attributes)
-- [Alignment Attributes](#alignment-attributes)
+- [Attributes :: BOX](#attributes--box)
 - [Examples](#examples)
   - [Row example](#row-example)
   - [Row with `wrap="true"`](#row-with-wraptrue)

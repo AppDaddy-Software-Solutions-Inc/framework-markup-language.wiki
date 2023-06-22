@@ -23,7 +23,7 @@ If you want a quick way to get up and running without your own dns and file serv
   - [Desktop](#desktop)
     - [Windows](#windows)
     - [MacOS](#macos)
-    - [Offline Desktop Application](#offline-desktop-application)
+    - [Offline Applications](#offline-applications)
 - [Conclusion](#conclusion)
 - [Whats next?](#whats-next)
 

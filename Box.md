@@ -8,12 +8,13 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 
 #### Table of Contents <!-- omit in toc -->
 
+- [Inheritence](#inheritence)
 - [Overview](#overview)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Decoration Attributes](#decoration-attributes)
+- [Attributes (layout) :: LayoutWidget](#attributes-layout--layoutwidget)
+- [Attributes (decoration)](#attributes-decoration)
         - [\*\* `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
 - [Examples](#examples)
         - [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)

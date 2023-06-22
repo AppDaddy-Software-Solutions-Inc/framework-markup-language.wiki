@@ -2,6 +2,16 @@
 ## Overview
 The base class for all HTTP data sources.
 
+#### Table of Contents <!-- omit in toc -->
+- [Overview](#overview)
+- [Attributes :: DataSource (inherited attributes)](#attributes--datasource-inherited-attributes)
+- [Methods](#methods)
+- [Properties](#properties)
+- [Headers](#headers)
+        - [Example #1](#example-1)
+        - [Example #2](#example-2)
+- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
 ## Attributes :: [DataSource](./DataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|

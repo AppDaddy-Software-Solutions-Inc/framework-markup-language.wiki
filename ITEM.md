@@ -4,12 +4,11 @@
 The `ITEM` widget is the child node of a [`LIST`](./LIST) and is used to encapsulate other FML widgets. If the [`LIST`](./LIST) has tied to a datasource (attribute data="<id>") and a single `<ITEM/>` is specified (as shown below), the <ITEM> is a prototype and its used as a template for each row in the datasource set.
 
 ##### Table of Contents <!-- omit in toc -->
-- [Attributes](#attributes--visiblewidget-inherited-attributes)
-- [Usage:](#usage)
-- [Ideals:](#ideals)
-- [Restrictions and Caveats](#restrictions-and-caveats)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+- [Attributes](#attributes)
+- [Methods](#methods)
+  - [Examples](#examples)
+        - [List](#list)
+  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |

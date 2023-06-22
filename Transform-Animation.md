@@ -11,7 +11,6 @@ The [`TRANSFORM`](./Transform-Animation) widget allows a user to animate a pseud
     - [Restrictions:](#restrictions)
 - [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
 - [Methods](#methods)
-  - [Transition Types](#transition-types)
   - [Transition Curves](#transition-curves)
 - [Examples](#examples)
   - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
