@@ -1,15 +1,11 @@
-## Inheritence
-
-Inherits from [BOX](./Box)
-
 ## Overview
 
 The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allowing you to layout children on top of each other such as [`TEXT`](./Text) over an [`IMAGE`](./Image).
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Inheritence](#inheritence)
 - [Overview](#overview)
+- [Inheritence](#inheritence)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -18,6 +14,10 @@ The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allo
   - [Attributes](#attributes)
 - [Examples](#examples)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
+## Inheritence
+
+Inherits from [BOX](./Box)
 
 ## Usage
 To create a widget overlay layout design, see [examples](#examples) below.

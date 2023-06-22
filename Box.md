@@ -1,15 +1,11 @@
-## Inheritence
-
-Inherits from [LayoutWidget](./LayoutWidget)
-
 ## Overview
 
 The `BOX` widget is the most common widget used. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Inheritence](#inheritence)
 - [Overview](#overview)
+    - [Inheritence](#inheritence)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -20,6 +16,10 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
         - [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)
         - [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
+#### Inheritence
+
+Inherits from [LayoutWidget](./LayoutWidget)
 
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 

@@ -1,15 +1,11 @@
-## Inheritence
-
-Inherits from [BOX](./Box)
-
 ## Overview
 
 The [`COLUMN/COL`](./Column) widget returns a column that lays its children out vertically. [`COL`](./Column), like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
 #### Table of Contents <!-- omit in toc -->
 
-- [Inheritence](#inheritence)
 - [Overview](#overview)
+    - [Inheritence](#inheritence)
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
@@ -17,6 +13,10 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 - [Examples](#examples)
         - [(*a basic column with an alignment*)](#a-basic-column-with-an-alignment)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+
+#### Inheritence
+
+Inherits from [BOX](./Box)
 
 ## Usage
 A [`COL`](./Column) is best used to position multiple children in a vertical orientation for layout purposes.
