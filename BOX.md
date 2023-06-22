@@ -42,12 +42,11 @@ The `BOX` widget is the most common widget used. By default, the `BOX` has no st
 ## Attributes (decoration)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| border | string | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom, none.  |
 | color           | List: Colors   | transparent    |   The Color of the widget, takes hex, RGB, and color names. If given multiple values, a gradient will be applied using the first two comma separated values.  |
 | start*           | Alignment | null |   Start alignment of the gradient. Must be the opposing value to end from the following pairs: 'top'/'bottom', 'left'/'right', 'topleft'/'bottomright', 'topright'/'bottomleft'.  |
 | end*            | Alignment   | null |   End alignment of the gradient. Must be the opposing value to start from the following pairs: 'top'/'bottom', 'left'/'right', 'topleft'/'bottomright', 'topright'/'bottomleft'. |
 | opacity         | double   | 0       |   The opacity of the widget and its children from 0.0-1.0.  |
-| border | string | 'all'  |   Set sides of container to have a border, all, left, right, top, bottom  |
+| border | string | 'all'  |   Set sides of box to have a border, all, left, right, top, bottom & none  |
 | bordercolor | Color   | transparent    |   The Color of the widget, takes hex, RGB, and color names.  |
 | borderwidth | int | 2 |   The width of the border in logical pixels.  |
 | radius**     | List | 0       |   The radius of the border edge, set to greater of width/height to create a full circle. If comma seperated, the radius will be TR, BR, BL, TL |
