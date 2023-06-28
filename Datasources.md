@@ -1,5 +1,7 @@
 ## Overview
 
+Data from datasources and widget data are desterilized as a list of values of the repeated element (which is set by the root), which is then traversed down and stored as maps.
+
 - [Overview](#overview)
   - [Base Attributes](#base-attributes)
   - [Usage](#usage)
