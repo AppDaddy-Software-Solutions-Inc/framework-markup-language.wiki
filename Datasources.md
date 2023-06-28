@@ -22,7 +22,7 @@
 | onsuccess       |Event String|Event to execute when successful|     |
 | onfail          |Event String|Event to execute when not successful|     |
 | maxrecords      | int        | results count to return        |     |
-| root            | string     | narrow the results down to a scoped level|     |
+| root            | string     | The root will create a datamap from the element name's value|     |
 
 ### Usage
 -
