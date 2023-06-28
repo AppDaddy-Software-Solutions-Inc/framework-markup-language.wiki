@@ -1,6 +1,6 @@
 ## Overview
 
-Data from datasources and widget data are desterilized as a list of values of the repeated element (which is set by the root), which is then traversed down and stored as maps.
+Data from datasources and widget data are desterilized as a list of values of the repeated element (which is set by the root), which is then traversed down and stored as maps. When referring to {'the id of the widget'.data.'the key of the field we want the value from'}
 
 - [Overview](#overview)
   - [Base Attributes](#base-attributes)
