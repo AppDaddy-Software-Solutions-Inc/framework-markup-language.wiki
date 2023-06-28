@@ -25,6 +25,7 @@ Data from datasources and widget data are desterilized as a list of values of th
 | onfail          |Event String|Event to execute when not successful|     |
 | maxrecords      | int        | results count to return        |     |
 | root            | string     | The root will create a datamap from the element name's value|     |
+| background | bool | True by default. If the datasource is still listening when another page is put on the stack.|     |
 
 ### Usage
 -
