@@ -65,6 +65,7 @@ This was done on Windows 11 running Ubuntu 20.04 through wsl2 with Flutter 3.10.
 
 12. open the flutter application folder
 `cd Flutter-Markup-Language-main/`
+
 (\\wsl.localhost\Ubuntu-20.04\root\Applications\Flutter-Markup-Language-main)
 
 13. build the application
