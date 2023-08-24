@@ -36,7 +36,7 @@ The [`FORM`](./Form) widget wraps its children in a specialized box that allows 
 | type | string  | 'false'  | The type of form being used.| |
 | mandatory | bool  | false  | If this form will pop an alert if not filled.| |
 | geocode | bool  | false  | Submits a users gps location on each field with the form if enabled.| |
-| oncomplete | string/Event  | null  | Shows a scrollbar over the scroller.| |
+| oncomplete | string/Event  | null  | Executes an event string when the complete() event is successful.| |
 | onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
 | showexception | bool  | true  | If the system alert will pop on an exception.| |
 
