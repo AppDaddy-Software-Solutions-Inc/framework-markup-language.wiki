@@ -15,10 +15,6 @@ All visible widgets have specific attributes that can be bound to and set:
 
 All visible widgets also take certain children that can enhance the function of that widget, such as animations or tooltips. 
 
-## Children
-
-| Name            | Description |
-|-----------------|-------------|
 
 
 ### Other Links You May Find Useful:
