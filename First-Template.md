@@ -19,16 +19,14 @@ First, we start by creating the [`TEMPLATE`](./Template). As best practice, we g
 <br/>
 <br/>
 
-Next, we will look at the [layout](./Layout-Basics) requirements. There is a [`HEADER`](./Header) with a title at the top, an elevated [`BUTTON`](./Button) in the bottom right with an [`ICON`](./Icon), and [`TEXT`](./Text) with the counter below it in a [`COLUMN`](./Column) in the center. Lets start with the outer body. We need a [`CENTER`](./Center) column, and a [`POSITION`](./Stack)ed [`BUTTON`](./Button).
+Next, we will look at the [layout](./Layout-Basics) requirements. There is a [`HEADER`](./Header) with a title at the top, an elevated [`BUTTON`](./Button) in the bottom right with an [`ICON`](./Icon), and [`TEXT`](./Text) with the counter below it in a [`COLUMN`](./Column) in the center. Lets start with the outer body. We need a column, and a [`POSITION`](./Stack)ed [`BUTTON`](./Button).
 
 <br/>
 
 ```xml
-<FML version="1.0" title="Counter-Page">
-     <CENTER>
+<FML version="1.0" title="Counter-Page" center="true">
           <COL>
           </COL>
-     </CENTER>
      <POS bottom="10" right="10">
      </POS>
 </FML>
