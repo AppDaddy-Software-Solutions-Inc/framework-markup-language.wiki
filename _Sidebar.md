@@ -36,7 +36,6 @@
 - **[Base Widget](./BaseWidget)**
 - **[Layout Widget](./LayoutWidget)**
 
-# ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
