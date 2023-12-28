@@ -32,6 +32,11 @@
 - [Themes](./Theme)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
+### Base Widget
+- **[Base Widget](./BaseWidget)**
+- **[Layout Widget](./LayoutWidget)**
+
+# ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
@@ -40,7 +45,6 @@
 - **[POPOVER](./Popover)**
 - **[SLIDER](./Slider)**
 - **[SWITCH](./Switch)**
-- **[TOOLTIP](./Tooltip)**
 
 #### Form and FormFields
 - **[ALARM](./Alarm)**
@@ -64,13 +68,11 @@
 
 ### Layout Widgets
 - **[BOX](./Box)**
-- **[CENTER](./Center)**
 - **[COLUMN](./Column)**
 - **[DRAWER](./Drawer)**
 - **[FOOTER](./Footer)**
 - **[HEADER](./Header)**
 - **[MODAL](./Modal)**
-- **[PADDING](./Padding)**
 - **[PAGER](./Pager)**
 - **[ROW](./Row)**
 - **[SCROLLER](./Scroller)**
