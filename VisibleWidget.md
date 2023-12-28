@@ -12,8 +12,17 @@ All visible widgets have specific attributes that can be bound to and set:
 | visibleArea   | double    |      |                | Percent (0-100) of widget that is visible on screen                        |
 | visibleHeight | double    |      |                | Percent (0-100) of the widget's height that is visible on screen          |
 | visibleWidth  | double    |      |                | Percent (0-100) of the widget's width that is visible on screen            |
+| pad | double    |  double  |                | The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".|
+| margin | double    |  double    |                | The space on the outside of a widget, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".   |
+
 
 All visible widgets also take certain children that can enhance the function of that widget, such as animations or tooltips. 
+
+## Properties
+| Name    | Type   | Description                                                                   |
+|---------|--------|-------------------------------------------------------------------------------|
+| parent | string | The id of the widgets parent. 
+| child | string | The id of the widgets child. 
 
 
 
