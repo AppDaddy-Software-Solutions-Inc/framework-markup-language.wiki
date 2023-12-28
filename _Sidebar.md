@@ -32,7 +32,7 @@
 - [Themes](./Theme)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
-### Base Widget
+### Base Widgets
 - **[Base Widget](./BaseWidget)**
 - **[Visible Widget](./VisibleWidget)**
 - **[Layout Widget](./LayoutWidget)**
