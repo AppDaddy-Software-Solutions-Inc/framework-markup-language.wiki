@@ -12,7 +12,7 @@ All visible widgets have specific attributes that can be bound to and set:
 | pad | double    |  double  |              The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".|
 | margin | double    |  double    |           The space on the outside of a widget, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".   |
 
-## Properties:: [BaseWidget](./BaseWidget)
+## Properties :: [BaseWidget](./BaseWidget)
 | Name    | Type   | Description                                                                   |
 |---------|--------|-------------------------------------------------------------------------------|
 | visibleArea   | double    |        Percent (0-100) of widget that is visible on screen                        |
