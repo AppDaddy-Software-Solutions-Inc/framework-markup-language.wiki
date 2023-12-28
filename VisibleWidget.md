@@ -18,12 +18,6 @@ All visible widgets have specific attributes that can be bound to and set:
 
 All visible widgets also take certain children that can enhance the function of that widget, such as animations or tooltips. 
 
-## Properties
-| Name    | Type   | Description                                                                   |
-|---------|--------|-------------------------------------------------------------------------------|
-| parent | string | The id of the widgets parent. 
-| child | string | The id of the widgets child. 
-
 
 
 ### Other Links You May Find Useful:
