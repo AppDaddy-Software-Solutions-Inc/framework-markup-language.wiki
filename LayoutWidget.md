@@ -10,6 +10,7 @@ Inherits from [VisibleWidget](./VisibleWidget)
 | maxheight          | int / %  |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+| data | id   |  | The datasource id used to create multiple children from the prototype child. |
 
 ## Attributes (alignment)
 | Name            | Primary Attribute  | Description |
