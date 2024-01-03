@@ -15,11 +15,10 @@
 |-----------------|--------|---------|-------------|:--------:|
 | name          | string | column  | 
 
-## Methods :: [Inherited](./Inherited)
-| Name            | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| layout          | string | column  | Deault layout inside the box. Valid options are row, column and stack |
-| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| method()        |        |             |
 
 ## Examples
 
