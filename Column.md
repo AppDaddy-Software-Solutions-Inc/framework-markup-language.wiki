@@ -11,11 +11,11 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. |
+| layout          | string | column  | Fixed Override on Box |
 
 ## Properties :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string | column  | Default layout inside the box. Fixed |
 
 ## Events :: [Box](./Box)
 | Name            | Default | Description |
