@@ -1,32 +1,11 @@
 ## Overview
 
-The [`FORM`](./Form) widget wraps its children in a specialized box that allows [`POST`](./Post), datasources, and events such as `validate()`, `complete()` and `save()` to interact with it's children in bulk. [`FORM`](./Form) adds additional behaviors to `FormField` children as well as automatically building a [`POST`](./Post) `body`, and filling the fields based on returned data from Datasources using the `FormField`'s `id`s and `value`s. Using the autobuilding to post a FORM also allows for additional metadata to be included as attributes on the posting body.
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Properties](#properties)
-- [Methods](#methods)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. a*)](#fig-a-1)
-				- [(*Form*)](#form)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- To designate an area that FormField features are needed, such as automatic posting body generation, `dirty` flags, and `error` notification.
-
-#### Ideals:
-- When an template has items that need to be saved or posted to a [`POST`](./Post).
+The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allows [`<POST/>`](./Post), datasources, and events such as `validate()`, `complete()` and `save()` to interact with it's children in bulk. [`<FORM/>`](./Form) adds additional behaviors to `FormField` children as well as automatically building a [`<POST/>`](./Post) `body`, and filling the fields based on returned data from Datasources using the `FormField`'s `id`s and `value`s. Using the autobuilding to post a FORM also allows for additional metadata to be included as attributes on the posting body.
 
 #### Restrictions:
-- [`FORM`](./Form) must be called by its `id` if there are multiple forms on one template.
+- [`<FORM/>`](./Form) must be called by its `id` if there are multiple forms on one template.
 - The `dirty` property is set automatically when a field tied to the form is edited. This can also be manipulated manually.
-- A [`FORM`](./Form) can only be turned into a posting body by using the `complete()` event.
+- A [`<FORM/>`](./Form) can only be turned into a posting body by using the `complete()` event.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
