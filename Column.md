@@ -11,7 +11,7 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. |
-| layout          | string | column  | Fixed Override on Box |
+| layout          | string | column  | Fixed override on Box |
 
 ## Properties :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
