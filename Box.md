@@ -1,6 +1,6 @@
 ## Overview
 
-The `BOX` widget is a base class for other higher level widgets or can be used stand alone. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
+The `BOX` widget is a base class for other higher level widgets or can be used on its won to wrap other widgets. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
 #### Table of Contents <!-- omit in toc -->
 
