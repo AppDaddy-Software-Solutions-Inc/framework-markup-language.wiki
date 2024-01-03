@@ -1,5 +1,4 @@
-## Inheritance 
-[Decorated](./Decorated)
+## BOX : [Decorated](./Decorated)
 
 ## Overview
 
