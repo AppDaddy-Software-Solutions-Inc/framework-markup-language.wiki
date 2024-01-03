@@ -1,16 +1,6 @@
 ## Overview
 
 The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrumb trail that sequentially displays the history of pages navigated to. 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Breadcrumb Attributes](#breadcrumb-attributes)
-- [Examples](#examples)
-        - [(*Basic Breadcrumb*)](#basic-breadcrumb)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
 ## Usage
 Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
