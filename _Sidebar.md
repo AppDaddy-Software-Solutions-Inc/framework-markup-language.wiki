@@ -34,19 +34,19 @@
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
 ### Controls
+- **[BUTTON](./Button)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
+- **[ICON](./Icon)**
+- **[IMAGE](./Image)**
 - **[INPUT](./Input)**
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
 - **[SELECT](./Select)**
-- **[TYPEAHEAD](./Typeahead)**
-- **[BUTTON](./Button)**
 - **[SLIDER](./Slider)**
 - **[SWITCH](./Switch)**
-- **[ICON](./Icon)**
-- **[IMAGE](./Image)**
 - **[TEXT](./Text)**
+- **[TYPEAHEAD](./Typeahead)**
 - **[VIDEO](./Video)**
 
 ### Forms
@@ -79,11 +79,7 @@
 - **[LINK](./Link)**
 - **[POPOVER](./Popover)**
 
-### Display Widgets
-- **[BUSY](./Busy)**
-- **[HTML](./HTML)**
-
-### Animation Widgets
+### Animation
 - **[ANIMATE](./Animate)**
 - **[FADE](./Fade-Animation)**
 - **[FLIP](./Flip-Animation)**
@@ -94,13 +90,15 @@
 - **[TRANSFORM](./Transform-Animation)**
 - **[TWEEN](./Tween-Animation)**
 
-### Data UI Widgets
+### Display
+- **[HTML](./HTML)**
 - **[CHART](./Chart)**
 - **[MAP](./Map)**
   - **[MARKER](./Marker)**
   - **[LAYER](./Layer)**
 
 ### Utility Widgets
+- **[BUSY](./Busy)**
 - **[INCLUDE](./Include)**
 - **[TEMPLATE](./Template)**
 - **[TIMER](./Timer)**
