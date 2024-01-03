@@ -5,7 +5,7 @@ Visible widgets inherit from [Base Widget]. A visible widget is any widget that 
 
 All visible widgets have specific attributes that can be bound to and set:
 
-## Attributes :: [Constrained](./Constrained)
+## Attributes :: [Inherited](./Constrained)
 | Name    | Type   | Default | Description                                                                   |
 |---------|--------|------------------|-------------------------------------------------------------------------------|
 | visible       | bool      | true |    Widget is visible or hidden                                           |
