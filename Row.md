@@ -7,17 +7,26 @@ The [`ROW`](./Row) widget returns a row with expanding width in the x direction.
 ## Usage
 A [`ROW`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
-#### Ideals:
-- For horizontal layout and alignment/spacing of widgets.
-
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Attributes :: [BOX](./Box)
+## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| layout          | static | column| Children are arranged vertically |
-| expand          | bool   | true    | If the widget expands to fill its parent in the horizontal axis, or shrink to fit its children. |
+|-----------------|--------|---------|-------------|----------|
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+
+## Properties :: [Box](./Box)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| layout          | string | row     | Default layout inside the box |
+
+## Events :: [Box](./Box)
+| Name            | Default | Description |
+|-----------------|---------|-------------|
+
+## Methods :: [Box](./Box)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
