@@ -8,22 +8,22 @@ This is the base class for all widgets. All definable widgets inherit from WIDGE
 
 The properties of a widgets are bindables that return a value based on the {id.property}. Properties can be referenced using {this.property} if binding within a widgets own property. Properties such as 'parent' will return the id of the widgets parent, giving access to that widgets bindings without directly referencing its id.
 
-## Attributes :: [Inherited](./Inherited)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | id              | string |         | The id of the widget used for [Databinding](./Databinding-Basics) 
 
-## Properties :: [Inherited](./Inherited)
+## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
 |                 |        |         |             |
 
-## Events :: [Inherited](./Inherited)
+## Events
 | Name            | Description |
 |-----------------|-------------|
 |                 |             | 
 
-## Methods :: [Inherited](./Inherited)
+## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 |                 |        |             |
