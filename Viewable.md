@@ -13,10 +13,6 @@ All visible widgets have specific attributes that can be bound to and set:
 | offscreen(e)   | event | | Event string "e" to execute when the widget moves off the screen. See attributes `visibleArea`, `visibleHeight` and `visibleWidth` |
 | pad | double    |  double  |              The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".|
 | margin | double    |  double    |           The space on the outside of a widget, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".   |
-
-## Properties :: [BaseWidget](./BaseWidget)
-| Name    | Type   | Description                                                                   |
-|---------|--------|-------------------------------------------------------------------------------|
 | visibleArea   | double    |        Percent (0-100) of widget that is visible on screen                        |
 | visibleHeight | double    |             Percent (0-100) of the widget's height that is visible on screen          |
 | visibleWidth  | double    |          Percent (0-100) of the widget's width that is visible on screen            |
