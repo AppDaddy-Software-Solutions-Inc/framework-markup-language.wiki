@@ -11,8 +11,8 @@ The  [`<BOX/>`](./Box) widget is used as a base class for widgets or can be used
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
-| start           | string |         | starting position of the linear gradient |
-| end             | string |         | ending position of the linear gradient |
+| gradientStart   | string |         | starting position of the linear gradient. See `color` |
+| gradientEnd     | string |         | ending position of the linear gradient. See `color` |
 | blur            | string |         | Default layout inside the box. Valid options include row, column and stack |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal"  |
 | borderColor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
