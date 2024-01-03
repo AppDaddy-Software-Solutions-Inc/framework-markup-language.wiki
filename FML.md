@@ -1,6 +1,6 @@
 ## FML :: [Box](./Box)
 
-The [`<FML/>`](./Template) template is the outermost widget that wraps one or more child widgets. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default, and can therefore use [`POSITIONED`](./Stack#positioned). 
+The [`<FML/>`](./Template) template is the outermost widget that wraps one or more child widgets. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default. 
 
 #### Ideals:
 - Recommended to use the `title` and `version` attributes even though they are not mandatory.
