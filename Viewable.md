@@ -9,9 +9,6 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | visible       | bool      | true |    Widget is visible or hidden                                           |
 | pad | double    |  double  |              The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".|
 | margin | double    |  double    |           The space on the outside of a widget, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".   |
-| visibleArea   | double    |        Percent (0-100) of widget that is visible on screen                        |
-| visibleHeight | double    |             Percent (0-100) of the widget's height that is visible on screen          |
-| visibleWidth  | double    |          Percent (0-100) of the widget's width that is visible on screen            |
 | width           | int / %    | | The width of the widget. |
 | height          | int / %    | | The height of the widget. |
 | maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
@@ -21,9 +18,11 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | data | id   |  | The datasource id used to create multiple children from the prototype child. |
 
 ## Properties :: [Constrained](./Constrained)
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-|                 |        |         |             |
+| Name            | Values | Description |
+|-----------------|--------|-------------|
+| visibleArea   | double   | Percent (0-100) of widget that is visible on screen              |
+| visibleHeight | double   | Percent (0-100) of the widget's height that is visible on screen |
+| visibleWidth  | double   | Percent (0-100) of the widget's width that is visible on screen  |
 
 ## Events :: [Constrained](./Constrained)
 | Name            | Description |
