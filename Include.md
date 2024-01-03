@@ -1,30 +1,13 @@
-## Overview
+## Include
 
-The [`INCLUDE`](./Include) widget takes an external xml file and inserts it into the [`FRAMEWORK`](./Framework) that houses the [`INCLUDE`](./Include). It is important to remember that the widgets within an [`INCLUDE`](./Include) file must be treated as if they were written within the template, and thus must follow the FML rules, such as unique `id`'s.
+The [`<INCLUDE/>`](./Include) widget takes an external xml file and inserts it into the [`FRAMEWORK`](./Framework) that houses the [`INCLUDE`](./Include). It is important to remember that the widgets within an [`INCLUDE`](./Include) file must be treated as if they were written within the template, and thus must follow the FML rules, such as unique `id`'s.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [INCLUDE Attributes](#include-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*img. b*)](#img-b)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
 [`INCLUDE`](./Include) is best used to insert a repeatedly used piece of FML into multiple templates, or to lower the clutter of a single template by breaking it into functional parts.
 
-#### Ideals:
 - Used to break complex templates into manageable parts.
 - Used to share a set of bindings across multiple templates.
 - Reuse a single file across multiple templates to reduce editing time, such as [`HEADER`](./Header)'s
 - Pass in attributes using the `url`.
-
 
 #### Restrictions:
 - An [`INCLUDE`](./Include) should be treated as if its file was written within the template it is included in.
