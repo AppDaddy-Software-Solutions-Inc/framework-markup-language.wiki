@@ -33,6 +33,27 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
+### Controls
+- **[CHECKBOX](./Checkbox)**
+- **[DATEPICKER](./Datepicker)**
+- **[INPUT](./Input)**
+- **[RADIO](./Radio)**
+- **[SCRIBBLE](./Scribble)**
+- **[SELECT](./Select)**
+- **[TYPEAHEAD](./Typeahead)**
+- **[BUTTON](./Button)**
+- **[SLIDER](./Slider)**
+- **[SWITCH](./Switch)**
+- **[ICON](./Icon)**
+- **[IMAGE](./Image)**
+- **[TEXT](./Text)**
+- **[VIDEO](./Video)**
+
+### Forms
+- **[FORM](./Form)**
+- **[ALARM](./Alarm)**
+- **[FIELD](./Field)**
+
 ### Layout
 - **[BOX](./Box)**
 - **[COLUMN](./Column)**
@@ -52,34 +73,15 @@
 - **[GRID](./Grid)**
 - **[LIST](./List)**
 
-### Interactive Widgets
+### Navigation
 - **[BREADCRUMB](./Breadcrumb)**
-- **[BUTTON](./Button)**
 - **[GESTURE](./Gesture)**
 - **[LINK](./Link)**
 - **[POPOVER](./Popover)**
-- **[SLIDER](./Slider)**
-- **[SWITCH](./Switch)**
-
-### Data Collection
-- **[ALARM](./Alarm)**
-- **[CHECKBOX](./Checkbox)**
-- **[DATEPICKER](./Datepicker)**
-- **[FIELD](./Field)**
-- **[FORM](./Form)**
-- **[INPUT](./Input)**
-- **[RADIO](./Radio)**
-- **[SCRIBBLE](./Scribble)**
-- **[SELECT](./Select)**
-- **[TYPEAHEAD](./Typeahead)**
 
 ### Display Widgets
 - **[BUSY](./Busy)**
 - **[HTML](./HTML)**
-- **[ICON](./Icon)**
-- **[IMAGE](./Image)**
-- **[TEXT](./Text)**
-- **[VIDEO](./Video)**
 
 ### Animation Widgets
 - **[ANIMATE](./Animate)**
