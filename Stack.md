@@ -1,13 +1,13 @@
 ## Stack :: [Box](./Box)
 
-The [`<STACK/>`](./Stack) widget is a widget that layers(stacks) its children, allowing you to layout children on top of each other such as [`TEXT`](./Text) over an [`IMAGE`](./Image).
+The [`<STACK/>`](./Stack) widget is a widget that layers(stacks) its children, allowing you to layout children on top of each other such as [`<TEXT/>`](./Text) over an [`<IMAGE/>`](./Image).
 
 ## Usage
 A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Restrictions:
 - Consider using [`<ROW/>`](./Row) and [`<COLUMN/>`](./Column) for most layout scenarios that do not require overlay of widgets.
-- Widgets inside of a `STACK` are positioned using the [`<POSITIONED/>`](./Positioned) widget.
+- Widgets inside of a [`<STACK/>`](./Stack) are positioned using the [`<POSITIONED/>`](./Positioned) widget.
 
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
