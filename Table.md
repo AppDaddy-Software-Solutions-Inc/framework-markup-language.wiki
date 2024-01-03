@@ -20,60 +20,8 @@ The [`TABLE`](./Table) gives a functional way to show, compare and sort large am
 ## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
-| pagesize 		| int 		| Total row count | Rows to show per page on a paged table | |
-| paged 		| bool 		| true 	| Create the table as paged or not | |
-| width 		| int 		| null 	| Width of table | ✔ |
-| height 		| int 		| null 	| Height of table | ✔ |
-| color 		| Color 	| Theme | Background color of table  | |
-| bordercolor 	| Color 	| Theme | Color of table borders | |
-| selectedcolor | Color 	| Theme | Color of selected row(s) | |
-| selectedbordercolor | Color 	| Theme | Color of border on all cells in selected row(s) | |
-| oncomplete 	| Event 	| n/a	| Event to trigger on complete | |
-| pad 			| string 	| "proportionately" | Column Padding: none, first, last, evenly, proportionately | |
-| sortbuttons 	| bool 		| true | Shows the sorting buttons on the column header | |
-| scrollbuttons | bool 		| false | Shows the buttons to scroll the table | |
-| scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
-
-### `<TR>` Table Row Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| visible | bool | true | visibility of the rows | |
-| color 		| Color 	| Theme | Background color of rows  | |
-| selectedcolor | Color 	| Theme | Color of selected row(s) | |
-| bordercolor 	| Color 	| Theme | Color of row borders | |
-
-### `<TH>` Table Header Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| height | int | n/a | Height of the table header | |
-| color 		| Color 	| Theme | Background color of header row  | |
-| borderwidth | int 	| 1 | Header row border width | |
-| bordercolor 	| Color 	| Theme | Color of row borders | |
-
-#### `<TD>` Table Header Cell Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| sort | string | n/a | data fieldname tied to the Table Row Cell in the same column, to specify a data type to sort postfix a comma `,` and then a data type (`string`/`numeric`/`datetime`) [see example](#examples) | ✔* |
-| width | int | n/a | Width of the table header cell | |
-| color 		| Color 	| Theme | Background color of header cell  | |
-> **only required if you want column sort controls to work*
-
-### `<TF>` Table Footer Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| visible | bool | true | visibility of the rows | |
-| color 		| Color 	| Theme | Background color of footer row  | |
-| height | int 	| n/a | Height of the table footer | |
-
-#### `<TD>` Table Row Cell Widget Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| borderwidth | int 	| 1 | Cell border width | |
-| color 		| Color 	| Theme | Background color of row cell  | |
-| bordercolor 	| Color 	| Theme | Color of cell borders | |
-| selectedcolor | Color 	| Theme | Color of selected cell | |
-| selectedbordercolor | Color 	| Theme | Color of border on the selected cell | |
+| data 	   | Datasource|  | Nmaeof the datasource for building the table |  |
+| pagesize | int       |  | Rows to show per page on a paged table. If not specified, all rows are displayed and lazy loaded | |
 
 ## Examples
 
