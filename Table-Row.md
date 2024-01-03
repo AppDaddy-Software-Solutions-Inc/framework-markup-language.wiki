@@ -1,7 +1,7 @@
-## Table Footer :: [Box](./Box)
+## Table Row :: [Box](./Box)
 
 ## Overview  <!-- omit in toc -->
-The [`TF`](./Table-Footer) widget defines the table footer layout.
+The [`TR`](./Table-Row) widget defines a row in either the table header or table body.
 
 ## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
@@ -27,5 +27,3 @@ The [`TF`](./Table-Footer) widget defines the table footer layout.
 - [`TR (Table Row)`](./Table-Row)
 - [`TD (Table Cell)`](./Table-Cell)
 - [`TF (Table Footer)`](./Table-Footer)
-
-
