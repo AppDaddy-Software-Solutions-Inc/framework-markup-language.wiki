@@ -13,6 +13,8 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | maxHeight       | int / %    | Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minWidth        | int / %    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minHeight       | int / %    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+| valign          | string     | 0 | The widgets children vertical alignment. Values include "start, left, end, right, center, around, between, evenly" |
+| halign          | string     | 0 | The widgets children horizontal alignment. Values include "start, left, end, right, center, around, between, evenly" |
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip. See [Tooltip](./Tooltip)|
