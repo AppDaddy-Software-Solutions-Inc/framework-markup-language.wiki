@@ -1,12 +1,12 @@
 ## Overview
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;How an FML WIDGET lays-out and interacts with other widgets within a [`TEMPLATE`](./Template) is the fundamental aspect to understand in order to quickly and effectively build UI that is both responsive and flexible. Widgets by nature are written as they are displayed due to the syntax of the FML language. It should be simple and straight forward for an FML developer to garner the structure and responsiveness of a page by glancing at the [`TEMPLATE`](./Template). Although Widgets will all have their own unique characteristics and attributes to customize layout, most Widgets will behave in one of the following ways:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;How an FML Widget lays-out and interacts with other widgets within a [`<TEMPLATE/>`](./Template) is the fundamental aspect to understand in order to quickly and effectively build UI that is both responsive and flexible. Widgets by nature are written as they are displayed due to the syntax of the FML language. It should be simple and straight forward for an FML developer to garner the structure and responsiveness of a page by glancing at the [`<TEMPLATE/>`](./Template). Although Widgets will all have their own unique characteristics and attributes to customize layout, most Widgets will behave in one of the following ways:
 
-- The widget will expand to share available space in all directions such as [`BOX`](./Box) or [`TABLE`](./Table).
-- The widget will contract to the size of its child or children in all directions such as [`BOX`](./Box) with the `expand="false"` attribute.
-- The widget will expand to share its available space in only one, its main-axis, direction, and shrink to its child in the other, cross-axis, direction such as [`ROW`](./Row) or [`COLUMN`](./Column).
-- The widget will expand or contract as one of the above, but is limited to a minimum or maxiumum size such as [`BUTTON`](./Button).
-- The widget has a pre determined fixed size such as [`INPUT`](./Input) and [`ICON`](./Icon).
+- The widget will expand to share available space in all directions such as [`<BOX/>`](./Box) or [`<TABLE/>`](./Table).
+- The widget will contract to the size of its child or children in all directions such as [`<BOX/>`](./Box) with the `expand="false"` attribute.
+- The widget will expand to share its available space in only one, its main-axis, direction, and shrink to its child in the other, cross-axis, direction such as [`<ROW/>`](./Row) or [`<COLUMN/>`](./Column).
+- The widget will expand or contract as one of the above, but is limited to a minimum or maxiumum size such as [`<BUTTON/>`](./Button).
+- The widget has a pre determined fixed size such as [`<INPUT/>`](./Input) and [`<ICON/>`](./Icon).
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As you can see, the layout rules are highly dependent on where the Widget exists within the [`TEMPLATE`](./template)'s Widget tree, with the exception of widgets that are given a hard size. Although these are the basic layout behaviors for all widgets, they can be interchanged and overridden based on attributes that the developer specifies, as well as blended by using attributes such as `minwidth` and `maxwidth` on widgets that either expand or contract. Sizes are given in a dimension of logical pixels. When giving a widget a specific size, if within another fixed size widget you must take into account that some widgets take up more size than specified such as [`BUTTON`](./Button) due to its drop shadow and hover affect area. This will lead to a 200lpx width button overflowing a 200lpx width box.
