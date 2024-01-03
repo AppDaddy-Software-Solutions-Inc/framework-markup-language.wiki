@@ -3,23 +3,6 @@
 ## Overview  <!-- omit in toc -->
 The [`TABLE`](./Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [`<TABLE>` Widget Attributes](#table-widget-attributes)
-	- [`<TR>` Table Row Widget Attributes](#tr-table-row-widget-attributes)
-	- [`<TH>` Table Header Widget Attributes](#th-table-header-widget-attributes)
-		- [`<TD>` Table Header Cell Widget Attributes](#td-table-header-cell-widget-attributes)
-	- [`<TF>` Table Footer Widget Attributes](#tf-table-header-widget-attributes)
-		- [`<TD>` Table Row Cell Widget Attributes](#td-table-row-cell-widget-attributes)
-- [Examples](#examples)
-				- [(*Table Template*)](#table-template)
-				- [(*Image Example*)](#image-example)
-	- [Other Documentation You May Find Useful](#other-documentation-you-may-find-useful)
-
 ## Usage
 The [`TABLE`](./Table) gives a functional way to show, compare and sort large amounts of simple data points. 
 > A good use-case would be for weather data taken daily over the duration of a month, each data point is concise, a temperature value or a short string. In a table it can be sorted by date or temperature high-low/low-high or precipitation, etc. Easily allowing for comparison of all the days within the table.
