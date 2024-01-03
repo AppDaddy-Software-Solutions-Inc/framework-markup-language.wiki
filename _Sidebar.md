@@ -33,6 +33,9 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
+### The Template
+- **[FML](./Template)**
+
 ### Controls
 - **[BUTTON](./Button)**
 - **[CHECKBOX](./Checkbox)**
@@ -100,7 +103,6 @@
 ### Utility Widgets
 - **[BUSY](./Busy)**
 - **[INCLUDE](./Include)**
-- **[TEMPLATE](./Template)**
 - **[TIMER](./Timer)**
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
