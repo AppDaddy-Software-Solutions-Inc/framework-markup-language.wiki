@@ -1,4 +1,4 @@
-# Box :: [Decorated](./Decorated)
+## Box :: [Decorated](./Decorated)
 
 ## Overview
 
