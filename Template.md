@@ -2,19 +2,6 @@
 
 The [`<FML/>`](./Template) template is the outermost widget that wraps the FML template. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default, and can therefore use [`POSITIONED`](./Stack#positioned). TEMPLATE has its own local binding of `{TEMPLATE.attribute}` without needing to use the `ID`.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-Wraps the FML template code.
-
 #### Ideals:
 - Recommended to use the `title` and `version` attributes even though they are not mandatory.
 
