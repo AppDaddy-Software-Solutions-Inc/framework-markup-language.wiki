@@ -1,4 +1,4 @@
-## DecoratedWidget :: [VisibleWidget](./VisibleWidget)
+## Decorated :: [Viewable](./Viewable)
 
 ## Attributes (layout)
 | Name            | Type   | Default | Description | Req      |
