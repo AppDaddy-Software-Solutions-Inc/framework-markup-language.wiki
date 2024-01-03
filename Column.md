@@ -4,22 +4,26 @@
 
 The [`COLUMN/COL`](./Column) widget returns a column that lays its children out vertically. [`COL`](./Column), like [`ROW`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
-## Usage
-A [`COL`](./Column) is best used to position multiple children in a vertical orientation for layout purposes.
-
-#### Ideals:
-- For vertical layout and spacing of widgets.
-- To use valign your column must have a parent with a size that it can expand to.
-- You can use the [`EXPAND`](./Expand) widget to allow non sized children to fill any remaining space in the column.
-
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Attributes :: [BOX](./Box)
+## Attributes :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| layout          | static | column| Children are arranged vertically |
-| expand          | bool   | true    | If the widget expands to fill its parent in the vertical axis, or shrink to fit its children. |
+|-----------------|--------|---------|-------------|----------|
+| expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. |
+
+## Properties :: [Decorated](./Decorated)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| layout          | string | column  | Default layout inside the box. Fixed |
+
+## Events :: [Decorated](./Decorated)
+| Name            | Default | Description |
+|-----------------|---------|-------------|
+
+## Methods :: [Decorated](./Decorated)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
