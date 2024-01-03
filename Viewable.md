@@ -1,9 +1,9 @@
-## Viewable :: [Constrained](./Constrained)
+## Viewable :: [Widget](./Widget)
 
 ## Overview
 This is an inherited widget and cannot be instantiated directly using markup.
 
-## Attributes :: [Constrained](./Constrained)
+## Attributes :: [Widget](./Widget)
 | Name            | Type   | Default  | Description | Req      |
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
@@ -18,7 +18,7 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip. See [Tooltip](./Tooltip)|
 | data               | id        |   | The datasource id. When specified, the widget is treated as a "prototype" and for each row retuned in the data set, a corresponding widget is created usng the widget as a template. Used to create multiple children from the prototype child. |
 
-## Properties :: [Constrained](./Constrained)
+## Properties :: [Widget](./Widget)
 | Name            | Values | Description |
 |-----------------|--------|-------------|
 | visibleArea     | double   | Percent (0-100) of widget that is visible on screen              |
@@ -29,17 +29,17 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | viewx           | double   | The global x coordiate of the rendered widget  |
 | viewy           | double   | The global y coordiate of the rendered widget  |
 
-## Events :: [Constrained](./Constrained)
+## Events :: [Widget](./Widget)
 | Name            | Description |
 |-----------------|-------------|
 |                 |             | 
 
-## Methods :: [Constrained](./Constrained)
+## Methods :: [Widget](./Widget)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 |                 |        |             |
 
-## Attributes :: [Constrained](./Constrained)
+## Attributes :: [Widget](./Widget)
 | Name    | Type   | Default | Description                                                                   |
 |---------|--------|------------------|-------------------------------------------------------------------------------|
 
