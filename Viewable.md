@@ -4,11 +4,11 @@
 This is an inherited widget and cannot be instantiated directly using markup.
 
 ## Attributes :: [Constrained](./Constrained)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|----------|
-| visible       | bool      | true |    Widget is visible or hidden                                           |
-| pad | double    |  double  |              The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".|
-| margin | double    |  double    |           The space on the outside of a widget, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".   |
+| Name            | Type   | Default  | Description | Req      |
+|-----------------|--------|----------|-------------|----------|
+| visible         | bool   | true     | Widget is visible or hidden | |
+| margin          | double | double   | The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, | 
+| padding         | double | double   | The reserved space on the inside of a widget, padding its children, can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | width           | int / %    | | The width of the widget. |
 | height          | int / %    | | The height of the widget. |
 | maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
@@ -20,9 +20,13 @@ This is an inherited widget and cannot be instantiated directly using markup.
 ## Properties :: [Constrained](./Constrained)
 | Name            | Values | Description |
 |-----------------|--------|-------------|
-| visibleArea   | double   | Percent (0-100) of widget that is visible on screen              |
-| visibleHeight | double   | Percent (0-100) of the widget's height that is visible on screen |
-| visibleWidth  | double   | Percent (0-100) of the widget's width that is visible on screen  |
+| visibleArea     | double   | Percent (0-100) of widget that is visible on screen              |
+| visibleHeight   | double   | Percent (0-100) of the widget's height that is visible on screen |
+| visibleWidth    | double   | Percent (0-100) of the widget's width that is visible on screen  |
+| viewWidth       | double   | The width in screen pixels of the rendered widget  |
+| viewheight      | double   | The height in screen pixels of the rendered widget  |
+| viewx           | double   | The global x coordiate of the rendered widget  |
+| viewy           | double   | The global y coordiate of the rendered widget  |
 
 ## Events :: [Constrained](./Constrained)
 | Name            | Description |
