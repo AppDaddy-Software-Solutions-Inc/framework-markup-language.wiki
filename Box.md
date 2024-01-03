@@ -19,10 +19,6 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
         - [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
 - [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
 
-### Inheritance
-
-Inherits from [DecoratedWidget](./DecoratedWidget)
-
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
 
