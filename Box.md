@@ -30,12 +30,10 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 
 ###### (*a basic box with a elevation*)
 ```xml
-<FML>
-    <CENTER>
-        <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
-           <TEXT bold="true" style="h3" color="blue" value="&lt;BOX /&gt;"/>
-        </BOX>
-    </CENTER>
+<FML align="center">
+  <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
+    <TEXT bold="true" style="h3" color="blue" value="&lt;BOX /&gt;"/>
+  </BOX>
 </FML>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
