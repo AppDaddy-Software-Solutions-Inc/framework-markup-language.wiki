@@ -2,26 +2,6 @@
 
 The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Input) that opens a calendar style datepicker, and displays the date in an input field. Datepicker uses [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Style Attributes](#style-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-				- [(*img. b*)](#img-b)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
--To allow a user to pick a date or time using the calendar and clock UI elements.
-
-#### Ideals:
--When a date input is needed with a more user friendly UI than a formatted [`INPUT`](./Input).
-
 #### Restrictions:
 - The [`DATEPICKER`](./Datepicker) will be yMd format by default. 
 - The format can be changed with the `format` attribute.
