@@ -3,9 +3,6 @@
 ## Overview  <!-- omit in toc -->
 The [`TH`](./Table-Header) widget defined the table header layout.
 
-
-
-
 ## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
@@ -25,9 +22,10 @@ The [`TH`](./Table-Header) widget defined the table header layout.
 | scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
 
 ### Other Documentation You May Find Useful
-- [Datasources](./Datasources)
-  
-- [`GET`](./Get)
-- [`DATA`](./Data)
-- [`GRID`](./Grid)
+- [`TABLE`](./Table)
+- [`TH (Table Header)`](./Table-Header)
+- [`TR (Table Row)`](./Table-Row)
+- [`TD (Table Cell)`](./Table-Cell)
+- [`TF (Table Footer)`](./Table-Footer)
+
 
