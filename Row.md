@@ -14,11 +14,11 @@ A [`ROW`](./Row) is best used to position multiple children in a horizontal orie
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| layout          | string | row     | Fixed override on Box. Cannot be changed |
 
 ## Properties :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string | row     | Default layout inside the box |
 
 ## Events :: [Box](./Box)
 | Name            | Default | Description |
