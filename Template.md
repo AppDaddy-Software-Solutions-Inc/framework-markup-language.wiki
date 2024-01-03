@@ -1,4 +1,4 @@
-## Overview
+## Template
 
 The [`TEMPLATE`](./Template) is the outermost widget that wraps the FML template. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default, and can therefore use [`POSITIONED`](./Stack#positioned). TEMPLATE has its own local binding of `{TEMPLATE.attribute}` without needing to use the `ID`.
 
