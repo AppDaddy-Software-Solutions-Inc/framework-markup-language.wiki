@@ -16,8 +16,6 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 | title | string  | ''  | The title of the template, recommended to always set for platform accessibility. In web, the browsers tab title is set to this value | |
 | version | string  | ''  | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
-| onstart | string event  | ''  | Triggers the event string when the template is first opened | |
-| onreturn | string event  | ''  | Triggers the event string when the template is returned back to | |
 | rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
 
 ## Properties :: [Box](./Box)
@@ -28,7 +26,8 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 ## Events :: [Box](./Box)
 | Name            | Description |
 |-----------------|-------------|
-|                 |             | 
+| onstart | Triggers the event string when the template is first opened |
+| onreturn | Triggers the event string when the template is returned back to |
 
 ## Methods :: [Box](./Box)
 | Name            | Type   | Description |
