@@ -82,23 +82,27 @@
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
 
-## Data Sources
+### Data Sources
 - **[Overview](./Datasources)**
+
 ### Static Datasources
 - **[DATA](./Data)**
 - **[LOCAL](./Local)**
 - **[LOG](./Log)**
 - **[STASH](./Stash)**
+
 ### HTTP Datasources
 - **[DELETE](./Delete)**
 - **[GET](./Get)**
 - **[PATCH](./Patch)**
 - **[POST](./Post)**
 - **[PUT](./Put)**  
+
 ### TCP Datasources
 - **[MQTT](./MQTT)**
 - **[SOCKET](./Socket)**
 - **[SSE](./SSE)**
+
 ### Hardware Datasources
 - **[CAMERA](./Camera)**
 - **[FILEPICKER](./Filepicker)**
