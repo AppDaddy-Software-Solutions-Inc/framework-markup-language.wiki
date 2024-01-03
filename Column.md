@@ -7,21 +7,21 @@ The [`COLUMN/COL`](./Column) widget returns a column that lays its children out 
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Attributes :: [Decorated](./Decorated)
+## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. |
 
-## Properties :: [Decorated](./Decorated)
+## Properties :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | column  | Default layout inside the box. Fixed |
 
-## Events :: [Decorated](./Decorated)
+## Events :: [Box](./Box)
 | Name            | Default | Description |
 |-----------------|---------|-------------|
 
-## Methods :: [Decorated](./Decorated)
+## Methods :: [Box](./Box)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
