@@ -21,8 +21,6 @@ A [`COL`](./Column) is best used to position multiple children in a vertical ori
 | layout          | static | column| Children are arranged vertically |
 | expand          | bool   | true    | If the widget expands to fill its parent in the vertical axis, or shrink to fit its children. |
 
-
-
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
 
