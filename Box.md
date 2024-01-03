@@ -4,21 +4,6 @@
 
 The `BOX` widget is a base class for other higher level widgets or can be used on its won to wrap other widgets. By default, the `BOX` has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-  - [Inheritance](#inheritance)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes (layout) :: LayoutWidget](#attributes-layout--layoutwidget)
-- [Attributes (decoration)](#attributes-decoration)
-        - [\*\* `radius` can only be used with `border='all'` or `border='none'`](#-radius-can-only-be-used-with-borderall-or-bordernone)
-- [Examples](#examples)
-        - [(*a basic box with a elevation*)](#a-basic-box-with-a-elevation)
-        - [(*a dynamically sized box with children in a wrapping row*)](#a-dynamically-sized-box-with-children-in-a-wrapping-row)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
 ## Usage
 `BOX` is a wrapper used for UI stylization and layout, it holds one or more children. 
 
