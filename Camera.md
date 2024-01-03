@@ -10,10 +10,7 @@ The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interact
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string | n/a | Datasource id to allow binding | ✔ |
 | controls | bool | true | Adds a shutter button |  |
-| onsuccess | string | n/a | [Event](./Event) string to execute on success | |
-| onfail | string | n/a | [Event](./Event) string to execute on fail | |
 | oninitialized | string | n/a | [Event](./Event) string to execute on initialization | |
 
 ## Data Point
