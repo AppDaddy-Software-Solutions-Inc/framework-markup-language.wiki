@@ -32,8 +32,8 @@ This is an inherited widget and cannot be instantiated directly using markup.
 ## Events :: [Widget](./Widget)
 | Name            | Description |
 |-----------------|-------------|
-| onscreen(e)     | Fires the event sting "e" when the widget come on screen | 
-| offscreen(e)    | Fires the event sting "e" when the widget goes off screen | 
+| onscreen        | Fires the event string defined when the widget come on screen | 
+| offscreen       | Fires the event string defined when the widget goes off screen | 
 
 ## Methods :: [Widget](./Widget)
 | Name            | Type   | Description |
