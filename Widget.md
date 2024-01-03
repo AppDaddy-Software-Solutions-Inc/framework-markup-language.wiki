@@ -10,6 +10,3 @@ The properties of a widgets are bindables that return a value based on the {id.p
 
 ### Other Links You May Find Useful:
 - [Databinding](./Databinding-Basics)
-- [Decorated Widgets](./DecoratedWidget)
-- [Visible Widgets](./VisibleWidget)
-- [Form Fields](./FormField)
