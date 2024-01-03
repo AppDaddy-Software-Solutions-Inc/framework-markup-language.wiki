@@ -13,6 +13,19 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
+| start           | string |         | starting position of the linear gradient |
+| end             | string |         | ending position of the linear gradient |
+| blur            | string |         | Default layout inside the box. Valid options include row, column and stack |
+| radius          | string |         | Default layout inside the box. Valid options include row, column and stack |
+| border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal"  |
+| borderColor     | string |         | Default layout inside the box. Valid options include row, column and stack |
+| borderWidth     | string |         | Default layout inside the box. Valid options include row, column and stack |
+| elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
+| shadowColor     | string |         | Default layout inside the box. Valid options include row, column and stack |
+| shadowX         | string |         | Default layout inside the box. Valid options include row, column and stack |
+| shadowY         | string |         | Default layout inside the box. Valid options include row, column and stack |
+| center          | string |         | Default layout inside the box. Valid options include row, column and stack |
+| wrap            | string |         | Default layout inside the box. Valid options include row, column and stack |
 
 ## Properties :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description |
