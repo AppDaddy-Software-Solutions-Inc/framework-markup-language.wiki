@@ -3,17 +3,11 @@
 ## Overview  <!-- omit in toc -->
 The [`TABLE`](./Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
 
-## Usage
 The [`TABLE`](./Table) gives a functional way to show, compare and sort large amounts of simple data points. 
 > A good use-case would be for weather data taken daily over the duration of a month, each data point is concise, a temperature value or a short string. In a table it can be sorted by date or temperature high-low/low-high or precipitation, etc. Easily allowing for comparison of all the days within the table.
 
-#### Ideals:
- - Use `TABLE` to display large amounts of comparable data in a compact way
- - Try to consider other layout options for mobile as tables can be unwieldy on a small screen
- - `TABLE` does a prebuild to determine the column widths. Each child `CELL` in the first `DATAROW` is sized based on the width of the data. It works when all children are similar in width to each other, data that varies too much should be manually sized on the `HEADER` attribute `width`
-
 #### Restrictions: 
-- Returning a large amounts of data will cause slowdown, freezing or crashing on non-paged tables
+- Returning a large amounts of data will cause
 
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
