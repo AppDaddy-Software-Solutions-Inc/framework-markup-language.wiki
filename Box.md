@@ -32,7 +32,7 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 - If `layout="row"` or `layout="col"`, the [`EXPAND`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/EXPAND) widget can be used as a child of `BOX`.
 - If the `BOX` widget is not given a size constraint it will grow as large as its parent, if not given a width and/or height and `expand="false"`, the widget will shrink to its largest child.
 
-## Attributes (layout) :: [Decorated](./Decorated)
+## Attributes :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout           | string | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
