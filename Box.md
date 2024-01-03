@@ -18,8 +18,8 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 | blur            | string |         | Default layout inside the box. Valid options include row, column and stack |
 | radius          | string |         | Default layout inside the box. Valid options include row, column and stack |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal"  |
-| borderColor     | string |         | Default layout inside the box. Valid options include row, column and stack |
-| borderWidth     | string |         | Default layout inside the box. Valid options include row, column and stack |
+| borderColor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
+| borderWidth     | double | 1       | The width of the widgets borders |
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
 | shadowColor     | string |         | Default layout inside the box. Valid options include row, column and stack |
 | shadowX         | string |         | Default layout inside the box. Valid options include row, column and stack |
