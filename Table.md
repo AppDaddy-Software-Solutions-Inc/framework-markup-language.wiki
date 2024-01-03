@@ -15,16 +15,6 @@ The [`TABLE`](./Table) gives a functional way to show, compare and sort large am
 #### Restrictions: 
 - Returning a large amounts of data will cause slowdown, freezing or crashing on non-paged tables
 
-#### Parent: 
-Any layout widget or directly as the child of the template
-
-#### Children:
-- Table Header `<TH>`
-  - Table (Header) Data `<TD>` / `<CELL>`
-- Table Row `<TR>`
-  - Table (Row) Data `<TD>` / `<CELL>`
-- Table Footer `<TF>`
-
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
 ## Attributes :: [Box](./Box) (inherited attributes)
