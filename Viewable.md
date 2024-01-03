@@ -7,6 +7,7 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | Name            | Type   | Default  | Description | Req      |
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
+| enabled         | bool   | true     | Widget is enabled or disabled by default | |
 | width           | int / %    | | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
 | rotation        | double     | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
