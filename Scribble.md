@@ -2,24 +2,6 @@
 
 The [`SCRIBBLE`](./Scribble) widget allows a user to draw within the widget and is a form field. `SCRIBBLE` drawings can be uploaded as UTF8 encoded PNG images.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Examples](#examples)
-  - [Scribble with a `POST`](#scribble-with-a-post)
-  - [Scribble Signature](#scribble-signature)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-The `SCRIBBLE` widget is used to provide a drawing canvas for items such as signatures on mobile. It is also a form field so when utilized within a [`FORM`](./Form) it will automatically be put in the posting body or it can be manually passed like in the [example](#examples) below.
-#### Ideals:
-- To provide a drawable area for users.
-- To allow user signatures.
-
 #### Restrictions:
 - `SCRIBBLE` only produces as a UTF8 Base64 string value.
 
