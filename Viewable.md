@@ -17,7 +17,7 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | minHeight       | int / %    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 | valign          | string     | 0 | The widgets children vertical alignment. Values include "start, left, end, right, center, around, between, evenly" |
 | halign          | string     | 0 | The widgets children horizontal alignment. Values include "start, left, end, right, center, around, between, evenly" |
-| flex            | double     |   | If specfied, the child is laid out after all other fixed widgth or height chdilren are rendered and the remaining space is allocated proprtional to the flex factor, where a flex=2 would get twice the remaining space as a flex=1 |
+| flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
 | flexFit         | string     | tight| Valid values are "loose" (child can be at most as large as the available space, but is allowed to be smaller) or "tight" (child is forced to fill the available space) |
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
