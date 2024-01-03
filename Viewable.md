@@ -15,7 +15,7 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | maxheight          | int / %  |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
-| data | id   |  | The datasource id used to create multiple children from the prototype child. |
+| data               | id        |   | The datasource id. When specified, the widget is treted as a "prototype" and for each row retuned in the data set, an corresponding widget is created. Used to create multiple children from the prototype child. |
 
 ## Properties :: [Constrained](./Constrained)
 | Name            | Values | Description |
