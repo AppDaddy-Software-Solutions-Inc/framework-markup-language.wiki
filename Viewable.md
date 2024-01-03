@@ -15,6 +15,14 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | visibleHeight | double    |             Percent (0-100) of the widget's height that is visible on screen          |
 | visibleWidth  | double    |          Percent (0-100) of the widget's width that is visible on screen            |
 
+## Properties :: [Constrained](./Constrained)
+| Name    | Type   | Default | Description                                                                   |
+|---------|--------|------------------|-------------------------------------------------------------------------------|
+
+## Methods :: [Constrained](./Constrained)
+| Name    | Type   | Default | Description                                                                   |
+|---------|--------|------------------|-------------------------------------------------------------------------------|
+
 
 All visible widgets also take certain children that can enhance the function of that widget, such as animations or tooltips. 
 
