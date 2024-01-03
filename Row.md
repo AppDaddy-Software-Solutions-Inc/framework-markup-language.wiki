@@ -1,6 +1,6 @@
 ## Row :: [Box](./Box)
 
-The [<ROW/>](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row) widget lays out its children horizontally. [<ROW/>](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row), like [<COLUMN/>](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column), has specialized alignment properties on its main-axis and can be sized. When not given a width, the row will grow to its parents size in the X direction, and shrink to its largest child in the Y direction.
+The [`<ROW/>`](./Row) widget lays out its children horizontally. [<ROW/>](./Row), like [<COLUMN/>](./Column), has specialized alignment properties on its main-axis and can be sized. When not given a width, the row will grow to its parents size in the X direction, and shrink to its largest child in the Y direction.
 
 ## Usage
 A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
