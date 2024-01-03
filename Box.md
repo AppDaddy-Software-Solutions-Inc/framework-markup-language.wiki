@@ -19,11 +19,11 @@ The  [`<BOX/>`](./Box) widget is used as a base class for widgets or can be used
 | borderWidth     | double | 1       | The width of the widgets borders |
 | radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
-| shadowColor     | string |         | Default layout inside the box. Valid options include row, column and stack |
-| shadowX         | string |         | Default layout inside the box. Valid options include row, column and stack |
-| shadowY         | string |         | Default layout inside the box. Valid options include row, column and stack |
-| center          | string |         | Default layout inside the box. Valid options include row, column and stack |
-| wrap            | string |         | Default layout inside the box. Valid options include row, column and stack |
+| shadowColor     | string |         | The color of the widgets shadow, takes hex, RGB, and color name |
+| shadowX         | string |         | The shadow x offset |
+| shadowY         | string |         | The shadow y offset |
+| center          | bool   | false   | Centers childen by default. Same as setting valign="center", halign="center" |
+| wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 
 ## Properties :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description |
