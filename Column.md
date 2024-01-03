@@ -42,7 +42,7 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [BOX](./Box)
-- [ROW](./Row)
-- [STACK](./Stack)
+- [Box](./Box)
+- [Row](./Row)
+- [Stack](./Stack)
 
