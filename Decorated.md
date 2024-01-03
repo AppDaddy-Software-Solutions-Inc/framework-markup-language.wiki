@@ -1,15 +1,25 @@
 ## Decorated :: [Viewable](./Viewable)
 
-## Attributes (layout)
+## Attributes :: [Inherited](./Inherited)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| width           | int / %    | | The width of the widget. |
-| height          | int / %    | | The height of the widget. |
-| maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
-| maxheight          | int / %  |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
-| minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
-| minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
-| data | id   |  | The datasource id used to create multiple children from the prototype child. |
+|-----------------|--------|---------|-------------|----------|
+| color           | color  |         | The color of the widget, takes hex, RGB, and color names. Can be a single value or a comma seperated list of upto 4 colors  | 
+| opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
+
+## Properties :: [Inherited](./Inherited)
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events :: [Inherited](./Inherited)
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods :: [Inherited](./Inherited)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+|                 |        |             |
 
     _colors = Xml.get(node: xml, tag: 'color');
     opacity = Xml.get(node: xml, tag: 'opacity');
