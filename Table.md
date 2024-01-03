@@ -42,7 +42,7 @@ Any layout widget or directly as the child of the template
 
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
-## Attributes :: [Box](./BoxModel) (inherited attributes)
+## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
