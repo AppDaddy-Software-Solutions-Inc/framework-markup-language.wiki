@@ -1,23 +1,6 @@
 ## Overview
 
 The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
--To display a simple graphic Icon for visual UI.
-
-#### Ideals:
--When a simple image is needed to convey data or a function.
 
 #### Restrictions:
 -The [`ICON`](./Icon) can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
