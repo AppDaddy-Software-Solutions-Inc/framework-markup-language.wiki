@@ -16,7 +16,7 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 ## Properties :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string | column  | Deault layout inside the box. Valid options are row, column and stack |
+| layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
 
 ## Events :: [Decorated](./Decorated)
 | Name            | Default | Description |
