@@ -4,8 +4,8 @@
 This is an inherited widget and cannot be instantiated directly using markup.
 
 ## Attributes :: [Constrained](./Constrained)
-| Name    | Type   | Default | Description                                                                   |
-|---------|--------|------------------|-------------------------------------------------------------------------------|
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
 | visible       | bool      | true |    Widget is visible or hidden                                           |
 | pad | double    |  double  |              The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".|
 | margin | double    |  double    |           The space on the outside of a widget, can be comma seperated. Values are: "All",  "Top, Right, Bottom, " or "Vertical, Horizontal".   |
@@ -19,6 +19,25 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 | data | id   |  | The datasource id used to create multiple children from the prototype child. |
+
+## Properties :: [Constrained](./Constrained)
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events :: [Constrained](./Constrained)
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods :: [Constrained](./Constrained)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+|                 |        |             |
+
+## Attributes :: [Constrained](./Constrained)
+| Name    | Type   | Default | Description                                                                   |
+|---------|--------|------------------|-------------------------------------------------------------------------------|
 
 
 ## Attributes (alignment)
