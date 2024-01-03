@@ -33,7 +33,7 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
-### The Template
+### The FML Template
 - **[FML](./Template)**
 
 ### Controls
