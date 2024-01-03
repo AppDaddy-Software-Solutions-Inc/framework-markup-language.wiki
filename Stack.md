@@ -1,51 +1,32 @@
-## Overview
+## Stack :: [Box](./Box)
 
 The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allowing you to layout children on top of each other such as [`TEXT`](./Text) over an [`IMAGE`](./Image).
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-  - [Inheritance](#inheritance)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BOX](#attributes--box)
-- [Positioned](#positioned)
-  - [Attributes](#attributes)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-### Inheritance
-
-Inherits from [BOX](./Box)
-
 ## Usage
-To create a widget overlay layout design, see [examples](#examples) below.
-
-#### Ideals:
-- When widget(s) need to be overlayed on top of one another with positioning relative to the edges.
+A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Restrictions:
-- Consider using `ROW` and `COLUMN` with `PADDING` for most layout scenarios that do not require overlay of widgets.
-- Widgets in `STACK` can only be positioned with `POSITIONED` or `CENTER`.
+- Consider using `ROW` and `COLUMN` for most layout scenarios that do not require overlay of widgets.
+- Widgets inside of a `STACK` are positioned using the [`POSITIONED`](./Positioned) widget.
 
-## Attributes :: [BOX](./Box)
-
-## Positioned
-`POSITIONED`/`POS` Positions widgets a distance from the edge(s) of a `STACK` or offset from the center, can also be used to dictate a `depth` depth to manually describe the order of layers within the parent `STACK`.  
-
-### Attributes
+## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| top  | int   | null     | The number of pixels from the top of the `STACK` |
-| left  | int   | null     | The number of pixels from the left of the `STACK` |
-| right  | int   | null     | The number of pixels from the right of the `STACK` |
-| bottom  | int   | null     | The number of pixels from the bottom of the `STACK` |
-| xoffset | int   | null     | The amount of offset on the x axis from the center of the `STACK` |
-| yoffset  | int   | null     | The amount of offset on the y axis from the center of the `STACK` |
-| depth | int   | null     | Override the render order of the widget in the stack. |
+|-----------------|--------|---------|-------------|----------|
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| layout          | string | stack | Fixed override on Box. Cannot be changed |
 
-> a `depth="2"` will render before a `depth="3"` regardless of the order in the template effectively layering the widget with `depth="3"` overtop.
+## Properties :: [Box](./Box)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+
+## Events :: [Box](./Box)
+| Name            | Default | Description |
+|-----------------|---------|-------------|
+
+## Methods :: [Box](./Box)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+
 ## Examples
 In the below example `STACK` is used to create a custom header which is `POSITIONED` on top of a scrollable profile page prototype. `STACK` is also used to layer widgets over top of the profile picture.
 
@@ -107,9 +88,27 @@ In the below example `STACK` is used to create a custom header which is `POSITIO
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/stack-example1.xml)
 
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example1.xml)
+
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [`BOX`](./Box)
-- [`ROW`](./Row)
-- [`COLUMN`](./Column)
+- [Box](./Box)
+- [Column](./Column)
+- [Row](./Row)
 
+
+## Positioned
+`POSITIONED`/`POS` Positions widgets a distance from the edge(s) of a `STACK` or offset from the center, can also be used to dictate a `depth` depth to manually describe the order of layers within the parent `STACK`.  
+
+### Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| top  | int   | null     | The number of pixels from the top of the `STACK` |
+| left  | int   | null     | The number of pixels from the left of the `STACK` |
+| right  | int   | null     | The number of pixels from the right of the `STACK` |
+| bottom  | int   | null     | The number of pixels from the bottom of the `STACK` |
+| xoffset | int   | null     | The amount of offset on the x axis from the center of the `STACK` |
+| yoffset  | int   | null     | The amount of offset on the y axis from the center of the `STACK` |
+| depth | int   | null     | Override the render order of the widget in the stack. |
+
+> a `depth="2"` will render before a `depth="3"` regardless of the order in the template effectively layering the widget with `depth="3"` overtop.
