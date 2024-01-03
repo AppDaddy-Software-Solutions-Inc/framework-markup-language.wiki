@@ -31,10 +31,8 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 | onreturn | Triggers the event string when the template is returned back to |
 
 ## Methods :: [Box](./Box)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-|                 |        |             |
-
+| Name            | Description |
+|-----------------|-------------|
 
 ## Examples
 
