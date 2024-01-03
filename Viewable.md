@@ -1,5 +1,6 @@
 ## Viewable :: [Widget](./Widget)
-This is an inherited widget and cannot be instantiated directly using markup.
+
+Viewable is an inherited class and cannot be created directly in markup.
 
 ## Attributes :: [Widget](./Widget)
 | Name            | Type   | Default  | Description | Req      |
