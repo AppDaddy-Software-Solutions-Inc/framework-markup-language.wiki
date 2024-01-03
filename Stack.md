@@ -6,8 +6,8 @@ The [`STACK`](./Stack) widget is a widget that layers(stacks) its children, allo
 A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Restrictions:
-- Consider using `ROW` and `COLUMN` for most layout scenarios that do not require overlay of widgets.
-- Widgets inside of a `STACK` are positioned using the [`POSITIONED`](./Positioned) widget.
+- Consider using [`<ROW/>`](./Row) and [`<COLUMN/>`](./Column) for most layout scenarios that do not require overlay of widgets.
+- Widgets inside of a `STACK` are positioned using the [`<POSITIONED/>`](./Positioned) widget.
 
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
