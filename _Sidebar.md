@@ -1,12 +1,10 @@
 ![logo](https://fml.dev/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/images/wiki-faq.png) [Faq's](./FAQ)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Resources
-- [Flutter Markup Overview](./FML-Overview)
-- [Interactive Widget Examples + FMLPad](https://pad.fml.dev/)
-- [Tutorials](./Tutorials)
+- [Cick to View](./Resources)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
-- [Overview](./UsingFml)
+- [Cick to View](./UsingFml)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
