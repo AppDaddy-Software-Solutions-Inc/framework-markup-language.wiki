@@ -1,4 +1,5 @@
-## Box :: [Decorated](./Decorated)
+## Inheritance 
+[Decorated](./Decorated)
 
 ## Overview
 
