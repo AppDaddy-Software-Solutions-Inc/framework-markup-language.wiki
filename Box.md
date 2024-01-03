@@ -8,21 +8,21 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 - An unbounded child widget [`ROW`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW) or [`COL`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN) will force `BOX` to grow in the unbounded direction, even if `expand="false"`.
 - If the `BOX` widget is not given a size constraint it will grow as large as its parent, if not given a width and/or height and `expand="false"`, the widget will shrink to its largest child.
 
-## Attributes :: [Decorated](./Decorated)
+## Attributes : [Decorated](./Decorated)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 
-## Properties :: [Decorated](./Decorated)
+## Properties : [Decorated](./Decorated)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
 
-## Events :: [Decorated](./Decorated)
+## Events : [Decorated](./Decorated)
 | Name            | Default | Description |
 |-----------------|---------|-------------|
 
-## Methods :: [Decorated](./Decorated)
+## Methods : [Decorated](./Decorated)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
