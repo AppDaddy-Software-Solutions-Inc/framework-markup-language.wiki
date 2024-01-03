@@ -16,10 +16,10 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 | start           | string |         | starting position of the linear gradient |
 | end             | string |         | ending position of the linear gradient |
 | blur            | string |         | Default layout inside the box. Valid options include row, column and stack |
-| radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal"  |
 | borderColor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
 | borderWidth     | double | 1       | The width of the widgets borders |
+| radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
 | shadowColor     | string |         | Default layout inside the box. Valid options include row, column and stack |
 | shadowX         | string |         | Default layout inside the box. Valid options include row, column and stack |
