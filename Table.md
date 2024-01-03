@@ -20,17 +20,14 @@ The [`TABLE`](./Table) gives a functional way to show, compare and sort large am
 ## Properties :: [Box](./Box)
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-|                 |        |         |             |
 
 ## Events :: [Box](./Box)
 | Name            | Description |
 |-----------------|-------------|
-|                 |             | 
 
 ## Methods :: [Inherited](./Inherited)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-|                 |        |             |
 
 ## Examples
 
