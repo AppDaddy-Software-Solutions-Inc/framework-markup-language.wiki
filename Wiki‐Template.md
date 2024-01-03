@@ -1,7 +1,5 @@
 ## Name :: [Inherited](./Inherited)
 
-## Overview
-
 
 #### Restrictions:
 
