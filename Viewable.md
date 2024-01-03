@@ -25,9 +25,9 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | visibleHeight   | double   | Percent (0-100) of the widget's height that is visible on screen |
 | visibleWidth    | double   | Percent (0-100) of the widget's width that is visible on screen  |
 | viewWidth       | double   | The width in screen pixels of the rendered widget  |
-| viewheight      | double   | The height in screen pixels of the rendered widget  |
-| viewx           | double   | The global x coordiate of the rendered widget  |
-| viewy           | double   | The global y coordiate of the rendered widget  |
+| viewHeight      | double   | The height in screen pixels of the rendered widget  |
+| viewX           | double   | The global x coordiate of the rendered widget  |
+| viewY           | double   | The global y coordiate of the rendered widget  |
 
 ## Events :: [Widget](./Widget)
 | Name            | Description |
