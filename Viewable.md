@@ -7,8 +7,8 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | Name            | Type   | Default  | Description | Req      |
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
-| margin          | double | double   | The space on the inside of a widget, padding its children, can be comma seperated. Values are: "All",  "Top, | 
-| padding         | double | double   | The reserved space on the inside of a widget, padding its children, can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
+| margin          | double | double   | The reserved space on the onside of a widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
+| padding         | double | double   | The reserved space on the inside of a widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | width           | int / %    | | The width of the widget. |
 | height          | int / %    | | The height of the widget. |
 | maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
