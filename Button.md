@@ -1,22 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-    - [Button Types](#button-types)
-        - [Text](#text)
-        - [Elevated](#elevated)
-        - [Outlined](#outlined)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-      - [Children:](#children)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Examples](#examples)
-        - [(*Text Button*)](#text-button)
-        - [(*Elevated Button*)](#elevated-button)
-        - [(*Outlined Button*)](#outlined-button)
-  - [Other Links You May Find Useful:](#other-links-you-may-find-useful)
-
 ## Usage
 
 #### Button Types
@@ -33,8 +17,6 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 - Buttons do have a minimum size that aligns with device usability standards 72px by 36px.
 - Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be interactable numerous times in quick succession use a [Link](./Link)
 
-##### Children:
-Any- build a custom button, by default children will be centered in an expandable row.
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
