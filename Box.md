@@ -1,5 +1,4 @@
-## Inheritence
-Box :: [DecoratedWidget](./DecoratedWidget)
+## Box :: [DecoratedWidget](./DecoratedWidget)
 
 ## Overview
 
