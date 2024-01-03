@@ -5,7 +5,8 @@
 - [Interactive Widget Examples + FMLPad](https://pad.fml.dev/)
 - [Tutorials](./Tutorials)
 
-# ![logo](https://fml.dev/images/logo-25x25.png) [Using FML](./UsingFml)
+# ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
+- [Overview](./UsingFml)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
