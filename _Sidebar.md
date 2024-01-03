@@ -8,7 +8,7 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
 
-### Template Page
+### The Main Template Page
 - **[FML](./Fml)**
 
 ### Controls
