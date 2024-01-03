@@ -1,36 +1,10 @@
 ## Overview  <!-- omit in toc -->
-The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interactable graphical widget. When a device has a camera this widget will give access to the hardware and any subsequent data from it (pictures/stream).
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-- [Attributes](#attributes)
-- [Data Point](#data-point)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Detector](#detector)
-- [Detector Attributes](#detector-attributes)
-- [Examples](#examples)
-				- [(*Camera With and IMAGE and INPUT to post and display*)](#camera-with-and-image-and-input-to-post-and-display)
-				- [(*Camera*)](#camera)
-				- [(*QR Code Reader*)](#qr-code-reader)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-## Usage
-The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
-
-#### Ideals:
-- To allow the user to take a single or multiple images.
-- To read and capture `ocr`, `barcode`, `face` or other [`DETECTOR`](./Detector) data.
+The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interactable graphical widget. When a device has a camera this widget will give access to the hardware and any subsequent data from it (pictures/stream). The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
 
 #### Restrictions: 
 - The widget must be in a visible area on the stack. If Fullscreen is desired, it must be a direct child of [`TEMPLATE`](./Template) at the top position of the [`STACK`](./Stack)
 - Like [`FILE`](./file), [`CAMERA`](./Camera) should not do an eval or event on its value, only straight bindings as parsing the base64 string is not efficient.
 
-#### Parent: 
-Any
 
 ## Attributes
 
