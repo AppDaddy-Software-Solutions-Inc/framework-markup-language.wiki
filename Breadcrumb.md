@@ -16,7 +16,6 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
 Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 
 #### Ideals:
-- A Direct child of [`HEADER`](./Header) / [`FOOTER`](./Footer) or placed near the top of the page so that it is easy to access for the user.
 - Optimized for web/desktop views.
 - Use within navigation stacks that don't go very deep but have many options which the user may want to navigate back to specific parts of their stack.
 - Use where the navigation history may be relevant to the user.
