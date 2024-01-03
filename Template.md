@@ -21,7 +21,7 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 ## Properties :: [Box](./Box)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| index           | int    | The position of the page in the stack where zero denotes the top (active page) | 
+| index           | int    | The position of the page in the stack where zero denotes the top of stack (tos) (active page), 1 is the page below, 2 ... | 
 
 ## Events :: [Box](./Box)
 | Name            | Description |
