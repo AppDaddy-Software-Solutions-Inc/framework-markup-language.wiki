@@ -1,4 +1,4 @@
-## Box :: [DecoratedWidget](./DecoratedWidget)
+## Box :: [Decorated](./Decorated)
 
 ## Overview
 
