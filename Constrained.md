@@ -5,6 +5,12 @@ Visible widgets inherit from [Base Widget]. A visible widget is any widget that 
 
 All visible widgets have specific attributes that can be bound to and set:
 
+| maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | int / %  |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
+| minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
+| minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+
+
 ## Attributes :: [Widget](./Widget)
 | Name    | Type   | Default | Description                                                                   |
 |---------|--------|------------------|-------------------------------------------------------------------------------|
