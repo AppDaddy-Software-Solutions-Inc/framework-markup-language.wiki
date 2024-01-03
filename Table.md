@@ -200,9 +200,10 @@ All examples will use this dataset
 
 ### Other Documentation You May Find Useful
 - [`TH (Table Header)`](./Table-Header)
-- [`Table Row`](./Table-Row)
-- [`Table Cell`](./Table-Cell)
-- [`Table Footer`](./Table-Footer)
+- [`TR (Table Row)`](./Table-Row)
+- [`TD (Table Cell)`](./Table-Cell)
+- [`TF (Table Footer)`](./Table-Footer)
+
 - [Datasources](./Datasources)  
 - [`DATA`](./Data)
 
