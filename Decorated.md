@@ -15,8 +15,10 @@
 |-----------------|-------------|
 
 ## Methods :: [Viewable](./Viewable)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
+| Name            | Description |
+|-----------------|-------------|
+| onscreen(e)     | Fires the event sting "e" when the widget come on screen | 
+| offscreen(e)    | Fires the event sting "e" when the widget goes off screen | 
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
