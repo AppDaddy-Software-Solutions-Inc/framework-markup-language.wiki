@@ -1,6 +1,6 @@
 ## Decorated :: [Viewable](./Viewable)
 
-Decorated is an inherited clas and cannot be created directly in markup.
+`Decorated` is an inherited clas and cannot be created directly in markup.
 
 ## Attributes :: [Viewable](./Viewable)
 | Name            | Type   | Default | Description | Req      |
