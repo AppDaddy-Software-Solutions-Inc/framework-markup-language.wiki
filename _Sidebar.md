@@ -33,6 +33,25 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 
+### Layout
+- **[BOX](./Box)**
+- **[COLUMN](./Column)**
+- **[DRAWER](./Drawer)**
+- **[FOOTER](./Footer)**
+- **[HEADER](./Header)**
+- **[MODAL](./Modal)**
+- **[PAGER](./Pager)**
+- **[ROW](./Row)**
+- **[SCROLLER](./Scroller)**
+- **[SPLITVIEW](./Splitview)**
+- **[STACK](./Stack)**
+- **[TABVIEW](./Tabview)**
+- **[TREEVIEW](./Treeview)**
+- **[MENU](./Menu)**
+- **[TABLE](./Table)**
+- **[GRID](./Grid)**
+- **[LIST](./List)**
+
 ### Interactive Widgets
 - **[BREADCRUMB](./Breadcrumb)**
 - **[BUTTON](./Button)**
@@ -42,7 +61,7 @@
 - **[SLIDER](./Slider)**
 - **[SWITCH](./Switch)**
 
-#### Form and FormFields
+### Data Collection
 - **[ALARM](./Alarm)**
 - **[CHECKBOX](./Checkbox)**
 - **[DATEPICKER](./Datepicker)**
@@ -61,25 +80,6 @@
 - **[IMAGE](./Image)**
 - **[TEXT](./Text)**
 - **[VIDEO](./Video)**
-
-### Layout Widgets
-- **[BOX](./Box)**
-- **[COLUMN](./Column)**
-- **[DRAWER](./Drawer)**
-- **[FOOTER](./Footer)**
-- **[HEADER](./Header)**
-- **[MODAL](./Modal)**
-- **[PAGER](./Pager)**
-- **[ROW](./Row)**
-- **[SCROLLER](./Scroller)**
-- **[SPLITVIEW](./Splitview)**
-- **[STACK](./Stack)**
-- **[TABVIEW](./Tabview)**
-- **[TREEVIEW](./Treeview)**
-- **[MENU](./Menu)**
-- **[TABLE](./Table)**
-- **[GRID](./Grid)**
-- **[LIST](./List)**
 
 ### Animation Widgets
 - **[ANIMATE](./Animate)**
