@@ -1,6 +1,6 @@
 ## Column :: [Box](./Box)
 
-The [`<COLUMN/>`](./Column) or [`<COL/>`](./Column) widget lay out its children vertically. [`<COL/>`](./Column), like [`<ROW/>`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
+The [`<COLUMN/>`](./Column) or [`<COL/>`](./Column) widget lays out its children vertically. [`<COL/>`](./Column), like [`<ROW/>`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
