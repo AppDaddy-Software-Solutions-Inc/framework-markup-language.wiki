@@ -7,15 +7,20 @@
 
 ## Attributes :: [Inherited](./Inherited)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| name          | string | column  | 
+|-----------------|--------|---------|-------------|----------|
+| name            |        |         | 
 
 ## Properties :: [Inherited](./Inherited)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| name          | string | column  | 
+|-----------------|--------|---------|-------------|----------|
+| name            |        |         |             |          |
 
-## Methods
+## Events :: [Inherited](./Inherited)
+| Name            | Default | Description |
+|-----------------|---------|-------------|
+| name            |         |             | 
+
+## Methods :: [Inherited](./Inherited)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | method()        |        |             |
