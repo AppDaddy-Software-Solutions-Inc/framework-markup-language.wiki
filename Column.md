@@ -1,4 +1,4 @@
-## <COLUMN>:: [<BOX>](./Box)
+## Column :: [Box](./Box)
 
 ## Overview
 
