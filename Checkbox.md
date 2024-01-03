@@ -2,24 +2,6 @@
 
 The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The `CHECKBOX` returns its value(s) as a list.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-    - [Children:](#children)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-A [`CHECKBOX`](./Checkbox) is for when a user input requires selecting a variable number of options.
-
-#### Ideals:
-- Present the question posed to the user above the `CHECKBOX` widget so it follows the standard Q&A order
-- In most cases `CHECKBOX` `OPTION`s should be in a vertical column which is the default `layout`  
-
 #### Restrictions:
 - If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or the [`SELECT`](./Select) widget
 
