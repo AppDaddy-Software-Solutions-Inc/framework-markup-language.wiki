@@ -1,5 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The `<BUTTON>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
+The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
 
 #### Table of Contents <!-- omit in toc -->
 - [Usage](#usage)
@@ -28,12 +28,6 @@ The `<BUTTON>` widget provides a stylized way for a user to execute an event wit
 
 ###### Outlined
 [Outlined](#outlined-button) buttons are transparent in the center letting the background through with a thin border. They are good for highlighting an action subtly with a short straightforward text child. 
-
-#### Ideals:
-- Limit the amount of buttons on each screen to as few as functionally possible. 
-- If a screen requires a lot of buttons group them by function and use similar styling.
-- Allocate space respectful to how important their function is
-- Text should be short, concise and in plain language
 
 #### Restrictions: 
 - Buttons do have a minimum size that aligns with device usability standards 72px by 36px.
