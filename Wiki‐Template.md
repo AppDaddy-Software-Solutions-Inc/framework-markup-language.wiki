@@ -16,14 +16,14 @@
 |                 |        |         |             |
 
 ## Events :: [Inherited](./Inherited)
-| Name            | Default | Description |
-|-----------------|---------|-------------|
-| name            |         |             | 
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
 
 ## Methods :: [Inherited](./Inherited)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| method()        |        |             |
+|                 |        |             |
 
 ## Examples
 
