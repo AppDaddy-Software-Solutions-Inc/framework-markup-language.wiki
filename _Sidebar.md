@@ -6,8 +6,7 @@
 - [Tutorials](./Tutorials)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Using FML
-### Basics
-- [Quick Start Guide](./Quick-Start-Guide)
+- [Using FML](./UsingFml)
 - [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
