@@ -19,9 +19,9 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 | rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
 
 ## Properties :: [Box](./Box)
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-|                 |        |         |             |
+| Name            | Values | Description |
+|-----------------|--------|-------------|
+| index | int  | The psotion of the page in the stack where zero denotes the top (active page) | 
 
 ## Events :: [Box](./Box)
 | Name            | Description |
