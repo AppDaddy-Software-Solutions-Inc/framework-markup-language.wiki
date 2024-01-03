@@ -12,6 +12,14 @@ This is an inherited widget and cannot be instantiated directly using markup.
 | visibleArea   | double    |        Percent (0-100) of widget that is visible on screen                        |
 | visibleHeight | double    |             Percent (0-100) of the widget's height that is visible on screen          |
 | visibleWidth  | double    |          Percent (0-100) of the widget's width that is visible on screen            |
+| width           | int / %    | | The width of the widget. |
+| height          | int / %    | | The height of the widget. |
+| maxwidth           | int / %   | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
+| maxheight          | int / %  |  Infinity | The maximum height of the widget. Used when width/height is a % or null. |
+| minwidth           | int / %   | 0 | The minimum width of the widget. Used when width/height is a % or null. |
+| minheight          | int / %   | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+| data | id   |  | The datasource id used to create multiple children from the prototype child. |
+
 
 ## Properties :: [Constrained](./Constrained)
 | Name    | Type   | Default | Description                                                                   |
