@@ -6,19 +6,35 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 - Recommended to use the `title` and `version` attributes even though they are not mandatory.
 
 #### Restrictions:
-- The [TEMPLATE](./Template) element, or `<FML>`, is required in every template to be the most outer wrapper.
-- The [`TEMPLATE`](./Template) widget is not inserted when using [`INCLUDE`](./Include) and will place the children it wraps where the [`INCLUDE`](./Include) is called, but it is still required in every FML template file.
-- The [`TEMPLATE`](./Template) may only be the outer layer, and has direct children like [`HEADER`](./Header), [`FOOTER`](./Footer) and [`DRAWER`](./Drawer).
+- The [`<FML/>`](./Template) element is required in every template to be the most outer wrapper.
+- The [`<FML/>`](./Template) widget is not inserted when using [`INCLUDE`](./Include) and will place the children it wraps where the [`INCLUDE`](./Include) is called, but it is still required in every FML template file.
+- [`<FML/>`](./Template) may only be the outer layer, and has direct children like [`<HEADER/>`](./Header), [`<FOOTER/>`](./Footer) and [`<DRAWER/>`](./Drawer).
 
-## Attributes
+## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
+|-----------------|--------|---------|-------------|----------|
 | title | string  | ''  | The title of the template, recommended to always set for platform accessibility. In web, the browsers tab title is set to this value | |
 | version | string  | ''  | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
 | onstart | string event  | ''  | Triggers the event string when the template is first opened | |
 | onreturn | string event  | ''  | Triggers the event string when the template is returned back to | |
 | rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
+
+## Properties :: [Box](./Box)
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events :: [Box](./Box)
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods :: [Box](./Box)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+|                 |        |             |
+
 
 ## Examples
 
