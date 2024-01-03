@@ -15,10 +15,6 @@ The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrum
 ## Usage
 Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
 
-#### Ideals:
-- Optimized for web/desktop views.
-- Use within navigation stacks that don't go very deep but have many options which the user may want to navigate back to specific parts of their stack.
-- Use where the navigation history may be relevant to the user.
 #### Restrictions:
 - Breadcrumb text does not wrap.
 - Takes up a lot of horizontal space, consider a [`BUTTON`](./Button)'s `onclick="back()"` event for navigating in vertical layouts.
