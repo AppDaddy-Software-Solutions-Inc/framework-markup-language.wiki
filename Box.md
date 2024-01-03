@@ -35,8 +35,8 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 ## Attributes :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| layout           | string | column | The layout of the children. Can be 'col', 'column', 'stack', 'row'. |
-| expand          | bool    | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| layout          | string | column  | Fixed value. Cannot be changed. |
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 
 ## Examples
 
