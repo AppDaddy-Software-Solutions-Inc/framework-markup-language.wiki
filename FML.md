@@ -43,8 +43,8 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 ```
 
 ## Other Widgets You May Find Useful:
-- [`<HEADER`/>](./Header)
-- [`<FOOTER`/>](./Footer)
-- [`<STACK`/>](./Stack)
+- [`<HEADER/>`](./Header)
+- [`<FOOTER/>`](./Footer)
+- [`<STACK/>`](./Stack)
 - [`<INCLUDE/>`](./Include)
 
