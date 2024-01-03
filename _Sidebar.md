@@ -6,7 +6,7 @@
 # ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
 - [Cick to View](./UsingFml)
 
-# ![logo](https://fml.dev/images/logo-25x25.png) The FML Language
+# ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
 
 ### Template Page
 - **[FML](./Fml)**
