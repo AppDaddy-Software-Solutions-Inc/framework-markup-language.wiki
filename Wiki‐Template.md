@@ -11,9 +11,9 @@
 | name            |        |         | 
 
 ## Properties :: [Inherited](./Inherited)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|----------|
-| name            |        |         |             |          |
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
 
 ## Events :: [Inherited](./Inherited)
 | Name            | Default | Description |
