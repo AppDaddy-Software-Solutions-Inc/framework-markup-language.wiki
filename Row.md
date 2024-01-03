@@ -1,11 +1,9 @@
 ## Row :: [Box](./Box)
 
-## Overview
-
-The [`ROW`](./Row) widget returns a row with expanding width in the x direction. [`ROW`](./Row) and [`COLUMN`](./Column) both have specialized alignment properties along their respective main-axis.
+The [`<ROW/>`](./Row) widget returns a row with expanding width in the x direction. [`<ROW/>`](./Row) and [`<COLUMN/>`](./Column) both have specialized alignment properties along their respective main-axis.
 
 ## Usage
-A [`ROW`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
+A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
