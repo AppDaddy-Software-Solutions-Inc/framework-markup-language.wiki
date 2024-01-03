@@ -1,6 +1,4 @@
 ## Viewable :: [Widget](./Widget)
-
-## Overview
 This is an inherited widget and cannot be instantiated directly using markup.
 
 ## Attributes :: [Widget](./Widget)
