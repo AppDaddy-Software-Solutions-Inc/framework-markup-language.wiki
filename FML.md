@@ -13,6 +13,7 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps one or mo
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
+| layout | string  | stack  | Default layout. Overrides `<BOX\>` default of column. | |
 | title | string  |   | The title of the template, recommended to always set for platform accessibility. In web, the browsers tab title is set to this value | |
 | version | string  |   | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
