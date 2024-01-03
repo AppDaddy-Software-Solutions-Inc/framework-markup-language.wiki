@@ -3,7 +3,7 @@
 ## Attributes :: [Inherited](./Inherited)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| color           | color  |         | The color of the widget, takes hex, RGB, and color names. Can be a single value or a comma seperated list of upto 4 colors  | 
+| color           | color  |         | The color of the widget, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors  | 
 | opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
 
 ## Properties :: [Inherited](./Inherited)
@@ -48,8 +48,6 @@
 | border | string | 'all'  |   Set sides of box to have a border, all, left, right, top, bottom & none  |
 | bordercolor | Color   | transparent    |   The Color of the widget, takes hex, RGB, and color names.  |
 | borderwidth | int | 2 |   The width of the border in logical pixels.  |
-| radius**     | List | 0       |   The radius of the border edge, set to greater of width/height to create a full circle. If comma seperated, the radius will be TR, BR, BL, TL |
-| opacity         | double   | 0       |   The opacity of the widget from 0.0-1.0.  |
 | blur | bool | false       |  The widget will blur itself and its children.  |
 | elevation | int | 0 |   The elevation of the widget. when set, the shadow will be offset from the original size and position  |
 | shadowx | Color   | 4    |   The x offset of the shadow with 0 being center. Negatives will move the shadow right.   |
