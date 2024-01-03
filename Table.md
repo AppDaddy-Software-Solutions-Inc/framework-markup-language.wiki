@@ -11,11 +11,26 @@ The [`TABLE`](./Table) gives a functional way to show, compare and sort large am
 
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
-## Attributes :: [Box](./Box) (inherited attributes)
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| data 	   | Datasource|  | Nmaeof the datasource for building the table |  |
-| pagesize | int       |  | Rows to show per page on a paged table. If not specified, all rows are displayed and lazy loaded | |
+## Attributes :: [Box](./Box)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| data 	          | Datasource| | Name of the datasource for building the table |  |
+| pagesize        | int       | | Rows to show per page. If not specified, all rows are displayed and lazy loaded | |
+
+## Properties :: [Box](./Box)
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events :: [Box](./Box)
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods :: [Inherited](./Inherited)
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+|                 |        |             |
 
 ## Examples
 
