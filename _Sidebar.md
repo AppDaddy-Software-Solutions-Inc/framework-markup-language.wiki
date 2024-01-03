@@ -76,6 +76,10 @@
 - **[STACK](./Stack)**
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
+- **[MENU](./Menu)**
+- **[TABLE](./Table)**
+- **[GRID](./Grid)**
+- **[LIST](./List)**
 
 ### Animation Widgets
 - **[ANIMATE](./Animate)**
@@ -90,13 +94,9 @@
 
 ### Data UI Widgets
 - **[CHART](./Chart)**
-- **[GRID](./Grid)**
-- **[LIST](./List)**
 - **[MAP](./Map)**
   - **[MARKER](./Marker)**
   - **[LAYER](./Layer)**
-- **[MENU](./Menu)**
-- **[TABLE](./Table)**
 
 ### Utility Widgets
 - **[INCLUDE](./Include)**
