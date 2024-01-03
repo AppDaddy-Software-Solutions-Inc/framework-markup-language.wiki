@@ -39,10 +39,8 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps the FML t
 ## Examples
 
 ```xml
-<FML title="Home Portal" version="1.0" onstart="toast('Successfully Connected');">
-    <CENTER>
+<FML title="Home Portal" version="1.0" onstart="toast('Successfully Connected');" center="true">
         <TEXT>Home Portal</TEXT>
-    </CENTER>
 </FML>
 ```
 
