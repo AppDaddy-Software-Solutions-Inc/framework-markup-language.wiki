@@ -12,11 +12,11 @@ The `BOX` widget is a base class for other higher level widgets or can be used o
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
 
 ## Properties :: [Decorated](./Decorated)
 | Name            | Type   | Default | Description |
 |-----------------|--------|---------|-------------|
-| layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
 
 ## Events :: [Decorated](./Decorated)
 | Name            | Default | Description |
