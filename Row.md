@@ -4,23 +4,6 @@
 
 The [`ROW`](./Row) widget returns a row with expanding width in the x direction. [`ROW`](./Row) and [`COLUMN`](./Column) both have specialized alignment properties along their respective main-axis.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-  - [Inheritance](#inheritance)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BOX](#attributes--box)
-- [Examples](#examples)
-  - [Row example](#row-example)
-  - [Row with `wrap="true"`](#row-with-wraptrue)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-### Inheritance
-
-Inherits from [BOX](./Box)
-
 ## Usage
 A [`ROW`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
 
