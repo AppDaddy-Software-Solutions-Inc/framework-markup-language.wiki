@@ -139,7 +139,7 @@ All examples will use this dataset
 
 ###### (*Table Template*)
 ```xml
-    <TABLE id="tbl" data="ppl" paged="false" scrollshadows="true">
+    <TABLE id="tbl" data="ppl">
         <TH> <!-- Table Header -->
             <TD title="Name" field="name"/>
             <TD type="numeric" title="Age" field="age"/>
