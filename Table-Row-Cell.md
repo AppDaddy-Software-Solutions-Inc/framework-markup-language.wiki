@@ -1,7 +1,7 @@
 ## Table Cell :: [Box](./Box)
 
 ## Overview  <!-- omit in toc -->
-The [`TD`](./Table-Cell) widget defines a cell within a row.
+The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` table row. 
 
 ## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
