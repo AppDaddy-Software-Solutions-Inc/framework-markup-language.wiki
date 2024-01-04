@@ -1,5 +1,5 @@
-## TH :: [Box](./Box)
-The `<TH/>` table header widget is used to define the tables header. Table headers typicially contain one or more `<TD/>' child cells.  
+## `<TH/>` :: [Box](./Box)
+The `<TH/>` table header widget is used to define the tables header. Table headers contain one or more [`<TD/>`](./Table-Header-Cell) child cells.  
 
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
