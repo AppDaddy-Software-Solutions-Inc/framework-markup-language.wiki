@@ -1,4 +1,4 @@
-## Table :: [Box](./Box)
+## `<TABLE/>` :: [Box](./Box)
 
 ## Overview  <!-- omit in toc -->
 The [`<TABLE/>`](./Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
