@@ -29,5 +29,7 @@ The [`TH`](./Table-Header) widget defined the table header layout.
 - [`<TABLE/>` - Table](./Table)
 - [`<TG/>` - Cell Group](./Table-Header-Group)
 - [`<TD/>` - Cell](./Table-Header-Cell)
+- [`<TR/>` - Row](./Table-Row)
+- [`<TF/>` - Footer](./Table-Footer)
 
 
