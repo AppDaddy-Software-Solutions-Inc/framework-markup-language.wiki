@@ -24,5 +24,6 @@ The [`TD`](./Table-Cell) widget defines a cell within a row.
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
 - [`<TH/>` - Table Header](./Table-Header)
+- [`<TG/>` - Table Header Group](./Table-Group)
 - [`<TR/>` - Table Row](./Table-Row)
 - [`<TF/>` - Table Footer](./Table-Footer)
