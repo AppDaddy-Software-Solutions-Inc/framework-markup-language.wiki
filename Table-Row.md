@@ -21,9 +21,9 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 | scrollbuttons | bool 		| false | Shows the buttons to scroll the table | |
 | scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
 
+
 ### Other Documentation You May Find Useful
-- [`TABLE`](./Table)
-- [`TH (Table Header)`](./Table-Header)
-- [`TR (Table Row)`](./Table-Row)
-- [`TD (Table Cell)`](./Table-Cell)
-- [`TF (Table Footer)`](./Table-Footer)
+- [`<TABLE/>` - Table](./Table)
+- [`<TH/>` - Table Header](./Table-Header)
+- [`<TD/>` - Table Cell](./Table-Cell)
+- [`<TF/>` - Table Footer](./Table-Footer)
