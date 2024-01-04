@@ -1,25 +1,9 @@
 ## Overview
 
-The [`GESTURE`](./Gesture) widget creates a interactable wrapper around a widget. 
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- To allow a widget to listen for gestures and call an event when a specified gesture occurs
-
-#### Ideals:
-- Before using a link ensure a `<BUTTON>` would not suffice for your use-case for uniformity.
+The [`GESTURE`](./Gesture) widget creates a interactable wrapper around a widget, allowing a widget to listen for gestures and call an event when a specified gesture occurs
 
 #### Restrictions:
-- You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
+- Consider widgets such as [`<BUTTON/>`] if simple tap and click interactions are needed. 
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
