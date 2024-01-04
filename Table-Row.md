@@ -6,21 +6,13 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 ## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
-| pagesize 		| int 		| Total row count | Rows to show per page on a paged table | |
-| paged 		| bool 		| true 	| Create the table as paged or not | |
-| width 		| int 		| null 	| Width of table | ✔ |
-| height 		| int 		| null 	| Height of table | ✔ |
-| color 		| Color 	| Theme | Background color of table  | |
-| bordercolor 	| Color 	| Theme | Color of table borders | |
-| selectedcolor | Color 	| Theme | Color of selected row(s) | |
-| selectedbordercolor | Color 	| Theme | Color of border on all cells in selected row(s) | |
-| oncomplete 	| Event 	| n/a	| Event to trigger on complete | |
-| pad 			| string 	| "proportionately" | Column Padding: none, first, last, evenly, proportionately | |
-| sortbuttons 	| bool 		| true | Shows the sorting buttons on the column header | |
-| scrollbuttons | bool 		| false | Shows the buttons to scroll the table | |
-| scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
 
+
+    oncomplete  = Xml.get(node: xml, tag: 'oncomplete');
+    onclick     = Xml.get(node: xml, tag: 'onclick');
+    postbrokers = Xml.attribute(node: xml, tag: 'postbroker');
+    onInsert    = Xml.get(node: xml, tag: 'onInsert');
+    onDelete    = Xml.get(node: xml, tag: 'onDelete');
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
