@@ -2,17 +2,6 @@
 
 The [`IMAGE`](./Image) widget displays an image from a `url`.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-    - [Image with text](#image-with-text)
-    - [Image Fit](#image-fit)
-    - [Image Rotation](#image-rotation)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
 
 #### Restrictions:
 -If an `IMAGE`'s `fit` is set to height or width it will override the opposing value when trying to set its size.
