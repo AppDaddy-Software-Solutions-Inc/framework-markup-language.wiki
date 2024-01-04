@@ -1,7 +1,7 @@
-## `<TH/>` :: [`<BOX/>`](./Box)
-The `<TH/>` table header widget is used to define the tables header. Table headers typicially contain one or more `<TD/>' child cells.  
+## `<TD/>` :: [`<BOX/>`](./Box)
+The `<TD/>` defines a single column header cell. `<TD/>` widgets wrap one or more other FML widgets.   
 
-## Attributes :: [Box](./Box)
+## Attributes :: [`<BOX/>`](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | menu            | bool      | | Show the menu button for each header cell. Note, indivdual header cells may override this | |
@@ -14,11 +14,11 @@ The `<TH/>` table header widget is used to define the tables header. Table heade
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
 
-## Events :: [Box](./Box)
+## Events :: [`<BOX/>`](./Box)
 | Name            | Description |
 |-----------------|-------------|
 
-## Methods :: [Inherited](./Inherited)
+## Methods :: [`<BOX/>`](./Box)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
