@@ -16,6 +16,14 @@ The [`<TABLE/>`](./Table) gives a functional way to show, compare and sort large
 |-----------------|--------|---------|-------------|----------|
 | data 	          | Datasource| | Name of the datasource for building the table |  |
 | pagesize        | int       | | Rows to show per page. If not specified, all rows are displayed and lazy loaded | |
+| menu            | bool      | | Show the menu button for each header cell. Note, indivdual header cells may override this | |
+| sortable        | bool      | | All header cells are sortable. Note, indivdual header cells may override this and must have a `sort` defined| |
+| resizeable      | bool      | | All header cells are resizeable | Note, indivdual header cells may override this |
+| editable        | bool      | | All header cells are editable| Note, indivdual header cells may override this |
+| shadow          | bool      | false | Show shadow on the table |
+| showBusy        | bool      | true | Show the busy indicator by default while the table is building or the asscoaited datasource is retrieving data |
+| textSize        | int       | true | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML markup widgets ignore this value |
+| textColor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies for simple grid cells widfth defined `field=""` attributes. Grid cells defined using custom FML markup widgets ignore this value |
 
 ## Properties :: [Box](./Box)
 | Name            | Values | Default | Description |
