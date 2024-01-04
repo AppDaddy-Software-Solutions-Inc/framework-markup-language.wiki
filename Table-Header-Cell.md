@@ -1,14 +1,17 @@
 ## `<TD/>` :: [`<BOX/>`](./Box)
-The `<TD/>` defines a single column header cell. `<TD/>` widgets wrap one or more other FML widgets.   
+The `<TD/>` defines a single column header cell. Simple `<TD/>` header cells specify just a `title` and/or `field` attribute. More complex `<TD/>` header cells wrap one or a collection of several other FML widgets.   
 
 ## Attributes :: [`<BOX/>`](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| menu            | bool      | | Show the menu button for each header cell. Note, indivdual header cells may override this | |
-| sortable        | bool      | | All header cells are sortable. Note, indivdual header cells may override this and must have a `sort` defined| |
-| resizeable      | bool      | | All header cells are resizeable. Note, indivdual header cells may override this |
-| editable        | bool      | | All header cells are editable. Note, indivdual header cells may override this |
-| resize          | string    | normal | Defines how fields shared resize space with their adjacent siblings. Possible values are "none", "normal" and "pushpull" |
+| menu            | bool      | | Show the menu button for this cell. This can also be specified in the parent [`<TH/>`](./Table-Header) table header or [`<TABLE/>`](./Box) table widgets | |
+| sortable        | bool      | | Show the sort button for this cell. This can also be specified in the parent [`<TH/>`](./Table-Header) table header or [`<TABLE/>`](./Box) table widgets | |
+| resizeable      | bool      | | Allow this cell to be resized. This can also be specified in the parent [`<TH/>`](./Table-Header) table header or [`<TABLE/>`](./Box) table widgets |
+| editable        | bool      | | Allow this cell to be edited when double clicked. This can also be specified in the parent [`<TH/>`](./Table-Header) table header or [`<TABLE/>`](./Box) table widgets |
+| title           | string      | | For simple cells, this becomes the label displayed in the cell. |
+| field           | string      | | The field property is the name of the field in the tables `data` set. It is used both in dynamic and simple tables. |
+| type            | string      | | The type field is used to specify the fields data type. It is used primarily for sorting and editing purposes. |
+| filter          | bool        | | The type field is used to specify the fields data type. It is used primarily for sorting and editing purposes. |
 
 ## Properties :: [Box](./Box)
 | Name            | Values | Default | Description |
@@ -17,6 +20,7 @@ The `<TD/>` defines a single column header cell. `<TD/>` widgets wrap one or mor
 ## Events :: [`<BOX/>`](./Box)
 | Name            | Description |
 |-----------------|-------------|
+| onChange        | Used for editable cells. Fires after a field value has chaged during the edit process. |
 
 ## Methods :: [`<BOX/>`](./Box)
 | Name            | Type   | Description |
