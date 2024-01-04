@@ -22,10 +22,8 @@ The [`TF`](./Table-Footer) widget defines the table footer layout (optional).
 | scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
 
 ### Other Documentation You May Find Useful
-- [`TABLE`](./Table)
-- [`TH (Table Header)`](./Table-Header)
-- [`TR (Table Row)`](./Table-Row)
-- [`TD (Table Cell)`](./Table-Cell)
-- [`TF (Table Footer)`](./Table-Footer)
+- [`<TABLE/>` - Table](./Table)
+- [`<TH/>` - Table Header](./Table-Header)
+- [`<TD/>` - Table Cell](./Table-Cell)
 
 
