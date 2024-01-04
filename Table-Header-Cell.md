@@ -20,7 +20,7 @@ The `<TD/>` defines a single column header cell. Simple `<TD/>` header cells spe
 ## Events :: [`<BOX/>`](./Box)
 | Name            | Description |
 |-----------------|-------------|
-| onChange        | Used for editable cells. Fires after a field value has chaged during the edit process. |
+| onChange        | The event string of the onChanage is fired after a the rows cell value has changed during the edit process. Used only on simple cells. |
 
 ## Methods :: [`<BOX/>`](./Box)
 | Name            | Type   | Description |
