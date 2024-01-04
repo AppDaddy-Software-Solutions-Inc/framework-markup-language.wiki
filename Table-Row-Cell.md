@@ -23,7 +23,6 @@ The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` tab
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
-- [`<TH/>` - Table Header](./Table-Header)
-- [`<TG/>` - Table Header Group](./Table-Group)
-- [`<TR/>` - Table Row](./Table-Row)
-- [`<TF/>` - Table Footer](./Table-Footer)
+- [`<TH/>` - Header](./Table-Header)
+- [`<TR/>` - Row](./Table-Row)
+- [`<TF/>` - Footer](./Table-Footer)
