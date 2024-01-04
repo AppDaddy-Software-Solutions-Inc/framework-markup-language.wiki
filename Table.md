@@ -205,11 +205,8 @@ All examples will use this dataset
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
 
 ### Other Documentation You May Find Useful
-- [`TH (Table Header)`](./Table-Header)
-- [`TR (Table Row)`](./Table-Row)
-- [`TD (Table Cell)`](./Table-Cell)
-- [`TF (Table Footer)`](./Table-Footer)
-
-- [Datasources](./Datasources)  
-- [`DATA`](./Data)
+- [`<TH/>` - Table Header)](./Table-Header)
+- [`<TR/>` - Table Row](./Table-Row)
+- [`<TD/>` - Table Cell](./Table-Cell)
+- [`<TF/>` - Table Footer](./Table-Footer)
 
