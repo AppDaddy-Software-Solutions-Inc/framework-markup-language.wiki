@@ -24,7 +24,6 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
-- [`<TH/>` - Table Header](./Table-Header)
-- [`<TG/>` - Table Header Group](./Table-Group)
-- [`<TD/>` - Table Cell](./Table-Cell)
-- [`<TF/>` - Table Footer](./Table-Footer)
+- [`<TH/>` - Header](./Table-Header)
+- [`<TD/>` - Cell](./Table-Cell)
+- [`<TF/>` - Footer](./Table-Footer)
