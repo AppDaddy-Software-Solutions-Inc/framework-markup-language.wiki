@@ -25,4 +25,4 @@ The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` tab
 - [`<TABLE/>` - Table](./Table)
 - [`<TH/>` - Table Header](./Table-Header)
 - [`<TR/>` - Table Row](./Table-Row)
-- [`<TF/>` - Tbale Footer](./Table-Footer)
+- [`<TF/>` - Table Footer](./Table-Footer)
