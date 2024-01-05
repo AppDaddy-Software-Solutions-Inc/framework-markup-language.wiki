@@ -2,23 +2,6 @@
 
 The [`HTML`](./HTML) widget renders HTML5 and CSS as native flutter widgets, as supported by the [`flutter_html`](https://pub.dev/packages/flutter_html) package. It will display on all platforms.
 
-#### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-[`HTML`](./HTML) is best used to display simple HTML and CSS.
-
-#### Ideals:
-- HTML should only be used if using existing html/css is unavoidable as the widget converts HTML into flutter widgets.
-
 #### Restrictions:
 - [`HTML`](./Html) is restricted to the styles supported by the [`flutter_html`](https://pub.dev/packages/flutter_html) package.
 - [`HTML`](./Html) will expand to fill its parent.
