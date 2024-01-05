@@ -2,25 +2,6 @@
 
 The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the user to flip between pages. At the bottom is a page indicator which also serves as a way to navigate, pages can be navigated by events as well.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Bindables](#bindables)
-- [Children](#children)
-- [Pager Events](#pager-events)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-Pages are really nice for separating sections in a intuitive and definitive way, unlike scrolling the pages snap themselves into view so aside from the animation there is no in between. This can be a convenient solution to having multiple screens within the same template while maintaining clarity for the user.
-
-#### Ideals:
-- Use pager as layout tool to section out larger templates convenient to the user
-
 #### Restrictions:
 - Pager allows the user to go back and forward, if you need a solution that does not allow the user to go back consider programmatically hiding sections or using multiple templates and manipulating the [`NAVIGATION`](./Navigation) stack
 
