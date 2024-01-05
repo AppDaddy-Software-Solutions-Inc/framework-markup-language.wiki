@@ -2,27 +2,7 @@
 
 The [`SCALE`](./Scale-Animation) widget allows a user to animate between scales of a widget and its children by a factor of its original size. To animate the size of a widget without affecting its children, or independently in the x and y dimensions, see [SIZE](./Size-Animation).
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Types](#transition-types)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
 For starting and controlling the animation, see [ANIMATE](./Animate). SCALE will scale a widget and its children up (positive) or down (negative) in relation to its original size and animate the transition.
-
-#### Ideals:
-- To animate scale of widgets, such as magnifying an object, or making a button appear to 'pulse'.
 
 #### Restrictions:
 - SCALE will scale the widget and its children as one unit, equally in the x and y directions.
