@@ -1,35 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The [`CHART`](#Overview) framework element displays a graphical representation of a dataset. 
 
-#### Table of Contents <!-- omit in toc -->
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-	- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Children:](#children)
-- [Series Attributes](#series-attributes)
-	- [Usage](#usage-1)
-		- [Ideals:](#ideals-1)
-		- [Restrictions:](#restrictions-1)
-- [Axis Attributes](#axis-attributes)
-	- [Usage](#usage-2)
-		- [Ideals:](#ideals-2)
-		- [Restrictions:](#restrictions-2)
-- [Label Attributes](#label-attributes)
-	- [Usage](#usage-3)
-		- [Ideals:](#ideals-3)
-		- [Restrictions:](#restrictions-3)
-- [DataPoint Selection Binding](#datapoint-selection-binding)
-- [Examples](#examples)
-	- [Pie Series Examples](#pie-series-examples)
-	- [Line Series Examples](#line-series-examples)
-	- [Bar Series Examples](#bar-series-examples)
-		- [Bar Series](#bar-series)
-		- [Combination Bar Series](#combination-bar-series)
-		- [Grouped Bar Series](#grouped-bar-series)
-		- [Stacked Bar Series](#stacked-bar-series)
-		- [Grouped \& Stacked Bar Series](#grouped--stacked-bar-series)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](./Stack) so you can place widgets as a over/underlay using `POSITIONED` wrapper from within `<CHART />` tags.
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
@@ -40,14 +12,6 @@ The [`CHART`](#Overview) framework element displays a graphical representation o
 | legendsize | int | 16(?) | sets the size of the legend text | |
 | horizontal | bool | false | Swap the orientation of the axis (not for pie charts) | |
 | animated | bool | false | animates the chart | |
-
-### Usage
-The [`CHART`](#Overview) outputs a graph displaying X and Y data points in a range of visual configurations. It also has a built in [`STACK`](./Stack) so you can place widgets as a over/underlay using `POSITIONED` wrapper from within `<CHART />` tags.
-
-#### Ideals:
- - Choose a chart type that best displays the type of information supplied
- - Data should be comparable or informative when displayed
- - Ambiguity should be kept to a minimum through legends and labels
 
 #### Restrictions: 
 > type="pie" is required for pie charts, pie charts can only have 1 series
