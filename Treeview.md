@@ -2,27 +2,6 @@
 
 The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links. 
 
-#### Table of Contents
-
-- [Overview](#overview)
-    - [Table of Contents](#table-of-contents)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Node Exclusive Attributes](#node-exclusive-attributes)
-- [Examples](#examples)
-  - [Treeview example inside a Splitview opening tabs within a Tabview](#treeview-example-inside-a-splitview-opening-tabs-within-a-tabview)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- Treeviews are best suited for displaying, compacting and organizing many static route destinations / complex navigation paths.
-
-#### Ideals:
-- As navigation aide for the user.
-- As a nested informational panel/display. 
-- Allows for condensing maybe options as well as expanding multiple options at once, a key difference between `TREEVIEW` and a collapsible `LIST` is that a collapsed list closes the open section when opening a new section.
-
 #### Restrictions:
 - `TREEVIEW` may only contain `NODE`s as direct children.
 - `NODE`s can only be a child of a `TREEVIEW` or nested in another `NODE`
