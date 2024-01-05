@@ -1,26 +1,6 @@
 ## Overview
 
-The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a unique `FRAMEWORK` that opens other pages *within* it instead of a new page in the navigation stack.
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-  - [Tabview example inside a Splitview opening tabs from a Treeview](#tabview-example-inside-a-splitview-opening-tabs-from-a-treeview)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-When you want to have multiple pages that a user can switch between without having to navigate. This can solve a lot of roadblocks that occur with regular navigation, such as if a user needed to go back they would lose the context of the page they were on- with Tabview they can select the previous tab and then go back to the one they were on without either losing their state.
-
-#### Ideals:
-- Avoid navigation situations that are procedural, Tabview does not enforce any navigation order.
-- Too many open tabs will be hard to navigate on portrait screened devices. 
-- Works well with [`TREEVIEW`](./Treeview) and [`SPLITVIEW`](./Splitview) to create easy to use dashboards like navigation.
-- The open() event will trigger the window to open in the `TABVIEW`, if a `TABVIEW` is present in the template and modal is false. 
+The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a unique `FRAMEWORK` that opens other pages *within* it instead of a new page in the navigation stack. When you want to have multiple pages that a user can switch between without having to navigate. This can solve a lot of roadblocks that occur with regular navigation, such as if a user needed to go back they would lose the context of the page they were on- with Tabview they can select the previous tab and then go back to the one they were on without either losing their state.
 
 #### Restrictions:
 - `TABVIEW` overrides regular navigation and `open()` [`EVENTS`](./Event) will open the page in a new tab within the `TABVIEW`.
