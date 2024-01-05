@@ -4,27 +4,7 @@ The [`SIZE`](./Size-Animation) widget allows a user to animate between sizes of 
 
 It is important that the widget SIZE is applied to does not have a given fixed constraint (such as width or height) in the dimension you are trying to alter. 
 
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
-For starting and controlling the animation, see [ANIMATE](./Animate). SIZE will attempt to contstrain the width or height of a widget, while allow the children to determine their own size and layout based on the animated widgets current constraints during the animation.
-
-#### Ideals:
-- To animate size of widgets, such as growing a BOX to display more content.
+For starting and controlling the animation, see [ANIMATE](./Animate). SIZE will attempt to constrain the width or height of a widget, while allow the children to determine their own size and layout based on the animated widgets current constraints during the animation.
 
 #### Restrictions:
 - SIZE will alter the constraints imposed on the children if no hard constraints are present.
