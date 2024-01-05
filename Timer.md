@@ -2,21 +2,6 @@
 
 The `TIMER` widget is used to fire a set of events after an elapsed period of time.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-
-#### Ideals:
-
 #### Restrictions:
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
