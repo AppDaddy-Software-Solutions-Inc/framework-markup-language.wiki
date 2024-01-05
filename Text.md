@@ -1,29 +1,13 @@
 ## Overview  <!-- omit in toc -->
 The [`TEXT`](./text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the [`TEXT`](./Text) element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters. To mix differing styles within the same run of text, each [`TEXT`](./Text) widget can be concatenated together using [`SPAN`](./Span).
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Character Restrictions:](#character-restrictions)
-    - [Children:](#children)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Inline Styling Parameters](#inline-styling-parameters)
-- [Examples](#examples)
-    - [Character Restrictions within a `TEXT` element string](#character-restrictions-within-a-text-element-string)
-    - [Style and Theme Examples](#style-and-theme-examples)
-    - [Theme and Style within a SPAN](#theme-and-style-within-a-span)
-
-## Usage
 By default [`TEXT`](./Text) uses the base theme and style which matches the rest of your app and is intended for outputting general text. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to use [inline styling](#inline-styling-parameters) or break the text into multiple customized [`TEXT`](./Text) element wrappers.
 
 You can use the `value` parameter for short text with regular alphanumeric characters. If you need to write a string containing [restricted characters](#character-restrictions) wrap the string within the `<TEXT><![CDATA[` `]]</TEXT>` element tags or use the [encoded values](#character-restrictions) for the characters.
 
 If multiple [`TEXT`](./Text) styles, colors, or sizes are required within the same body, [`SPAN`](./Span) can be used as the parent to multiple [`TEXT`](./text) widgets. [`SPAN`](./Span)'s attributes will override the default attributes on the individual [`TEXT`](./Text) widgets if not set. The alignment attributes of [`TEXT`](./Text) will be ignored when within a `SPAN`, allowing the `SPAN` to align all of its `TEXT` children using its own attribute.
 
-#### Ideals:
- - When using different styles ensure consistency with other similar texts, if you used `h2` for a title text on the previous page then follow style with `h2` as the title text on all pages.
-
-#### Character Restrictions:
+#### XML Character Restrictions:
 
 > **`"`** - must be inside `TEXT` element or encoded using `&quot;`
 
@@ -36,9 +20,6 @@ If multiple [`TEXT`](./Text) styles, colors, or sizes are required within the sa
 > **`>`** - must be inside `TEXT` element wrapped by `CDATA`, or encoded using `&gt;`
 
 For restrictions workaround see [(*Character Restrictions*)](#character-restrictions-within-a-text-element-string)
-
-#### Children:
-- n/a
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
