@@ -2,9 +2,6 @@
 
 The [`BREADCRUMB`](./Breadcrumb) widget returns a clickable navigation breadcrumb trail that sequentially displays the history of pages navigated to. 
 
-## Usage
-Use `BREADCRUMB` to assist in user navigation and navigation stack awareness.
-
 #### Restrictions:
 - Breadcrumb text does not wrap.
 - Takes up a lot of horizontal space, consider a [`BUTTON`](./Button)'s `onclick="back()"` event for navigating in vertical layouts.
