@@ -3,22 +3,6 @@ THIS WIDGET IS UNDER DEVELOPMENT
 
 The [`LOCAL`](./Local) Data Widget is returns the locally stored database. This can then be accessed, bound to, and modified using both Datasource, POST and other bindings. On mobile, LOCAL utilises autosave="true" on the form, as well as the save() event to the FORM table. Documents can be filtered and bound to by any form field element using FILTER, evals, etc. The POSTMASTER bindings notify the user of background attempts for offline and online saving. For more information on HIVE package visit https://docs.hivedb.dev/.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Bindings](#bindings)
-- [Examples](#examples)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-
-## Usage
-The [`SQL`](./Filter) Datasource is used to read, access, and modify a local database within a template. It uses the same `Properties` as [`Datasource`]. There are currently two accessible tables, FORMS, which stores the forms saved and completed, and POST, which stores ONLY completed forms, and all data about the postmaster including the forms body.
-
-#### Ideals:
- - To manipulate locally stored files, especially offline forms.
-- To dynamically access any form field within the forms.
-
 #### Restrictions: 
  - SQL works mainly on mobile as it saves offline when not able to connect to a network, and will attempt to automatically complete a form when connected if that form has been called to complete().
 - When a form is called to complete() and is offline, the sql widget will continue to try to post in the background until the max attempts defined in POSTMASTER is hit, at which point it will throw an error within the POSTMASTER Global Bindings.
