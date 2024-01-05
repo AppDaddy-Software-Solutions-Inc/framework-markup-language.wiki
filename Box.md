@@ -6,7 +6,7 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 - An unbounded child widget [`ROW`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/ROW) or [`COL`](https://github.com/BrayFlex/AppDaddy-Core-Public/wiki/COLUMN) will force `BOX` to grow in the unbounded direction, even if `expand="false"`.
 - If the `BOX` widget is not given a size constraint it will grow as large as its parent, if not given a width and/or height and `expand="false"`, the widget will shrink to its largest child.
 
-## Attributes :: [Decorated](./Decorated)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
@@ -25,15 +25,15 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 | center          | bool   | false   | Centers childen by default. Same as setting valign="center", halign="center" |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 
-## Properties :: [Decorated](./Decorated)
+## Properties
 | Name            | Type   | Default | Description |
 |-----------------|--------|---------|-------------|
 
-## Events :: [Decorated](./Decorated)
+## Events
 | Name            | Default | Description |
 |-----------------|---------|-------------|
 
-## Methods :: [Decorated](./Decorated)
+## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
