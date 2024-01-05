@@ -2,27 +2,6 @@
 
 The [`SLIDER`](./Slider) creates a user interactable sliding interface for quickly indicating numeric value(s).
 
-#### Table of Contents
-
-- [Overview](#overview)
-    - [Table of Contents](#table-of-contents)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- Use the slider in cases where a user needs to select a numeric amount but a dropdown [`SELECT`](./Select) containing all relevant values would be long/unnecessary. On the other hand if there are too many values within a Slider consider a value [`INPUT`](./Input) instead.  
-
-#### Ideals:
-- Slider is great for smaller ranges and quick adjustments
-- Each value/division between the minimum and maximum should be an acceptable output
-- Sliders should not have a large range without divisions as it will be hard for the user to select the correct value
-
 #### Restrictions:
 - The minimum must be less than the maximum 
 - Sliders can only have even divisions of the full range of values
