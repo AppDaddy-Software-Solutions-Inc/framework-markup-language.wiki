@@ -1,6 +1,6 @@
 ## TD :: [BOX](./Box)
 
-The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` table row. 
+The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` table row. This widget can be dynaically created from a dataset by specifying the field name in the dataset on the [`<TH/>` - Table Header](./Table-Header) widget, or can be made up of a collection of other FML widgets. 
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
