@@ -3,14 +3,10 @@
 ### Overview
 The `MENU` widget displays a responsive full screen tiled menu. 
 
-##### Table of Contents <!-- omit in toc -->
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-  - [Item Attributes](#item-attributes)
-  - [Usage](#usage)
-  - [Ideals:](#ideals)
-  - [Restrictions](#restrictions)
-  - [Examples](#examples)
-  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+### Restrictions
+- `MENU` may only have `ITEM` children.
+- Opening an internal template with the relative url will add it to the [Navigation](./Navigation) stack but a full url will open in your device browser. 
+
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
@@ -29,15 +25,7 @@ The `MENU` widget displays a responsive full screen tiled menu.
 | subtitle        | string |     |
 | icon            | icon   |     |
 
-### Usage
-You can manually create each `MENU`'s `ITEM` child(ren) or you can iterate through a single `ITEM`, binding the values from a [Datasource](./Datasources.) assigned to `MENU`s `data=` attribute.
 
-### Ideals:
-- Use a `MENU` when you want to easily build a dedicated way to navigate to various unrelated sections of the application, often `MENU` is utilized right at the beginning of an application or within a modal that the user opens when they wish to navigate elsewhere.
-
-### Restrictions
-- `MENU` may only have `ITEM` children.
-- Opening an internal template with the relative url will add it to the [Navigation](./Navigation) stack but a full url will open in your device browser. 
 
 ### Examples
 
