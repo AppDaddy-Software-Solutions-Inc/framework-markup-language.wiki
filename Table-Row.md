@@ -32,6 +32,6 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
-- [`<TH/>` - Header](./Table-Header)
-- [`<TD/>` - Data](./Table-Row-Cell)
-- [`<TF/>` - Footer](./Table-Footer)
+- [`<TH/>` - Table Header](./Table-Header)
+- [`<TD/>` - Table Row Data](./Table-Row-Cell)
+- [`<TF/>` - Table Footer](./Table-Footer)
