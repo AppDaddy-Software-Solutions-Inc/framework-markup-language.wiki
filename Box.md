@@ -25,18 +25,6 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 | center          | bool   | false   | Centers childen by default. Same as setting valign="center", halign="center" |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 
-## Properties
-| Name            | Type   | Default | Description |
-|-----------------|--------|---------|-------------|
-
-## Events
-| Name            | Default | Description |
-|-----------------|---------|-------------|
-
-## Methods
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-
 ## Examples
 
 ###### (*a basic box with a elevation*)
