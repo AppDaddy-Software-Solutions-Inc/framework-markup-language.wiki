@@ -1,24 +1,24 @@
-## Name :: [Inherited](./Inherited)
+## Name : [Inherited](./Inherited)
 
 
 #### Restrictions:
 
-## Attributes :: [Inherited](./Inherited)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
 
-## Properties :: [Inherited](./Inherited)
+## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
 |                 |        |         |             |
 
-## Events :: [Inherited](./Inherited)
+## Events
 | Name            | Description |
 |-----------------|-------------|
 |                 |             | 
 
-## Methods :: [Inherited](./Inherited)
+## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 |                 |        |             |
