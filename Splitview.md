@@ -2,24 +2,6 @@
 
 The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically into 2 views. The vertical divider can be moved along the horizontal axis to grow/shrink each view respectively which is particularity useful on large landscape displays. Its immediate children are `VIEW`s which can contain user customizable dashboards, especially combined with [`TREEVIEW`](./Treeview) and [`TABVIEW`](./Tabview) as shown [here](#splitview-containing-a-treeview-and-a-tabview).
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-  - [Splitview showing scrollto() event integration between views](#splitview-showing-scrollto-event-integration-between-views)
-  - [Splitview containing a Treeview and a Tabview](#splitview-containing-a-treeview-and-a-tabview)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-Splitview serves as a powerful layout tool, (given enough horizontal space exists) allows users to adjust the size of and access two views side by side. In the [examples](#examples) below you will see just some of ways to utilize this, the most powerful of which is combining a `TREEVIEW` and a `TABVIEW` as there is a lot of built in convenience to allow them to function and interact together without any special configuration.
-
-#### Ideals:
-- When a user could utilize two related views and they benefit from having control over the size ratio between them.
-
 #### Restrictions:
 - The direct child of a `SPLITVIEW` **must** be a `<VIEW>` that wraps the children.
 - `SPLITVIEW` only supports two `VIEWS`.
