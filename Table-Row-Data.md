@@ -1,9 +1,8 @@
-## Table Cell :: [Box](./Box)
+## TD :: [BOX](./Box)
 
-## Overview  <!-- omit in toc -->
 The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` table row. 
 
-## Attributes :: [Box](./Box) (inherited attributes)
+## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data 	| Datasource| null 	| Datasource that delivers the table data |  |
