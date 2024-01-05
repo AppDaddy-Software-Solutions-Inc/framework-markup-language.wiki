@@ -3,16 +3,8 @@
 ### Overview
 The `LIST` widget displays an ordered column of widgets that is more efficient at building and displaying items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a [Datasource](./Datasources) on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
-##### Table of Contents <!-- omit in toc -->
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-  - [Usage:](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions and Caveats](#restrictions-and-caveats)
-      - [Child(ren):](#children)
-  - [Examples](#examples)
-        - [List](#list)
-        - [Collapsed List](#collapsed-list)
-  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
+#### Restrictions and Caveats 
+- A `LIST` is built solely out of [`ITEM`](./Item) wrapper children. The `ITEM` is simly a [`BOX`](./Box) by another name
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
@@ -24,18 +16,7 @@ The `LIST` widget displays an ordered column of widgets that is more efficient a
 | direction | string | 'vertical' | The direction of the list, 'vertical' or 'horizontal'. | |
 
 
-### Usage:
-List provides a simple way to layout multiple items, collapsed lists will minimize the screen space lists take up on a page and let the user decide what it relevant to them to see while uncollapsed lists will display a full list that loads items as the user scrolls reducing resource usage.
 
-#### Ideals:
-- A `collapsed=false` `LIST` is best used long lists of items as it will dynamically load the items as the user scrolls
-- A `collapsed=true` `LIST` is best for items that are large that you want to take up less space
-
-#### Restrictions and Caveats 
-- A `LIST` is built solely out of [`ITEM`](./Box) wrapper children. The `ITEM` is simly a [`BOX`](./Box) by another name
-
-##### Child(ren):
-- [`ITEM`](./Box)  
 ### Examples
 ###### List
 ```xml
