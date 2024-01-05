@@ -2,6 +2,9 @@
 
 `TRIGGER` is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of CASE. 
 
+#### Restrictions:
+- The `CASE` clauses happen in an ordered sequence.
+
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
@@ -22,16 +25,6 @@
 - [Usage](#usage)
     - [Ideals:](#ideals)
     - [Restrictions:](#restrictions)
-
-## Usage
-- To organize and simplify multiple event strings in elif or if statement chains.
-
-#### Ideals:
-- For handling multiple cases that can result in different groups of events.
-- For handling single cases with many possible outcomes and would be cumbersome as an inline ternary operator evaluation.
-
-#### Restrictions:
-- The `CASE` clauses happen in an ordered sequence.
 
 Example 
 
