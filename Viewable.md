@@ -1,8 +1,8 @@
-## Viewable :: [Widget](./Widget)
+## Viewable : [Widget](./Widget)
 
 `Viewable` is an inherited class and cannot be created directly in markup.
 
-## Attributes :: [Widget](./Widget)
+## Attributes
 | Name            | Type   | Default  | Description | Req      |
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
@@ -26,7 +26,7 @@
 | tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip. See [Tooltip](./Tooltip)|
 | data               | id        |   | The datasource id. When specified, the widget is treated as a "prototype" and for each row retuned in the data set, a corresponding widget is created usng the widget as a template. Used to create multiple children from the prototype child. |
 
-## Properties :: [Widget](./Widget)
+## Properties
 | Name            | Values | Description |
 |-----------------|--------|-------------|
 | visibleArea     | double   | Percent (0-100) of widget that is visible on screen              |
@@ -37,24 +37,14 @@
 | viewX           | double   | The global x coordiate of the rendered widget  |
 | viewY           | double   | The global y coordiate of the rendered widget  |
 
-## Events :: [Widget](./Widget)
+## Events
 | Name            | Description |
 |-----------------|-------------|
 | onscreen        | Fires the event string defined when the widget come on screen | 
 | offscreen       | Fires the event string defined when the widget goes off screen | 
 | onDrag          | When a widget is draggable, the onDrag event string is fired when the widget starts its drag operation | 
 | onDropped       | When a draggable widget is dropped onto a droppable widget, the droppable's onDropped event string is fired. Bindings {drop.} refer to the data element of the dragged widget | 
-| onDrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the ooDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
-
-## Methods :: [Widget](./Widget)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-|                 |        |             |
-
-## Attributes :: [Widget](./Widget)
-| Name    | Type   | Default | Description                                                                   |
-|---------|--------|------------------|-------------------------------------------------------------------------------|
-
+| onDrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the onDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
 
 ### Other Links You May Find Useful:
 - [Event](./Event)
