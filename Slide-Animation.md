@@ -2,26 +2,7 @@
 
 The [`SLIDE`](./Slide-Animation) widget allows a user to animate the effect of a widget and its children "sliding" to a position in the layout.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
 For starting and controlling the animation, see [ANIMATE](./Animate). SLIDE will translate the widget and its children outside of a widgets initial constraints based on its relative initial layout position in a negative or positive direction.
-
-#### Ideals:
-- To animate size of widgets, such as growing a BOX to display more content.
 
 #### Restrictions:
 - SLIDE will not alter the constraints imposed on the children.
