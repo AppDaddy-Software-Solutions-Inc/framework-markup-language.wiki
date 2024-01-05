@@ -2,13 +2,8 @@
 ### Overview
 The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and closed. 
 
-##### Table of Contents <!-- omit in toc -->
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-    - [Usage](#usage)
-      - [Ideals:](#ideals)
-  - [Restrictions](#restrictions)
-  - [Examples](#examples)
-        - [Template](#template)
+### Restrictions
+- Ensure the `MODAL` is a direct child of the template.
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
@@ -27,19 +22,6 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 | y      | int     | n/a     |     |
 | color  | color   | transparent |     | -->
 
-#### Usage
-Generally we discourage using modals, there are some negative UX tropes associated but there are real cases where it is a great option, below in the [example](#examples) we demonstrate where a user may need to agree to a policy before continuing. 
-So weighing the options:
-- Going to a new page to agree is more disruptive especially if the user may have already been interacting with the current page
-- Initially hiding then showing a large policy inline using `visible` or a collapsed list will be confusingly out of place 
-- **Opening a modal overlay before allowing submission so the user knows they will be returned after and everything they are submitting is still visible**
-
-
-##### Ideals:
-- Modals serve as a *call to action* for the user, they shouldn't be used as alerts or informational panels in most cases
-- Avoid interrupting the flow of an app with a modal if the same view inline would work just as well
-### Restrictions
-- Ensure the `MODAL` is a direct child of the template
 
 ### Examples
 ###### Template
