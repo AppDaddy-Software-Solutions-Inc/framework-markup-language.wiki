@@ -2,22 +2,6 @@
 ## Overview
 
 The [`MARKER`](./Marker) widget is an input widget for [`MAP`](./Map) that contains one or multiple [`MAP`](./Map) markers to be displayed. The [`MARKER`](./Markers) data can be passed through a [`Datasource`]() or hard coded directly into the [`MAP`](./Map) template. 
- 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Location Attributes](#location-attributes)
-- [Examples](#examples)
-        - [(*Fig. a*)](#fig-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-
-#### Ideals:
-- [`MARKER`](./Marker)'s tied to a [`Datasource`]() will update in real time.
 
 #### Restrictions:
 - A single [`MARKER`](#marker) must be a direct child of the [`MAP`](./Map) element.
