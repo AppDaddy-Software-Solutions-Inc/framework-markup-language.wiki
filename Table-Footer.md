@@ -1,9 +1,8 @@
-## Table Footer:: [Box](./Box)
+## TF : [Box](./Box)
 
-## Overview  <!-- omit in toc -->
 The [`TF`](./Table-Footer) widget defines the table footer layout (optional).
 
-## Attributes :: [Box](./Box) (inherited attributes)
+## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
