@@ -10,18 +10,6 @@ The `<TH/>` table header widget is used to define the tables header. Table heade
 | editable        | bool      | | All header cells are editable. Note, indivdual header cells may override this |
 | resize          | string    | normal | Defines how fields shared resize space with their adjacent siblings. Possible values are "none", "normal" and "pushpull" |
 
-## Properties :: [Box](./Box)
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-
-## Events :: [Box](./Box)
-| Name            | Description |
-|-----------------|-------------|
-
-## Methods :: [Inherited](./Inherited)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
 - [`<TG/>` - Table Header Group](./Table-Header-Group)
