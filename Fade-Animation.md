@@ -2,27 +2,7 @@
 
 The [`FADE`](./Fade-Animation) widget allows a user to animate opacity transitions in a widget such as a fade in, fade out, and more.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Types](#transition-types)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
 For starting and controlling the animation, see [ANIMATE](./Animate). Fade ticks between the `start` and `end` attributes. The range for opacity is from 0-1, 1 being fully opaque 0 being fully invisible. If 
-
-#### Ideals:
-
 
 #### Restrictions:
 - FADE should always be a double between 0 and 1.
