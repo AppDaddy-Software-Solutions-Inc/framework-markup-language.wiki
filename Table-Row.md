@@ -1,8 +1,8 @@
-## TR :: [Box](./Box)
+## TR : [BOX](./Box)
 
 The [`TR`](./Table-Row) widget defines a row in either the table header or table body.
 
-## Attributes :: [Box](./Box)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | menu            | bool      | | Show the menu button for each header cell. Note, indivdual header cells may override this | |
