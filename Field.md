@@ -2,23 +2,6 @@
 
 The [`FIELD`](./Field) widget creates an empty value container to be added into the FORM during autobuild and autoposting as well as validation and alarming.
 
-#### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-  - [Other Pages You May Find Useful:](#other-pages-you-may-find-useful)
-
-## Usage
-- Allow a value to interact with FORM.
-
-#### Ideals:
-- Set values in a form.
-- Useful in any template with a FORM where FORM behaviors are needed.
-
 #### Restrictions:
 - Outside of a FORM, use [VAR](./Variable).
 
