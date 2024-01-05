@@ -2,7 +2,7 @@
 
 The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` table row. This widget can be dynaically created from a dataset by specifying the field name in the dataset on the [`<TH/>` - Table Header](./Table-Header) widget, or can be made up of a collection of other FML widgets. 
 
-> For tables with a large number of rows or cells within a row, it is far more efficient to build the table using the `field` syntax on `<TH/>` table header cell. Table haeder data cells with complex FML widget bodies require more resources to render and may result in slower, less optimal performance. 
+> For tables with a large number of rows or cells within a row, it is far more efficient to build the table using the `field` syntax on `<TH/>` table header cell. Table header data cells with complex FML widget bodies require more resources to render and may result in slower, less optimal performance. 
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
