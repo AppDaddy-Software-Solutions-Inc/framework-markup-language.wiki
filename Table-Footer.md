@@ -1,4 +1,4 @@
-## TF : [Box](./Box)
+## TF : [BOX](./Box)
 
 The [`TF`](./Table-Footer) widget defines the table footer layout (optional).
 
