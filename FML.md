@@ -41,6 +41,6 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps one or mo
 ## Other Widgets You May Find Useful:
 - [`<HEADER/>`](./Header)
 - [`<FOOTER/>`](./Footer)
-- [`<STACK/>`](./Stack)
+- [`<DRAWER/>`](./Drawer)
 - [`<INCLUDE/>`](./Include)
 
