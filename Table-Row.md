@@ -11,15 +11,11 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 | editable        | bool      | | All header cells are editable. Note, indivdual header cells may override this |
 | resize          | string    | normal | Defines how fields shared resize space with their adjacent siblings. Possible values are "none", "normal" and "pushpull" |
 
-## Properties :: [Box](./Box)
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-
-## Events :: [Box](./Box)
+## Events
 | Name            | Description |
 |-----------------|-------------|
 
-## Methods :: [Inherited](./Inherited)
+## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
