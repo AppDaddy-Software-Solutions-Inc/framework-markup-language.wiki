@@ -2,27 +2,6 @@
 
 The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable value.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- For repeated values within the template, such as a color applied to all buttons.
-- In conjunction with events to create a reactive UI.
-- As a switch to check values coming in from a Datasource. 
-
-#### Ideals:
-- Use as a mutable, bindable piece of data.
-- Use to organize important values at the top of the template
-- Use to locally scope values within widgets such as [`LIST`](./List) Items or [`TABLE`](./Table) Rows
-
 #### Restrictions:
 - It is important to be cautious of the navigation stack as VARs are disposed with their template framework and hold values if the page is still open even if behind the current navigation.
 
