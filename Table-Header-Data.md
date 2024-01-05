@@ -11,7 +11,7 @@ The `<TD/>` defines a single column header cell. Simple `<TD/>` header cells spe
 | title           | string      | | For simple cells, this becomes the label displayed in the cell. |
 | field           | string      | | The field property is the name of the field in the tables `data` set. It is used both in dynamic and simple tables. |
 | type            | string      | | The type field is used to specify the fields data type. It is used primarily for sorting and editing purposes. |
-| filter          | bool        | | The type field is used to specify the fields data type. It is used primarily for sorting and editing purposes. |
+| filter          | bool        | | Show the filter input for this header cell. This can also be specified in the parent [`<TH/>`](./Table-Header) table header or [`<TABLE/>`](./Box) table widgets | |
 
 ## Properties :: [Box](./Box)
 | Name            | Values | Default | Description |
