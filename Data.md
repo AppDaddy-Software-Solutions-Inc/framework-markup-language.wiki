@@ -2,24 +2,7 @@
 ## Overview
 The `DATA` datasource widget can be used standalone to store static data. It can also be linked to another datasource element directly by specifying the source datasource by is `id` in its `value` attribute or indirectly by nested it inside of another datasource. When its parent's data (if specified) changes, that data is fed to the `DATA` datasource automatically and transformed and aggregated accordingly.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-- [Attributes](#attributes)
-- [Events](#events)
-- [Properties](#properties)
-- [Examples](#examples)
-  - [Example #1](#example-1)
-  - [Example #2](#example-2)
-## Usage
 The `DATA` datasource widget is used to extract a set or subset of data from its parent datasource and transform that data through the use of the [`TRANSFORM`](./TRANSFORM) widget. Data can also be aggregated based on the `type` attribute.
-
-#### Ideals:
- - to further manipulate data.
- - To access data from widgets such as `SELECT` and pass it to data iterable widgets such as `LIST`
- - To create a subset of another datasource with transforms, avoiding additional network calls.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
