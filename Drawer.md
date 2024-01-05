@@ -2,24 +2,6 @@
 
 The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which do not take up screen space when closed.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-Drawer allows for more widget real-estate without leaving, permanently obstructing or growing the templates visible area. This can be really powerful for storing widgets that may not relate directly to the main content but need a way to be accessed easily. 
-
-#### Ideals:
-- In most cases a template should only have a single drawer, however we don't impose this. 
-- Because drawers are used sparingly and are not always displayed, important information should not be stored within them and try to keep the content(s) similar when using in multiple templates.
-- Drawer is really useful for when a page is designed to be full screen but to adjust settings the user would have to scroll or open a `MODAL` - `DRAWER` provides a compelling use-case as the user maintains the main page focus and can slide the drawer open and adjust the settings without page interruption/screen clutter.
-
 #### Restrictions:
 - Only 1 drawer can be in the open position at a time
 - `DRAWER` must be a direct child of the `TEMPLATE`
