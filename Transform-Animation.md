@@ -2,27 +2,7 @@
 
 The [`TRANSFORM`](./Transform-Animation) widget allows a user to animate a pseudo-3d transformation of a widget and its children, including skewing, xy axis rotation, and xyz translation effects.
 
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
 For skewing and animating 3d transformations of a widget and its children. If no skew or xy axis rotation is desired (no '3d' effects), use the [ROTATE](./Rotate-Animation) animation. If a simple flip effect is desired, try the [FLIP](./Flip-Animation) animation.
-
-#### Ideals:
-- To create more complex 3d animations such as a rotating cube.
 
 #### Restrictions:
 - TRANSFORM requires more granular settings than a simple ROTATE. If 3 dimensions are not required.
