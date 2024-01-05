@@ -1,4 +1,4 @@
-## BOX -> [Decorated](./Decorated)
+## BOX : [Decorated](./Decorated)
 
 The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its own. By default, the  [`<BOX/>`](./Box) has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
