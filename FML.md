@@ -17,7 +17,7 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps one or mo
 | version | string  |   | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
 | rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
-| orientation | string  |  | Applies to mobile devices only. Values are "landscape", "potrait", or "all". | |
+| orientation | string  |  | Applies to mobile devices only. Values are "landscape", "portrait", or "all". | |
 
 ## Properties
 | Name            | Type   | Description |
