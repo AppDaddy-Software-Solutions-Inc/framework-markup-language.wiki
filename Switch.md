@@ -1,21 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`SWITCH`](./Switch) is a really simple animated switch button that holds a true/false value.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Widget Attributes](#widget-attributes)
-- [Example](#example)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-The [`SWITCH`](./Switch) displays an on/off(default) state graphical switch.
-
-#### Ideals:
- - Use in scenarios were a user has the option enable/disable something, not for more ambiguous things, sometimes can be used for yes/no questions but often the graphical switch is more natural as a state setting rather than as an answer to a question.  
- - Make sure the `SWITCH` is placed close, ideally to the right of what it controls
-
 #### Restrictions: 
 - Do not use a `SWITCH` where by default the value should be null
 - `SWITCH` can only have a true/false state
