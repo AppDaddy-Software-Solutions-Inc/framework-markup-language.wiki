@@ -2,34 +2,9 @@
 
 [`ALARM`](./Alarm) is used in [`FORM`](./Form) to monitor user input and enable validation and/or feedback in real-time. For simple or individual cases, the `error` and `errortext` attributes can be used on the FormField.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-      - [Children:](#children)
-- [Widget Parameters](#widget-parameters)
-- [Examples](#examples)
-        - [Form with 3 fields checking the length of an input and for unique selections](#form-with-3-fields-checking-the-length-of-an-input-and-for-unique-selections)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-   
-## Usage
-Alarms are great for guiding user input within and including the [`FORM`](./Form). You can indicate to a user when an invalid/notable value has been entered and the user can take action based on that feedback. It can also be used to add a pre-emptive level of validity to forms on the client side.
-
-#### Ideals:
-Alarms are used to indicate incorrect values within a FormField. Any field can have multiple alarms, but will only display one error text from the first ALARM in order of declaration. 
-
 #### Restrictions: 
 Alarms (within a parent) and the parent itself must have unique ids
-Alarms can be a child of the following widgets:
-- [Checkbox](./Checkbox)
-- [Datepicker](./Datepicker)
-- [Input](./Input)
-- [Radio](./Radio)
-- [Scribble](./Scribble)
-- [Select](./Select)
-- [Slider](./Slider)
-- [Switch](./Switch)
+Alarms can be a child of any Form Field widget.
 
 ##### Children:
 n/a
