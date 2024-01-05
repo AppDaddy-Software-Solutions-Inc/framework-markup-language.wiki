@@ -3,24 +3,6 @@
 
 The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can display [`MARKER`](./Marker)'s as well as one or more map [`LAYER`](./Layer)'s.
 
-#### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-
-## Usage
-
-#### Ideals:
-- [`MAP`](./Map) requires at least one [`LAYER`](./Layer) in order to display. The example below shows a layer from openstreets whichis an open source map tile provider as well as a satellite layer from mapbox which requires an API subscription.
-- [`MAP`](./Map) can update [`MARKER`](./Marker)'s in real time via [`Datasource`]().
-
 #### Restrictions:
 - [`MAP`](./Map) will reload [`MARKER`](./Marker)'s when data droven markers change. 
 
