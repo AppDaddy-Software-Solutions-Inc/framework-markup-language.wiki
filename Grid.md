@@ -1,22 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.  
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-    - [Parent:](#parent)
-    - [Children:](#children)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Widget (`ITEM`) Attributes](#widget-item-attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. a*)](#img-a)
-        - [(*img. b*)](#img-b)
-        - [(*img. c*)](#img-c)
-  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
 ## Usage
 The [`GRID`](./Grid) is the best layout widget to display a lot of widgets in varying/changing screen sizes. It can take in a Datasource and replicate the child `ITEM` for each data row the broker returns. `GRID` will automatically create more vertical space with a scroller if the combined height of the items is larger than the available height.
 
