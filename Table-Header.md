@@ -9,6 +9,7 @@ The `<TH/>` table header widget is used to define the tables header. Table heade
 | resizeable      | bool      | | All header cells are resizeable. Note, indivdual header cells may override this |
 | editable        | bool      | | All header cells are editable. Note, indivdual header cells may override this |
 | resize          | string    | normal | Defines how fields shared resize space with their adjacent siblings. Possible values are "none", "normal" and "pushpull" |
+| filter          | bool      | | Show column filter inputs for each header cell. Note, indivdual header cells may override this | |
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
