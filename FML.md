@@ -1,8 +1,7 @@
-## FML :: [Box](./Box)
+## FML :: [BOX](./Box)
 
 The [`<FML/>`](./Template) template is the outermost widget that wraps one or more child widgets. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default. 
 
-#### Ideals:
 - Recommended to use the `title` and `version` attributes even though they are not mandatory.
 
 #### Restrictions:
@@ -10,7 +9,7 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps one or mo
 - The [`<FML/>`](./Template) widget is not inserted when using [`INCLUDE`](./Include) and will place the children it wraps where the [`INCLUDE`](./Include) is called, but it is still required in every FML template file.
 - [`<FML/>`](./Template) may only be the outer layer, and has direct children like [`<HEADER/>`](./Header), [`<FOOTER/>`](./Footer) and [`<DRAWER/>`](./Drawer).
 
-## Attributes :: [Box](./Box)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout | string  | stack  | Default layout. Overrides `<BOX\>` default of column. | |
@@ -20,20 +19,16 @@ The [`<FML/>`](./Template) template is the outermost widget that wraps one or mo
 | rights | int  | n/a  | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
 | orientation | string  |  | Applies to mobile devices only. Values are "landscape", "potrait", or "all". | |
 
-## Properties :: [Box](./Box)
+## Properties
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | index           | int    | The position of the page in the stack where zero denotes the top of stack (tos) (active page), 1 is the page below, 2 ... | 
 
-## Events :: [Box](./Box)
+## Events
 | Name            | Description |
 |-----------------|-------------|
 | onstart | Triggers the event string when the template is first opened |
 | onreturn | Triggers the event string when the template is returned back to |
-
-## Methods :: [Box](./Box)
-| Name            | Description |
-|-----------------|-------------|
 
 ## Examples
 
