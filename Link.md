@@ -2,24 +2,6 @@
 
 The [`LINK`](./Link) widget creates a clickable wrapper around a widget. 
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- To make a widget interactable without the graphical overhead that comes with using a `<BUTTON>`
-- Application linking to a outside software for phoning / text(sms) messaging / emailing / facetime 
-- To perform an event on less common user haptic feedback such as `doubletap`/`longpress`
-
-#### Ideals:
-- Before using a link ensure a `<BUTTON>` would not suffice for your use-case for uniformity.
-
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
 
