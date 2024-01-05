@@ -2,28 +2,7 @@
 
 The [`TWEEN`](./Tween-Animation) widget allows a user to create a bindable value or color based on an animation and its curve. Binding to the value of the TWEEN will yield its current result, and allows for animation of individual values and colors.
 
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Types](#transition-types)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
 For starting and controlling the animation, see [ANIMATE](./Animate). TWEEN will step between two values or colors based on the type. This will be synced to the animation duration, curve, and other attributes. 
-
-#### Ideals:
-- To color of widgets, or dynamically alter the value of widgets over time, such as SLIDER.
 
 #### Restrictions:
 - TWEEN of type color will take any color value including hex and named colors.
