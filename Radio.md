@@ -2,23 +2,6 @@
 
 The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets with an interactive radio selector. Only one radio `OPTION` can be selected for the `RADIO`.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: FormField (inherited attributes)](#attributes--formfield-inherited-attributes)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-A [`RADIO`](./Radio) is for when a user input requires a single selection from a number of options.
-
-#### Ideals:
-- Present the question posed to the user above the `RADIO` widget so it follows the standard Q&A order
-- In most cases `RADIO` `OPTION`s should be in a vertical column which is the default `layout`  
-
 #### Restrictions:
 - For multiple selections use the [`SELECT`](./Select) widget.
 - A user can only select one `OPTION` within the `RADIO` at a time.
