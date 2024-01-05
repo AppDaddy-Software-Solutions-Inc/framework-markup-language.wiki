@@ -1,6 +1,6 @@
 ## TR : [BOX](./Box)
 
-The [`TR`](./Table-Row) widget defines a row in either the table header or table body. Each row has its own unqiue [`SCOPE`](./Scope) to allow fields within a row to access adjacent cells without naming conflicts.
+The [`TR`](./Table-Row) widget defines a row in either the table header or table body. Each row has its own unqiue [`SCOPE`](./Databinding-Basics) to allow fields within a row to access adjacent cells without naming conflicts.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
