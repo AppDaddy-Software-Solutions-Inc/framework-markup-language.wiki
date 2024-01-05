@@ -1,4 +1,4 @@
-## `<TABLE/>` :: [`<BOX/>`](./Box)
+## TABLE : [BOX](./Box)
 
 ## Overview  <!-- omit in toc -->
 The [`<TABLE/>`](./Table) widget is a datatable that sections data in cells contained by rows and sortable columns. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
@@ -11,7 +11,7 @@ The [`<TABLE/>`](./Table) gives a functional way to show, compare and sort large
 
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
-## Attributes :: [Box](./Box)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | data 	          | Datasource| | Name of the datasource for building the table |  |
@@ -24,18 +24,6 @@ The [`<TABLE/>`](./Table) gives a functional way to show, compare and sort large
 | showBusy        | bool      | true | Show the busy indicator by default while the table is building or the asscoaited datasource is retrieving data |
 | textSize        | int       | true | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML markup widgets ignore this value |
 | textColor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies for simple grid cells widfth defined `field=""` attributes. Grid cells defined using custom FML markup widgets ignore this value |
-
-## Properties :: [Box](./Box)
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-
-## Events :: [Box](./Box)
-| Name            | Description |
-|-----------------|-------------|
-
-## Methods :: [Inherited](./Inherited)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
 
 ## Examples
 
