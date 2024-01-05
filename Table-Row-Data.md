@@ -6,11 +6,11 @@ The [`TD`](./Table-Row-Cell) widget defines a single cell within the `<TR/>` tab
 ## Attributes :: [Box](./Box) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
+| data 	| Datasource| null 	| Datasource that delivers the table data |  |
 | pagesize 		| int 		| Total row count | Rows to show per page on a paged table | |
 | paged 		| bool 		| true 	| Create the table as paged or not | |
-| width 		| int 		| null 	| Width of table | ✔ |
-| height 		| int 		| null 	| Height of table | ✔ |
+| width 		| int 		| null 	| Width of table |   |
+| height 		| int 		| null 	| Height of table |  |
 | color 		| Color 	| Theme | Background color of table  | |
 | bordercolor 	| Color 	| Theme | Color of table borders | |
 | selectedcolor | Color 	| Theme | Color of selected row(s) | |
