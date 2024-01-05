@@ -28,5 +28,4 @@ The `<TD/>` defines a single column header cell. Simple `<TD/>` header cells spe
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
-- [`<TG/>` - Cell Group](./Table-Header-Group)
-- [`<TD/>` - Cell](./Table-Header-Cell)
+- [`<TH/>` - Table Header](./Table-Header)
