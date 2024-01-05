@@ -2,27 +2,6 @@
 
 The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a loading spinner. [`BUSY`](./Busy) is a purely a visual widget designed to prevent a user from interacting with the underlying page and/or notify a user that an action is in progress. [`BUSY`](./Busy) can take children and will put them in a [`STACK`](./Stack)
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes (if part of a parent `FORM`)](#attributes-if-part-of-a-parent-form)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-        - [(*fig. b*)](#fig-b)
-        - [(*img. b*)](#img-b)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-[`BUSY`](./Busy) is best used to notify a user that an action is happening.
-
-#### Ideals:
-- Setting the `visible` attribute tied to an event attribute such as `onclick`, `onstart`, `onsuccess` or `onfail`.
-- Using busy as the topmost element of a [`STACK`](./Stack) to block a user from inputting more events until the process is complete.
-
 #### Restrictions:
 - [`BUSY`](./Busy) will block interaction with its underlying siblings if in a stack, and therefore must always be set correctly.
 - [`BUSY`](./Busy) will expand to fill its parent.
