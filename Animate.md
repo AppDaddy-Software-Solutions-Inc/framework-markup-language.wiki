@@ -1,51 +1,8 @@
 ## Overview
 
-The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [`SLIDE`](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When [`ANIMATE`](./Animate) is used, when supplied children such as [SLIDE](./Slide) and [`FLIP`](./Flip), they are compounded to act synchronously together on the animate() call.
+The [`ANIMATE`](./Animate) widget allows a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [`SLIDE`](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When [`ANIMATE`](./Animate) is used, when supplied children such as [SLIDE](./Slide) and [`FLIP`](./Flip), they are compounded to act synchronously together on the animate() call. Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
 
-> *Currently FML has transition based animations
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-- [Children](#children)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
-Animations are triggered by [`Events`](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
-
-## Children
 Animation children such as [`FADE`](./Fade), [`SLIDE`](./Slide) and [`TWEEN`](./Tween) can be supplied as the individual animation, or given as children to the [`ANIMATE`](./Animate) widget to sync them together.
-
-```xml
-<BUTTON id="scalebtn" enabled="{toggleenabled}" onclick="scalebtn.animate();" type="outlined" radius="72" color="purple">
-     <!--Animations are given in order, SCALE will happen when no animationid is supplied-->
-     <!--Single animations can be given as children to viewable widgets and will act individually-->
-     <SCALE from="1" to="0.85" curve="elasticInOut" oncomplete="a2.animate()" ondismiss="a2.animate()"/>
-
-     <!--Multiple animations can be given as children to ANIMATE and will act in unison-->
-     <ANIMATE id="a2" curve="linear" duration="500" oncomplete="this.animate()">
-          <!--SLIDE and ROTATE will happen together with the call of a2-->
-          <SLIDE to="0.2,0" from="0,0"/>
-          <ROTATE from="0.5" to="0"/>
-     </ANIMATE>
-     <BOX height="72" width="42" center="true">
-          <ICON icon="animation" color="purple" size="36"/>
-     </BOX>
-</BUTTON>
-```
-
-#### Ideals:
-- To sync multiple Animations to the same `animate()` call. Animations when running simultaneously should always be part of an `ANIMATE` widget to preserve overhead, rather than using events and timers to trigger them in order.
 
 #### Restrictions:
 - [`ANIMATE`](./Animate) should be used when there are multiple animation or transition children acting in unison on a widget. For example [`FADE`](./Fade) and [`SIZE`](./Size).
