@@ -2,27 +2,7 @@
 
 The [`ROTATE`](./Rotate-Animation) widget allows a user to animate a widgets rotation in the X and Y dimensions. 
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-  - [Transition Types](#transition-types)
-  - [Transition Curves](#transition-curves)
-- [Examples](#examples)
-  - [Other Widget(s) You May Find Useful:](#other-widgets-you-may-find-useful)
-
-<!-- ## Demo
-[🔗 Animation Demo](https://fml.dev/#/assets/templates/examples/animation-example1.xml) -->
-
-## Usage
 For starting and controlling the animation, see [ANIMATE](./Animate). Rotate will spin the widget 360 degrees clockwise if positive and counterclockwise if negative for every value of 1 supplied.
-
-#### Ideals:
-- To flip a decorated widget and create two faces such as a box. 
 
 #### Restrictions:
 -If multiple animations are desired to happen in sync or from the same animate() call, use [ANIMATE](./Animate) to chain multiple children together.
