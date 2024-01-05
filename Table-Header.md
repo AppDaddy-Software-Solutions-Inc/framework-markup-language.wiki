@@ -24,9 +24,9 @@ The `<TH/>` table header widget is used to define the tables header. Table heade
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
-- [`<TG/>` - Cell Group](./Table-Header-Group)
-- [`<TD/>` - Cell](./Table-Header-Cell)
-- [`<TR/>` - Row](./Table-Row)
-- [`<TF/>` - Footer](./Table-Footer)
+- [`<TG/>` - Table Header Group](./Table-Header-Group)
+- [`<TD/>` - Table Header Data](./Table-Header-Cell)
+- [`<TR/>` - Table Row](./Table-Row)
+- [`<TF/>` - Table Footer](./Table-Footer)
 
 
