@@ -1,31 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`CALC`](./Calc) is a child of [Datasources](./Datasources) that runs a calculation on all rows of the data, such as totals, sums, max, and adds the specified target field to each row.
-
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
-- [Operation List](#operation-list)
-				- [eval operation note](#eval-operation-note)
-- [Examples](#examples)
-				- [(*fig. 1*)](#fig-1)
-				- [(*fig. 2*)](#fig-2)
-				- [(*fig. 3*)](#fig-3)
-				- [(*fig. 4*)](#fig-4)
-				- [(*fig. 5*)](#fig-5)
-				- [(*fig. 6*)](#fig-6)
-				- [(*fig. 7*)](#fig-7)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-## Usage
-The [`CALC`](./Calc)provides immense functionality on numeric data from the [Datasources](./Datasources) by running a calculation on the data set and then adding it to each data row returned.
-
-#### Ideals:
- - Use the `precision` attribute on final calculations / visible values where appropriate
- - For calculations involving order of operations it is best practice to include brackets ( ) regardless of necessity.
+The [`CALC`](./Calc) is a child of [Datasources](./Datasources) that runs a calculation on all rows of the data, such as totals, sums, max, and adds the specified target field to each row. The [`CALC`](./Calc)provides immense functionality on numeric data from the [Datasources](./Datasources) by running a calculation on the data set and then adding it to each data row returned.
 
 #### Restrictions: 
 > Like with all operational children of `Datasource`, they execute in order so you need to be aware that if you execute an operation on a data field created by a `CALC`, that it is in fact already created above. See [fig. 7](#fig-7) for a working example of this.
