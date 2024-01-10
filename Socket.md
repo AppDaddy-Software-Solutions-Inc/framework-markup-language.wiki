@@ -1,29 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`SOCKET`](./Socket) opens a websocket between the application and an API that can both send and receive calls continuously.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes :: datasource](#attributes--datasource)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Methods :: datasource](#methods--datasource)
-- [Events :: datasource](#events--datasource)
-- [Headers](#headers)
-				- [Example #1](#example-1)
-- [Examples](#examples)
-			- [Example #1 (Sending and Receiving Messages)](#example-1-sending-and-receiving-messages)
-			- [Example #2 (Uploading a file with progress)](#example-2-uploading-a-file-with-progress)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-
-## Usage
-The [`SOCKET`](./Socket) datasource is used to open a websocket within the application. [`SOCKET`](./Socket) opens a two-way interactive communication session between the user's browser and a server without the need to poll the server for a response.
-
-#### Ideals:
- - [`SOCKET`](./Socket) can be used to open a two-way interactive communication session between the user's browser and a server, such as transferring a large file and receiving the percentage uploaded.
-
 #### Restrictions: 
  - A [`SOCKET`](./Socket) should only be used when interactive communication is needed between the server and client. For fewer calls or pollable options, try [`GET`](./Get) and [`POST`](./Post) datasources.
 
