@@ -2,30 +2,6 @@
 
 The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `eval` statement and a return of data, or execution of other nested events. Eval is denoted by beginning an attribute string with `=`. `Eval` can use conditional operator statements within it, as well as simple checks to return true false and calculations. `Eval` has its own set of internal events that can be used to further assist operations. All event based attributes such as `onclick` are inherently Evals, so an = is not required.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Operators](#operators)
-- [Functions](#functions)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-				- [(*fig. c*)](#fig-c)
-				- [(*fig. d*)](#fig-d)
-				- [(*fig. e*)](#fig-e)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- To evaluate an expression.
-- To create a function.
-- To return data.
-
-#### Ideals:
-- Multiple ternary operators in eval can be nested to provide if else expressions.
-
 #### Restrictions:
 - `eval` will autotype all data being passed through it via a binding. Non-bound Strings should be denoted with `''`
 - An event should only be returned to an attribute that accepts an event such as onclick.
