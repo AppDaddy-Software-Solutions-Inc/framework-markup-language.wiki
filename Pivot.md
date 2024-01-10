@@ -1,24 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`PIVOT`](./Pivot) is a child of [Datasources](./Datasources), it is useful for manipulating the data to a more singular / understandable format that focuses on 2 fields that share a data point you pivot around.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*img. a*)](#img-a)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-## Usage
-[`PIVOT`](./Pivot) is useful for rotating data from a [Datasources](./Datasources) such that 
-
-#### Ideals:
- - Use `PIVOT` if you have a very broad dataset or one that can't clearly output the correlations of data points you want to display. 
-
 #### Restrictions: 
 > Currently the {total}, {count}, {average}, {min} and {max} can only be bound to the first column so referencing the column will give you the sum by default.
 
