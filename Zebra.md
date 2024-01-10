@@ -1,22 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`ZEBRA`](./Zebra) Datasource is a custom Data Widget that returns barcode data from a Zebra device's laser barcode scanner. Data read by the [`ZEBRA`](./Zebra) widget can be bound to.
 
-#### Table of Contents <!-- omit in toc --> 
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Properties](#properties)
-- [Examples](#examples)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-## Usage
-The [`ZEBRA`](./Zebra) is used to read and display barcode data on a Zebra branded device with a laser barcode scanner.
-
-#### Ideals:
- - [`ZEBRA`](./Zebra) can read any barcode tags using the Zebra Device scanner.
- - [`ZEBRA`](./Zebra) is much quicker than image recognition if equipped.
- - [`ZEBRA`](./Zebra) is easier to launch for the user if equipped.
-
 #### Restrictions: 
 
   - If the device is not a Zebra scanner, or not equipped with the laser, [`CAMERA`](./Camera) can be used with a [`DETECTOR`](./Camera).
