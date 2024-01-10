@@ -1,29 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`SSE`](./SSE) opens a connection between the application and an API that receives server side events notifications asynchronously.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-- [Attributes](#attributes)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Properties](#properties)
-- [Headers](#headers)
-				- [Example #1](#example-1)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-
-## Usage
-The [`SSE`](./SSE) datasource is used to accept server-sent events within the application. [`SSE`](./SSE) opens a one way communication session from the server to the client(s) (users) without the need to poll the server, essentially becoming a listener.
-
-#### Ideals:
- - [`SSE`](./SSE) should be used to open mono-directional channel between the client browser and a server to receive broadcast events.
-
 #### Restrictions: 
  - A [`SSE`](./SSE) is intended for one way communication, if you need bi-directional consider a [`WebSocket`](./SOCKET) or a HTTP method for sending from client to server such as [`GET`](./Get) / [`POST`](./Post) datasources.
 
