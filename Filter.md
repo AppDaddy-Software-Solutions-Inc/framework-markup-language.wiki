@@ -1,28 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`FILTER`](./Filter) is a child of [Datasources](./Datasources) that filters the data returned by removing rows that do not match the `filter` attribute specifications.
-
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-
-## Usage
-The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datasources) that is not relevant or would be a hinderance to the widget you are supplying the data to.
-
-#### Ideals:
- - `FILTER`s should be used only if you can not modify the `Datasource` data structure/source, ex: 
- getting data from an API, if you have backend access it is more efficient to modify the API for your call in most cases or if you can reduce the data coming back with a parameterized query string, that is always the best practice.
-
- - `FILTER` is useful for limiting external `Datasource` calls, ex: 
- An API returns a large set of data back. All of it is needed for a function of the page but one of the functions only needs a subset of that data. Rather than making another large API call instead create a `Datasource` from the former and filter out the data needed for this function. 
+The [`FILTER`](./Filter) is a child of [Datasources](./Datasources) that filters the data returned by removing rows that do not match the `filter` attribute specifications. The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datasources) that is not relevant or would be a hinderance to the widget you are supplying the data to.
 
 #### Restrictions: 
 > The filter can only filter fields in the data using boolean eval expressions with comparison operators
