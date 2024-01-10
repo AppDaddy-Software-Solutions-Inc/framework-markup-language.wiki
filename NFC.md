@@ -1,30 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`NFC`](./NFC) Datasource is a custom Data Widget that returns nfc data from the device hardware that can be read or written to. Data read by the [`NFC`](./NFC) widget can be bound to, including serialized url attributes.
 
-#### Table of Contents <!-- omit in toc --> 
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Data Point](#data-point)
-- [Attributes (Data Specific)](#attributes-data-specific)
-- [Methods (Data Specific)](#methods-data-specific)
-- [Events](#events)
-- [Examples](#examples)
-    - [Example #1 (NFC tag body encoded as json)](#example-1-nfc-tag-body-encoded-as-json)
-    - [Example #2 (NFC tag body encoded as a url query string)](#example-2-nfc-tag-body-encoded-as-a-url-query-string)
-    - [Example #3 (NFC tag body is a simple string)](#example-3-nfc-tag-body-is-a-simple-string)
-  - [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-
-## Usage
-The [`NFC`](./NFC) is used to read, write and display NFC tag data on an NFC capable device.
-
-#### Ideals:
- - [`NFC`](./NFC) can both read and write to tags using the `method` attribute.
- - [`NFC`](./NFC) can be bound to an embedded uri value in the tag data. 
- - NFC readers are currently only available in mobile devices that support them. 
-
 #### Restrictions: 
 
  - NFC can only be enabled on devices with an NFC reader. 
