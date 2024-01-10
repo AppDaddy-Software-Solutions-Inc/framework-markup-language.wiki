@@ -1,11 +1,5 @@
 ## Overview  <!-- omit in toc -->
-The [`GRAYSCALE`](./Grayscale) transform is used to transform an Image [Datasource](./Datasources). 
-
-## Usage
-The [`GRAYSCALE`](./Grayscale) transform converts a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field to gray scale.
-
-#### Ideals:
-- To allow the user to convert an image to gray scale.
+The [`GRAYSCALE`](./Grayscale) transform is used to transform an Image [Datasource](./Datasources). The [`GRAYSCALE`](./Grayscale) transform converts a [`CAMERA`](./Camera), [`FILEPICKER`](./FilePicker) or Data Uri image field to gray scale.
 
 #### Restrictions: 
 
