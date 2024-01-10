@@ -1,25 +1,6 @@
 ## Overview  <!-- omit in toc -->
 The [`SUBQUERY`](./Subquery) is a child of [Datasources](./Datasources) that takes a Datasource as a child, and preforms that data query on each row inserting the record into the target.
 
-#### Table of Contents <!-- omit in toc -->
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-		- [Parent:](#parent)
-		- [Children:](#children)
-- [Widget Attributes](#widget-attributes)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-				- [(*fig. b*)](#fig-b)
-	- [Other Widgets You May Find Useful](#other-widgets-you-may-find-useful)
-
-
-## Usage
-The [`SUBQUERY`](./Subquery) is useful for combining data that requires subqueries when backend access or design is unavailable.
-
-#### Ideals:
- - `SUBQUERY` should be used only if you need to preform an addition on every row returned.
-
 #### Restrictions: 
 > SUBQUERY, like all data transforms, is very hardware intensive and therefore must be used sparingly. If the ability to preform an operation on the backend is available, that should be the first option.
 > SUBQUERY, will add the speed for each call to the time to return for the parent datasource, and therefore will make it slower by a multiple of each row vs time to complete of the child queries.
