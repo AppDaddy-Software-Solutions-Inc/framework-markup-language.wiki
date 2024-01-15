@@ -10,7 +10,7 @@
 - [Global Bindings](./Global-Bindings)
 - [Events](./Event)
 - [Evaluations](./Eval)
-- [Template Themes](./Theme)
+- [Themes](./Theme)
 - [Icons](https://api.flutter.dev/flutter/material/Icons-class.html)
 - [Colors](./Colors)
 
