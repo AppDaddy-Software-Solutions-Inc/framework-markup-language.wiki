@@ -7,7 +7,6 @@
 
 ### Scripting & Syntax
 - [Data Binding](./Data-Binding)
-- [Global Bindings](./Global-Bindings)
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
