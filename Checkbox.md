@@ -11,7 +11,7 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| data            | string  |        | The datasource id for buidling options dynamically from data. See [Datasources](./Datasources). |
+| data            | string  |        | The datasource id for building options dynamically from data. See [Datasources](./Datasources). |
 | value           | List    |        | A single or comma seperated list of values |
 | width           | int / % | null   | The width of the widgets text field. |
 | layout          | string  | column | Ceckbox optio layout. "row" or "column" (default)| |
