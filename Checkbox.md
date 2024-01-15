@@ -17,6 +17,13 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
 | onchange | string | n/a | declares events to be called on change | |
 | layout | string | column | Orientation to layout the options, recommended not to use 'row' | |
 
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+| check           | checks all options in the checkbox control |
+| uncheck         | unchecks all options in the checkbox control |
+| toggle          | toggles check <-> unchecked |
+
 ## Examples
 
 ![Checkbox](https://fml.dev/images/docs/checkbox.png)
