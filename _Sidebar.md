@@ -6,7 +6,7 @@
 # ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
 
 ### Scripting & Syntax
-- [Data Binding](./Databinding)
+- [Data Binding](./Data-Binding)
 - [Global Bindings](./Global-Bindings)
 - [Events](./Event)
 - [Evaluations](./Eval)
