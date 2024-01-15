@@ -11,11 +11,15 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| data        | string   | null   | The Datasource id tied to the widgets data-bindings. See [Datasources](./Datasources). |
-| value        | List   | []   | Hold the current options selected list of the checkbox, can not be preset  |
-| width        | int / %   | null   | The width of the widgets text field. |
-| onchange | string | n/a | declares events to be called on change | |
-| layout | string | column | Orientation to layout the options, recommended not to use 'row' | |
+| data            | string  |        | The datasource id for buidling options dynamically from data. See [Datasources](./Datasources). |
+| value           | List    |        | A single or comma seperated list of values |
+| width           | int / % | null   | The width of the widgets text field. |
+| layout          | string  | column | Ceckbox optio layout. "row" or "column" (default)| |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onchange        | fires the semi-colon seperated list of events |
 
 ## Methods
 | Name            | Description |
