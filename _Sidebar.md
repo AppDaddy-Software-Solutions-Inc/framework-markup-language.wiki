@@ -9,7 +9,7 @@
 - [DATA BINDING](./Data-Binding)
 - [DATA SOURCES](./DataSources)
 - [EVENTS](./Event)
-- [EVAL](./Eval)
+- [EVALUATORS](./Eval)
 - [THEMES](./Theme)
 - [ICONS](https://api.flutter.dev/flutter/material/Icons-class.html)
 - [COLORS](./Colors)
