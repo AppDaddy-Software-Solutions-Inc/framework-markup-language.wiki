@@ -6,12 +6,12 @@
 # ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
 
 ### Scripting & Syntax
-- [Data Binding](./Data-Binding)
-- [Events](./Event)
-- [Evaluations](./Eval)
-- [Themes](./Theme)
-- [Icons](https://api.flutter.dev/flutter/material/Icons-class.html)
-- [Colors](./Colors)
+- [DATA BINDING](./Data-Binding)
+- [EVENTS](./Event)
+- [EVAL](./Eval)
+- [THEMES](./Theme)
+- [ICONS](https://api.flutter.dev/flutter/material/Icons-class.html)
+- [COLORS](./Colors)
 
 ### The Main Template Page
 - **[FML](./Fml)**
