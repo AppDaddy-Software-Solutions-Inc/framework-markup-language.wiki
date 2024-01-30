@@ -35,7 +35,7 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ###### (*fig. a*)
 [Datasource Driven Grid](#img-a)
 ```xml
-<GRID Datasource="DB1" scrollshadows="true">
+<GRID data="DB1" scrollshadows="true">
 	<ITEM width="200">
 		<COLUMN>
 			<ROW halign="spacebetween"><BOX><TEXT style="caption" label="{k}"/></BOX><ICON size="22" color="red" icon="flag" /></ROW>
