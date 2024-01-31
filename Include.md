@@ -18,7 +18,7 @@ The [`<INCLUDE/>`](./Include) widget takes an external xml file and inserts it i
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id              | string | null   | The id of the widget used for databinding. It is inherited from the base ['WIDGET']||
-| url | bool   | true   | The visibility of the widget.||
+| url | string | true   | The visibility of the widget.||
 | exclude | bool   | false | If the widget is excluded. Is not mutable once the template is loaded.||
 
 ## Examples
