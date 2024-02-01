@@ -24,7 +24,7 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 
   <BOX center="true">
     <BOX width="50%" height="50%">
-      <VIDEO id="video1" url="{url}" controls="{show}" loop="true" oninitialized="video1.play(); alert('error')"/>
+      <VIDEO id="video1" url="{url}" controls="{show}" loop="true" oninitialized="video1.play();"/>
     </BOX>
 
     <SELECT id="show">
@@ -41,13 +41,10 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 </FML>
 ```
 
-![Image Rotation](https://fml.dev/images/docs/image-rotate.gif)
-
 ## Other Widgets You May Find Useful:
-- [`BOX`](./Box)
-- [`LINK`](./Link)
-- [`STACK`](./Stack)
-- [`TEXT`](./Text)
+- [`IMAGE`](./Image)
+- [`CAMERA`](./Camera)
+- [`FILEPICKER`](./Filepicker)
 
 
 
