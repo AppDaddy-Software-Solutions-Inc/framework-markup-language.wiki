@@ -1,0 +1,265 @@
+
+
+## Overview
+
+The [`VIDEO`](./Vide) widget displays a video from a `url` with associated controls.
+
+
+#### Restrictions:
+-The `VIDEO` once loaded will remain in memory until the application reloads.
+
+## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| url | string  | null  | The url the video will be retrieved from. |
+| controls | bool | true | If controls are displayed on the video. |
+| loop | bool | false | If the video loops once playing. |
+| oninitialized| event | null | The event string executed when the videoplayer initializes. |
+
+## Examples
+
+#### Video Example
+```xml
+<FML title="VIDEO (example1)" linkable="true">
+
+  <BOX center="true">
+    <BOX width="50%" height="50%">
+      <VIDEO id="video1" url="{url}" controls="{show}" loop="true" oninitialized="video1.play(); alert('error')"/>
+    </BOX>
+
+    <SELECT id="show">
+      <OPTION label="SHOW CONTROLS" value="1"/>
+      <OPTION label="HIDE CONTROLS" value="0"/>
+    </SELECT>
+
+    <SELECT id="url" value="https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4">
+      <OPTION label="Bee" value="https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"/>
+      <OPTION label="Butterfly" value="https://flutter.github.io/assets-for-api-docs/assets/videos/butterfly.mp4"/>
+    </SELECT>
+  </BOX>
+
+</FML>
+```
+
+![Image Rotation](https://fml.dev/images/docs/image-rotate.gif)
+
+## Other Widgets You May Find Useful:
+- [`BOX`](./Box)
+- [`LINK`](./Link)
+- [`STACK`](./Stack)
+- [`TEXT`](./Text)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
