@@ -21,7 +21,7 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables ar
 
 ## Examples
 
-We will use the test datasouce for all of the following examples
+We will use the [`<TESTDATA/>`](./TESTDATA) datasouce for all of the our examples.
 
 ```xml
 <TESTDATA id="ds1" rows="200"/>
@@ -72,7 +72,7 @@ This is the simplest example where all data in the datasource will be displayed.
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
 
 ###### (*Example 2*)
-Here is that same example using the [`<NOROWS/>`](./Table-NoRows) element to show a table body when there is no data. This is handy when building the table from a dynamic data source like [`<GET/>`](./Get). In this example, we have simply set rows to none using [`<TESTDATA rows="0"/>`](./TestData)
+Here is that same example using the [`<NOROWS/>`](./Table-NoRows) element to show a table body when there is no data. This is handy when building the table from a dynamic data source like [`<GET/>`](./Get). In this example, we have simply set `rows="0" on the [`<TESTDATA/>`](./TestData) widget.
 
 ```xml
 <FML>
