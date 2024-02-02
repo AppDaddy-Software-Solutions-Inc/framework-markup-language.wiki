@@ -7,7 +7,7 @@
 
 ### Scripting & Syntax
 - [DATA BINDING](./Data-Binding)
-- [DATA SOURCES](./DataSources)
+- [DATA SOURCE](./DataSources)
 - [EVENTS](./Event)
 - [EVALUATORS](./Eval)
 - [THEMES](./Theme)
