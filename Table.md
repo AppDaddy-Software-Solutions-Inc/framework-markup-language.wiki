@@ -45,10 +45,10 @@ Here is that same example using the [`<EMPTY/>`](./Empty) widget display a defau
 <FML>
     <TESTDATA id="ds1" rows="0"/>	
     <TABLE data="ds1" margin="10" >
-      <EMPTY center="true">
+      <NODATA center="true">
         <ICON color="red" size="96" icon="search_off_outlined"/>
 	<TEXT value="No Data"/>
-      </EMPTY>
+      </NODATA>
     </TABLE>	
 </FML>
 ```
@@ -174,5 +174,5 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 - [`<TH/>` - Table Header](./Table-Header)
 - [`<TR/>` - Table Row](./Table-Row)
 - [`<TF/>` - Table Footer](./Table-Footer)
-- [`<EMPTY/>` - Displayed when Empty](./Empty)
+- [`<NODATA/>` - Displayed when list is empty](./NoData)
 - [`DATASOURCE` - Data Sources](./DataSources)
