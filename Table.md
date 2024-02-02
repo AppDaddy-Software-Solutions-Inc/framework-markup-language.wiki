@@ -24,9 +24,10 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables ar
 We will use the test datasouce for all of the following examples
 
 ```xml
-<TESTDATA id="ds1"/>
+<TESTDATA id="ds1" rows="200"/>
 ```
-which returns a random set of rows 
+which returns a random set of 200 user rows as follows:
+
 ```xml
 <USERS>
  <USER>
@@ -69,6 +70,26 @@ This is the simplest example where all data in the datasource will be displayed.
 ![Table](https://fml.dev/images/docs/table-example1.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
+
+###### (*Example 2*)
+Here is that same example using the [`<NOROWS/>`](./Table-NoRows) element to show a table body when there is no data. This is handy when building the table from a dynamic data source like [`<GET/>`](./Get). In this example, we have simply set rows to none using [`<TESTDATA rows="0"/>`](./TestData)
+
+```xml
+<FML>
+    <TESTDATA id="ds1" rows="0"/>	
+    <TABLE data="ds1" margin="10" >
+      <NOROWS center="true">
+        <ICON color="red" size="96" icon="search_off_outlined"/>
+	<TEXT value="No Data"/>
+      </NOROWS>
+    </TABLE>	
+</FML>
+```
+
+###### (*Image Example*)
+![Table](https://fml.dev/images/docs/table-example2.png)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example2.xml)
 
 ### Other Documentation You May Find Useful
 - [`<TH/>` - Table Header](./Table-Header)
