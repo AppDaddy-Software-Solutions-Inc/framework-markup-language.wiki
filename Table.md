@@ -27,112 +27,45 @@ The [`<TABLE/>`](./Table) gives a functional way to show, compare and sort large
 
 ## Examples
 
-All examples will use this dataset
-	
+We will use the test datasouce for all of the following examples
+
 ```xml
-<DATA id="ppl">
-	<VALUE>
-		<![CDATA[
-		<USERS>
-			<USER>
-				<name>Bob</name>
-				<age>67</age>
-				<sex>Male</sex>
-				<city>Brockville</city>
-				<job>Linesman</job>
-				<company>Hydro One</company>
-			</USER>
-			<USER>
-				<name>Carl</name>
-				<age>43</age>
-				<sex>Male</sex>
-				<city>Prescott</city>
-				<job>Accountant</job>
-				<company>Facebook</company>
-			</USER>
-			<USER>
-				<name>Rick</name>
-				<age>84</age>
-				<sex>Male</sex>
-				<city>Ottawa</city>
-				<job>Retired</job>
-				<company>n/a</company>
-			</USER>
-			<USER>
-				<name>Lenny</name>
-				<age>34</age>
-				<sex>Male</sex>
-				<city>Springfield</city>
-				<job>Engineer</job>
-				<company>The Power Plant</company>
-			</USER>
-			<USER>
-				<name>Morty</name>
-				<age>14</age>
-				<sex>Male</sex>
-				<city>Vancouver</city>
-				<job>Student</job>
-				<company>UBC</company>
-			</USER>
-			<USER>
-				<name>Birdperson</name>
-				<age>111</age>
-				<sex>Other</sex>
-				<city>Birdville</city>
-				<job>Retired</job>
-				<company/>
-			</USER>
-			<USER>
-				<name>Beth</name>
-				<age>50</age>
-				<sex>Female</sex>
-				<city>Toronto</city>
-				<job>Massage Therapist</job>
-				<company>Namaste Physical Therapy</company>
-			</USER>
-			<USER>
-				<name>Jerry</name>
-				<age>55</age>
-				<sex>Male</sex>
-				<city>Philadelphia</city>
-				<job>Salesman</job>
-				<company>The Company</company>
-			</USER>
-			<USER>
-				<name>Anne</name>
-				<age>18</age>
-				<sex>Female</sex>
-				<city>Newark</city>
-				<job>Pilot</job>
-				<company>Air Canada</company>
-			</USER>
-			<USER>
-				<name>Mario</name>
-				<age>23</age>
-				<sex>Male</sex>
-				<city>Roma</city>
-				<job>Plumber</job>
-				<company>The Bros</company>
-			</USER>
-		</USERS>
-		]]>
-	</VALUE>
-</DATA>
+<TESTDATA id="ds1"/>
 ```
-###### (*Table Template*)
+which returns a random set of rows 
 ```xml
-    <TABLE id="tbl" data="ppl">
-        <TH> <!-- Table Header -->
-            <TD title="Name" field="name"/>
-            <TD type="numeric" title="Age" field="age"/>
-            <TD field="sex">
-                <TEXT label="Gender" size="10" color="red"/>
-            </TD>
-            <TD title="City" field="city"/>
-            <TD title="Occupation" field="job"/>
-            <TD tile="Employer" field="company">
-        </TH>
-    </TABLE>
+<USERS>
+ <USER>
+    <index>0<index>
+    <rights>16<rights>
+    <user>john.doe56</user>
+    <first>John<first>
+    <last>Doe</last>
+    <age>42</age>
+    <city>New York</city>
+    <occupation>Banker<occupation>
+    <company>Chase Manhatten<company>
+    <email>john.doe56@gmail.com<email>
+ </USER>
+ <USER>
+    <index>1<index>
+    <rights>8<rights>
+    <user>jane.doe12</user>
+    <first>Jane<first>
+    <last>Doe</last>
+    <age>22</age>
+    <city>Miami</city>
+    <occupation>Software Engineer<occupation>
+    <company>Microsoft<company>
+    <email>jane.doe12@gmail.com<email>
+ </USER>
+</USERS>
+```
+###### (*Example 1*)
+This is the simplest example where all data in the datsource will be displayed. 
+
+```xml
+    <TABLE id="tbl" data="ds1"/>
 ```
 
 ###### (*Image Example*)
