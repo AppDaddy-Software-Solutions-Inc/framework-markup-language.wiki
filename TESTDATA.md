@@ -11,7 +11,7 @@ The [`<TESTDATA/>`](./TESTDATA) datasource is used exclusively for prototyping a
 
 ## Examples
 
-The [`<TESTDATA/>`](./TESTDATA) datasource produces multiple rows of dynamically created data. The number of rows created can be specified using the `rows` attribute. The default is 2000. The data created is of the following format:
+The [`<TESTDATA/>`](./TESTDATA) datasource produces multiple rows of dynamically created data. The number of rows created can be specified using the `rows` attribute. The default is 2000. The data created is in the following format:
 
 ```xml
 <USERS>
