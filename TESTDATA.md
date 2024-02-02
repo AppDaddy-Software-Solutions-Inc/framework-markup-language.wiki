@@ -1,4 +1,4 @@
-## TESTDATA: [TESTDATA](./Box)
+## TESTDATA: [TESTDATA]
 
 ## Overview  <!-- omit in toc -->
 
