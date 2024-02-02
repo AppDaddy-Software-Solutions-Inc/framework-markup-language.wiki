@@ -1,4 +1,4 @@
-## <TABLE/> : [BOX](./Box)
+## TABLE : [BOX](./Box)
 
 ## Overview  <!-- omit in toc -->
 The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
