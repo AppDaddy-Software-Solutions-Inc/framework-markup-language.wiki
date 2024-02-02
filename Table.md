@@ -39,16 +39,16 @@ This is the simplest example where all data in the datasource will be displayed.
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
 
 ###### (*Example 2*)
-Here is that same example using the [`<NOROWS/>`](./Table-NoRows) widget display a default table body when the datasource has no data. This is handy when building the table from a dynamic datasource like [`<GET/>`](./Get). In this example, we have simply set `rows="0"` on the [`<TESTDATA/>`](./TestData) widget in order to return an empty dataset.
+Here is that same example using the [`<EMPTY/>`](./Empty) widget display a default table body when the datasource has no data. This is handy when building the table from a dynamic datasource like [`<GET/>`](./Get). In this example, we have simply set `rows="0"` on the [`<TESTDATA/>`](./TestData) widget in order to return an empty dataset.
 
 ```xml
 <FML>
     <TESTDATA id="ds1" rows="0"/>	
     <TABLE data="ds1" margin="10" >
-      <NOROWS center="true">
+      <EMPTY center="true">
         <ICON color="red" size="96" icon="search_off_outlined"/>
 	<TEXT value="No Data"/>
-      </NOROWS>
+      </EMPTY>
     </TABLE>	
 </FML>
 ```
@@ -174,5 +174,5 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 - [`<TH/>` - Table Header](./Table-Header)
 - [`<TR/>` - Table Row](./Table-Row)
 - [`<TF/>` - Table Footer](./Table-Footer)
-- [`<NOROWS/>` - Default Display](./Table-NoRows)
+- [`<EMPTY/>` - Displayed when Empty](./Empty)
 - [`DATASOURCE` - Data Sources](./DataSources)
