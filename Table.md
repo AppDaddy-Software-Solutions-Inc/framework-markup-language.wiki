@@ -21,41 +21,8 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables ar
 
 ## Examples
 
-We will use the [`<TESTDATA/>`](./TESTDATA) datasouce for all of the our examples.
+all of the following examples use the [`<TESTDATA/>`](./TESTDATA) datasource.
 
-```xml
-<TESTDATA id="ds1" rows="200"/>
-```
-which returns a random set of 200 user rows as follows:
-
-```xml
-<USERS>
- <USER>
-    <index>0<index>
-    <rights>16<rights>
-    <user>john.doe56</user>
-    <first>John<first>
-    <last>Doe</last>
-    <age>42</age>
-    <city>New York</city>
-    <occupation>Banker<occupation>
-    <company>Chase Manhatten<company>
-    <email>john.doe56@gmail.com<email>
- </USER>
- <USER>
-    <index>1<index>
-    <rights>8<rights>
-    <user>jane.doe12</user>
-    <first>Jane<first>
-    <last>Doe</last>
-    <age>22</age>
-    <city>Miami</city>
-    <occupation>Software Engineer<occupation>
-    <company>Microsoft<company>
-    <email>jane.doe12@gmail.com<email>
- </USER>
-</USERS>
-```
 ###### (*Example 1*)
 This is the simplest example where all data in the datasource will be displayed. 
 
@@ -72,7 +39,7 @@ This is the simplest example where all data in the datasource will be displayed.
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
 
 ###### (*Example 2*)
-Here is that same example using the [`<NOROWS/>`](./Table-NoRows) element to show a table body when there is no data. This is handy when building the table from a dynamic data source like [`<GET/>`](./Get). In this example, we have simply set `rows="0" on the [`<TESTDATA/>`](./TestData) widget.
+Here is that same example using the [`<NOROWS/>`](./Table-NoRows) widget display a default table body when the datasource has no data. This is handy when building the table from a dynamic datasource like [`<GET/>`](./Get). In this example, we have simply set `rows="0"` on the [`<TESTDATA/>`](./TestData) widget in order to return an empty dataset.
 
 ```xml
 <FML>
