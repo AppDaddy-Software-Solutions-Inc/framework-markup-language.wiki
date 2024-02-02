@@ -11,7 +11,7 @@ The [`<TESTDATA/>`](./TESTDATA) datasource is used exclusively for prototyping a
 
 ## Examples
 
-The [`<TESTDATA/>`](./TESTDATA) datasource produces a set of randomw rows of data in the following format:
+The [`<TESTDATA/>`](./TESTDATA) datasource produces rows of of dynamically created data as shown:
 
 ```xml
 <USERS>
