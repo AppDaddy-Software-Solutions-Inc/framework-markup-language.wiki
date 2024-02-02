@@ -1,4 +1,4 @@
-## Decorated : [Viewable](./Viewable)
+## Decorated Wigget: [Viewable Widget](./Viewable)
 
 `Decorated` is an inherited class and cannot be created directly in markup.
 
