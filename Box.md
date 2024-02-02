@@ -11,17 +11,17 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
 | layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
-| gradientStart   | string |         | starting position of the linear gradient. See `color` |
-| gradientEnd     | string |         | ending position of the linear gradient. See `color` |
+| gradientstart   | string |         | starting position of the linear gradient. See `color` |
+| gradientend     | string |         | ending position of the linear gradient. See `color` |
 | blur            | string |         | Default layout inside the box. Valid options include row, column and stack |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal"  |
-| borderColor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
-| borderWidth     | double | 1       | The width of the widgets borders |
+| bordercolor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
+| borderwidth     | double | 1       | The width of the widgets borders |
 | radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
-| shadowColor     | string |         | The color of the widgets shadow, takes hex, RGB, and color name |
-| shadowX         | string |         | The shadow x offset |
-| shadowY         | string |         | The shadow y offset |
+| shadowcolor     | string |         | The color of the widgets shadow, takes hex, RGB, and color name |
+| shadowx         | string |         | The shadow x offset |
+| shadowy         | string |         | The shadow y offset |
 | center          | bool   | false   | Centers childen by default. Same as setting valign="center", halign="center" |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 
