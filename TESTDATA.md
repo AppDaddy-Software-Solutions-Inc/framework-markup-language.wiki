@@ -41,3 +41,6 @@ The [`<TESTDATA/>`](./TESTDATA) datasource produces rows of of dynamically creat
  </USER>
 </USERS>
 ```
+
+### Other Documentation You May Find Useful
+- [`DATASOURCE` - Data Sources](./DataSources)
