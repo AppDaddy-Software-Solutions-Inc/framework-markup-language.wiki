@@ -11,7 +11,6 @@
 - [EVENTS](./Event)
 - [EVALUATORS](./Eval)
 - [THEMES](./Theme)
-- [ICONS](https://api.flutter.dev/flutter/material/Icons-class.html)
 - [COLORS](./Colors)
 
 ### The Main Template Page
