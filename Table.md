@@ -190,7 +190,7 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
 ```xml
 <FML>
     <TESTDATA id="ds1"/>	
-    <TABLE data="ds1" margin="10" >
+    <TABLE data="ds1" margin="10" filterbar="true">
       <TH center="true">
         <TD>
             <ICON icon="supervised_user_circle_outlined" color="blue" size="24"/>
