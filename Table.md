@@ -1,7 +1,7 @@
 ## TABLE : [BOX](./Box)
 
 ## Overview  <!-- omit in toc -->
-The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
+The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, like [`<LIST/>`](./List), are the best way to display large amounts related data in a separated and comparable way.
 
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
