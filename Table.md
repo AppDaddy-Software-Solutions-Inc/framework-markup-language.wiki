@@ -171,19 +171,18 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example6.xml)
 
 ###### (*Example 7*)
-This example builds off of example6 and show simple in-place editing of a row's cell value. Individual row cells can be set to editable if using the `editable="true"` attribute on the corresponding [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. One important note, the row cell must NOT define custom widgets. As data is edited, the cells [`onchange`](./Event) event string is executed and the value is written back to the datasource. 
+This example builds off of example6 and show simple in-place editing of a row's cell value. Individual row cells can be set to editable if using the `editable="true"` attribute on the corresponding [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. One important note, the row cell must NOT define custom widgets. As data is edited, the individual cell's [`onchange`](./Event) event string is executed and the value is written back to the datasource whene the user changes the editable field. 
 
 ```xml
 <FML>
     <TESTDATA id="ds1"/>	
     <TABLE data="ds1" margin="10" >
-
       <TH center="true">
         <TD>
             <ICON icon="supervised_user_circle_outlined" color="blue" size="24"/>
         </TD>
-        <TD field="first" editable="true"/>
-        <TD field="last" editable="true"/>
+        <TD field="first" editable="true" onchange="alert('warning','Name Change', 'Users name was changed to {data.first} {data.first}')"/>
+        <TD field="last" editable="true"  onchange="alert('warning','Name Change', 'Users name was changed to {data.first} {data.first}')/>
         <TD field="email" layout="row">
             <ICON icon="email" color="blue" size="16"/>
   	    <TEXT value="E-Mail" margin="10"/>
