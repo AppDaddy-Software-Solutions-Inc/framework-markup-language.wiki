@@ -9,7 +9,7 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| id              | string |         | The id of the widget used for [Databinding](./Databinding-Basics) 
+| id              | string |         | The id of the widget used for [DATABINDING](./Databinding-Basics) 
 | debug           | bool   |  false  | Turns debugging on/off for the specified widget
 
 ## Properties
