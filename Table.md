@@ -58,6 +58,29 @@ Here is that same example using the [`<NOROWS/>`](./Table-NoRows) widget display
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example2.xml)
 
+
+###### (*Example 3*)
+Building off of example1, we can specify the header cell contents using the a [`<TH/>` - Table Header](./Table-Header) with a custom [`<TD/>` - Table Header Cell](./Table-Header-Cell). Not ice the `[*]` syntax. This is used for dynamically rendered values. All occurrences of `[*]` are automatically replaced with the data sets element value. 
+
+```xml
+<FML>
+    <TESTDATA id="ds1"/>	
+    <TABLE data="ds1" margin="10" >
+      <TH center="true">
+        <TD field="[*]">
+            <ICON icon="supervised_user_circle_outlined" color="blue" size="16"/>
+  	    <TEXT value="[*]"/>
+        </TD>
+      </TH>
+    </TABLE>
+</FML>
+```
+
+###### (*Image Example*)
+![Table](https://fml.dev/images/docs/table-example3.png)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example3.xml)
+
 ### Other Documentation You May Find Useful
 - [`<TH/>` - Table Header](./Table-Header)
 - [`<TR/>` - Table Row](./Table-Row)
