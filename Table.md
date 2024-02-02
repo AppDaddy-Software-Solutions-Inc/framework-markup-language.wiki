@@ -14,24 +14,20 @@ The [`<TABLE/>`](./Table) gives a functional way to show, compare and sort large
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| data 	          | Datasource| | Name of the datasource for building the table |  |
+| data 	          | Datasource| | Name of the table's datasource. |  |
 | pagesize        | int       | | Rows to show per page. If not specified, all rows are displayed on a single scrollable page | |
-| menu            | bool      | | Show the menu button for each header cell. Note, indivdual header cells may override this | |
-| sortable        | bool      | | All header cells are sortable. Note, indivdual header cells may override this and must have a `sort` defined| |
-| resizeable      | bool      | | All header cells are resizeable | Note, indivdual header cells may override this |
-| editable        | bool      | | All header cells are editable| Note, indivdual header cells may override this |
+| menu            | bool      | true | Show the menu button for each header cell. Note, indivdual header cells may override this | |
+| sortable        | bool      | true | All header cells are sortable. Indivdual header cells may override this and must have a `sort` defined| |
+| resizeable      | bool      | true | All header cells are resizeable. Indivdual header cells may override this |
+| editable        | bool      | false | All header cells are editable. Indivdual header cells may override this |
 | shadow          | bool      | false | Show shadow on the table |
 | showbusy        | bool      | true | Show the busy indicator by default while the table is building or the asscoaited datasource is retrieving data |
 | textsize        | int       | 12   | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML widgets ignore this setting and rfender as defined |
-| textColor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies for simple grid cells widfth defined `field=""` attributes. Grid cells defined using custom FML markup widgets ignore this value |
+| textcolor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies for simple grid cells widfth defined `field=""` attributes. Grid cells defined using custom FML markup widgets ignore this value |
 
 ## Examples
 
 All examples will use this dataset
-<details>
-	<summary> 
-		click to expand
-	</summary>
 	
 ```xml
 <DATA id="ppl">
@@ -123,8 +119,6 @@ All examples will use this dataset
 	</VALUE>
 </DATA>
 ```
-</details>
-
 ###### (*Table Template*)
 ```xml
     <TABLE id="tbl" data="ppl">
