@@ -175,12 +175,12 @@ This example builds off of example6 and show simple in-place editing of a row's 
 
 The [`onchange`](./Event) event fires in the following order and aborts immediately if the event returns false. 
 
-- [`<TD/>` - Row Cell](./Table-Row-Cell)
-- [`<TR/>` - Row](./Table-Row)
-- [`<TD/>` - Header Cell](./Table-Header-Cell)
-- [`<TH/>` - Header](./Table-Header)
-- [`<TG/>` - Header Group](./Table-Header-Group)
-- [`<TABLE/>` - Table](./Table)
+(1) [`<TD/>` - Row Cell](./Table-Row-Cell)
+(2) [`<TR/>` - Row](./Table-Row)
+(3) [`<TD/>` - Header Cell](./Table-Header-Cell)
+(4) [`<TH/>` - Header](./Table-Header)
+(5) [`<TG/>` - Header Group](./Table-Header-Group)
+(6) [`<TABLE/>` - Table](./Table)
 
 ```xml
 <FML>
@@ -215,8 +215,8 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example7.xml)
 
 ### Other Documentation You May Find Useful
-(1) [`<TH/>` - Table Header](./Table-Header)
-(2) [`<TR/>` - Table Row](./Table-Row)
-(3) [`<TF/>` - Table Footer](./Table-Footer)
-(4) [`<NODATA/>` - Displayed when list is empty](./NoData)
-(5) [`DATASOURCE` - Data Sources](./DataSources)
+- [`<TH/>` - Table Header](./Table-Header)
+- [`<TR/>` - Table Row](./Table-Row)
+- [`<TF/>` - Table Footer](./Table-Footer)
+- [`<NODATA/>` - Displayed when list is empty](./NoData)
+- [`DATASOURCE` - Data Sources](./DataSources)
