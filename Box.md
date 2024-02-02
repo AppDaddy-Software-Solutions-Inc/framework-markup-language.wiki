@@ -22,7 +22,7 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 | shadowcolor     | string |         | The color of the widgets shadow, takes hex, RGB, and color name |
 | shadowx         | string |         | The shadow x offset |
 | shadowy         | string |         | The shadow y offset |
-| center          | bool   | false   | Centers childen by default. Same as setting valign="center", halign="center" |
+| center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 
 ## Examples
