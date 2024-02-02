@@ -33,7 +33,7 @@ This is the simplest example where all data in the datasource will be displayed.
 </FML>
 ```
 
-###### (*Image Example*)
+###### (*Outputs*)
 ![Table](https://fml.dev/images/docs/table-example1.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
@@ -53,7 +53,7 @@ Here is that same example using the [`<NOROWS/>`](./Table-NoRows) widget display
 </FML>
 ```
 
-###### (*Image Example*)
+###### (*Outputs*)
 ![Table](https://fml.dev/images/docs/table-example2.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example2.xml)
@@ -76,10 +76,35 @@ Building off of example1, we can specify the header cell contents using the a [`
 </FML>
 ```
 
-###### (*Image Example*)
+###### (*Outputs*)
 ![Table](https://fml.dev/images/docs/table-example3.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example3.xml)
+
+###### (*Example 4*)
+Building off of example3, we can add a mix of static and dynamic columns. Notice the first [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. Since it does not reference a dynamic `[*]`, it is considered static and forces a column in front of the other dynamicall created columns.
+
+```xml
+<FML>
+    <TESTDATA id="ds1"/>	
+    <TABLE data="ds1" margin="10" >
+      <TH center="true">
+        <TD>
+            <ICON icon="supervised_user_circle_outlined" color="blue" size="24"/>
+        </TD>
+        <TD field="[*]">
+            <ICON icon="supervised_user_circle_outlined" color="blue" size="16"/>
+  	    <TEXT value="[*]"/>
+        </TD>
+      </TH>
+    </TABLE>
+</FML>
+```
+
+###### (*Outputs*)
+![Table](https://fml.dev/images/docs/table-example4.png)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example4.xml)
 
 ### Other Documentation You May Find Useful
 - [`<TH/>` - Table Header](./Table-Header)
