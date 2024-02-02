@@ -1,4 +1,4 @@
-## TESTDATA: [TESTDATA]
+## TESTDATA
 
 ## Overview  <!-- omit in toc -->
 
