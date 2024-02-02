@@ -171,7 +171,16 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example6.xml)
 
 ###### (*Example 7*)
-This example builds off of example6 and show simple in-place editing of a row's cell value. Individual row cells can be set to editable if using the `editable="true"` attribute on the corresponding [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. One important note, the row cell must NOT define custom widgets. As data is edited, the individual cell's [`onchange`](./Event) event string is executed and the value is written back to the datasource whene the user changes the editable field. 
+This example builds off of example6 and show simple in-place editing of a row's cell value. Individual row cells can be set to editable if using the `editable="true"` attribute on the corresponding [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. One important note, the row cell must NOT define custom widgets. As data is edited, the individual cell's [`onchange`](./Event) event string is executed and the value is written back to the datasource. 
+
+The [`onchange`](./Event) event fires in the following order and aborts immediately if the event returns false. 
+
+- [`<TD/>` - Row Cell](./Table-Row-Cell)
+- [`<TR/>` - Row](./Table-Row)
+- [`<TD/>` - Header Cell](./Table-Header-Cell)
+- [`<TH/>` - Header](./Table-Header)
+- [`<TG/>` - Header Group](./Table-Header-Group)
+- [`<TABLE/>` - Table](./Table)
 
 ```xml
 <FML>
@@ -181,8 +190,8 @@ This example builds off of example6 and show simple in-place editing of a row's 
         <TD>
             <ICON icon="supervised_user_circle_outlined" color="blue" size="24"/>
         </TD>
-        <TD field="first" editable="true" onchange="alert('warning','Name Change', 'Users name was changed to {data.first} {data.first}')"/>
-        <TD field="last" editable="true"  onchange="alert('warning','Name Change', 'Users name was changed to {data.first} {data.first}')/>
+        <TD field="first" editable="true"/>
+        <TD field="last" editable="true"/>
         <TD field="email" layout="row">
             <ICON icon="email" color="blue" size="16"/>
   	    <TEXT value="E-Mail" margin="10"/>
@@ -193,6 +202,8 @@ This example builds off of example6 and show simple in-place editing of a row's 
         <TD>
             <BUTTON type="outlined" width="250" label="See {data.first}'s Info" onclick="alert('info','{data.first} {data.last}', 'Email: {data.email}\nUsername: {data.user}\n')"/>
         </TD>
+		<TD onchange="alert('warning','First Name Change', 'Users first name was changed. New name is {data.first} {data.last}')"/>
+		<TD onchange="alert('warning','Last  Name Change', 'Users last name was changed. New name is {data.first} {data.last}')"/>
       </TR>
     </TABLE>
 </FML>
