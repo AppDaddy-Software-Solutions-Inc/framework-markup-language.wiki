@@ -16,7 +16,7 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 | editable        | bool      | false | All header cells are editable. Individual header cells may override this |
 | shadow          | bool      | false | Show shadow on the table |
 | showbusy        | bool      | true | Show the busy indicator by default while the table is building or the asscoaited datasource is retrieving data |
-| textsize        | int       | 12   | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML widgets ignore this setting and rfender as defined |
+| textsize        | int       | 12   | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML widgets ignore this |
 | textcolor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies for simple grid cells widfth defined `field=""` attributes. Grid cells defined using custom FML markup widgets ignore this value |
 
 ## Examples
