@@ -33,7 +33,7 @@ This is the simplest example where all data in the datasource will be displayed.
 </FML>
 ```
 
-###### (*Outputs*)
+###### *Outputs*
 ![Table](https://fml.dev/images/docs/table-example1.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
@@ -53,7 +53,7 @@ Here is that same example using the [`<NOROWS/>`](./Table-NoRows) widget display
 </FML>
 ```
 
-###### (*Outputs*)
+###### *Outputs*
 ![Table](https://fml.dev/images/docs/table-example2.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example2.xml)
@@ -76,7 +76,7 @@ Building off of example1, we can specify the header cell contents using the a [`
 </FML>
 ```
 
-###### (*Outputs*)
+###### *Outputs*
 ![Table](https://fml.dev/images/docs/table-example3.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example3.xml)
@@ -101,7 +101,7 @@ Building off of example3, we can add a mix of static and dynamic columns. Notice
 </FML>
 ```
 
-###### (*Outputs*)
+###### *Outputs*
 ![Table](https://fml.dev/images/docs/table-example4.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example4.xml)
@@ -128,7 +128,45 @@ Table columns do not have to be dynamically created. They can be created either 
 </FML>
 ```
 
-###### (*Outputs*)
+###### (*Example 6*)
+This example builds off of example5 and introduces the table [`<TR/>`](./Table-Row) row and [`<TD/>`](./Table-Row-Cell) cell widgets. Custom row cells are created by using custom widgets inside of the table row [`<TD/>`](./Table-Row-Cell) cell widgets. In this example, we create 2 custom renders for the row cells. Notice the `{data.user}` dotnotation. This binds data from the row to the corresponding widget values. IN this example we create a [`<BUTTON/>`](./Button) oin the first column that displays an alert event when pressed showing data specific to that rows data.
+
+```xml
+<FML>
+    <TESTDATA id="ds1"/>	
+    <TABLE data="ds1" margin="10" >
+
+      <TH center="true">
+        <TD>
+            <ICON icon="supervised_user_circle_outlined" color="blue" size="24"/>
+        </TD>
+        <TD field="first"/>
+        <TD field="last"/>
+        <TD field="email" layout="row">
+            <ICON icon="email" color="blue" size="16"/>
+  	    <TEXT value="E-Mail" margin="10"/>
+        </TD>
+      </TH>
+
+      <TR>
+        <TD>
+            <BUTTON type="outlined" width="250" label="See {data.first}'s Info" onclick="alert('info','{data.first} {data.last}', 'Email: {data.email}\nUsername: {data.user}\n')"/>
+        </TD>
+        <TD>
+            <TEXT color="green" value="{data.first}"/>
+        </TD>
+      </TR>
+
+    </TABLE>
+</FML>
+```
+
+###### *Outputs*
+![Table](https://fml.dev/images/docs/table-example5.png)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example5.xml)
+
+###### *Outputs*
 ![Table](https://fml.dev/images/docs/table-example5.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example5.xml)
