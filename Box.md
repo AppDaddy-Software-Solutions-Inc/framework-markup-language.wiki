@@ -13,7 +13,7 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 | layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
-| blur            | string |         | Default layout inside the box. Valid options include row, column and stack |
+| blur            | bool   | false   | Blurs the table |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
 | borderwidth     | double | 1       | The width of the widgets borders |
