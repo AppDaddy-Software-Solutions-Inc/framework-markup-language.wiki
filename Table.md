@@ -167,9 +167,9 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example5.xml)
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example5.png)
+![Table](https://fml.dev/images/docs/table-example6.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example5.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example6.xml)
 
 
 ### Other Documentation You May Find Useful
