@@ -3,12 +3,6 @@
 ## Overview  <!-- omit in toc -->
 The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables are the best way to display large amounts related data in a separated and comparable way that can be also sorted.
 
-The [`<TABLE/>`](./Table) gives a functional way to show, compare and sort large set of simple data points. 
-> A good use-case would be for weather data taken daily over the duration of a month, each data point is concise, a temperature value or a short string. In a table it can be sorted by date or temperature high-low/low-high or precipitation, etc. Easily allowing for comparison of all the days within the table.
-
-#### Restrictions: 
-- Returning a large amounts of data will cause
-
 > Checkout the [examples](#examples) below to see the how `TABLE` widget and its children build a dynamic table from a static template  
 
 ## Attributes
