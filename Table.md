@@ -21,7 +21,7 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 
 ## Examples
 
-all of the following examples use the [`<TESTDATA/>`](./TESTDATA) datasource.
+All of the following examples use the [`<TESTDATA/>`](./TESTDATA) datasource.
 
 ###### (*Example 1*)
 This is the simplest example where all data in the datasource will be displayed. 
