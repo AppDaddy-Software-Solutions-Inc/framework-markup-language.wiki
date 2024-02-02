@@ -215,8 +215,8 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example7.xml)
 
 ### Other Documentation You May Find Useful
-- [`<TH/>` - Table Header](./Table-Header)
-- [`<TR/>` - Table Row](./Table-Row)
-- [`<TF/>` - Table Footer](./Table-Footer)
-- [`<NODATA/>` - Displayed when list is empty](./NoData)
-- [`DATASOURCE` - Data Sources](./DataSources)
+(1) [`<TH/>` - Table Header](./Table-Header)
+(2) [`<TR/>` - Table Row](./Table-Row)
+(3) [`<TF/>` - Table Footer](./Table-Footer)
+(4) [`<NODATA/>` - Displayed when list is empty](./NoData)
+(5) [`DATASOURCE` - Data Sources](./DataSources)
