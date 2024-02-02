@@ -175,12 +175,12 @@ This example builds off of example6 and show simple in-place editing of a row's 
 
 The [`onchange`](./Event) event fires in the following order and aborts immediately if the event returns false. 
 
-- (1) [`<TD/>` - Row Cell](./Table-Row-Cell)
-- (2) [`<TR/>` - Row](./Table-Row)
-- (3) [`<TD/>` - Header Cell](./Table-Header-Cell)
-- (4) [`<TH/>` - Header](./Table-Header)
-- (5) [`<TG/>` - Header Group](./Table-Header-Group)
-- (6) [`<TABLE/>` - Table](./Table)
+- (1st) [`<TD/>` - Row Cell](./Table-Row-Cell)
+- (2nd) [`<TR/>` - Row](./Table-Row)
+- (3rd) [`<TD/>` - Header Cell](./Table-Header-Cell)
+- (4th) [`<TH/>` - Header](./Table-Header)
+- (5th) [`<TG/>` - Header Group](./Table-Header-Group)
+- (6th) [`<TABLE/>` - Table](./Table)
 
 ```xml
 <FML>
