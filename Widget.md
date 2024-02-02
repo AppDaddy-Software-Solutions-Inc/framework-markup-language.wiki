@@ -1,4 +1,4 @@
-## Widget
+## Base Widget
 
 `Widget` is an inherited class and cannot be created directly in markup.
 
