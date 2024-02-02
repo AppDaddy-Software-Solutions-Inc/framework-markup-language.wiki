@@ -62,10 +62,13 @@ which returns a random set of rows
 </USERS>
 ```
 ###### (*Example 1*)
-This is the simplest example where all data in the datsource will be displayed. 
+This is the simplest example where all data in the datasource will be displayed. 
 
 ```xml
+<FML>
+    <TESTDATA id="ds1"/>
     <TABLE id="tbl" data="ds1"/>
+</FML>
 ```
 
 ###### (*Image Example*)
