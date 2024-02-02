@@ -10,10 +10,10 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 |-----------------|--------|---------|-------------|----------|
 | data 	          | Datasource| | Name of the table's datasource. |  |
 | pagesize        | int       | | Rows to show per page. If not specified, all rows are displayed on a single scrollable page | |
-| menu            | bool      | true | Show the menu button for each header cell. Note, indivdual header cells may override this | |
-| sortable        | bool      | true | All header cells are sortable. Indivdual header cells may override this and must have a `sort` defined| |
-| resizeable      | bool      | true | All header cells are resizeable. Indivdual header cells may override this |
-| editable        | bool      | false | All header cells are editable. Indivdual header cells may override this |
+| menu            | bool      | true | Show the menu button for each header cell. Note, individual header cells may override this | |
+| sortable        | bool      | true | All header cells are sortable. Individual header cells may override this and must have a `sort` defined| |
+| resizeable      | bool      | true | All header cells are resizeable. Individual header cells may override this |
+| editable        | bool      | false | All header cells are editable. Individual header cells may override this |
 | shadow          | bool      | false | Show shadow on the table |
 | showbusy        | bool      | true | Show the busy indicator by default while the table is building or the asscoaited datasource is retrieving data |
 | textsize        | int       | 12   | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML widgets ignore this setting and rfender as defined |
