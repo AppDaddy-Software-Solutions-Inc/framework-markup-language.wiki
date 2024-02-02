@@ -202,8 +202,8 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
         <TD>
             <BUTTON type="outlined" width="250" label="See {data.first}'s Info" onclick="alert('info','{data.first} {data.last}', 'Email: {data.email}\nUsername: {data.user}\n')"/>
         </TD>
-		<TD onchange="alert('warning','First Name Change', 'Users first name was changed. New name is {data.first} {data.last}')"/>
-		<TD onchange="alert('warning','Last  Name Change', 'Users last name was changed. New name is {data.first} {data.last}')"/>
+	<TD onchange="alert('warning','First Name Change', 'Users first name was changed. New name is {data.first} {data.last}')"/>
+	<TD onchange="alert('warning','Last  Name Change', 'Users last name was changed. New name is {data.first} {data.last}')"/>
       </TR>
     </TABLE>
 </FML>
