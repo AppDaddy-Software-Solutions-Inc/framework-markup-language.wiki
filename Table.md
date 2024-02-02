@@ -134,7 +134,7 @@ Table columns do not have to be dynamically created. They can be created either 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example5.xml)
 
 ###### (*Example 6*)
-This example builds off of example5 and introduces the table [`<TR/>`](./Table-Row) row and [`<TD/>`](./Table-Row-Cell) cell widgets. Custom row cells are created by using custom widgets inside of the table row [`<TD/>`](./Table-Row-Cell) cell widgets. In this example, we create 2 custom renders for the row cells. Notice the `{data.user}` dotnotation. This binds data from the row to the corresponding widget values. In this example we create a custom [`<BUTTON/>`](./Button) in the first column that displays detailed user information in an [`alert box`](./Event)) when clicked.
+This example builds off of example5 and introduces the table [`<TR/>`](./Table-Row) row and [`<TD/>`](./Table-Row-Cell) cell widgets. Custom row cells are created by using custom widgets inside of the table row [`<TD/>`](./Table-Row-Cell) cell widgets. In this example, we create 2 custom renders for the row cells. Notice the `{data.user}` dotnotation. This binds data from the row to the corresponding widget values. In this example we create a custom [`<BUTTON/>`](./Button) in the first column that displays detailed user information in an [`alert`](./Event) when clicked.
 
 ```xml
 <FML>
