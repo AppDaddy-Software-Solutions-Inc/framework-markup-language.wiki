@@ -25,6 +25,15 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 | oninsert        | When a new row is inserted, this event fires |
 | ondelete        | When a row is deleted, this event fires |
 
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+| export          | Exports the table. Calling <id>.export(format) |
+| insert          | Inserts a new table row |
+| delete          | Deletes a table row |
+| move            | Moves a table row |
+| fit             | Changes the columns widths |
+
 ## Examples
 
 All of the following examples use the [`<TESTDATA/>`](./TESTDATA) datasource.
