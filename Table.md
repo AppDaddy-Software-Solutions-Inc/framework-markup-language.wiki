@@ -28,11 +28,11 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| export          | Exports the table. Calling <id>.export(format) |
-| insert          | Inserts a new table row |
-| delete          | Deletes a table row |
-| move            | Moves a table row |
-| fit             | Changes the columns widths |
+| export(format)  | Exports the table. Calling <id>.export(format) |
+| insert(i)       | Inserts a new row at position i. If i is not specified, it inserts the row immediately after the current row or at the first position if there is not current row. |
+| delete(i)       | Deletes the row at position i. If i is not specied, it deletes the current row. |
+| move(i, j)      | Moves the row at position i to position j |
+| autosize(fit)   | Changes the columns widths to specified "fit", where fit can "scale", "equal" or "fit". |
 
 ## Examples
 
