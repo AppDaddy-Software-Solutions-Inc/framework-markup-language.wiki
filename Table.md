@@ -18,10 +18,12 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 | textsize        | int       | 12   | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML widgets ignore this |
 | textcolor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies to simple grid cells with a defined `field=""` attribute. Grid cells with custom FML markup widgets ignore this value |
 
-## Methods
+## Events
 | Name            | Description |
 |-----------------|-------------|
 | onchange        | When a field is edited, this event fires |
+| oninsert        | When a new row is inserted, this event fires |
+| ondelete        | When a row is deleted, this event fires |
 
 ## Examples
 
