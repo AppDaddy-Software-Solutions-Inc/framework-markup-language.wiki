@@ -28,10 +28,10 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| export(format)  | Exports the table. Calling <id>.export(format) |
-| insert(i)       | Inserts a new row at position i. If i is not specified, it inserts the row immediately after the current row or at the first position if there is not current row. |
-| delete(i)       | Deletes the row at position i. If i is not specied, it deletes the current row. |
-| move(i, j)      | Moves the row at position i to position j |
+| export(format, filename)  | Exports the table to file. Valid formats are adobe `pdf` (default), comma seperated `csv` or `raw`.  When `raw` is used, the tables datasource is exported |
+| insert(data, i) | Inserts a new row at position `i`. If `i` is not specified, the row is inserted immediately after the current row. New rows are  created as a copy of the first row in the table. The `data` parameter can be either json or xml and is automatically added to the `datasource`. |
+| delete(i)       | Deletes the row at position i and removes the corresponding row from the `datasource`. If i is not specied, it deletes the current row. |
+| move(i, j)      | Moves the row at position `i` to position `j`. The associated rows in the `datasource` are also moved |
 | autosize(fit)   | Changes the columns widths to specified "fit", where fit can "scale", "equal" or "fit". |
 
 ## Examples
