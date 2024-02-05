@@ -236,5 +236,5 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
 - [`<TR/>` - Table Row](./Table-Row)
 - [`<TD/>` - Table Row Cell](./Table-Row-Cell)
 - [`<TF/>` - Table Footer](./Table-Footer)
-- [`<NODATA/>` - Displayed when list is empty](./NoData)
-- [`DATASOURCE` - Data Sources](./DataSources)
+- [`<NODATA/>` - No Data](./NoData)
+- [`DATASOURCE` - Data Source](./DataSources)
