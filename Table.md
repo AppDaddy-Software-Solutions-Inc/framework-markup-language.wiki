@@ -9,7 +9,7 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 | data 	          | Datasource| | Name of the table's datasource. |  |
 | pagesize        | int       | | Rows to show per page. If not specified, all rows are displayed on a single scrollable page | |
 | menu            | bool      | true | Show the menu button for each header cell. Note, individual header cells may override this | |
-| sortable        | bool      | true | All header cells are sortable. Individual header cells may override this and must have a `sort` defined| |
+| sortable        | bool      | true | All header cells are sortable. Individual header cells may override this | |
 | resizeable      | bool      | true | All header cells are resizeable. Individual header cells may override this |
 | editable        | bool      | false | All header cells are editable. Individual header cells may override this |
 | shadow          | bool      | false | Show shadow on the table |
