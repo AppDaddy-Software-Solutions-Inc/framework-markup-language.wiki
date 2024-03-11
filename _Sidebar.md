@@ -19,6 +19,7 @@
 ### Controls
 - **[BUTTON](./Button)**
 - **[CHECKBOX](./Checkbox)**
+- **[COLORPICKER](./Colorpicker)**
 - **[DATEPICKER](./Datepicker)**
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
@@ -39,12 +40,14 @@
 
 ### Layout
 - **[BOX](./Box)**
+- **[CHART](./Chart)**
 - **[COLUMN](./Column)**
 - **[DRAWER](./Drawer)**
 - **[FOOTER](./Footer)**
 - **[GRID](./Grid)**
 - **[HEADER](./Header)**
 - **[LIST](./List)**
+- **[MAP](./Map)**
 - **[MENU](./Menu)**
 - **[MODAL](./Modal)**
 - **[PAGER](./Pager)**
@@ -72,12 +75,6 @@
 - **[SLIDE](./Slide-Animation)**
 - **[TRANSFORM](./Transform-Animation)**
 - **[TWEEN](./Tween-Animation)**
-
-### Display
-- **[CHART](./Chart)**
-- **[MAP](./Map)**
-  - **[MARKER](./Marker)**
-  - **[LAYER](./Layer)**
 
 ### Utility Widgets
 - **[BUSY](./Busy)**
