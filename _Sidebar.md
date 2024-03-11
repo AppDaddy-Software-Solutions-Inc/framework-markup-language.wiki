@@ -74,7 +74,6 @@
 - **[TWEEN](./Tween-Animation)**
 
 ### Display
-- **[HTML](./HTML)**
 - **[CHART](./Chart)**
 - **[MAP](./Map)**
   - **[MARKER](./Marker)**
