@@ -3,7 +3,7 @@
 # ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
 - [Guides](./UsingFml)
 
-# ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
+# ![logo](https://fml.dev/images/discord.svg =100x20) Flutter Markup Language
 
 ### Scripting & Syntax
 - [DATA BINDING](./Data-Binding)
