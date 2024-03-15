@@ -1,4 +1,4 @@
-Download and install the app on your Apple <a href="https://apps.apple.com/us/app/flutter-markup-language/id1629916140" rel="apple"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a> or Android <a href="https://play.google.com/store/apps/details?id=co.appdaddy.fml" rel="android"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a> device.
+Download and install the FML app from <a href="https://apps.apple.com/us/app/flutter-markup-language/id1629916140" rel="apple"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a> or <a href="https://play.google.com/store/apps/details?id=co.appdaddy.fml" rel="android"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a>
 
 
 ![logo](https://fml.dev/images/logo-125x125.png) 
