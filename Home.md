@@ -1,3 +1,7 @@
+Installing FML on any [**Apple**](https://apps.apple.com/us/app/flutter-markup-language/id1629916140) or [**Android**](https://play.google.com/store/apps/details?id=co.appdaddy.fml) device.
+<img src='https://fml.dev/images/appstoreblk.svg' height="24"/> 
+<img src='https://fml.dev/images/appstoreblk.svg' height="24"/>
+
 ![logo](https://fml.dev/images/logo-125x125.png) 
 # Flutter Markup Language
 
