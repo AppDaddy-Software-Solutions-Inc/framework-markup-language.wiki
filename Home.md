@@ -4,7 +4,9 @@
 ##### 1. **Online**
 
 &rarr; Visit our [**home page**](https://fml.dev/)
+
 &rarr; Join the conversation on <img src='https://fml.dev/images/discord.svg' height="16"/> [**discord**](https://discord.gg/NEXAXmNXTZ) 
+
 &rarr; Download and install the app from <a href="https://apps.apple.com/us/app/flutter-markup-language/id1629916140" rel="apple"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a> or <a href="https://play.google.com/store/apps/details?id=co.appdaddy.fml" rel="android"><img src='https://fml.dev/images/playstoreblk.svg' height="24"/></a>
 
 
