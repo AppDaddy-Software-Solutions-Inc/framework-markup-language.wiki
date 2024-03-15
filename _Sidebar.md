@@ -5,6 +5,8 @@
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
 
+Visit us at [**fml.dev**](https://fml.dev/) or on <img src='https://fml.dev/images/discord.svg' height="16"/> [**discord**](https://discord.gg/NEXAXmNXTZ)
+
 ### Scripting & Syntax
 - [DATA BINDING](./Data-Binding)
 - [DATA SOURCE](./DataSources)
