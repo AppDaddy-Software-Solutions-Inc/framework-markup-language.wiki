@@ -1,11 +1,11 @@
-Download and install the FML app on any Apple or Android device from 
-
+Download and install the FML app on any Apple or Android device.
+<br>
 <a href="https://apps.apple.com/us/app/flutter-markup-language/id1629916140" rel="apple"> 
     <img src='https://fml.dev/images/appstoreblk.svg' height="24"/>
 </a>
-
+<br>
 <a href="https://play.google.com/store/apps/details?id=co.appdaddy.fml" rel="android"> 
-    <img src='https://fml.dev/images/playstoreblk.svg' height="24"/>
+    <img src='https://fml.dev/images/appstoreblk.svg' height="24"/>
 </a>
 
 
