@@ -7,7 +7,9 @@
 
 &rarr; Join the conversation on <img src='https://fml.dev/images/discord.svg' height="16"/> [**discord**](https://discord.gg/NEXAXmNXTZ) 
 
-&rarr; Download and install the app from <a href="https://apps.apple.com/us/app/flutter-markup-language/id1629916140" rel="apple"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a> or <a href="https://play.google.com/store/apps/details?id=co.appdaddy.fml" rel="android"><img src='https://fml.dev/images/playstoreblk.svg' height="24"/></a>
+&rarr; Download and install the app from 
+
+<a href="https://apps.apple.com/us/app/flutter-markup-language/id1629916140" rel="apple"><img src='https://fml.dev/images/appstoreblk.svg' height="24"/></a> or <a href="https://play.google.com/store/apps/details?id=co.appdaddy.fml" rel="android"><img src='https://fml.dev/images/playstoreblk.svg' height="24"/></a>
 
 
 Welcome to the **Flutter Markup Language** wiki! Here you can find specific documentation and examples outlining the usage of **FML**, its widgets, syntax and the solutions it enables while building your own application(s). 
