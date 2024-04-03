@@ -25,8 +25,6 @@
 - [Evaluations](./Eval)
 - [Themes](./Theme)
 
-# ![logo](https://fml.dev/images/logo-25x25.png) Flutter Markup Language
-
 ### Scripting & Syntax
 - [DATA BINDING](./Data-Binding)
 - [DATA SOURCE](./DataSources)
