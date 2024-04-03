@@ -33,7 +33,8 @@
 - [THEMES](./Theme)
 - [COLORS](./Colors)
 
-### The Main Template Page
+# ![logo](https://fml.dev/images/logo-25x25.png) Widgets
+### The Template
 - **[FML](./Fml)**
 
 ### Controls
