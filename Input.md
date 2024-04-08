@@ -3,7 +3,6 @@
 The [`INPUT`](./Input) widget creates an editable text field to take in, edit, update, validate and mask  user data. The [`INPUT`](./Input) widget is a `FormField` widget, but can be used outside of a [`FORM`](./Form) as well.
 
 #### Restrictions:
-- A [SELECT](./Select) is better suited if the user is expected to have a specific type of entry such as a country name, province, etc.
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
