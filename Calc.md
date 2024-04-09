@@ -286,7 +286,7 @@ Everyone datarow that contains a <POPULATION /> field will be counted
 Using the total, we get an added field to each row to count the unique occurrences of each. In this case we will use `COUNTRY` and add a target field `COUNTRYCOUNT`:
 ```xml
 <DATA id="fig7" autoexecute="false">
-	<CALC target="COUNTRYCOUNT" source="COUNTRY" operation="total"/>
+	<CALC target="COUNTRYCOUNT" source="{data.COUNTRY}" operation="total"/>
 </DATA>
 ```
 
@@ -321,7 +321,7 @@ Combining sequences of operations allows you to use previous `CALC`s within a la
 ```xml
 <DATA id="fig8" value="{fig6.data}" autoexecute="false">
 	<CALC target="GROWTH_20PERCENT_W_INFLUX" source="{GROWTH_20PERCENT} + 135500" operation="EVAL" />
-	<CALC target="GROWTH_PERCENTAGE_INC_INFLUX" source="(({GROWTH_20PERCENT_W_INFLUX} / {POPULATION}) - 1) * 100" operation="EVAL" precision="2" />
+	<CALC target="GROWTH_PERCENTAGE_INC_INFLUX" source="(({GROWTH_20PERCENT_W_INFLUX} / {data.POPULATION}) - 1) * 100" operation="EVAL" precision="2" />
 	<CALC target="AVERAGE_PERCENTAGE_GROWTH_INC_INFLUX" source="GROWTH_PERCENTAGE_INC_INFLUX" operation="avg" precision="0"/>
 </DATA>
 ```
