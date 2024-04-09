@@ -20,19 +20,7 @@ The `VARIABLE`/`VAR` widget is a purely functional widget that holds a bindable 
 `VAR` used to hold a selection state and a calculated value 
 ```xml
 <FML>
-    <CENTER>
-        <BOX layout="row" expand="false" width="250" halign="between" color="{THEME.onprimary}" radius="20">
-            <BTN type="={tab} == 1 ? elevated : outlined" label="Tab 1" onclick="tab.set(1)" />
-            <BTN type="={tab} == 2 ? elevated : outlined" label="Tab 2" onclick="tab.set(2)" />
-            <BTN type="={tab} == 3 ? elevated : outlined" label="Tab 3" onclick="tab.set(3)" />
-        </BOX>
-        <BOX width="200" height="100" center="true">
-            <PAD top="20" />
-            <TEXT visible="=!noe({tab})" value="Selected Tab: **{tab}**" />
-            <PAD top="10" />
-            <TEXT visible="=!noe({tab})" value="Swapped Tabs: **{count}**" />
-        </BOX>
-    </CENTER>
+     
 </FML>
 
 ```
