@@ -4,9 +4,9 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 
 
 #### Restrictions:
--If an `IMAGE`'s `fit` is set to height or width it will override the opposing value when trying to set its size.
+- If an `IMAGE`'s `fit` is set to height or width it will override the opposing value when trying to set its size.
 -`IMAGE` will size to its actual size by default, it will not expand to its parent but it will shrink to fit rather than overflow.
--The `IMAGE` once loaded will remain in memory until the application reloads.
+- The `IMAGE` once loaded will remain in memory until the application reloads.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
