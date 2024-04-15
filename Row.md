@@ -8,7 +8,7 @@ The **&lt;ROW/>** widget lays out its children horizontally. When not given a wi
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, ROW expands horizontally  to fill the available space and shrinks vertically to the height of its largest child |
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, ROW expands horizontally to fill the available space and shrinks vertically to the height of its largest child. If the horizontal space is infinite, typically when wrapped in a horizontal [**&lt;SCROLLER/>**](./Scroller), the **&lt;ROW/>** will automatically shrink horizontally to fit its children rather than expand to fill the parent. |
 | layout          | string | row     | Fixed override on Box. Cannot be changed |
 
 For in-depth alignment details see, [Layout Basics](./Layout-Basics)
