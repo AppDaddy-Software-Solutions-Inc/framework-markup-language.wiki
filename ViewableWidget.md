@@ -1,6 +1,6 @@
 ## Viewable : [Widget](./Widget)
 
-`Viewable` is an inherited class and cannot be created directly in markup.
+`ViewableWidget` is an inherited class and cannot be created directly in markup.
 
 ## Attributes
 | Name            | Type   | Default  | Description | Req      |
