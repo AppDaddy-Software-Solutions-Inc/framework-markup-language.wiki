@@ -32,7 +32,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ###### *Example #1 : a simple box with a elevation*
 ```xml
 <FML>
-  <BOX color="red" margin="10" bordercolor="yellow" radius="10"/>
+  <BOX color="yellow" margin="50" bordercolor="red" radius="10"/>
 </FML>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
