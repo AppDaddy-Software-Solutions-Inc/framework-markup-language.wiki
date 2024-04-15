@@ -2,7 +2,7 @@
 
 `Datasource` is an inherited class and cannot be created directly in markup.
 
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | url             | string | null     | The url the data is sent to. | ✔ |
