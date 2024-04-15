@@ -1,18 +1,17 @@
 ## LIST : [ViewableWidget](./ViewableWidget)
 
-The **&lt;LIST/>** widget is used to display an ordered list of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[Datasource](./Datasources)**) or a list of several items. Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column), a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>** widgets are lazy loiaded and scrolled in and out of view within the list. A **&lt;LIST/>** can be built from a single `ITEM` with a [Datasource](./Datasources) on the **&lt;LIST/>** or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
+The **&lt;LIST/>** widget is used to display a set of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[Datasource](./Datasources)**). Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widgets, a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>**'s created dynamically as they scroll into view (lazy loaded). 
 
-#### Restrictions and Caveats 
-- A `LIST` is built solely out of [`ITEM`](./Item) wrapper children. The `ITEM` is simly a [`BOX`](./Box) by another name
+When a **&lt;LIST/>** is tied to a [**Datasource**](./Datasources), the first item in the markup is used as a **"prototype"**. For each row returned in the [Datasource](./Datasources), a corresponding [**&lt;ITEM/>**](./ListItem) is created. 
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data     | string | n/a| The id of the [DATASOURCE](./Datasources) if the list is derrived from an external source | |
+| data     | string | | The id of the associated [**Datasource**](./Datasources) (if data driven). | |
 | collapsed | bool | false| If set to true creates a collapsed list | |
-| selectable | bool | false| If set to true, the list is selectable much like | |
+| selectable | bool | false| If set to true,  [**&lt;ITEM/>**](./ListItem)'s in th elist can be **"selected"** and referenced using the "selected" property of the list. | |
 | reverse | bool | false| if the list scrolls and builds from bottom up | |
-| direction | string | 'vertical' | The direction of the list, 'vertical' or 'horizontal'. | |
+| direction | string ("vertical", "horizontal") | "vertical" | The orientation of the list's items | |
 
 
 
