@@ -17,8 +17,8 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| &lt;ID>.open()  | Opens the drawer if not already open |
-| &lt;ID>.close()  | Closes the drawer if not already closed |
+| open(<id>)  | Opens the drawer if not already open |
+| close(<id>)  | Closes the drawer if not already closed |
 
 ## Examples
 This Drawer playground lets you get a feel for how drawers work because they are the most interactive layout widget, try it out yourself or view the .gif below 
