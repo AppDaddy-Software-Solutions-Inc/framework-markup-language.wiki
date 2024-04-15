@@ -33,22 +33,22 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 ## Properties
 | Name            | Values | Description |
 |-----------------|--------|-------------|
-| visibleArea     | double   | Percent (0-100) of widget that is visible on screen              |
-| visibleHeight   | double   | Percent (0-100) of the widget's height that is visible on screen |
-| visibleWidth    | double   | Percent (0-100) of the widget's width that is visible on screen  |
-| viewWidth       | double   | The width in screen pixels of the rendered widget  |
-| viewHeight      | double   | The height in screen pixels of the rendered widget  |
-| viewX           | double   | The global x coordiate of the rendered widget  |
-| viewY           | double   | The global y coordiate of the rendered widget  |
+| visiblearea     | double   | Percent (0-100) of widget that is visible on screen              |
+| visibleheight   | double   | Percent (0-100) of the widget's height that is visible on screen |
+| visiblewidth    | double   | Percent (0-100) of the widget's width that is visible on screen  |
+| viewwidth       | double   | The width in screen pixels of the rendered widget  |
+| viewheight      | double   | The height in screen pixels of the rendered widget  |
+| viewx           | double   | The global x coordiate of the rendered widget  |
+| viewy           | double   | The global y coordiate of the rendered widget  |
 
 ## Events
 | Name            | Description |
 |-----------------|-------------|
 | onscreen        | Fires the event string defined when the widget come on screen | 
 | offscreen       | Fires the event string defined when the widget goes off screen | 
-| onDrag          | When a widget is draggable, the onDrag event string is fired when the widget starts its drag operation | 
-| onDropped       | When a draggable widget is dropped onto a droppable widget, the droppable's onDropped event string is fired. Bindings {drop.} refer to the data element of the dragged widget | 
-| onDrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the onDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
+| ondrag          | When a widget is draggable, the onDrag event string is fired when the widget starts its drag operation | 
+| ondropped       | When a draggable widget is dropped onto a droppable widget, the droppable's onDropped event string is fired. Bindings {drop.} refer to the data element of the dragged widget | 
+| ondrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the onDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
 
 ### Other Links You May Find Useful:
 - [Layout Basics](./Layout-Basics)
