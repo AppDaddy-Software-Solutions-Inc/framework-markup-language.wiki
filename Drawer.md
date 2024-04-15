@@ -4,7 +4,6 @@ The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which
 
 #### Restrictions:
 - Only 1 drawer can be in the open position at a time
-- `DRAWER` must be a direct child of the `TEMPLATE`
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
