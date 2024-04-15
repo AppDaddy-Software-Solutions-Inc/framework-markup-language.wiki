@@ -19,9 +19,10 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 
 
 
-### Examples
+## Examples
 
-###### List
+###### *Example #1 : a simple list with defined items*
+
 ```xml
 <FML>
     <COLUMN>
