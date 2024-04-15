@@ -5,7 +5,7 @@
 
 Welcome to the **Flutter Markup Language** wiki! Here you can find specific documentation and examples outlining the usage of **FML**, its widgets, syntax and the solutions it enables while building your own application(s). 
 
-* To get started using **FML** to build your own applications, see licensing information, and more, visit **[fml.dev](https://fml.dev/)**.
+* Don't know where to start? Check out the **[quick start guide](./Quick-Start-Guide)**
 
 * View, create or modify live examples using **[fmlpad](https://pad.fml.dev/)**
 
@@ -13,6 +13,4 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * Download the **[VSCode extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)**.
 
-* FML is open source and liocensed under a **[fair source license]**(https://fml.dev/license.pdf)
-
-Don't know where to start? Check out the **[quick start guide](./Quick-Start-Guide)**.
+* FML is open source and licensed under this **[fair source agreement](https://fml.dev/license.pdf)**
