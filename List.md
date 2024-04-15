@@ -6,7 +6,7 @@ Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widgets, a **&lt;L
 
 List are also more efficient for rendering large data sets. FML widgets are created as they scroll into view (lazy loaded).
 
-When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>** is used as a **"prototype"**. For each row returned in the **datasource**, a corresponding [**&lt;ITEM/>**](./ListItem) is created from that prototype and its **data** assigned from the row that created it.
+When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>** is used as a **"prototype"**. For each row returned in the **datasource**, a corresponding **&lt;ITEM/>** is created from that prototype and its **data** assigned from the row that created it.
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
