@@ -29,8 +29,6 @@
 | rotate          | double     | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
 | flip            | string (vertical, horizontal)    |   | Flips the widget across the specofied axis  |
 
-For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
-
 ## Properties
 | Name            | Values | Description |
 |-----------------|--------|-------------|
