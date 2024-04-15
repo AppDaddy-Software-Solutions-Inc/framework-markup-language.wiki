@@ -9,7 +9,7 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| id              | string |         | The id of the widget used for [binding data](./Databinding-Basics) 
+| id              | string |         | The id of the widget used for [binding data](./Databinding-Basics). If not specified, a unique id is automatically generated. Auto-generated id's typically start with "auto...".
 | debug           | bool   |  false  | Turns debugging on/off for the specified widget
 | scope           | bool   |  false  | Some widgets like a list items, table rows, pager pages etc, are scoped created in their own scope. By specifying a scope="name" (where name is the name of the scope), the widgets children will all be scoped seperately. See [Scope Basics](./Scope-Basics) 
 
