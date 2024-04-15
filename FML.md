@@ -1,4 +1,4 @@
-## FML :: [BOX](./Box)
+## FML : [BOX](./Box)
 
 The [`<FML/>`](./Template) template is the outermost widget that wraps one or more child widgets. The [`TEMPLATE`](./Template) places its children in a [`STACK`](./STACK) by default. 
 
