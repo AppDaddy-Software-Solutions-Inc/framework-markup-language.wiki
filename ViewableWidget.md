@@ -13,8 +13,8 @@
 | maxheight       | int / %    | Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minwidth        | int / %    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight       | int / %    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
-| valign          | string     | 0 | The widgets children vertical alignment. Values include "start, left, end, right, center, around, between, evenly" |
-| halign          | string     | 0 | The widgets children horizontal alignment. Values include "start, left, end, right, center, around, between, evenly" |
+| valign          | string ("start, left, end, right, center, around, between, evenly")     |  | The widgets children vertical alignment |
+| halign          | string ("start, left, end, right, center, around, between, evenly")    |  | The widgets children horizontal alignment |
 | flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
 | flexfit         | string     | tight| Valid values are "loose" (child can be at most as large as the available space, but is allowed to be smaller) or "tight" (child is forced to fill the available space). Children with flex factors are alid out from first to last until all reamiing space has been allocated |
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
