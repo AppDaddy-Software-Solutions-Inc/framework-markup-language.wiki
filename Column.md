@@ -6,7 +6,7 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. By default, the COLUMN widget expands vertically to fill the available space and shrinks horizontally to the width of its largest child |
-| layout          | string | column  | Fixed override on Box. Cannot be changed |
+| layout          | string | column  | Fixed override on **&lt;BOX/>**. Cannot be changed |
 
 ## Examples
 
