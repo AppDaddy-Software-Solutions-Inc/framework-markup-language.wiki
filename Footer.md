@@ -15,6 +15,7 @@ If your footer is used on multiple pages, you may want to consider using an [**&
 
 ## Examples
 
+###### *Example #1 : a simple box*
 ```xml
 <FML>
     <FOOTER height="33" color="#272727">
@@ -35,15 +36,10 @@ If your footer is used on multiple pages, you may want to consider using an [**&
         </BOX>
     </SCROLLER>
 </FML>
-``` 
-
-![Example](https://fml.dev/images/docs/footer.png)
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [BREADCRUMB](./Breadcrumb)
 - [HEADER](./Header)
-- [IMAGE](./Image)
-- [IMAGE](./Image)
-- [STACK](./Stack)
-- [TEXT](./Text)
 
