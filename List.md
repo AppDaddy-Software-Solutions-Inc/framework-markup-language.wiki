@@ -1,6 +1,6 @@
 ## LIST : [ViewableWidget](./ViewableWidget)
 
-The **&lt;LIST/>** widget is used to display a set of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[datasource](./Datasources)**). 
+The **&lt;LIST/>** widget is used to display a set of of one or more [**&lt;ITEM/>**](./ListItem)'s. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[datasource](./Datasources)**). 
 
 Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widgets, a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>**'s scroll into view within those dimensions. 
 
