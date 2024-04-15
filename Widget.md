@@ -30,4 +30,4 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 ### Other Links You May Find Useful:
 - [Main Template Page](./FML)
 - [Data Binding](./Databinding-Basics)
-- [Viewable Widgets](./Viewable)
+- [Viewable Widgets](./ViewableWidget)
