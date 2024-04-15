@@ -1,6 +1,8 @@
 ## BOX : [ViewableWidget](./ViewableWidget)
 
-The **&lt;BOX/>** widget is a base class for widgets or can be used on its own. By default, **&lt;BOX/>** has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
+The **&lt;BOX/>** widget is the base class for several other widgets or can be used on its own. By default, **&lt;BOX/>** has no styling. **&lt;BOX/>** and widgets that derrive from **&lt;BOX/>**, can be decorated with a borders, elevations, colors, color gradients, ans well as visual transforms like rotation, opacity and flip. 
+
+By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal dierctions to fill its parent. 
 
 #### Restrictions:
 - An unbounded child widget like [`<ROW/>`](./Row) or [`<COLUMN/>`](./Column) will force the box to grow in the unbounded direction, even if expand is set to false.
@@ -9,8 +11,8 @@ The **&lt;BOX/>** widget is a base class for widgets or can be used on its own. 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
+| layout          | string ("row","coloumn","stack")| "column"  | Default layout inside the box |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
-| layout          | string | column  | Default layout inside the box. Valid options include row, column or stack |
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
 | blur            | bool   | false   | Blurs the table |
