@@ -51,36 +51,36 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ###### *Example #3 : a dynamically sized box with wrapping children*
 ```xml
 <FML>
-  <ROW layout="row" wrap="true"  width="100%" maxwidth="900" color="transparent">
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-    <BOX width="100" height="28" color="amber" center="true">
-      <TEXT>Hey Hi Hello</TEXT>
-    </BOX>
-    <ICON icon="waving_hand" color="orange" />
-  </ROW>
+	<ROW layout="row" wrap="true"  width="100%" maxwidth="900" color="transparent">
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 1</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 2</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 3</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 4</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 5</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 6</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+		<BOX width="100" height="28" color="amber" center="true">
+			<TEXT>Hey Hi Hello 4</TEXT>
+		</BOX>
+		<ICON icon="waving_hand" color="orange" />
+	</ROW>
 </FML>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example3.xml)
