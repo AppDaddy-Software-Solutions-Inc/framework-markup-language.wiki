@@ -14,6 +14,11 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 | label   | string |  | first text child/ '' | Label acts as a default text if none is provided and as an accessibility name |
 | enabled | bool   |     | true             | Disables button onclick if set to false                                   |
 
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onclick  | onclick action(s) that happens when clicked, if not supplied the buttons `enabled` will be set to false| 
+
 
 #### Button Types
 ###### Text 
