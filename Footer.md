@@ -15,16 +15,14 @@ If your footer is used on multiple pages, you may want to consider using an [**&
 
 ## Examples
 
-###### *Example #1 : a simple box*
+###### *Example #1 : a simple footer laid out as a row*
 ```xml
 <FML>
-    <FOOTER height="33" color="#272727">
-        <ROW center="true">
+    <FOOTER height="33" color="#272727" layout="row" valign="center" halign="between">
             <BUTTON onclick="" value="Home" color="white" type="outlined"/>
             <BUTTON onclick="" value="Camera" color="white"/>
             <BUTTON onclick="" value="Form" color="white"/>
             <BUTTON onclick="" value="Profile" color="white"/>
-        </ROW>
     </FOOTER>
 
     <SCROLLER>
