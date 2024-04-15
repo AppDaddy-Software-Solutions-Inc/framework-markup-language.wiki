@@ -23,7 +23,7 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/column-example1.xml)
 
-###### Example 2 - column with varied layout*
+###### Example 2 - column with user selectable layout*
 ```xml
 <FML title="COLUMN (example2)" linkable="true" layout="column">
 	<ROW center="true">
