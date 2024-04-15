@@ -1,7 +1,7 @@
 ![logo](https://fml.dev/images/logo-125x125.png) 
 # Flutter Markup Language
 
-**The documentation is currently under maintenance to prepare for the 3.0 release. Please keep this in mind when using 2.0 vs 3.0-prerelease versions.**
+**Important Note! The documentation is currently under maintenance to prepare for the 3.0 release. Please keep this in mind when using 2.0 vs 3.0-prerelease versions.**
 
 Welcome to the **Flutter Markup Language** wiki! Here you can find specific documentation and examples outlining the usage of **FML**, its widgets, syntax and the solutions it enables while building your own application(s). 
 
