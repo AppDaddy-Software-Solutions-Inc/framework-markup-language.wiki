@@ -9,10 +9,10 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * View, create or modify live examples using **[fmlpad](https://pad.fml.dev/)**
 
-* Check out our **[home page](https://fml.dev/)** (also written in FML)
+* Check out our **[home](https://fml.dev/)** page which is also written in FML.
 
 * For a deeper dive into compiling and running the engine powering Flutter Markup Language, visit the **[Developer](./Developer)**.
 
-* To download the VSCode extension, visit **[The VSCode Extension Marketplace](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)**.
+* To download the **[The VSCode Extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)**.
 
 Don't know where to start? Check out both **[fml.dev](https://fml.dev/#get-started)** & **[Quick Start Guide](./Quick-Start-Guide)** to jump right in.
