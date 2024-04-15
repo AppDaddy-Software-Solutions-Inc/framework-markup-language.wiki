@@ -1,6 +1,6 @@
-![logo](https://fml.dev/images/logo-125x125.png) 
-## Overview
-The base class for all data sources.
+## Datasource : [Widget](./Widget)
+
+`Datasource` is an inherited class and cannot be created directly in markup.
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
