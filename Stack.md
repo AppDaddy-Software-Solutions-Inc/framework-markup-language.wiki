@@ -8,7 +8,7 @@ Consider using a [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widget f
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string ("row","column","stack") | "stack" | Fixed override on Box. Cannot be changed |
+| layout          | string | "stack" | Fixed override on Box. Cannot be changed |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, **&lt;STACK/>** expands both horizontally and vertically to fill the available space |
 
 ## Examples
