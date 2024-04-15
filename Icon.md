@@ -1,30 +1,25 @@
-## Overview
+## ICON : [VisibleWidget](./VisibleWidget)
 
-The [`ICON`](./Icon) widget creates an [`ICON`](./Icon) from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
+The <ICON/> widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
 
 #### Restrictions:
--The [`ICON`](./Icon) can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
+-The <ICON/> can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes : (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | icon | string  | null  | The name of the [`ICON`] that will be displayed. |
 | size  | int/%  | 32 | The size of the widget/the sized percent of its closest sized parent. |
-| color  | string/Hex | theme.onBackground |  The color name or hex value of the [`ICON`]. |
-| opacity | int | 1.0 |  The opacity value of the [`ICON`]. Can also be included in the hex value of `Color`. |
-| rotation| double | 0.0 |  The roation of the [`ICON`] in degrees. |
 
 ## Examples
 
 ###### (*fig. a*)
-An [`ICON`](./Icon) inside of a [`BUTTON`](./Button). 
+An <ICON/> inside of a [`BUTTON`](./Button). 
 ```xml
-<FML>
-    <CENTER>
-        <BUTTON onclick="toast('Saved')">
-            <ICON icon="save" color="blue" size="64"/>
-        </BUTTON>
-    </CENTER>
+<FML title="ICON (example1)" linkable="true" center="true">
+  <BUTTON onclick="toast('Saved')">
+    <ICON icon="save" color="blue" size="64"/>
+  </BUTTON>
 </FML>
 ```  
 
