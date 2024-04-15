@@ -9,7 +9,7 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type   | Req | Defaults to      | Description                                                                   |
 |---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
-| type    | string |  ✔  | text       | Button styles: flat / raised / outline / icon / fab                            |
+| type    | string |   | text       | Button styles: flat / raised / outline / icon / fab                            |
 | onclick  | eval/event/uri |  | n/a | onclick action(s) that happens when clicked, if null the button will be disabled |
 | label   | string |  | first text child/ '' | Label acts as a default text if none is provided and as an accessibility name |
 | enabled | bool   |     | true             | Disables button onclick if set to false                                   |
