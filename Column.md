@@ -5,21 +5,21 @@ The [`<COLUMN/>`](./COLUMN) or [`<COL/>`](./COLUMN) widget lays out its children
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
 
-## Attributes :: [Box](./Box)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. By default, the COLUMN widget expands vertically to fill the available space and shrinks horizontally to the width of its largest child |
 | layout          | string | column  | Fixed override on Box. Cannot be changed |
 
-## Properties :: [Box](./Box)
+## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 
-## Events :: [Box](./Box)
+## Events
 | Name            | Default | Description |
 |-----------------|---------|-------------|
 
-## Methods :: [Box](./Box)
+## Methods
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
