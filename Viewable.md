@@ -25,6 +25,10 @@
 | canDrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
 | tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip. See [Tooltip](./Tooltip)|
 | data               | id        |   | The datasource id. When specified, the widget is treated as a "prototype" and for each row retuned in the data set, a corresponding widget is created usng the widget as a template. Used to create multiple children from the prototype child. |
+| color           | color  |         | The color of the widget, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors  | 
+| opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
+
+For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Properties
 | Name            | Values | Description |
@@ -47,6 +51,9 @@
 | onDrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the onDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
 
 ### Other Links You May Find Useful:
+- [Layout Basics](./Layout-Basics)
+- [Box](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box)
+- [Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
+- [Column](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
 - [Event](./Event)
 - [Eval](./Eval)
-- [Decorated Widget](./DecoratedWidget)
