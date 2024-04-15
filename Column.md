@@ -44,6 +44,6 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- The [BOX](./BOX) widget
-- The [ROW](./ROW) widget
-- The [STACK](./STACK) widget
+- [Box](./Box)
+- [Row](./Row)
+- [Stack](./Stack)
