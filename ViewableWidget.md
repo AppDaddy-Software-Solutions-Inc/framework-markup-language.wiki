@@ -9,7 +9,7 @@
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
 | width           | int / %    | | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
-| rotation        | double     | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
+| rotate          | double     | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
 | maxwidth        | int / %    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
 | maxheight       | int / %    | Infinity | The maximum height of the widget. Used when width/height is a % or null. |
 | minwidth        | int / %    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
