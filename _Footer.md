@@ -1,1 +1,1 @@
-*Flutter Markup Language is a community driven product of [AppDaddy Software](https://appdaddy.co) and is licensed under the following **[fair source](https://fml.dev/license.pdf)** agreement
+*Flutter Markup Language is a community driven product of [AppDaddy Software](https://appdaddy.co) and is licensed under the following [fair source](https://fml.dev/license.pdf) agreement
