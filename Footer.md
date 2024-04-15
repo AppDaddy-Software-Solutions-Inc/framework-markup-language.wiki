@@ -1,6 +1,6 @@
-## Overview
+## FOOTER : [BOX](./Box)
 
-The `FOOTER` widget is a specialized type of `STACK` that is a direct child of `TEMPLATE`. `FOOTER` will always be positioned at the bottom of the page.
+The **&lt;FOOTER/>** widget is used inside of the [**&lt;FML/>**](./Include) template to denote the bottom footer.
 
 - If your footer is static but is used on many templates consider using an [`INCLUDE`](./Include) to avoid duplicate template code
 - Put the most universal and important features of an app within the footer, such as a navigation bar 
