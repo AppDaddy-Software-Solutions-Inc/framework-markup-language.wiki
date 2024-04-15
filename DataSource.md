@@ -7,7 +7,7 @@
 |-----------------|--------|---------|-------------|:--------:|
 | url             | string | null     | The url the data is sent to. | ✔ |
 | autoexecute     | bool   | true      |   If the widget will fire when the template is first opened or on url change |
-| autoquery       | int(s,m,h) | null | If set the broker fires on a timer set by the autoquery | | |
+| autoquery       | int(s,m,h) | null | If set, the datasource executes on a timed frequency | | |
 | tti             | int(s,m,h)   | 5s       |   The time the Datasources status will stay as anything but `idle`.  |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |   The string of events the broker will execute upon a failed query.  |
