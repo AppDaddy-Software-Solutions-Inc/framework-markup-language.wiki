@@ -1,4 +1,4 @@
-## Viewable : [Widget](./Widget)
+## ViewableWidget : [Widget](./Widget)
 
 `ViewableWidget` is an inherited class and cannot be created directly in markup.
 
