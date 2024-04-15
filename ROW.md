@@ -8,23 +8,11 @@ A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal o
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Attributes :: [BOX](./BOX)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, ROW expands horizontally  to fill the available space and shrinks vertically to the height of its largest child |
 | layout          | string | row     | Fixed override on Box. Cannot be changed |
-
-## Properties :: [BOX](./BOX)
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|----------|
-
-## Events :: [BOX](./BOX)
-| Name            | Default | Description |
-|-----------------|---------|-------------|
-
-## Methods :: [BOX](./BOX)
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
 
 > For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
