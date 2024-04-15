@@ -25,27 +25,26 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 
 ###### Example 2 - column with user selectable layout*
 ```xml
-<FML title="COLUMN (example2)" linkable="true" layout="column">
-	<ROW center="true">
-		<BOX expand="false" center="true">
-			<TEXT value="Vertical Alignment" />
-			<SELECT id="verticalalignment" value="center">
+<FML title="COLUMN (example2)" layout="column">
+	<ROW>
+		<COL expand="false"  margin="5">
+			<TEXT size="12" value="Vertical Alignment"/>
+			<SELECT id="verticalalignment" value="center" hint="Vertical Layout" width="200">
 				<OPTION value="center" />
 				<OPTION value="start" />
 				<OPTION value="end" />
 				<OPTION value="between" />
 				<OPTION value="around" />
 			</SELECT>
-		</BOX>
-		<PAD left="30" />
-		<BOX expand="false" center="true">
-			<TEXT value="Horizontal Alignment" />
-			<SELECT id="horizontalalignment" value="center">
+		</COL>
+		<COL expand="false"  margin="5">
+			<TEXT size="12" value="Horizontal Alignment"/>
+			<SELECT id="horizontalalignment" value="center" hint="Horizontal Layout" width="200">
 				<OPTION value="center" />
 				<OPTION value="start" />
 				<OPTION value="end" />
 			</SELECT>
-		</BOX>
+		</COL>
 	</ROW>
 	<BOX center="true" border="all" borderwidth="2" bordercolor="orange600" height="80%">
 		<COL valign="{verticalalignment}" halign="{horizontalalignment}" height="100%" width="100%">
@@ -63,7 +62,7 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 			</BOX>
 		</COL>
 	</BOX>
-</FML>
+</FML>	
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/column-example2.xml)
 
