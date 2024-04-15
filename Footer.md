@@ -7,7 +7,7 @@ If your footer is used on multiple pages, you may want to consider using an [**&
 #### Restrictions:
 - The **&lt;FOOTER/>** must be a child of the the [**&lt;FML/>**](./Fml) template.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | color | color   | null     | The color of the widgets background. |
