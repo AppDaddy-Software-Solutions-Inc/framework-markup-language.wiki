@@ -12,6 +12,7 @@ The **&lt;ROW/>** widget lays out its children horizontally. **&lt;ROW/>**, like
 | layout          | string | row     | Fixed override on Box. Cannot be changed |
 
 For in-depth alignment details see, [Layout Basics](./Layout-Basics)
+
 ## Examples
 
 ### Row example
