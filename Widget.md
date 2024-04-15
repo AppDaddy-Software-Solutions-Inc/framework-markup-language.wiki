@@ -25,7 +25,7 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 
 ## Methods
 | Name            | Description |
-|-----------------|--------|-------------|
+|-----------------|-------------|
 | set(property,value) | set the value of the property specified  |
 | addchild(markup) | parses the passed markup, renders the FML child and adds it to the widgets child list  |
 | removechild(markup) | parses the passed markup, renders the FML child and adds it to the widgets child list  |
