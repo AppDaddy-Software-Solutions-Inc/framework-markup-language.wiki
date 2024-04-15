@@ -1,5 +1,5 @@
 # **[Flutter Markup Language](./Home)**
-### The Template
+### Template
 - **[FML](./Fml)**
 
 ### Layout
