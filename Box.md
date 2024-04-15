@@ -92,6 +92,6 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [Row](./Row)
-- [Column](./Column)
-- [Stack](./Stack)
+- [&lt;ROW/>](./Row)
+- [&lt;COLUMN/>](./Column)
+- [&lt;STACK/>](./Stack)
