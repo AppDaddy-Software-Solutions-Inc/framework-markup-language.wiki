@@ -39,7 +39,18 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
 
-###### *Example #2 : a dynamically sized box with children in a wrapping row*
+###### *Example #2 : a simple box with elevation and dynmic percent sizing*
+```xml
+<FML align="center">
+  <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
+    <TEXT bold="true" style="h3" color="blue" value="&lt;BOX /&gt;"/>
+  </BOX>
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example2)
+
+
+###### *Example #3 : a dynamically sized box with children in a wrapping row*
 ```xml
 <FML>
     <SCROLLER>
@@ -76,7 +87,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
     </SCROLLER>
 </FML>
 ```
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example3.xml)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
