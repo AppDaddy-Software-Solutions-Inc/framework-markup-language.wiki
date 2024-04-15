@@ -4,7 +4,7 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 
 #### Restrictions:
 - Only 1 drawer can be in the open position at a time
-- **&lt;DRAWER/>** widgets must be children of an **&lt;FML/>**, **&lt;ROW/>**, **&lt;COLUMN/>** or **&lt;BOX/>** widget.
+- **&lt;DRAWER/>** widgets must be children of an [**&lt;FML/>**](./Fml), [**&lt;ROW/>**](./Row), [**&lt;COLUMN/>**](./Column) or [**&lt;BOX/>**](./Box) widget.
 
 
 ## Attributes
