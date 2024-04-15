@@ -1,5 +1,4 @@
-![logo](https://fml.dev/images/logo-125x125.png) 
-## Overview
+## GET: [Datasource](./Datasource)
 
 The [`GET`](./Get) datasource widget is used to retrieve bindable data from an API endpoint using a standard HTTP GET method. The widget is executed by using the  [`id.start`](./Event#Event-Types) event where <id> is the id of the [`GET`](./Get) widget and/or by setting `autoexecute` to `true`. If `autoexecute="true"`, the widget fires automatically when the [`TEMPLATE`](./Template) is first opened. Data returned from the call can be bound using the standard [`Dot Notation`](./DotNotation) binding syntax. [`GET`](./Get) widgets can have multiple [`TRANSFORM`](./Transform) widgets to selectively transform data which is returned from the call. Response can be returned as JSON or XML (default).
 
