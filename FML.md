@@ -3,7 +3,7 @@
 The **&lt;FML/>** widget, or commonly referred to as a **template**, is the top level widget. The **&lt;FML/>** widghet wraps one or more other widgets.
 
 #### Restrictions:
-- The `<FML/>` element is required in every template to be the most outer wrapper.
+- The **`<FML/>`** element is required in every template to be the most outer wrapper.
 - The [`<FML/>`](./Template) widget is not inserted when using [`INCLUDE`](./Include) and will place the children it wraps where the [`INCLUDE`](./Include) is called, but it is still required in every FML template file.
 - [`<FML/>`](./Template) may only be the outer layer, and has direct children like [`<HEADER/>`](./Header), [`<FOOTER/>`](./Footer) and [`<DRAWER/>`](./Drawer).
 
