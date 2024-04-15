@@ -1,9 +1,9 @@
-## Overview
+## DATEPICKER : [DecoratedInput](./DecoratedInput)
 
-The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Input) that opens a calendar style datepicker, and displays the date in an input field. Datepicker uses [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
+The **<DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a calendar style datepicker, and displays the date in an input field. <DATEPICKER/> uses [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
 
 #### Restrictions:
-- The [`DATEPICKER`](./Datepicker) will be yMd format by default. 
+- The <DATEPICKER/> format is 'yMd' by default. 
 - The format can be changed with the `format` attribute.
 - The format is independent of the type, a `type` of `datetime` will still output the `format` if it is set.
 - The input and output formats will always be the same. If required to be different, using [`evals`](./eval) such as `todate()` and other methods of data manipulation is required.
@@ -11,31 +11,28 @@ The [`DATEPICKER`](./Datepicker) widget is a specialized type of [`INPUT`](./Inp
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| type | string | 'date'  | Whether or not the widget will post to a postbroker. 'True' will always post even when visible="false", 'false' will never post. |
+| type | string | 'date'  | The type of datepicker to be displayed. Can be 'date', 'datetime', 'time', and 'yeartime'. |
 | mode | string | 'gui' | The display format of the datepicker popup. Can be `gui`, `input`, or (to choose the start display with the user option to switch) `bothgui`, `bothinput`.  |
-| format  | string | 'y/M/d' 'H:m' 'y/M/d H:m' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
-| newest | string | ''  | The newest date available when picking from the calendar. |
-| oldest | string | ''  | The oldest date available when picking from the calendar. |
-
-## Style Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| width | int | 200/width of parent | width of the input field | |
-| size | int | 16 | Input font size | |
-| bordercolor | List Colors | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
-| border | string | outline | The type of border "outline", "underline", "none". | |
-| radius | int | 2 | The radius of the border, used with `outline`. | |
-| borderwidth | int | 1 | The width of the border if set. | |
+| format  | string | 'yMd' 'H:m' 'y/M/d H:m' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
+| newest | string | ''  | The newest date available when picking from the calendar in the expected format. |
+| oldest | string | ''  | The oldest date available when picking from the calendar in the expected format. |
 
 ## Examples
 
 ###### (*fig. a*)
 A [`DATEPICKER`] that is opened.   
 ```xml
-<FML>
-	<CENTER>
-		<DATEPICKER id="dt1" type="datetime"/>
-	</CENTER>        
+<FML title="DATEPICKER (example1)" linkable="true">
+    <SCROLLER>
+       <BOX center="true">
+          <DATEPICKER id="dt1" type="datetime" />
+          <VAR id="datetimeresult" value="{dt1.value}" />
+          <VAR id="format" value="yyyy/MM/dd HH:mm" />
+          <TEXT visible="=noe({datetimeresult})" value="Select a DateTime" />
+          <TEXT value="=toDate({datetimeresult}, {format}, 'MM-dd-yyyy HH:mm')" />
+          <TEXT value="=toDate({datetimeresult}, {format}, 'EEEE MMMM d, yyyy - h:mm a')" />
+     </BOX>
+  </SCROLLER>
 </FML>
 ```
 
