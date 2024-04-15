@@ -10,7 +10,7 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| side | string (left, right, top, bottom) |  | The location of the drawer | ✔️ |
+| side | string ("left", "right", "top", "bottom") |  | The location of the drawer | ✔️ |
 | handle | bool  | false  | Create a drag handle for the drawer| |
 | size | string  | 100%  | The max size a drawer can open to | |
 
