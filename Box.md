@@ -29,7 +29,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 
 ## Examples
 
-###### (*a basic box with a elevation*)
+###### *a simple box with a elevation*
 ```xml
 <FML align="center">
   <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
