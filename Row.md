@@ -17,8 +17,8 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 
 ###### Example 1 - a basic row with an alignment*
 ```xml
-<FML>
-    <ROW valign="between">
+<FML title="ROW (example1)" linkable="true">
+    <ROW halign="between" bordercolor="red" radius="50" margin="20" padding="20">
        <TEXT value="Hello World!"/>
        <TEXT value="Hello World!"/>
        <TEXT value="Hello World!"/>
