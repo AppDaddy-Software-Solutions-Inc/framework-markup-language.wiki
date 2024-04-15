@@ -1,6 +1,6 @@
 ## Widget
 
-`Widget` is an inherited class and cannot be created directly in markup.
+**Widget** is an inherited class and cannot be created directly in markup.
 
 This is the base class for all widgets. Every widget has the ability to utilize bindings and attributes from the base widget, though the base widget is not a widget used in your templates. The base widget uses the ID as its main attribute, which allows for the widget to be bound to, acted on by events, and referenced directly. Widgets without an ID will be bindable through references such as {this}, {parent}, and {child}
 
