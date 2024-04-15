@@ -1,4 +1,4 @@
-## ROW :: [BOX](./Box)
+## ROW :: [BOX](./BOX)
 
 The [`<ROW/>`](./Row) widget lays out its children horizontally. [`<ROW/>`](./Row), like [`<COLUMN/>`](./Column), has specialized alignment properties on its main-axis and can be sized. When not given a width and/or height, the row will grow to its parents size in the X direction, and shrink to its largest child in the Y direction.
 
@@ -8,21 +8,21 @@ A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal o
 #### Restrictions:
 - The specialized alignment properties will only work on the horizontal axis, consider using a [`COLUMN`](./Column) for vertical layouts.
 
-## Attributes :: [Box](./Box)
+## Attributes :: [BOX](./BOX)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, ROW expands horizontally  to fill the available space and shrinks vertically to the height of its largest child |
 | layout          | string | row     | Fixed override on Box. Cannot be changed |
 
-## Properties :: [Box](./Box)
+## Properties :: [BOX](./BOX)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 
-## Events :: [Box](./Box)
+## Events :: [BOX](./BOX)
 | Name            | Default | Description |
 |-----------------|---------|-------------|
 
-## Methods :: [Box](./Box)
+## Methods :: [BOX](./BOX)
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
