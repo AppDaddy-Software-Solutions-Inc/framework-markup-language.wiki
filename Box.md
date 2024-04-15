@@ -1,6 +1,6 @@
 ## BOX : [ViewableWidget](./ViewableWidget)
 
-The **%lt;BOX/>** widget is a base class for widgets or can be used on its own. By default, **%lt;BOX/>** has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
+The **&lt;BOX/>** widget is a base class for widgets or can be used on its own. By default, **&lt;BOX/>** has no styling similar to a `<div>` in html, but it can configured with a border, elevation, gradient, radius and more. The widget by default, lays its children out in a column configuration however this is configurable using the `layout=` attribute, see [layout attributes](#layout-attributes). 
 
 #### Restrictions:
 - An unbounded child widget like [`<ROW/>`](./Row) or [`<COLUMN/>`](./Column) will force the box to grow in the unbounded direction, even if expand is set to false.
