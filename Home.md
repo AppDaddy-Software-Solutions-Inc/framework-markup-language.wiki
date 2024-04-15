@@ -13,6 +13,6 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * For a deeper dive into compiling and running the engine powering Flutter Markup Language, visit the **[Developer](./Developer)**.
 
-* To download the **[VSCode extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)**.
+* Download the **[VSCode extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)**.
 
 Don't know where to start? Check out both **[fml.dev](https://fml.dev/#get-started)** & **[Quick Start Guide](./Quick-Start-Guide)** to jump right in.
