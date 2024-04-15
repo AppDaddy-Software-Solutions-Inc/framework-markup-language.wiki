@@ -1,6 +1,6 @@
 ## FML : [BOX](./Box)
 
-The `<FML/>` widget, or commonly referred to as [`the template`](./Template), is the outermost widget. The template wraps one or more child widgets. 
+The `<FML/>` widget, or commonly referred to as [`the template`](./Template), is the outermost widget wrapping one or more child widgets. 
 
 - Recommended to use the `title` and `version` attributes even though they are not mandatory.
 
