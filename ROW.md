@@ -96,7 +96,8 @@ A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal o
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [BOX](./BOX)
-- [COLUMN](./COLUMN)
-- [STACK](./STACK)
+- The [BOX](./BOX) widget
+- The [COLUMN](./COLUMN) widget
+- The [STACK](./STACK) widget
+
 
