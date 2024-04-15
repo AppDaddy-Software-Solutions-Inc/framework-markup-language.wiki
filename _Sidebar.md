@@ -2,12 +2,7 @@
 ### The Template
 - **[FML](./Fml)**
 
-### Forms
-- **[FORM](./Form)**
-- **[ALARM](./Alarm)**
-- **[FIELD](./Field)**
-
-### Layout Widgets
+### Layout
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
