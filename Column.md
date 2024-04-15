@@ -1,4 +1,4 @@
-## **&lt;COLUMN/>** : [BOX](./BOX)
+## COLUMN : [BOX](./BOX)
 
 The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. **&lt;COLUMN/>**, like [`<ROW/>`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height and/or width, the column will grow to its parents size in the vertical, and shrink to its largest child in the horizontal. 
 
