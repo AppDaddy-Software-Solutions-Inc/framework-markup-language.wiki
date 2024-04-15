@@ -1,9 +1,9 @@
 ## ICON : [VisibleWidget](./VisibleWidget)
 
-The `<ICON/>` widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
+The **<ICON/>** widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
 
 #### Restrictions:
--The <ICON/> can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
+-The **<ICON/>** can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -14,7 +14,7 @@ The `<ICON/>` widget creates an icon from the [`flutter icons library`](https://
 ## Examples
 
 ###### (*fig. a*)
-An <ICON/> inside of a [`BUTTON`](./Button). 
+An **<ICON/>** inside of a [`BUTTON`](./Button). 
 ```xml
 <FML title="ICON (example1)" linkable="true" center="true">
   <BUTTON onclick="toast('Saved')">
