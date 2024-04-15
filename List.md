@@ -1,7 +1,6 @@
-# List Widget <!-- omit in toc -->
+## LIST : [ViewableWidget](./ViewableWidget)
 
-### Overview
-The `LIST` widget displays an ordered column of widgets that is more efficient at building and displaying items but offers less versatility than a [`COLUMN`](./Column). A `LIST` can be built from a single `ITEM` with a [Datasource](./Datasources) on the `LIST` or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
+The **&lt;LIST/>** widget displays an ordered column of widgets that is more efficient at building and displaying items but offers less versatility than a [`COLUMN`](./Column). A **&lt;LIST/>** can be built from a single `ITEM` with a [Datasource](./Datasources) on the **&lt;LIST/>** or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
 #### Restrictions and Caveats 
 - A `LIST` is built solely out of [`ITEM`](./Item) wrapper children. The `ITEM` is simly a [`BOX`](./Box) by another name
