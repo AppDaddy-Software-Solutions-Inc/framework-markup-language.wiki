@@ -10,7 +10,7 @@ If your footer is used on multiple pages, you may want to consider using an [**&
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| layout          | string | "stack" | The default child layout  |
+| layout          | string ("row","column","stack")| "stack" | The default child layout  |
 | height          | int    | 50      | The height of the footer |
 
 ## Examples
