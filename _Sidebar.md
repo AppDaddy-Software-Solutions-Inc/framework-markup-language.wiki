@@ -1,35 +1,5 @@
 ![logo](https://fml.dev/images/wiki-home.png) [Home](./home) &nbsp;&nbsp;&nbsp;&nbsp;![logo](https://fml.dev/images/wiki-web.png) [Web](https://fml.dev) &nbsp;&nbsp;&nbsp;&nbsp; ![logo](https://fml.dev/images/wiki-faq.png) [Faq's](./FAQ)
 
-# ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
-### Basics
-- [Quick Start](./Quick-Start-Guide)
-- [Widget Structure](./Widget-Structure)
-- [Databinding Basics](./Databinding-Basics)
-- [Layout Basics](./Layout-Basics)
-
-### Setup & Services
-- [Navigation](./Navigation)
-- [Authentication](./Authentication)
-- [Server Configuration](./Backend-server-configuration)
-- [Offline Use](./Offline)
-
-### Scripting & Syntax
-- [Code Style Guide](./Style-Guide)
-- [Colors](./Colors)
-- [Databinding](./Databinding)
-- [Global Bindings](./Global-Bindings)
-- [Events](./Event)
-- [Evaluations](./Eval)
-- [Themes](./Theme)
-
-### Scripting & Syntax
-- [DATA BINDING](./Data-Binding)
-- [DATA SOURCE](./DataSources)
-- [EVENTS](./Event)
-- [EVALUATORS](./Eval)
-- [THEMES](./Theme)
-- [COLORS](./Colors)
-
 # ![logo](https://fml.dev/images/logo-25x25.png) Widgets
 ### The Template
 - **[FML](./Fml)**
@@ -149,6 +119,37 @@
 - [Postmaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Mirror Service](./Mirror)
+
+# ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
+### Basics
+- [Quick Start](./Quick-Start-Guide)
+- [Widget Structure](./Widget-Structure)
+- [Databinding Basics](./Databinding-Basics)
+- [Layout Basics](./Layout-Basics)
+
+### Setup & Services
+- [Navigation](./Navigation)
+- [Authentication](./Authentication)
+- [Server Configuration](./Backend-server-configuration)
+- [Offline Use](./Offline)
+
+### Scripting & Syntax
+- [Code Style Guide](./Style-Guide)
+- [Colors](./Colors)
+- [Databinding](./Databinding)
+- [Global Bindings](./Global-Bindings)
+- [Events](./Event)
+- [Evaluations](./Eval)
+- [Themes](./Theme)
+
+### Scripting & Syntax
+- [DATA BINDING](./Data-Binding)
+- [DATA SOURCE](./DataSources)
+- [EVENTS](./Event)
+- [EVALUATORS](./Eval)
+- [THEMES](./Theme)
+- [COLORS](./Colors)
+
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Resources
 - [Guides](./Resources)
