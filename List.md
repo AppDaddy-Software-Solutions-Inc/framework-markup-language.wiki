@@ -116,8 +116,8 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
-- [`ITEM`](./LISTITEM)  
-- [`COLUMN`](./COLUMN)  
-- [`ROW`](./Row)
-- [`SCROLLER`](./Scroller)  
+- [`Item`](./ListItem)  
+- [`Column`](./Column)  
+- [`Row`](./Row)
+- [`Scroller`](./Scroller)  
 
