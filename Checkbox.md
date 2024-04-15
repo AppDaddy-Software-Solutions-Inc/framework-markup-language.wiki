@@ -1,6 +1,6 @@
-## Overview
+## CHECKBOX : [FormField](./FormField)
 
-The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The `CHECKBOX` returns its value(s) as a list.
+The [`CHECKBOX`](./Checkbox) or `[CHECK]` widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The `CHECKBOX` returns its value(s) as a list.
 
 #### Restrictions:
 - If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or the [`SELECT`](./Select) widget
@@ -8,18 +8,13 @@ The [`CHECKBOX`](./Checkbox) widget creates a list of [`OPTION`](./Option) widge
 #### Children:
 `OPTION` which takes a `value` and a `label` see the [Example](#examples) for use.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | data            | string  |        | The datasource id for building options dynamically from data. See [Datasources](./Datasources). |
-| value           | List    |        | A single or comma seperated list of values |
+| value           | List    |        | A single or comma separated list of values |
 | width           | int / % | null   | The width of the widgets text field. |
-| layout          | string  | column | Ceckbox optio layout. "row" or "column" (default)| |
-
-## Events
-| Name            | Description |
-|-----------------|-------------|
-| onchange        | fires the semi-colon seperated list of events |
+| layout          | string  | column | Option layout. "row" or "column". | |
 
 ## Methods
 | Name            | Description |
