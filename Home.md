@@ -11,6 +11,7 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * Download the **[_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
 
+<img src="https://fml.dev/images/appstorewht.svg" alt="drawing" width="200"/>
 [![Apple](https://fml.dev/images/appstorewht.svg)](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US)
 [![Android](https://fml.dev/images/playstorewht.svg)](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US)
 
