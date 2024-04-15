@@ -43,10 +43,10 @@
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onscreen        | Fires the event string defined when the widget come on screen | 
-| offscreen       | Fires the event string defined when the widget goes off screen | 
-| ondrag          | When a widget is draggable, the onDrag event string is fired when the widget starts its drag operation | 
-| ondropped       | When a draggable widget is dropped onto a droppable widget, the droppable's onDropped event string is fired. Bindings {drop.} refer to the data element of the dragged widget | 
+| onscreen        | Fires when the widget come on screen | 
+| offscreen       | Fires when the widget goes off screen | 
+| ondrag          | If draggable, fires when the widget starts its drag operation | 
+| ondropped       | If draggable, fires when the dragged widget is dropped onto a droppable widget, the droppable's onDropped event string is fired. Bindings {drop.} refer to the data element of the dragged widget | 
 | ondrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the onDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
 
 ### Other Links You May Find Useful:
