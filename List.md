@@ -24,13 +24,20 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ###### *Example #1 : a simple list*
 
 ```xml
-<FML>
+<FML  title="LIST (example1)" linkable="true" layout="column">
     <!-- test data -->
     <TESTDATA id="ds1" rows="6000"/>
 
+    <PAD top="40"/>
+    
+   <BOX margin="10" expand="false" minwidth="300" borderlabel="Selected Item" radius="5" height="100" pad="15" bordercolor="{THEME.primary}" valign="center" >   
+     <TEXT value="Name: {list1.data.first} {list1.data.last} "/>               
+     <TEXT value="Occupation: {list1.data.occupation}"/>
+  </BOX>
+     
     <!-- simple list of 6000 items -->
-    <LIST data="ds1">
-      <ITEM layout="column" bordercolor="{THEME.primary}" radius="5" margin="5,0,0,0" padding="5"> 
+    <LIST id="list1" data="ds1">
+      <ITEM layout="column" bordercolor="={this.selected} ? 'green' : {THEME.primary}" borderwidth="={this.selected} ? 3 : 1" radius="5" margin="5,0,0,5" padding="5" selectable="true"> 
           <TEXT value="Row # {data.index}"/>      
           <TEXT value="Name: {data.first} {data.last}"/>
           <TEXT value="Occupation: {data.occupation}"/>
