@@ -10,7 +10,7 @@ The  [`<BOX/>`](./Box) widget is a base class for widgets or can be used on its 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
-| layout          | string | column  | Default layout inside the box. Valid options include row, column and stack |
+| layout          | string | column  | Default layout inside the box. Valid options include row, column or stack |
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
 | blur            | bool   | false   | Blurs the table |
