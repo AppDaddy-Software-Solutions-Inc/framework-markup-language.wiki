@@ -15,7 +15,7 @@ The **&lt;FML/>** widget, or commonly referred to as a **"template"**, is the to
 ## Properties
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| index           | int    | The position of the page in the stack where zero denotes the top of stack (tos) (active page), 1 is the page below, 2 ... | 
+| index           | int    | The position of the page in the stack where **"0"** is the top level page (active page), pahe **"1"** is below page **"0"**, page **"2"** is below page **"1"**, etc | 
 
 ## Events
 | Name            | Description |
