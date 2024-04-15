@@ -15,7 +15,64 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 
 ## Examples
 
-### Row example
+###### Example 1 - a basic row with an alignment*
+```xml
+<FML>
+    <ROW valign="between">
+       <TEXT value="Hello World!"/>
+       <TEXT value="Hello World!"/>
+       <TEXT value="Hello World!"/>
+       <TEXT value="Hello World!"/>
+    </ROW>
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example1.xml)
+
+###### Example 2 - row with user selectable layout*
+```xml
+<FML title="ROW (example2)" layout="column">
+	<ROW>
+		<COL expand="false"  margin="5">
+			<TEXT size="12" value="Vertical Alignment"/>
+			<SELECT id="verticalalignment" value="center" hint="Vertical Layout" width="200">
+				<OPTION value="center" />
+				<OPTION value="start" />
+				<OPTION value="end" />
+				<OPTION value="between" />
+				<OPTION value="around" />
+			</SELECT>
+		</COL>
+		<COL expand="false"  margin="5">
+			<TEXT size="12" value="Horizontal Alignment"/>
+			<SELECT id="horizontalalignment" value="center" hint="Horizontal Layout" width="200">
+				<OPTION value="center" />
+				<OPTION value="start" />
+				<OPTION value="end" />
+			</SELECT>
+		</COL>
+	</ROW>
+	<BOX center="true" border="all" borderwidth="2" bordercolor="orange600" height="80%">
+		<COL valign="{verticalalignment}" halign="{horizontalalignment}" height="100%" width="100%">
+			<BOX radius="56" color="red400" expand="false">
+				<TEXT value="F" size="56" />
+			</BOX>
+			<BOX radius="56" color="indigo200" expand="false">
+				<TEXT value="M" size="56"/>
+			</BOX>
+			<BOX radius="56" color="blue200" expand="false">
+				<TEXT value="L" size="56"/>
+			</BOX>
+			<BOX radius="56" color="green200" expand="false">
+				<TEXT value=":smile:" size="56"/>
+			</BOX>
+		</COL>
+	</BOX>
+</FML>	
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example2.xml)
+
+
+###### Example 3 - row with user selectable layout*
 ```xml
 <FML>
     <BOX layout="column" width="100%" color="#EEEEEE">
@@ -78,7 +135,7 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 <!-- ![Wrapping Row](https://fml.dev/images/docs/row-wrap.png) -->
 
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example3.xml)
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
