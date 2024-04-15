@@ -39,7 +39,7 @@
 - **[ALARM](./Alarm)**
 - **[FIELD](./Field)**
 
-### Layout
+### Layout Widgets
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
