@@ -8,7 +8,7 @@ Consider using a [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widget f
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string | "stack" | Fixed override on Box. Cannot be changed |
+| layout          | string ("row","column","stack") | "stack" | Fixed override on Box. Cannot be changed |
 
 ## Properties :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
