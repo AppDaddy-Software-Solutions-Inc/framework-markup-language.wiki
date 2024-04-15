@@ -1,6 +1,6 @@
 ## ROW : [BOX](./BOX)
 
-The **&lt;ROW/>** widget lays out its children horizontally. **&lt;ROW/>**, like [`<COLUMN/>`](./Column), has specialized alignment properties on its main-axis and can be sized. When not given a width and/or height, the row will grow to its parents size in the horizontal, and shrink to its largest child in the vertical. 
+The **&lt;ROW/>** widget lays out its children horizontally. When not given a width and/or height, the row will grow to its parents size in the horizontal, and shrink to its largest child in the vertical. 
 
 #### Restrictions:
 - The alignment properties will only on the horizontal axis, consider using a [`<COLUMN/>`](./Column) for vertical layouts.
