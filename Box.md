@@ -87,8 +87,6 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example3.xml)
 
-For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
-
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
 - [Row](./Row)
