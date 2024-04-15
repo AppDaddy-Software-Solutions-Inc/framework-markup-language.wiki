@@ -9,8 +9,8 @@
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
 | width           | int / %    | | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
-| maxwidth        | int / %    | Infinity | The maximum width of the widget. Used when width/height is a % or null.|
-| maxheight       | int / %    | Infinity | The maximum height of the widget. Used when width/height is a % or null. |
+| maxwidth        | int / %    | Infinity | The maximum width of the widget |
+| maxheight       | int / %    | Infinity | The maximum height of the widget |
 | minwidth        | int / %    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
 | minheight       | int / %    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
 | valign          | string ("start, left, end, right, center, around, between, evenly")     |  | The widgets children vertical alignment |
