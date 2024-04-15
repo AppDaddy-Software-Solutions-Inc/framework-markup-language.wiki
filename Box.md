@@ -51,35 +51,40 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ###### *Example #3 : a dynamically sized box with wrapping children*
 ```xml
 <FML>
+    <!-- Try resizing the display by dragging the splitter handle left/right or by resizing your browser -->
 	<ROW layout="row" wrap="true"  width="100%" maxwidth="900" color="transparent">
-		<BOX width="100" height="28" color="amber" center="true">
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
 			<TEXT>Hey Hi Hello 1</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
-		<BOX width="100" height="28" color="amber" center="true">
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
 			<TEXT>Hey Hi Hello 2</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
-		<BOX width="100" height="28" color="amber" center="true">
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
 			<TEXT>Hey Hi Hello 3</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
-		<BOX width="100" height="28" color="amber" center="true">
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
 			<TEXT>Hey Hi Hello 4</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
-		<BOX width="100" height="28" color="amber" center="true">
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
 			<TEXT>Hey Hi Hello 5</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
-		<BOX width="100" height="28" color="amber" center="true">
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
 			<TEXT>Hey Hi Hello 6</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
-		<BOX width="100" height="28" color="amber" center="true">
-			<TEXT>Hey Hi Hello 4</TEXT>
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
+			<TEXT>Hey Hi Hello 7</TEXT>
+			<ICON value="waving_hand" color="orange"/>
 		</BOX>
-		<ICON icon="waving_hand" color="orange" />
+		<BOX width="145" height="48" bordercolor="amber" center="true" layout="row" padding="10" margin="2">
+			<TEXT>Hey Hi Hello 8</TEXT>
+			<ICON value="waving_hand" color="orange"/>
+		</BOX>
 	</ROW>
 </FML>
 ```
