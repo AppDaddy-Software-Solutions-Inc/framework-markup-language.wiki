@@ -7,9 +7,9 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * To get started using **FML** to build your own applications, see licensing information, and more, visit **[fml.dev](https://fml.dev/)**.
 
-* View live examples written in FML at **[pad.fml.dev](https://pad.fml.dev/)**.
+* View, create or modify live examples using **[fmlpad](https://pad.fml.dev/)**
 
-* Check out our home page (also written in FML)  at **[fml.dev](https://fml.dev/)**.
+* Check out our **[home page](https://fml.dev/)** (also written in FML)
 
 * For a deeper dive into compiling and running the engine powering Flutter Markup Language, visit the **[Developer](./Developer)**.
 
