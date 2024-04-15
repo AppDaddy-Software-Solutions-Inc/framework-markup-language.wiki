@@ -1,7 +1,19 @@
-## Overview  <!-- omit in toc -->
+## BUTTON : [BOX](./Box)
+
 The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
 
-## Usage
+#### Restrictions: 
+- Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be intractable numerous times in quick succession use a [Link](./Link)
+
+
+## Attributes :: [FormField](./FormField) (inherited attributes)
+| Name    | Type   | Req | Defaults to      | Description                                                                   |
+|---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
+| type    | string |  ✔  | text       | Button styles: flat / raised / outline / icon / fab                            |
+| onclick  | eval/event/uri |  | n/a | onclick action(s) that happens when clicked, if null the button will be disabled |
+| label   | string |  | first text child/ '' | Label acts as a default text if none is provided and as an accessibility name |
+| enabled | bool   |     | true             | Disables button onclick if set to false                                   |
+
 
 #### Button Types
 ###### Text 
@@ -12,22 +24,6 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 
 ###### Outlined
 [Outlined](#outlined-button) buttons are transparent in the center letting the background through with a thin border. They are good for highlighting an action subtly with a short straightforward text child. 
-
-#### Restrictions: 
-- Buttons do have a minimum size that aligns with device usability standards 72px by 36px.
-- Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be interactable numerous times in quick succession use a [Link](./Link)
-
-
-## Attributes :: [FormField](./FormField) (inherited attributes)
-| Name    | Type   | Req | Defaults to      | Description                                                                   |
-|---------|--------|:---:|------------------|-------------------------------------------------------------------------------|
-| type    | string |  ✔  | text       | Button styles: flat / raised / outline / icon / fab                            |
-| onclick  | eval/event/uri |  | n/a | onclick action(s) that happens when clicked, if null the button will be disabled |
-| label   | string |  | first text child/ '' | Label acts as a default text if none is provided and as an accessibility name |
-| color   | Color  |     | theme   | Base color style for the button                                                    |
-| width   | double |     | varies              | Sets a button width preventing children from expanding the button      |
-| radius  | double |     | 36              | Rounds the corners of the button                                           |
-| enabled | bool   |     | true             | Disables button onclick if set to false                                   |
 
 ## Examples
 
