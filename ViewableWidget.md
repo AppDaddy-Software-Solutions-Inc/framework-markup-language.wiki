@@ -11,8 +11,8 @@
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
 | maxwidth        | int / %    | Infinity | The maximum width of the widget |
 | maxheight       | int / %    | Infinity | The maximum height of the widget |
-| minwidth        | int / %    | 0 | The minimum width of the widget. Used when width/height is a % or null. |
-| minheight       | int / %    | 0 | The minimum height of the widget. Used when width/height is a % or null. |
+| minwidth        | int / %    | 0 | The minimum width of the widget |
+| minheight       | int / %    | 0 | The minimum height of the widget |
 | valign          | string ("start, left, end, right, center, around, between, evenly")     |  | The widgets children vertical alignment |
 | halign          | string ("start, left, end, right, center, around, between, evenly")    |  | The widgets children horizontal alignment |
 | flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
