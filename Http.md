@@ -3,17 +3,7 @@
 ## Overview
 The base class for all HTTP data sources. `Http` is an inherited class and cannot be created directly in markup.
 
-#### Table of Contents <!-- omit in toc -->
-- [Overview](#overview)
-- [Attributes :: DataSource (inherited attributes)](#attributes--datasource-inherited-attributes)
-- [Methods](#methods)
-- [Properties](#properties)
-- [Headers](#headers)
-        - [Example #1](#example-1)
-        - [Example #2](#example-2)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Attributes :: [DataSource](./DataSource) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | url             | string | null     | The url of the remote source / destination | ✔ |
