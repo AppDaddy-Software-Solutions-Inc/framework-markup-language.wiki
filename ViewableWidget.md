@@ -51,8 +51,6 @@
 
 ### Other Links You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [Box](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Box)
-- [Row](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Row)
-- [Column](https://github.com/AppDaddy-Software-Solutions-Inc/Flutter-Markup-Language/wiki/Column)
-- [Event](./Event)
-- [Eval](./Eval)
+- [Events](./Event)
+- [Evaluations](./Eval)
+- [Data Sources](./Datasource)
