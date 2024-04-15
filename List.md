@@ -1,6 +1,6 @@
 ## LIST : [ViewableWidget](./ViewableWidget)
 
-The **&lt;LIST/>** widget is used to display an ordered list of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[Datasource](./Datasources)**). Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column), a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>** widgets are lazy loiaded and scrolled in and out of view within the list. A **&lt;LIST/>** can be built from a single `ITEM` with a [Datasource](./Datasources) on the **&lt;LIST/>** or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
+The **&lt;LIST/>** widget is used to display an ordered list of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[Datasource](./Datasources)**) or a list of several items. Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column), a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>** widgets are lazy loiaded and scrolled in and out of view within the list. A **&lt;LIST/>** can be built from a single `ITEM` with a [Datasource](./Datasources) on the **&lt;LIST/>** or a `LIST` with multiple `ITEM` children created manually within the template, see [example](#Model).
 
 #### Restrictions and Caveats 
 - A `LIST` is built solely out of [`ITEM`](./Item) wrapper children. The `ITEM` is simly a [`BOX`](./Box) by another name
