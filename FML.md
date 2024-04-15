@@ -9,7 +9,7 @@ The **&lt;FML/>** widget, or commonly referred to as a **"template"**, is the to
 | title | string  |   | The title of the template, recommended to always set for platform accessibility. In web, the browsers tab title is set to this value | |
 | version | string  |   | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
-| rights | int  |   | If a page has a rights value the USER must have equal or greater value to view the page see [authentication](./Authentication) | |
+| rights | int  |   | If a page has a rights value. the USER must be **"connected"** and have **"rights"** greater than or equal to this value in order to view the page. See [authentication](./Authentication) for details. | |
 | orientation | string  |  | Applies to mobile devices only. Values are "landscape", "portrait", or "all". | |
 
 ## Properties
