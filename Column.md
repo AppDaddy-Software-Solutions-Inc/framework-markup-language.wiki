@@ -12,8 +12,8 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 
 ###### Example 1 - a basic column with an alignment*
 ```xml
-<FML>
-    <COL valign="between">
+<FML title="COLUMN (example1)" linkable="true">
+    <COL valign="between" bordercolor="red" radius="10" margin="20" padding="20">
        <TEXT value="Hello World!"/>
        <TEXT value="Hello World!"/>
        <TEXT value="Hello World!"/>
