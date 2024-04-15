@@ -1,6 +1,6 @@
 ## STACK:: [BOX](./Box)
 
-The **&lt;STACK/>** widget layers its children one on top of the next starting from the first child specified. Children are positioned at x,y coordinate 0,0 by default. Positioned children need to be wrapped insize of a [**<POSITIONED/>**](./Positioned) widget.   
+The **&lt;STACK/>** widget layers its children one on top of the next starting from the first child specified. Children are positioned at x,y coordinate 0,0 by default. Positioned children need to be wrapped insize of a [**&lt;POSITIONED/>**](./Positioned) widget.   
 
 ## Usage
 A [`<ROW/>`](./Row) is best used to position multiple children in a horizontal orientation for layout purposes. 
