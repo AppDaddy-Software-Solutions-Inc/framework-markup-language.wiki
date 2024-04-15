@@ -1,6 +1,6 @@
 ## BUTTON : [BOX](./Box)
 
-The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions.
+The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions. BUTTON acccepta any widgets as children to stylize the widget.
 
 #### Restrictions: 
 - Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be intractable numerous times in quick succession use a [Link](./Link)
@@ -9,7 +9,7 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 ## Attributes
 | Name    | Type   | Default | Description | Req |
 |---------|--------|---------|-------------|-----|
-| type    | string |  text       | Button styles: flat / raised / outline / icon / fab. |   |
+| type    | string |  text       | Button styles: outline / elevated. |   |
 | label   | string | Label acts as a default text if none is provided and as an accessibility name. |  |
 | enabled | bool   | true | Disables button onclick if set to false. |    |
 
@@ -30,15 +30,6 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 [Outlined](#outlined-button) buttons are transparent in the center letting the background through with a thin border. They are good for highlighting an action subtly with a short straightforward text child. 
 
 ## Examples
-
-###### (*Text Button*)
-
-![Text Button](https://fml.dev/images/docs/buttontext.png)
-```xml
-<BUTTON label="Text Button" onclick="toast('Clicked!')" radius="36" color="purple" />
-```
-
----
 
 ###### (*Elevated Button*)
 
