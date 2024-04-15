@@ -1,20 +1,11 @@
 ## FOOTER : [BOX](./Box)
 
-The **&lt;FOOTER/>** widget is used inside of the [**&lt;FML/>**](./Include) template to denote the bottom footer.
+The **&lt;FOOTER/>** widget is used inside of the [**&lt;FML/>**](./Fml) template to denote the bottom footer. Footers are statically positioned at the bottom of the page and typically contain multiple child widgets.
 
-- If your footer is static but is used on many templates consider using an [`INCLUDE`](./Include) to avoid duplicate template code
-- Put the most universal and important features of an app within the footer, such as a navigation bar 
-
-## Usage
-- Adds a footer containing widget that is permanently affixed to the bottom of the page regardless of scroll offset.
-
-#### Ideals:
-- If your footer is static but is used on many templates consider using an [`INCLUDE`](./Include) to avoid duplicate template code
-- Put the most universal and important features of an app within the footer, such as a navigation bar 
+If your footer is used on multiple pages, you may want to consider using an [**&lt;INCLUDE/>**](./Include) widget to avoid duplicate code. 
 
 #### Restrictions:
-- `FOOTER` will not paint if it is not a direct child of the `TEMPLATE`
-- `FOOTER` is wraps its children with `STACK` not (the more common) `COLUMN` 
+- The **&lt;FOOTER/>** must be a child of the the [**&lt;FML/>**](./Fml) template.
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
