@@ -15,7 +15,7 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 
 ## Examples
 
-###### Example 1 - a basic row with an alignment*
+###### Example #1 - a basic row with an alignment*
 ```xml
 <FML title="ROW (example1)" linkable="true">
     <ROW halign="between" bordercolor="red" radius="50" margin="20" padding="20">
@@ -28,7 +28,7 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example1.xml)
 
-###### Example 2 - row with user selectable layout*
+###### Example #2 - row with user selectable layout*
 ```xml
 <FML title="ROW (example2)" layout="column">
 	<ROW>
@@ -72,7 +72,7 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example2.xml)
 
 
-###### Example 3 - row with user selectable layout*
+###### Example #3 - row with user selectable layout*
 ```xml
 <FML>
     <BOX layout="column" width="100%" color="#EEEEEE">
