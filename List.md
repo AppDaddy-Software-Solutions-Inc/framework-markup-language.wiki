@@ -26,19 +26,22 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ```xml
 <FML>
     <!-- test data -->
-    <TESTTDATA id="ds1" rows="2000"/>
+    <TESTDATA id="ds1" rows="6000"/>
 
+    <!-- simple list of 6000 items -->
     <LIST data="ds1">
-      <ITEM layout="column"> 
+      <ITEM layout="column" bordercolor="{THEME.primary}" radius="5" margin="5,0,0,0" padding="5"> 
+          <TEXT value="Row # {data.index}"/>      
           <TEXT value="Name: {data.first} {data.last}"/>
           <TEXT value="Occupation: {data.occupation}"/>
       </ITEM>
     </LIST>
+    
 </FML>
 ```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example1.xml)
 
-
-###### *Example #1 : a simple list with defined items*
+###### *Example #2 : a simple list with defined items*
 
 ```xml
 <FML>
@@ -87,9 +90,9 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ```
 ![Dynamic List](https://fml.dev/images/docs/list.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example22.xml)
 
-###### Collapsed List
+###### *Example #3 : a collapsed list*
 ```xml
 <FML>
     <COLUMN>
@@ -122,7 +125,7 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ```
 ![Collapsed List](https://fml.dev/images/docs/list-collapsed.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example3.xml)
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
