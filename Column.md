@@ -10,7 +10,7 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 
 ## Examples
 
-###### (*a basic column with an alignment*)
+###### Example 1 - a basic column with an alignment*
 ```xml
 <FML>
     <COL valign="between">
@@ -21,8 +21,51 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
     </COL>
 </FML>
 ```
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/column-example1.xml)
+
+###### Example 2 - column with varied layout*
+```xml
+<FML title="COLUMN (example2)" linkable="true" layout="column">
+	<ROW center="true">
+		<BOX expand="false" center="true">
+			<TEXT value="Vertical Alignment" />
+			<SELECT id="verticalalignment" value="center">
+				<OPTION value="center" />
+				<OPTION value="start" />
+				<OPTION value="end" />
+				<OPTION value="between" />
+				<OPTION value="around" />
+			</SELECT>
+		</BOX>
+		<PAD left="30" />
+		<BOX expand="false" center="true">
+			<TEXT value="Horizontal Alignment" />
+			<SELECT id="horizontalalignment" value="center">
+				<OPTION value="center" />
+				<OPTION value="start" />
+				<OPTION value="end" />
+			</SELECT>
+		</BOX>
+	</ROW>
+	<BOX center="true" border="all" borderwidth="2" bordercolor="orange600" height="80%">
+		<COL valign="{verticalalignment}" halign="{horizontalalignment}" height="100%" width="100%">
+			<BOX radius="56" color="red400" expand="false">
+				<TEXT value="F" size="56" />
+			</BOX>
+			<BOX radius="56" color="indigo200" expand="false">
+				<TEXT value="M" size="56"/>
+			</BOX>
+			<BOX radius="56" color="blue200" expand="false">
+				<TEXT value="L" size="56"/>
+			</BOX>
+			<BOX radius="56" color="green200" expand="false">
+				<TEXT value=":smile:" size="56"/>
+			</BOX>
+		</COL>
+	</BOX>
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/column-example2.xml)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
