@@ -12,9 +12,6 @@
 - [Authentication](./Authentication)
 - [Server Configuration](./Backend-server-configuration)
 - [Offline Use](./Offline)
-- [Postmaster Service](./Postmaster)
-- [Janitor Service](./Janitor)
-- [Mirror Service](./Mirror)
 
 ### Scripting & Syntax
 - [Code Style Guide](./Style-Guide)
@@ -147,6 +144,11 @@
   - **[FLIP](./Flip)**
   - **[GRAYSCALE](./GrayScale)**
   - **[RESIZE](./Resize)**
+
+### Background Services
+- [Postmaster Service](./Postmaster)
+- [Janitor Service](./Janitor)
+- [Mirror Service](./Mirror)
 
 # ![logo](https://fml.dev/images/logo-25x25.png) Resources
 - [Guides](./Resources)
