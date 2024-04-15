@@ -12,6 +12,11 @@ The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which
 | handle | bool  | false  | handle indicating a drawer and can be used to drag | |
 | size | string  | 100%  | The max size a drawer can open to | |
 
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+|                 |        |             |
+
 ## Examples
 This Drawer playground lets you get a feel for how drawers work because they are the most interactive layout widget, try it out yourself or view the .gif below 
 ```xml
