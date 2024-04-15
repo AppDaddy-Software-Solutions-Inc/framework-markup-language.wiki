@@ -1,4 +1,4 @@
-## DRAWER :: [BOX](./Box)
+## DRAWER : [BOX](./Box)
 
 The [`DRAWER`](./Drawer) widget adds open/closable sliding drawer overlays which do not take up screen space when closed.
 
