@@ -1,8 +1,12 @@
 ## LIST : [ViewableWidget](./ViewableWidget)
 
-The **&lt;LIST/>** widget is used to display a set of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[Datasource](./Datasources)**). Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widgets, a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>**'s created dynamically as they scroll into view (lazy loaded). 
+The **&lt;LIST/>** widget is used to display a set of of one or more widgets. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[datasource](./Datasources)**). 
 
-When a **&lt;LIST/>** is tied to a [**Datasource**](./Datasources), the first item in the markup is used as a **"prototype"**. For each row returned in the [Datasource](./Datasources), a corresponding [**&lt;ITEM/>**](./ListItem) is created. 
+Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widgets, a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>**'s scroll into view within those dimensions. 
+
+List are also more efficient for rendering large data sets. FML widgets are created as they scroll into view (lazy loaded).
+
+When a **&lt;LIST/>** is tied to a [**datasource**](./Datasources), the first item in the markup is used as a **"prototype"**. For each row returned in the [datasource](./Datasources), a corresponding [**&lt;ITEM/>**](./ListItem) is created from that prototype. 
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
