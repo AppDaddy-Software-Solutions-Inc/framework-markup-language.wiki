@@ -90,7 +90,7 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ```
 ![Dynamic List](https://fml.dev/images/docs/list.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example22.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example2.xml)
 
 ###### *Example #3 : a collapsed list*
 ```xml
