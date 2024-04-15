@@ -1,6 +1,6 @@
-## Column :: [Box](./Box)
+## COLUMN :: [BOX](./BOX)
 
-The [`<COLUMN/>`](./Column) or [`<COL/>`](./Column) widget lays out its children vertically. [`<COL/>`](./Column), like [`<ROW/>`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height and/or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
+The [`<COLUMN/>`](./COLUMN) or [`<COL/>`](./COLUMN) widget lays out its children vertically. [`<COL/>`](./Column), like [`<ROW/>`](./Row), has specialized alignment properties on its main-axis and can be sized. When not given a height and/or width, the column will grow to its parents size in the Y direction, and shrink to its largest child in the X direction. 
 
 #### Restrictions:
 - The specialized alignment properties will only work on the vertical axis, consider using a [`ROW`](./Row) for horizontal layouts.
@@ -8,7 +8,7 @@ The [`<COLUMN/>`](./Column) or [`<COL/>`](./Column) widget lays out its children
 ## Attributes :: [Box](./Box)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. |
+| expand          | bool   | true    | If the widget expands to fill its parent, or shrinks to fit its children. By default, a column expands vertically to fill the avalable space and shrinks horizonatally to the width of its largets child |
 | layout          | string | column  | Fixed override on Box. Cannot be changed |
 
 ## Properties :: [Box](./Box)
