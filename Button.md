@@ -6,7 +6,7 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 - Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be intractable numerous times in quick succession use a [Link](./Link)
 
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name    | Type   | Default | Description | Req |
 |---------|--------|---------|-------------|-----|
 | type    | string |  text       | Button styles: flat / raised / outline / icon / fab. |   |
