@@ -13,4 +13,4 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * Download the **[VSCode extension](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)**.
 
-Don't know where to start? Check out the **[Quick Start Guide](./Quick-Start-Guide)**.
+Don't know where to start? Check out the **[quick start guide](./Quick-Start-Guide)**.
