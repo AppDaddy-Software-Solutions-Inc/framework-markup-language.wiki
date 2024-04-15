@@ -84,33 +84,29 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 
 ###### *Example #3 : a collapsed list*
 ```xml
-<FML>
-    <COLUMN>
-        <BOX color="#B7D1DA" center="true" expand="false" width="100%">
-            <PADDING all="20">
-                <TEXT style="h6" value="A collapsible list for when you have a short list containing large items" />
-            </PADDING> 
-        </BOX>
-        <EXPANDED>
-            <LIST collapsed="true">
-                <ITEM>
-                    <BOX color="yellow" start="left" end="right" width="100%" height="50%" center="true">
-                        <TEXT value="Yellow" bold="true" size="64" />
-                    </BOX>
-                </ITEM>
-                <ITEM>
-                    <BOX color="red" width="100%" height="50%" center="true">
-                        <TEXT value="Red" bold="true" size="64" />
-                    </BOX>
-                </ITEM>
-                <ITEM>
-                    <BOX color="blue" start="left" end="right" width="100%" height="50%" center="true">
-                        <TEXT value="Blue" bold="true" size="64" />
-                    </BOX>
-                </ITEM>
-            </LIST>
-        </EXPANDED>
-    </COLUMN>
+<FML title="LIST (example3)" linkable="true">
+	<SCROLLER>
+		<BOX color="{THEME.primary}" center="true" expand="false" width="100%" pad="20">
+			<TEXT style="h6" value="A collapsible list for when you have a short list containing large items" />
+		</BOX>
+		<LIST collapsed="true">
+			<ITEM>
+				<BOX color="yellow" start="left" end="right" width="100%" height="50%" center="true">
+					<TEXT value="Yellow" bold="true" size="64" />
+				</BOX>
+			</ITEM>
+			<ITEM>
+				<BOX color="red" width="100%" height="50%" center="true">
+					<TEXT value="Red" bold="true" size="64" />
+				</BOX>
+			</ITEM>
+			<ITEM>
+				<BOX color="blue" start="left" end="right" width="100%" height="50%" center="true">
+					<TEXT value="Blue" bold="true" size="64" />
+				</BOX>
+			</ITEM>
+		</LIST>
+	</SCROLLER>
 </FML>
 ```
 ![Collapsed List](https://fml.dev/images/docs/list-collapsed.png)
