@@ -12,6 +12,7 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 | id              | string |         | The id of the widget used for [binding data](./Databinding-Basics) 
 | debug           | bool   |  false  | Turns debugging on/off for the specified widget
 | scope           | bool   |  false  | Some widgets like a list items, table rows, pager pages etc, are scoped created in their own scope. By specifying a scope="name" (where name is the name of the scope), the widgets children will all be scoped seperately. See [Scope Basics](./Scope-Basics) 
+| data               | id        |   | The datasource id. When specified, the widget is treated as a "prototype" and for each row retuned in the data set, a corresponding widget is created usng the widget as a template. Used to create multiple children from the prototype child. |
 
 ## Properties
 | Name            | Values | Default | Description |
