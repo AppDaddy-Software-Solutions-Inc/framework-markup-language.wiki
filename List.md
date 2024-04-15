@@ -21,6 +21,23 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 
 ## Examples
 
+###### *Example #1 : a simple list*
+
+```xml
+<FML>
+    <!-- test data -->
+    <TESTTDATA id="ds1" rows="2000"/>
+
+    <LIST data="ds1">
+      <ITEM layout="column"> 
+          <TEXT value="Name: {data.first} {data.last}"/>
+          <TEXT value="Occupation: {data.occupation}"/>
+      </ITEM>
+    </LIST>
+</FML>
+```
+
+
 ###### *Example #1 : a simple list with defined items*
 
 ```xml
