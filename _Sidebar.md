@@ -9,8 +9,6 @@
 - **[DRAWER](./Drawer)**
 - **[FOOTER](./Footer)**
 - **[FORM](./Form)**
-- ***[ALARM](./Alarm)***
-- ***[FIELD](./Field)***
 - **[GRID](./Grid)**
 - **[HEADER](./Header)**
 - **[LIST](./List)**
