@@ -1,7 +1,7 @@
 ## Http: [Datasource](./Datasource)
 
 ## Overview
-The base class for all HTTP data sources.
+The base class for all HTTP data sources. `Http` is an inherited class and cannot be created directly in markup.
 
 #### Table of Contents <!-- omit in toc -->
 - [Overview](#overview)
