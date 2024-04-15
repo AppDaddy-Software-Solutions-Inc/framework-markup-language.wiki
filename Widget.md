@@ -17,13 +17,13 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 | Name            | Description |
 |-----------------|-------------|
 | set(value, property="value") | Set the value of the property specified. If property is not specified, it is assumed to be "value"  |
-| addchild(markup) | Parses the passed FML markup, renders the children and adds them to the widgets child list  |
-| removechild(index) | Removes the child at the specified index. Index 0 is the first child. If index is not specified, the last child is removed. |
-| removechildren() | Clears the widgets child list  |
-| replacechild(markup) | parses the passed markup, renders the FML child and adds it to the widgets child list  |
-| replacechildren(markup) | parses the passed markup, renders the FML child and adds it to the widgets child list  |
-| removewidget(markup) | parses the passed markup, renders the FML child and adds it to the widgets child list  |
-| replacewidget(markup) | parses the passed markup, renders the FML child and adds it to the widgets child list  |
+| addchild(markup, index) | Parses the passed FML markup, renders the FML widget(s) and adds them to the child widget list starting at the index specified. If index is omitted, the children are added to the end of the child list. |
+| removechild(index) | Removes the widget from the child widget list at the specified index. Index 0 is the first child. If index is omitted, the last child is removed. |
+| removechildren() | Clears the all children  |
+| replacechild(markup, index) | Parses the passed FML markup, renders the FML widget(s) and replaces the widget in the child widget list at the index specified with the newly created widget(s). If index is omitted, its assumes the last widget in the child list.   |
+| replacechildren(markup) | Parses the passed FML markup, renders the FML widget(s) and replaces all children in the widget child list with the newly created children.  |
+| removewidget(index) | Removes the sibling of this widget at the specified index. If index is omitted, its assumes the last widget in the sibling list.  |
+| replacewidget(markup) | Parses the passed FML markup, renders the FML widget(s) and adds it to the widgets child list  |
 
 
 ### Other Links You May Find Useful:
