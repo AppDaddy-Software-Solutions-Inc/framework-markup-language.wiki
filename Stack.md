@@ -5,7 +5,7 @@ The **&lt;STACK/>** widget layers its children one on top of the next starting f
 Consider using a [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widget for layout's which do not require widget overlay.
 
 
-## Attributes :: [Box](./Box)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | "stack" | Fixed override on Box. Cannot be changed |
