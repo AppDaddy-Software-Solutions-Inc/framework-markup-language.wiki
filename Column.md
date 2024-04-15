@@ -23,7 +23,6 @@ The [`<COLUMN/>`](./COLUMN) or [`<COL/>`](./COLUMN) widget lays out its children
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 
-> For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
 
 ###### (*a basic column with an alignment*)
