@@ -1,4 +1,4 @@
-# **[Flutter Markup Lanuage](./Home)**
+# **[Flutter Markup Language](./Home)**
 ### The Template
 - **[FML](./Fml)**
 
