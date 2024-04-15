@@ -9,7 +9,7 @@ Consider using a [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widget f
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | "stack" | Fixed override on Box. Cannot be changed |
-| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, **&lt;STACK/>** expands both horizontally and vertically to fill the available space |
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, **&lt;STACK/>** expands both horizontally and vertically to fill the available space. If either of the available vertical or horizontal space is infinite, typically when wrapped in a [**&lt;SCROLLER/>**](./Scroller), the **&lt;STACK/>** will shrink rather than expand in that axis. |
 
 ## Examples
 In the below example `STACK` is used to create a custom header which is `POSITIONED` on top of a scrollable profile page prototype. `STACK` is also used to layer widgets over top of the profile picture.
