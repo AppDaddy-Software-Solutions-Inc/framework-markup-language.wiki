@@ -9,7 +9,7 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * Check out our **[_home_](https://fml.dev/)** page _(written in FML)_
 
-* Download to your modile [Android](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US) or [Apple](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US) device.
+* Download FML to your mobile device ![Android](https://fml.dev/images/appstorewht.svg)(https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US) or [Apple](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US) device.
 
 * Download the **[_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
 
