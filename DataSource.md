@@ -30,3 +30,7 @@
 | statuscode      | string | null  | Returns the http status code. |
 
 ## Other Widgets You May Find Useful:
+- [GET](./GET)
+- [POST](./POST)
+- [PUT](./PUT)
+- [DELETE](./DELETE)
