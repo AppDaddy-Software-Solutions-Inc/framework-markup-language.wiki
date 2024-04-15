@@ -34,23 +34,6 @@
 ### The Template
 - **[FML](./Fml)**
 
-### Controls
-- **[BUTTON](./Button)**
-- **[CHECKBOX](./Checkbox)**
-- **[COLORPICKER](./Colorpicker)**
-- **[DATEPICKER](./Datepicker)**
-- **[ICON](./Icon)**
-- **[IMAGE](./Image)**
-- **[INPUT](./Input)**
-- **[RADIO](./Radio)**
-- **[SCRIBBLE](./Scribble)**
-- **[SELECT](./Select)**
-- **[SLIDER](./Slider)**
-- **[SWITCH](./Switch)**
-- **[TEXT](./Text)**
-- **[TYPEAHEAD](./Typeahead)**
-- **[VIDEO](./Video)**
-
 ### Forms
 - **[FORM](./Form)**
 - **[ALARM](./Alarm)**
@@ -76,6 +59,23 @@
 - **[TABLE](./Table)**
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
+
+### Controls
+- **[BUTTON](./Button)**
+- **[CHECKBOX](./Checkbox)**
+- **[COLORPICKER](./Colorpicker)**
+- **[DATEPICKER](./Datepicker)**
+- **[ICON](./Icon)**
+- **[IMAGE](./Image)**
+- **[INPUT](./Input)**
+- **[RADIO](./Radio)**
+- **[SCRIBBLE](./Scribble)**
+- **[SELECT](./Select)**
+- **[SLIDER](./Slider)**
+- **[SWITCH](./Switch)**
+- **[TEXT](./Text)**
+- **[TYPEAHEAD](./Typeahead)**
+- **[VIDEO](./Video)**
 
 ### Navigation
 - **[BREADCRUMB](./Breadcrumb)**
