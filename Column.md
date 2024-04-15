@@ -10,7 +10,7 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 
 ## Examples
 
-###### Example 1 - a basic column with an alignment*
+###### Example #1 - a basic column with an alignment*
 ```xml
 <FML title="COLUMN (example1)" linkable="true">
     <COL valign="between" bordercolor="red" radius="10" margin="20" padding="20">
@@ -23,7 +23,7 @@ The **&lt;COLUMN/>** or **&lt;COL/>** widget lays out its children vertically. *
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/column-example1.xml)
 
-###### Example 2 - column with user selectable layout*
+###### Example #2 - column with user selectable layout*
 ```xml
 <FML title="COLUMN (example2)" layout="column">
 	<ROW>
