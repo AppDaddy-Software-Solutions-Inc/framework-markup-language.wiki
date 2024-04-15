@@ -11,7 +11,9 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * Download the **[_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
 
-[![Android](https://fml.dev/images/appstorewht.svg)](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US)
+[![Apple](https://fml.dev/images/appstorewht.svg)](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US)
+[![Android](https://fml.dev/images/playstorewht.svg)](https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US)
+
 
 
 ###### _Important Note: This wiki is currently under revision to prepare for the FML 3.0 release. Please keep this in mind when using 2.0 vs 3.0-prerelease versions_ ######
