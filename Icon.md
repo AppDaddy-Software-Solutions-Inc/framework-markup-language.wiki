@@ -1,11 +1,11 @@
 ## ICON : [VisibleWidget](./VisibleWidget)
 
-The <ICON/> widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
+The `<ICON/>` widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
 
 #### Restrictions:
 -The <ICON/> can only be monochrome and is limited to the built in library. Consider [`IMAGE`](./Image) for more detailed graphics.
 
-## Attributes : (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | icon | string  | null  | The name of the [`ICON`] that will be displayed. |
