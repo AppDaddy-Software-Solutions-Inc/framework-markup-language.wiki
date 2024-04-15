@@ -11,7 +11,7 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| data     | string | | The id of the associated [**Datasource**](./Datasources) (if data driven). | |
+| data     | string | | The id of the associated [**datasource**](./Datasources) (if data driven). | |
 | collapsed | bool | false| If set to true creates a collapsed list | |
 | selectable | bool | false| If set to true,  [**&lt;ITEM/>**](./ListItem)'s in th elist can be **"selected"** and referenced using the "selected" property of the list. | |
 | reverse | bool | false| if the list scrolls and builds from bottom up | |
