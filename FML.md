@@ -2,8 +2,6 @@
 
 The `<FML/>` widget, or commonly referred to as [`the template`](./Template), is the outermost widget wrapping one or more child widgets. 
 
-- Recommended to use the `title` and `version` attributes even though they are not mandatory.
-
 #### Restrictions:
 - The [`<FML/>`](./Template) element is required in every template to be the most outer wrapper.
 - The [`<FML/>`](./Template) widget is not inserted when using [`INCLUDE`](./Include) and will place the children it wraps where the [`INCLUDE`](./Include) is called, but it is still required in every FML template file.
