@@ -11,7 +11,7 @@ The **&lt;ROW/>** widget lays out its children horizontally. **&lt;ROW/>**, like
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, ROW expands horizontally  to fill the available space and shrinks vertically to the height of its largest child |
 | layout          | string | row     | Fixed override on Box. Cannot be changed |
 
-> For in-depth alignment details see, [Layout Basics](./Layout-Basics)
+For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 ## Examples
 
 ### Row example
