@@ -72,8 +72,6 @@ In the below example `STACK` is used to create a custom header which is `POSITIO
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/stack-example1.xml)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/row-example1.xml)
-
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
 - [Box](./Box)
