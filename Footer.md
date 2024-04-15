@@ -2,15 +2,8 @@
 
 The `FOOTER` widget is a specialized type of `STACK` that is a direct child of `TEMPLATE`. `FOOTER` will always be positioned at the bottom of the page.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
+- If your footer is static but is used on many templates consider using an [`INCLUDE`](./Include) to avoid duplicate template code
+- Put the most universal and important features of an app within the footer, such as a navigation bar 
 
 ## Usage
 - Adds a footer containing widget that is permanently affixed to the bottom of the page regardless of scroll offset.
