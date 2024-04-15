@@ -44,48 +44,38 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ###### *Example #2 : a simple list with defined items*
 
 ```xml
-<FML>
-    <COLUMN>
-        <BOX color="#B7D1DA" expand="false" width="100%">
-            <CENTER>
-                <PADDING all="20">
-                    <TEXT style="h6" value="A dynamic list for when you have a long list of items." />
-                    <TEXT style="h6" value="Dynamic lists only load items when they are needed on the screen." />
-                </PADDING>
-            </CENTER>
-        </BOX>
-        <EXPANDED>
-            <BOX>
-                <LIST collapsed="false">
-                    <ITEM>
-                        <BOX color="brown,blur" start="left" end="right" width="100%" height="20%" center="true">
-                            <TEXT value="Brown"/>
-                        </BOX>
-                    </ITEM>
-                    <ITEM>
-                        <BOX color="black,blur" start="left" end="right" width="100%" height="20%" center="true">
-                            <TEXT value="Black"/>
-                        </BOX>
-                    </ITEM>
-                    <ITEM>
-                        <BOX color="bluegrey,blur" start="left" end="right" width="100%" height="20%" center="true">
-                            <TEXT value="Bluegrey"/>
-                        </BOX>
-                    </ITEM>
-                    <ITEM>
-                        <BOX color="grey,blur" start="left" end="right" width="100%" height="20%" center="true">
-                            <TEXT value="Grey"/>
-                        </BOX>
-                    </ITEM>
-                    <ITEM>
-                        <BOX color="white,blur" start="left" end="right" width="100%" height="20%" center="true">
-                            <TEXT value="White"/>
-                        </BOX>
-                    </ITEM>
-                </LIST>
-            </BOX>
-        </EXPANDED>
-    </COLUMN>
+<FML title="LIST (example2)" linkable="true" layout="column" color="{THEME.secondaryContainer}" >
+	<COLUMN pad="20" expand="false">
+		<TEXT style="h6" value="A dynamic list for when you have a long list of items." />
+		<TEXT style="h6" value="Dynamic lists only load items when they are needed on the screen." />
+	</COLUMN>
+	<LIST>
+		<ITEM>
+			<BOX color="brown,blur" start="left" end="right" width="100%" height="40%" center="true">
+				<TEXT value="Brown" halign="center" />
+			</BOX>
+		</ITEM>
+		<ITEM>
+			<BOX color="black,blur" start="left" end="right" width="100%" height="40%" center="true">
+				<TEXT value="Black" halign="center" />
+			</BOX>
+		</ITEM>
+		<ITEM>
+			<BOX color="bluegrey,blur" start="left" end="right" width="100%" height="40%" center="true">
+				<TEXT value="Bluegrey" halign="center" />
+			</BOX>
+		</ITEM>
+		<ITEM>
+			<BOX color="grey,blur" start="left" end="right" width="100%" height="40%" center="true">
+				<TEXT value="Grey" halign="center" />
+			</BOX>
+		</ITEM>
+		<ITEM>
+			<BOX color="white,blur" start="left" end="right" width="100%" height="40%" center="true">
+				<TEXT value="White" halign="center" />
+			</BOX>
+		</ITEM>
+	</LIST>
 </FML>
 ```
 ![Dynamic List](https://fml.dev/images/docs/list.png)
