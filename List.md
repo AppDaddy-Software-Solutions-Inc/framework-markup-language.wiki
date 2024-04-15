@@ -35,10 +35,13 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
      
     <!-- simple list of 6000 items -->
     <LIST id="list1" data="ds1">
-      <ITEM layout="column" bordercolor="={this.selected} ? 'green' : {THEME.primary}" borderwidth="={this.selected} ? 3 : 1" radius="5" margin="5,5,5,5" padding="5" selectable="true"> 
+      <ITEM id="item" layout="row" halign="between" valign="center" bordercolor="={this.selected} ? 'green' : {THEME.primary}" borderwidth="={this.selected} ? 3 : 1" radius="5" margin="5,5,5,5" padding="5" selectable="true"> 
+          <COL>
           <TEXT value="Row # {data.index}"/>      
           <TEXT value="Name: {data.first} {data.last}"/>
           <TEXT value="Occupation: {data.occupation}"/>
+         </COL>          
+          <ICON value="check" color="={item.selected} ? 'green' : 'transparent' "/>          
       </ITEM>
     </LIST>
     
