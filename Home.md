@@ -11,6 +11,4 @@ Welcome to the **Flutter Markup Language** wiki! Here you can find specific docu
 
 * Check out our **[home](https://fml.dev/)** page _(written in FML)_
 
-* Download the **[vscode](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension.
-
-* FML is open source and licensed under this **[fair source agreement](https://fml.dev/license.pdf)**
+* Download the **[vscode](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
