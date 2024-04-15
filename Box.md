@@ -12,7 +12,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string ("row","column","stack")| "column"  | Default layout inside the box |
-| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. |
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, a **&lt;BOX/>** expands both horizontally and vertically to fill the available space|
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
 | blur            | bool   | false   | Blurs the table |
