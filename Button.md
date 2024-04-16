@@ -1,6 +1,6 @@
 ## BUTTON : [BOX](./Box)
 
-The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions. BUTTON acccepta any widgets as children to stylize the widget.
+The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions. **&lt;BUTTON/>** accepts any widgets as children to stylize the widget.
 
 #### Restrictions: 
 - Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be intractable numerous times in quick succession use a [Link](./Link)
@@ -21,7 +21,8 @@ The `<BUTTON>` or `<BTN>` widget provides a stylized way for a user to execute a
 
 #### Button Types
 ###### Text 
-[Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a `TEXT` child or directly insert text as a child. 
+[Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
+**&lt;TEXT/>** child or directly insert text as a child. 
 
 ###### Elevated
 [Elevated](#elevated-button) buttons are indicative of a 3d button to give a strong indication they are interactable. Tip: You can style an elevated button into a traditional 'FAB' using radius.
