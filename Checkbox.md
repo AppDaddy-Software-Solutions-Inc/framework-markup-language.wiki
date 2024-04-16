@@ -1,12 +1,12 @@
 ## CHECKBOX : [FormField](./FormField)
 
-The [`CHECKBOX`](./Checkbox) or `[CHECK]` widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The `CHECKBOX` returns its value(s) as a list.
+The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [`OPTION`](./Option) widgets with one or more checkable boxes. The **&lt;CHECKBOX/>** returns its value(s) as a list.
 
 #### Restrictions:
 - If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or the [`SELECT`](./Select) widget
 
 #### Children:
-`OPTION` which takes a `value` and a `label` see the [Example](#examples) for use.
+`OPTION` which takes a value and a label see the [Example](#examples) for use.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
