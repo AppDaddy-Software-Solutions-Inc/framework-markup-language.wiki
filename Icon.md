@@ -14,7 +14,7 @@ The **&lt;ICON/>** widget creates an icon from the [`flutter icons library`](htt
 ## Examples
 
 ###### (*fig. a*)
-An **&lt;ICON/>** inside of a [`BUTTON`](./Button). 
+An **&lt;ICON/>** inside of a [&lt;BUTTON/>](./Button). 
 ```xml
 <FML title="ICON (example1)" linkable="true" center="true">
   <BUTTON onclick="toast('Saved')">
