@@ -1,12 +1,12 @@
 ## CHECKBOX : [FormField](./FormField)
 
-The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [<OPTION/>](./Option) widgets with one or more checkable boxes. The **&lt;CHECKBOX/>** returns its value(s) as a list.
+The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [&lt;OPTION/>](./Option) widgets with one or more checkable boxes. The **&lt;CHECKBOX/>** returns its value(s) as a list.
 
 #### Restrictions:
-- If a user is intended to select no more than a single option use a [`RADIO`](./Radio) or the [`SELECT`](./Select) widget
+- If a user is intended to select no more than a single option use a [&lt;RADIO/>](./Radio) or the [&lt;SELECT/>](./Select) widget
 
 #### Children:
-`OPTION` which takes a value and a label see the [Example](#examples) for use.
+[&lt;OPTION/>](./Option) which takes a value and a label see the [Example](#examples) for use.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -39,7 +39,7 @@ The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [<OPTION/>](.
 </COL>
 ```
 
-A `CHECKBOX` populated by a [`DATA`](./Datasources#Data) Datasource
+A **&lt;CHECKBOX/> populated by a [&lt;DATA/>](./Datasources#Data) Datasource
 ```xml
 <FML>
     <COL center="true">
