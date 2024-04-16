@@ -39,7 +39,7 @@ The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [&lt;OPTION/>
 </COL>
 ```
 
-A **&lt;CHECKBOX/> populated by a [&lt;DATA/>](./Datasources#Data) Datasource
+A **&lt;CHECKBOX/>** populated by a [&lt;DATA/>](./Datasources#Data) Datasource
 ```xml
 <FML>
     <COL center="true">
