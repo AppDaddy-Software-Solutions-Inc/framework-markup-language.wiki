@@ -3,7 +3,8 @@
 The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions. **&lt;BUTTON/>** accepts any widgets as children to stylize the widget.
 
 #### Restrictions: 
-- Buttons have a cooldown of 0.25 seconds to prevent misclicking, if you need something to be intractable numerous times in quick succession use a [Link](./Link)
+- Buttons have a cooldown of 0.3 seconds to prevent misclicking buy default.
+- if you need something to be intractable without the button styling or overlay, consider [Link](./Link)
 
 
 ## Attributes
@@ -12,6 +13,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 | type    | string |  text       | Button styles: outline / elevated. |   |
 | label   | string | Label acts as a default text if none is provided and as an accessibility name. |  |
 | enabled | bool   | true | Disables button onclick if set to false. |    |
+| debounce | int | 300 | Does not allow clicking during debounce time after a click, in ms. |    |
 
 ## Events
 | Name            | Description |
