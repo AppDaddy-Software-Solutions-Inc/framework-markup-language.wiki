@@ -3,7 +3,7 @@
 The **&lt;ICON/>** widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html).
 
 #### Restrictions:
--The **&lt;ICON/>** can only be monochrome and is limited to the built in library. Consider [&lt;IMAGE/>](./Image) for more detailed graphics.
+- The **&lt;ICON/>** can only be monochrome and is limited to the built in library. Consider [&lt;IMAGE/>](./Image) for more detailed graphics.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
