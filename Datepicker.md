@@ -1,12 +1,12 @@
 ## DATEPICKER : [DecoratedInput](./DecoratedInput)
 
-The **<DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a calendar style datepicker, and displays the date in an input field. <DATEPICKER/> uses [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
+The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a calendar style datepicker, and displays the date in an input field. *&lt;DATEPICKER/>** uses [DateFormat](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
 
 #### Restrictions:
-- The <DATEPICKER/> format is 'yMd' by default. 
+- The **&lt;DATEPICKER/>** format is 'yMd' by default. 
 - The format can be changed with the `format` attribute.
 - The format is independent of the type, a `type` of `datetime` will still output the `format` if it is set.
-- The input and output formats will always be the same. If required to be different, using [`evals`](./eval) such as `todate()` and other methods of data manipulation is required.
+- The input and output formats will always be the same. If required to be different, using [evals](./eval) such as `todate()` and other methods of data manipulation is required.
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
@@ -20,7 +20,7 @@ The **<DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) 
 ## Examples
 
 ###### (*fig. a*)
-A [`DATEPICKER`] that is opened.   
+A **&lt;DATEPICKER/>** that is opened.   
 ```xml
 <FML title="DATEPICKER (example1)" linkable="true">
     <SCROLLER>
