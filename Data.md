@@ -1,8 +1,8 @@
-![logo](https://fml.dev/images/logo-125x125.png) 
-## Overview
-The `DATA` datasource widget can be used standalone to store static data. It can also be linked to another datasource element directly by specifying the source datasource by is `id` in its `value` attribute or indirectly by nested it inside of another datasource. When its parent's data (if specified) changes, that data is fed to the `DATA` datasource automatically and transformed and aggregated accordingly.
+## DATA : [DataSource](./DataSource)
 
-The `DATA` datasource widget is used to extract a set or subset of data from its parent datasource and transform that data through the use of the [`TRANSFORM`](./TRANSFORM) widget. Data can also be aggregated based on the `type` attribute.
+The **&lt;DATA/>** datasource widget can be used standalone to store static data. It can also be linked to another datasource element directly by specifying the source datasource by is `id` in its `value` attribute or indirectly by nested it inside of another datasource. When its parent's data (if specified) changes, that data is fed to the **&lt;DATA/>** datasource automatically and transformed and aggregated accordingly.
+
+The **&lt;DATA/>** datasource widget is used to extract a set or subset of data from its parent datasource and transform that data through the use of the [&lt;TRANSFORM/>](./TRANSFORM) widget. Data can also be aggregated based on the `type` attribute.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
