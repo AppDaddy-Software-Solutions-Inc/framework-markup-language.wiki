@@ -7,7 +7,6 @@ The `DATA` datasource widget is used to extract a set or subset of data from its
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string   | null   | The id of the widget used for databinding. | ✔ |
 | value | JSON, XML or ID.data binding | null   | The value of the widget. Is automatically assigned as the parents value if a child of another Datasource |  |
 | type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 | maxrecords      | int    | 10000   | The maximum number of data rows |
