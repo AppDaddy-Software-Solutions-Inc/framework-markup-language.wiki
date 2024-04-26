@@ -39,7 +39,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | halign | string | start | alignment of input  (start/end/center) | |
 | padding | int | 2 | The padding around the characters in the field. | |
-| debounce | int | 1000 | Duration in milliseconds where a pause in typing forces a commit. When set to 0, the types value is commiteed only after the field loses focus  | |
+| debounce | int | 1000 | Duration in milliseconds where a pause in typing longer that this value, automatically commits the string. When set to 0, the typed value is committed only after the field loses focus  | |
 
 ## Examples
 
