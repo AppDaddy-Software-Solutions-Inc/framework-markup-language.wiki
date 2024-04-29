@@ -1,14 +1,14 @@
 ANIMATE : [ViewableWidget](./ViewableWidget)
 
-The **&lt;ANIMATE/> widget can be a child for any [ViewableWidget](./ViewableWidget) allowing a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [&lt;SLIDE/>](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When **&lt;ANIMATE/>** is used, when supplied children such as [&lt;SLIDE/>](./Slide) and [&lt;FLIP/>](./Flip), they are compounded to act synchronously together on the animate() call. Animations are triggered by [Events](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
+The **&lt;ANIMATE/>** widget can be a child for any [ViewableWidget](./ViewableWidget) allowing a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [&lt;SLIDE/>](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When **&lt;ANIMATE/>** is used, when supplied children such as [&lt;SLIDE/>](./Slide) and [&lt;FLIP/>](./Flip), they are compounded to act synchronously together on the animate() call. Animations are triggered by [Events](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
 
-Animation children such as [&lt;FADE/>](./Fade), [&lt;SLIDE/>](./Slide) and [&lt;TWEEN/>](./Tween) can be supplied as the individual animation, or given as children to the **&lt;ANIMATE/> widget to sync them together.
+Animation children such as [&lt;FADE/>](./Fade), [&lt;SLIDE/>](./Slide) and [&lt;TWEEN/>](./Tween) can be supplied as the individual animation, or given as children to the **&lt;ANIMATE/>** widget to sync them together.
 
 #### Restrictions:
 - **&lt;ANIMATE/>** should be used when there are multiple animation or transition children acting in unison on a widget. For example [&lt;FADE/>](./Fade) and [&lt;SIZE/>](./Size).
-- **&lt;ANIMATE/>, Like [&lt;TOOLTIP/>](./Tooltip) is a child of the widget it affects, and can only take other Animations as it's children.
-- **&lt;ANIMATE`/> always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
-- **&lt;ANIMATE/> will do nothing if not given children.
+- **&lt;ANIMATE/>**, Like [&lt;TOOLTIP/>](./Tooltip) is a child of the widget it affects, and can only take other Animations as it's children.
+- **&lt;ANIMATE`/>** always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
+- **&lt;ANIMATE/>** will do nothing if not given children.
 - Animations should never be given to a widget if not used.
 - If only single transition effects are desired per `animate()` call, use them directly instead of **&lt;ANIMATE/>.
 
