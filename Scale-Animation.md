@@ -8,7 +8,7 @@ For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). **&l
 - **&lt;SCALE/>** will scale the widget and its children as one unit, equally in the x and y directions.
 - If multiple animations are desired to happen in sync or from the same animate() call, use [&lt;ANIMATE/>](./Animate) to chain multiple Animation children together.
 
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | align | string | 'center' | The origin of where the scale takes place.| |
