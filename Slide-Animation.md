@@ -1,12 +1,12 @@
-## Overview
+SLIDE: [ANIMATE](./Animate)
 
 The **&lt;SLIDE/>** widget allows a user to animate the effect of a widget and its children "sliding" to a position in the layout.
 
 For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). **&lt;SLIDE/>** will translate the widget and its children outside of a widgets initial constraints based on its relative initial layout position in a negative or positive direction.
 
 #### Restrictions:
-- SLIDE will not alter the constraints imposed on the children.
-- If multiple animations are desired to happen in sync or from the same animate() call, use [ANIMATE](./Animate) to chain multiple Animation children together.
+- **&lt;SLIDE/>** will not alter the constraints imposed on the children.
+- If multiple animations are desired to happen in sync or from the same animate() call, use [&lt;ANIMATE/>](./Animate) to chain multiple Animation children together.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
