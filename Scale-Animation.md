@@ -1,4 +1,4 @@
-SCALE: [ANIMATE](./Animate)
+SCALE : [ANIMATE](./Animate)
 
 The **&lt;SCALE/>** widget allows a user to animate between scales of a widget and its children by a factor of its original size. To animate the size of a widget without affecting its children, or independently in the x and y dimensions, see [&lt;SIZE/>](./Size-Animation).
 
