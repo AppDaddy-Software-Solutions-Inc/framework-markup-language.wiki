@@ -2,7 +2,7 @@ FLIP : [ANIMATE](./Animate)
 
 The **&lt;FLIP/>** widget allows a user to animate a widget flipping such as a box, card, icon, and more. The FLIP Animation will set its parents first child and second child as each face of the animation. Visibility can be toggled using the flip widgets side="" attribute if the face or parent widget has transparency.
 
-For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). Fade ticks between the `start` and `end` attributes. The range for opacity is from 0-1, 1 being fully opaque 0 being fully invisible. If 
+For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). Fade ticks between the `start` and `end` attributes. The range for opacity is from 0-1, 1 being fully opaque 0 being fully invisible. 
 
 #### Restrictions:
 - If multiple animations are desired to happen in sync or from the same animate() call, use [&lt;ANIMATE/>](./Animate) to chain multiple children together.
