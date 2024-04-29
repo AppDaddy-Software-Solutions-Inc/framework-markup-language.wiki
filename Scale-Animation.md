@@ -2,10 +2,10 @@ SCALE: [ANIMATE](./Animate)
 
 The **&lt;SCALE/>** widget allows a user to animate between scales of a widget and its children by a factor of its original size. To animate the size of a widget without affecting its children, or independently in the x and y dimensions, see [&lt;SIZE/>](./Size-Animation).
 
-For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). **&lt;SCALE/.** will scale a widget and its children up (positive) or down (negative) in relation to its original size and animate the transition.
+For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). **&lt;SCALE/>.** will scale a widget and its children up (positive) or down (negative) in relation to its original size and animate the transition.
 
 #### Restrictions:
-- **&lt;SCALE/> will scale the widget and its children as one unit, equally in the x and y directions.
+- **&lt;SCALE/>** will scale the widget and its children as one unit, equally in the x and y directions.
 - If multiple animations are desired to happen in sync or from the same animate() call, use [&lt;ANIMATE/>](./Animate) to chain multiple Animation children together.
 
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
