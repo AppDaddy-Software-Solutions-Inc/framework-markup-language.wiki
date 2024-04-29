@@ -1,79 +1,21 @@
-## Overview
+ANIMATE : [ANIMATE](./Animate)
 
-The [`FADE`](./Fade-Animation) widget allows a user to animate opacity transitions in a widget such as a fade in, fade out, and more.
+The **&lt;FADE/>** widget allows a user to animate opacity transitions in a widget such as a fade in, fade out, and more.
 
-For starting and controlling the animation, see [ANIMATE](./Animate). Fade ticks between the `start` and `end` attributes. The range for opacity is from 0-1, 1 being fully opaque 0 being fully invisible. If 
+For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). Fade ticks between the `start` and `end` attributes. The range for opacity is from 0-1, 1 being fully opaque 0 being fully invisible. If 
 
 #### Restrictions:
-- FADE should always be a double between 0 and 1.
+- **&lt;FADE/>** should always be a double between 0 and 1.
 - If the animation relies on being onscreen to start, such as when onscreen="" is used on the parent widget, the user should never begin the animation at 0, as it will have no opacity and therefore no layout on the screen will exist. 
 -If multiple animations are desired to happen in sync or from the same animate() call, use [ANIMATE](./Animate) to chain multiple children together.
 
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | from | double | 0 | The starting value of the animation.| |
 | to | double   | 1 | The end value of the animation.| |
 | begin | double | 0 | The start point between 0 and 1 of the controller ticking. Used to offset the animation from others.| |
 | end | double | 1 | The end point between 0 and 1 of the controller ticking. Used to offset the animation from others.| |
-| curve | string  | linear  | The curve for the Animation. If a child of ANIMATE, the curve will be compounded.| |
-| duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds. Overridden by ANIMATE. | |
-| autoplay | bool  | false  | Start animation upon building the widget. Overridden by ANIMATE. | |
-| runonce | bool | false | If the animation should only run a single time when animate() is called or autoplay is triggered. Subsequent animate() calls will not run once this has triggered. Overridden by ANIMATE.| |
-| onstart | event | | The event string that triggers when the animation is called to play in either direction. | |
-| oncomplete | event | | The event string that triggers when the animation completes in the forward direction. | |
-| ondismiss | event | | The event string that triggers when the animation completes in the reverse direction. | |
-
-## Methods
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| animate()         |        | Plays the animation in its current direction, at its current position. If it has completed, animate() will reverse the animation direction.  | |
-| start()         |        | Alternate call of animate(). | |
-| stop()         |        | Stops the animation at its current position. | |
-| reset()         |        | Resets the animation to 0. | |
-
-### Transition Curves
-`linear`
-`lineartoeaseout`
-`fastlineartosloweasein`
-`fastoutslowin`
-`decelerate`
-`ease`
-`easein`
-`easeintolinear`
-`easeinsine`
-`easeinquad`
-`easeincubic`
-`easeinquart`
-`easeinquint`
-`easeinexpo`
-`easeincirc`
-`easeinback`
-`easeout`
-`easeoutsine`
-`easeoutquad`
-`easeoutcubic`
-`easeoutquart`
-`easeoutquint`
-`easeoutexpo`
-`easeoutcirc`
-`easeoutback`
-`easeinout`
-`easeinoutsine`
-`easeinoutquad`
-`easeinoutcubic`
-`easeinoutquart`
-`easeinoutquint`
-`easeinoutexpo`
-`easeinoutcirc`
-`easeinoutback`
-`slowmiddle`
-`bouncein`
-`bounceout`
-`bounceinout`
-`elasticin`
-`elasticout`
-`elasticinout`
 
 ## Examples
 
