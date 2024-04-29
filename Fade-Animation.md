@@ -1,4 +1,4 @@
-ANIMATE : [ANIMATE](./Animate)
+FADE: [ANIMATE](./Animate)
 
 The **&lt;FADE/>** widget allows a user to animate opacity transitions in a widget such as a fade in, fade out, and more.
 
