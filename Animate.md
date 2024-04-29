@@ -7,7 +7,7 @@ Animation children such as [&lt;FADE/>](./Fade), [&lt;SLIDE/>](./Slide) and [&lt
 #### Restrictions:
 - **&lt;ANIMATE/>** should be used when there are multiple animation or transition children acting in unison on a widget. For example [&lt;FADE/>](./Fade) and [&lt;SIZE/>](./Size).
 - **&lt;ANIMATE/>**, Like [&lt;TOOLTIP/>](./Tooltip) is a child of the widget it affects, and can only take other Animations as it's children.
-- **&lt;ANIMATE`/>** always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
+- **&lt;ANIMATE/>** always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
 - **&lt;ANIMATE/>** will do nothing if not given children.
 - Animations should never be given to a widget if not used.
 - If only single transition effects are desired per `animate()` call, use them directly instead of **&lt;ANIMATE/>.
