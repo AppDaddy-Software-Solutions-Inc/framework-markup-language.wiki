@@ -2,7 +2,7 @@ TWEEN : [ANIMATE](./Animate)
 
 The **&lt;TWEEN/>** widget allows a user to create a bindable value or color based on an animation and its curve. Binding to the value of the **&lt;TWEEN/>** will yield its current result, and allows for animation of individual values and colors.
 
-For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). TWEEN will step between two values or colors based on the type. This will be synced to the animation duration, curve, and other attributes. 
+For starting and controlling the animation, see [&lt;ANIMATE/>](./Animate). **&lt;TWEEN/>** will step between two values or colors based on the type. This will be synced to the animation duration, curve, and other attributes. 
 
 #### Restrictions:
 - **&lt;TWEEN/>** of type color will take any color value including hex and named colors.
