@@ -1,6 +1,6 @@
-## Overview
+SELECT : [FormField](./FormField)
 
-The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. This allows the user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded `OPTION`s ([fig-a](#fig-a)) or populated by a Datasource ([fig-b](#fig-b))
+The **&lt;SELECT/>** widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. This allows the user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded `OPTION`s ([fig-a](#fig-a)) or populated by a Datasource ([fig-b](#fig-b))
 
 #### Restrictions:
 - If populating the `SELECT` from a Datasource using `data=` ensure to have exactly one `OPTION` child with bindings matching the data.
@@ -10,10 +10,7 @@ The [`SELECT`](./Select) widget creates a dropdown that can contain hardcoded [`
 |-----------------|--------|---------|-------------|:--------:|
 | data | string   | null     | The Datasource that populates the `OPTION` | |
 | width    | int   | null     | The width of the select. The default is the size of the largest `OPTION` child | |
-| onchange   | string   | null     | The EVENT string to be executed when the SELECT is changed. | |
 | addempty  | bool   | true     | Adds an empty value at the start of the list provided from a Datasource |
-| editable    | bool   | true     | Can the user change the value of the select. | |
-| enabled   | bool   | true     | If the user can interact with the select. | |
 
 ## Examples
 ###### (*fig. a*)
