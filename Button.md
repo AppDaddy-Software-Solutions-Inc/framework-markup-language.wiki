@@ -10,15 +10,15 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 ## Attributes
 | Name    | Type   | Default | Description | Req |
 |---------|--------|---------|-------------|-----|
-| type    | string |  text       | Button styles: outline / elevated. |   |
-| label   | string | Label acts as a default text if none is provided and as an accessibility name. |  |
+| type    | string |  text       | Valid types are "text", "outlined", or "elevated". |   |
+| label   | string | Label acts as a default text inside the button if no custom body is defined |  |
 | enabled | bool   | true | Disables button onclick if set to false. |    |
-| debounce | int | 300 | Does not allow clicking during debounce time after a click, in ms. |    |
+| debounce | int | 300 | Subsequent button clicks within the specified period are ignored. Time is in milliseconds. Set debounce=0 to disable.   |    |
 
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onclick  | onclick action(s) that happens when clicked, if not supplied the buttons `enabled` will be set to false| 
+| onclick  | A list of `;` seperated action(s) to execute when the button is clicked. If not supplied the buttons `enabled` property is set to false | 
 
 
 #### Button Types
