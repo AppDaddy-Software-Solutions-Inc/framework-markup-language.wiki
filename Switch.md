@@ -1,11 +1,12 @@
-## Overview  <!-- omit in toc -->
-The [`SWITCH`](./Switch) is a really simple animated switch button that holds a true/false value.
+SWITCH : [FormField](./FormField)
+
+The **&lt;SWITCH/>** is a really simple animated switch button that holds a true/false value.
 
 #### Restrictions: 
-- Do not use a `SWITCH` where by default the value should be null
-- `SWITCH` can only have a true/false state
+- Do not use a **&lt;SWITCH/>** where by default the value should be null
+-  **&lt;SWITCH/>** can only have a true/false state
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | value | bool | false | defaults to false if not set in template, true shows an on switch, false shows an off switch | |
