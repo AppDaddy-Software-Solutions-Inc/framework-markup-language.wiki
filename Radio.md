@@ -1,16 +1,15 @@
 RADIO : [FormField](./FormField)
 
-The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets with an interactive radio selector. Only one radio `OPTION` can be selected for the `RADIO`.
+The **&lt;RADIO/>** widget creates a list of [&lt;OPTION/>](./Option) widgets with an interactive radio selector. Only one radio [&lt;OPTION/>](./Option) can be selected for the **&lt;RADIO/>**.
 
 #### Restrictions:
-- For multiple selections use the [`SELECT`](./Select) widget.
-- A user can only select one `OPTION` within the `RADIO` at a time.
+- For multiple selections use the [&lt;SELECT/>](./Select) widget.
+- A user can only select one  [&lt;OPTION/>](./Option) within the **&lt;RADIO/>** at a time.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | data        | string   | null   | The Datasource to populate the `OPTION`s with. See [Datasources](./Datasources). |
-| value        | string | null | The initial value that the widget will mark as selected, can be a list separated by commas. |
 | width        | int / %   | null   | The width of the widget. |
 | size        | int   | null   | The size of the [`RADIO`] icon. |
 | color        | string   | null   | The color of the checkbox icon |
