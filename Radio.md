@@ -1,4 +1,4 @@
-## Overview
+RADIO : [FormField](./FormField)
 
 The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets with an interactive radio selector. Only one radio `OPTION` can be selected for the `RADIO`.
 
@@ -14,7 +14,6 @@ The [`RADIO`](./Radio) widget creates a list of [`OPTION`](./Option) widgets wit
 | width        | int / %   | null   | The width of the widget. |
 | size        | int   | null   | The size of the [`RADIO`] icon. |
 | color        | string   | null   | The color of the checkbox icon |
-| onchange | string | n/a | declares events to be called on change | |
 | layout | string | column | Orientation to layout the options, alternatively it can be set to row | |
 
 ## Examples
