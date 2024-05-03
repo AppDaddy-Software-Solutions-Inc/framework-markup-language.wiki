@@ -1,11 +1,11 @@
 SELECT : [FormField](./FormField)
 
-The **&lt;SELECT/>** widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. This allows the user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded `OPTION`s ([fig-a](#fig-a)) or populated by a Datasource ([fig-b](#fig-b))
+The **&lt;SELECT/>** widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. This allows the user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded [`OPTION`](./Option) `s ([fig-a](#fig-a)) or populated by a Datasource ([fig-b](#fig-b))
 
 #### Restrictions:
-- If populating the `SELECT` from a Datasource using `data=` ensure to have exactly one `OPTION` child with bindings matching the data.
+- If populating the **&lt;SELECT/>** from a Datasource using `data=` ensure to have exactly one [`OPTION`](./Option) child with bindings matching the data.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | data | string   | null     | The Datasource that populates the `OPTION` | |
