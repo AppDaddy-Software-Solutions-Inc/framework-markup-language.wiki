@@ -5,7 +5,7 @@ The **&lt;SCRIBBLE/>** widget allows a user to draw within the widget and is a f
 #### Restrictions:
 - **&lt;SCRIBBLE/>** only produces as a UTF8 Base64 string value.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | width      | int  | 300 | The width of the scribble, **must** be set to an int to output a constant image size. | ✔ |
