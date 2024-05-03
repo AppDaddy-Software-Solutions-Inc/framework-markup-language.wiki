@@ -8,7 +8,7 @@ The **&lt;SLIDER/>** creates a user interactable sliding interface for quickly i
 - **&lt;SLIDER/>** always have an initial value, ensure that where employing Slider you expect and account for that
 - **&lt;SLIDER/>** divisions should always divide to a whole number given the range, see [fig.a](#fig-a)
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | minimum   | num       | n/a   | The minimum value the slider goes down to |✔️|
