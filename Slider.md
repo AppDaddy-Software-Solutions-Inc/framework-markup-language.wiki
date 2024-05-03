@@ -1,12 +1,12 @@
-## Overview
+SLIDER : [FormField](./FormField)
 
-The [`SLIDER`](./Slider) creates a user interactable sliding interface for quickly indicating numeric value(s).
+The **&lt;SLIDER/>** creates a user interactable sliding interface for quickly indicating numeric value(s).
 
 #### Restrictions:
 - The minimum must be less than the maximum 
-- Sliders can only have even divisions of the full range of values
-- Sliders always have an initial value, ensure that where employing Slider you expect and account for that
-- Slider divisions should always divide to a whole number given the range, see [fig.a](#fig-a)
+- **&lt;SLIDER/>** can only have even divisions of the full range of values
+- **&lt;SLIDER/>** always have an initial value, ensure that where employing Slider you expect and account for that
+- **&lt;SLIDER/>** divisions should always divide to a whole number given the range, see [fig.a](#fig-a)
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
