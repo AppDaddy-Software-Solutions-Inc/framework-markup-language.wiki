@@ -16,6 +16,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | format  | string | 'yMd' 'H:m' 'y/M/d H:m' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
 | newest | string | ''  | The newest date available when picking from the calendar in the expected format. |
 | oldest | string | ''  | The oldest date available when picking from the calendar in the expected format. |
+| clear  | bool   | false  | If the widget displays a clear field button |
 
 ## Examples
 
