@@ -4,7 +4,7 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 
 #### Restrictions:
 - [`<FORM/>`](./Form) must be called by its `id` if there are multiple forms on one template.
-- The `dirty` property is set automatically when a field tied to the form is edited. This can also be manipulated manually.
+- The `dirty` property is set automatically when a field tied to the form is edited. This can also be manipulated manually. See clean() and clear() methods below.
 - A [`<FORM/>`](./Form) can only be turned into a posting body by using the `complete()` event.
 
 ## Attributes
