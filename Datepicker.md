@@ -15,8 +15,8 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | mode | string | 'calendar' | The display format of the datepicker calendar popup. Can be `input` or `calendar`. To disable the ability for the user to switch between display formats, use `inputonly` or `calendaronly`.  |
 | tmode | string | 'input' | The display format of the datepicker time popup. Can be `input` or `dial`. To disable the ability for the user to switch between display formats, use `inputonly` or `dialonly`.  |
 | format  | string | 'yMd' 'HH:mm' 'y/M/d HH:mm' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
-| newest | string | ''  | The newest date available when picking from the calendar in the expected format. |
-| oldest | string | ''  | The oldest date available when picking from the calendar in the expected format. |
+| newest | string |   | The newest date available when picking from the calendar in the expected format. |
+| oldest | string |   | The oldest date available when picking from the calendar in the expected format. |
 | clear  | bool   | false  | If the widget displays a clear field button |
 | value2 | string | |  The initial or edited value of the upper date range field. The `value` field is the lower date range. Applies to `type="range"` only. |
 
