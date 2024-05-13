@@ -1,6 +1,6 @@
 ## TRIGGER
 
-**&lt;TRIGGER/> is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of &lt;CASE/>. 
+**&lt;TRIGGER/>** is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of &lt;CASE/>. 
 
 #### Restrictions:
 - The `&lt;CASE/>` clauses happen in an ordered sequence.
