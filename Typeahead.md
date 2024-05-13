@@ -8,11 +8,9 @@ The **&lt;TYPEAHEAD/>** widget creates a dropdown that can contain hardcoded [&l
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| tags   | string   |      | A comma seperated list of tags to use when searching |
+| tags   | string   |      | A comma separated list of tags to use when searching |
 | data | string   |      | The Datasource that populates the `OPTION` | |
 | width    | int   |      | The width of the select. The default is the size of the largest `OPTION` child | |
-| onchange   | string   |      | The EVENT string to be executed when the SELECT is changed. | |
-| inputenabled    | bool   | false     | Only works if `typeahead=true`,he select will act like an input and accept non option values. | |
 
 ## Examples
 ###### (*fig. a*)
