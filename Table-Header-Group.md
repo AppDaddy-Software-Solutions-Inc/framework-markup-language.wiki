@@ -16,23 +16,9 @@ This example shows a single header group.
 ```xml
 <?xml version="1.0"?>
 <FML title="TABLE (example10)" linkable="true" keywords="export tg group">
+
   <TESTDATA id="ppl" rows="200"/>
-  <ROW halign="evenly" margin="10">
-    <BUTTON type="outlined" onclick="tbl.export('csv','fml-table-export.xls')" radius="25">
-      <ROW expand="false" center="true" padding="20">
-        <TEXT value="Export" size="20"/>
-        <PAD right="10"/>
-        <IMAGE height="48" url="https://pad.fml.dev/images/xls.svg"/>
-      </ROW>
-    </BUTTON>
-    <BUTTON type="outlined" onclick="tbl.export('pdf','fml-table-export.xls')" radius="25">
-      <ROW expand="false" center="true" padding="20">
-        <TEXT value="Export" size="20"/>
-        <PAD right="10"/>
-        <IMAGE height="48" url="https://pad.fml.dev/images/pdf.svg"/>
-      </ROW>
-    </BUTTON>
-  </ROW>
+
   <TABLE id="tbl" data="ppl" paged="false" scrollshadows="true" margin="10">
     <!-- Table Header -->
     <TH>
@@ -56,12 +42,6 @@ This example shows a single header group.
         </TD>
       </TG>
     </TH>
-    <!-- Table Row -->
-    <TR id="datarow" selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')">
-      <TD selectedbordercolor="blue">
-        <TEXT value="{data.first} {data.last}" color="green"/>
-      </TD>
-    </TR>
   </TABLE>
 </FML>
 ```
