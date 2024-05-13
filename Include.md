@@ -1,4 +1,4 @@
-## Include
+## INCLUDE: [Widget](./Widget)
 
 The [`<INCLUDE/>`](./Include) widget takes an external xml file and inserts it into the [`FRAMEWORK`](./Framework) that houses the [`INCLUDE`](./Include). It is important to remember that the widgets within an [`INCLUDE`](./Include) file must be treated as if they were written within the template, and thus must follow the FML rules, such as unique `id`'s.
 
@@ -14,10 +14,9 @@ The [`<INCLUDE/>`](./Include) widget takes an external xml file and inserts it i
 - [`INCLUDE`](./Include) should never use the same `url` twice within a template, unless NO `id`'s are present within the file.
 - The [`INCLUDE`](./Include) document should always be wrapped in `<FML>` tags on the outermost level.
 
-## INCLUDE Attributes
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string | null   | The id of the widget used for databinding. It is inherited from the base ['WIDGET']||
 | url | string | true   | The visibility of the widget.||
 | exclude | bool   | false | If the widget is excluded. Is not mutable once the template is loaded.||
 
