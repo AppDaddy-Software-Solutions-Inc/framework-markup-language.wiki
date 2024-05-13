@@ -20,7 +20,7 @@ The base class from which all widgets that can be used to collect data inside or
 | mandatory | bool  | false | Pops an alarm if the field is blank when `complete()` is called when in a form. ||
 | alarming  | bool   | false |   If the field has an alarm that is being triggered.  ||
 | error | bool   | false   |   Set to true to display error border and text.  ||
-| errortext | string | '' |   The error text displayed below the widget when `error` is true.  ||
+| errortext | string |  |   The error text displayed below the widget when `error` is true.  ||
 
 ## Events
 | Name            | Description |
