@@ -1,11 +1,11 @@
-## Overview
+## TYPEAHEAD : [FormField](./FormField)
 
-The [`TYPEAHEAD`](./Typeahead) widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values and can be queried as an input. 
+The **&lt;TYPEAHEAD/>** widget creates a dropdown that can contain hardcoded [&lt;OPTION/>](./Option) values and can be queried as an input. 
 
 #### Restrictions:
-- If populating the `TYPEAHEAD` from a Datasource using `data=` ensure to have exactly one `OPTION` child with bindings matching the data.
+- If populating the **&lt;TYPEAHEAD/>** from a Datasource using `data=` ensure to have exactly one [&lt;OPTION/>](./Option) child with bindings matching the data.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | tags   | string   |      | A comma seperated list of tags to use when searching |
