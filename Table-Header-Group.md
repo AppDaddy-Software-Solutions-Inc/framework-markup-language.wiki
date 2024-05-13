@@ -14,59 +14,55 @@ The `<TD/>` table header group widget is used to define the table header groups.
 This example shows a single header group. 
 
 ```xml
+<?xml version="1.0"?>
 <FML title="TABLE (example10)" linkable="true" keywords="export tg group">
-
-	<TESTDATA id="ppl" rows="200"/>
-
-	<ROW halign="evenly" margin="10">
-		<BUTTON type="outlined" onclick="tbl.export('csv','fml-table-export.xls')" radius="25">
-		  <ROW expand="false" center="true" padding="20">
-		    <TEXT value="Export" size="20"/>
-			<PAD right="10"/>
-			<IMAGE height="48" url="https://pad.fml.dev/images/xls.svg"/>
-		  </ROW>
-		</BUTTON>		
-		<BUTTON type="outlined" onclick="tbl.export('pdf','fml-table-export.xls')" radius="25">
-		  <ROW expand="false" center="true" padding="20">
-		    <TEXT value="Export" size="20"/>
-			<PAD right="10"/>
-			<IMAGE height="48" url="https://pad.fml.dev/images/pdf.svg"/>
-		  </ROW>
-		</BUTTON>
-	</ROW>	
-		
-    <TABLE id="tbl" data="ppl" paged="false" scrollshadows="true" margin="10">
-      
-	  <!-- Table Header -->
-	  <TH> 
-        <TD>
-            <TEXT value="Name" />
+  <TESTDATA id="ppl" rows="200"/>
+  <ROW halign="evenly" margin="10">
+    <BUTTON type="outlined" onclick="tbl.export('csv','fml-table-export.xls')" radius="25">
+      <ROW expand="false" center="true" padding="20">
+        <TEXT value="Export" size="20"/>
+        <PAD right="10"/>
+        <IMAGE height="48" url="https://pad.fml.dev/images/xls.svg"/>
+      </ROW>
+    </BUTTON>
+    <BUTTON type="outlined" onclick="tbl.export('pdf','fml-table-export.xls')" radius="25">
+      <ROW expand="false" center="true" padding="20">
+        <TEXT value="Export" size="20"/>
+        <PAD right="10"/>
+        <IMAGE height="48" url="https://pad.fml.dev/images/pdf.svg"/>
+      </ROW>
+    </BUTTON>
+  </ROW>
+  <TABLE id="tbl" data="ppl" paged="false" scrollshadows="true" margin="10">
+    <!-- Table Header -->
+    <TH>
+      <TD>
+        <TEXT value="Name"/>
+      </TD>
+      <TD field="city">
+        <TEXT value="City"/>
+      </TD>
+      <TG>
+        <ROW expand="false" center="true">
+          <ICON value="manage_accounts_outlined" size="24"/>
+          <PAD right="10"/>
+          <TEXT value="Employment" size="20"/>
+        </ROW>
+        <TD field="company">
+          <TEXT value="Company"/>
         </TD>
-        <TD field="city">
-            <TEXT value="City" />
+        <TD field="occupation">
+          <TEXT value="Occupation"/>
         </TD>
-		<TG>	
-			<ROW expand="false" center="true">
-			<ICON value="manage_accounts_outlined" size="24"/>
-			<PAD right="10"/>
-			<TEXT value="Employment" size="20"/>
-			</ROW>
-			<TD field="company">
-				<TEXT value="Company" />
-			</TD>
-			<TD field="occupation">
-				<TEXT value="Occupation" />
-			</TD>
-		</TG>
-      </TH>      
-      
-	   <!-- Table Row -->
-      <TR id="datarow" selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')">
-        <TD selectedbordercolor="blue">
-            <TEXT value="{data.first} {data.last}" color="green"/>
-        </TD>
-      </TR>
-    </TABLE>
+      </TG>
+    </TH>
+    <!-- Table Row -->
+    <TR id="datarow" selectedcolor="#EEEEFF" color="=((mod('{datarow.index}', 2)==0)?'#FCFCFF':'#FAFAFE')">
+      <TD selectedbordercolor="blue">
+        <TEXT value="{data.first} {data.last}" color="green"/>
+      </TD>
+    </TR>
+  </TABLE>
 </FML>
 ```
 
