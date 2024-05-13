@@ -1,4 +1,4 @@
-## DATEPICKER : [DecoratedInputModel](./DecoratedInputModel)
+## DATEPICKER : [FormField](./FormField)
 
 The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a calendar style datepicker, and displays the date in an input field. **&lt;DATEPICKER/>** uses [DateFormat](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
 
@@ -8,7 +8,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 - The format is independent of the type, a `type` of `datetime` will still output the `format` if it is set.
 - The input and output formats will always be the same. If required to be different, using [evals](./eval) such as `todate()` and other methods of data manipulation is required.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | type | string | 'date'  | The type of datepicker to be displayed. Can be 'date', 'datetime', 'time', and 'yeartime'. |
