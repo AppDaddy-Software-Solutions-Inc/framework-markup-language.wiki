@@ -1,4 +1,4 @@
-SELECT : [FormField](./FormField)
+## SELECT : [FormField](./FormField)
 
 The **&lt;SELECT/>** widget creates a dropdown that can contain hardcoded [`OPTION`](./Option) values. This allows the user to select from a list of values, this list can be searchable with `typeahead=true` and can take custom values if `inputenabled=true` too. The selection values can be hardcoded [`OPTION`](./Option) `s ([fig-a](#fig-a)) or populated by a Datasource ([fig-b](#fig-b))
 
