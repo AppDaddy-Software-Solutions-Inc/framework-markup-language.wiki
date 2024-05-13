@@ -20,6 +20,16 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | clear  | bool   | false  | If the widget displays a clear field button |
 | value2 | string | |  The initial or edited value of the upper date range field. The `value` field is the lower date range. Applies to `type="range"` only. |
 
+## Attributes (style)
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
+| textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
+| radius | int | 2 | The radius of the border. | |
+| border | string | null | "outline", "none", null | |
+| dense | bool | false | Set true for a more compact version of the input for small areas | |
+| padding | int | 2 | The padding around the characters in the field. | |
+
 ## Examples
 
 ###### (*fig. a*)
