@@ -47,9 +47,9 @@ This example shows a single header group.
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example7.png)
+![Table](https://fml.dev/images/docs/table-example10.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-07.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-10.xml)
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
