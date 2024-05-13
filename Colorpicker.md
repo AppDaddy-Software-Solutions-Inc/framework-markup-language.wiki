@@ -10,15 +10,10 @@ The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormFie
 | border | string | null | "outline", "none", null | |
 
 
-## Properties
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-|                 |        |         |             |
-
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-|                 |             |
+|   show()        |             |
 
 ## Examples
 
