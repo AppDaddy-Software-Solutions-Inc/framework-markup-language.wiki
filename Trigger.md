@@ -1,14 +1,13 @@
-## Overview
+## TRIGGER
 
-`TRIGGER` is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of CASE. 
+**&lt;TRIGGER/> is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of &lt;CASE/>. 
 
 #### Restrictions:
-- The `CASE` clauses happen in an ordered sequence.
+- The `&lt;CASE/>` clauses happen in an ordered sequence.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| Id    | string   | null     | The id of the widget used for databinding. |
 | type | string | multi     | `single` or `multi`. Single will trigger the first true case. Multi will trigger every true case. |
 
 ## Case Attributes
