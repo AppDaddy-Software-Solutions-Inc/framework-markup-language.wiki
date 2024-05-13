@@ -28,7 +28,6 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | radius | int | 2 | The radius of the border. | |
 | border | string | null | "outline", "none", null | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
-| padding | int | 2 | The padding around the characters in the field. | |
 
 ## Examples
 
