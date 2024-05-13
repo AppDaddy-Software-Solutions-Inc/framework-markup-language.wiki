@@ -15,11 +15,6 @@ The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormFie
 |-----------------|--------|---------|-------------|
 |                 |        |         |             |
 
-## Events
-| Name            | Description |
-|-----------------|-------------|
-|                 |             | 
-
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
