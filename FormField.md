@@ -25,7 +25,7 @@ The base class from which all widgets that can be used to collect data inside or
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onchange   | The EVENT string to be executed when the input is changed. | |
+| onchange   | The EVENT string to be executed when the widgets value is changed. | |
 
 
 
