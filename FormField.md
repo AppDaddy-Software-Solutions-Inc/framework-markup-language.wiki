@@ -1,7 +1,7 @@
 ## Overview  <!-- omit in toc -->
 The base class from which all widgets that can be used to collect data inside or outside of a form are derrived.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name    | Type   | Default | Description                                                                   |
 |---------|--------|---------|-------------------------------------------------------------------------------|
 | value | string | |  The initial or edited value of the field. |
