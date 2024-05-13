@@ -6,7 +6,7 @@ The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormFie
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
-| radius | int | 2 | The radius of the border. | |
+| radius | int | 5 | The radius of the border. | |
 | border | string | null | "outline", "none", null | |
 
 
