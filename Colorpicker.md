@@ -23,7 +23,7 @@ The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormFie
 
 ## Examples
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/colorpicker-example1.xml)
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
