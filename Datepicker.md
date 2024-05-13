@@ -12,8 +12,9 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | type | string | 'date'  | The type of datepicker to be displayed. Can be 'date', 'datetime', 'time', and 'yeartime'. |
-| mode | string | 'gui' | The display format of the datepicker popup. Can be `gui`, `input`, or (to choose the start display with the user option to switch) `bothgui`, `bothinput`.  |
-| format  | string | 'yMd' 'H:m' 'y/M/d H:m' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
+| mode | string | 'calendar' | The display format of the datepicker calendar popup. Can be `input` or `calendar`. To disable the ability for the user to switch between display formats, use `inputonly` or `calendaronly`.  |
+| tmode | string | 'input' | The display format of the datepicker time popup. Can be `input` or `dial`. To disable the ability for the user to switch between display formats, use `inputonly` or `dialonly`.  |
+| format  | string | 'yMd' 'HH:mm' 'y/M/d HH:mm' | The expected format of the input and output of the widget. Will default if not specified or if `yMd`. Uses Flutters [`DateFormat`](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class.  |
 | newest | string | ''  | The newest date available when picking from the calendar in the expected format. |
 | oldest | string | ''  | The oldest date available when picking from the calendar in the expected format. |
 | clear  | bool   | false  | If the widget displays a clear field button |
