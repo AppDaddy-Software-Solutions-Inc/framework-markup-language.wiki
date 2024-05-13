@@ -2,10 +2,13 @@
 
 The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a color selector dialog (show in example #1 below).
 
-## Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|----------|
-|                 |        |         | 
+## Attributes (style)
+| Name    | Type    | Default | Description | Req |
+|---------|---------|---------|-------------|:---:|
+| bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
+| radius | int | 2 | The radius of the border. | |
+| border | string | null | "outline", "none", null | |
+
 
 ## Properties
 | Name            | Values | Default | Description |
