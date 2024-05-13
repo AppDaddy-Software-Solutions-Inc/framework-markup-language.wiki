@@ -1,3 +1,35 @@
-## DATEPICKER : [FormField](./FormField)
+## COLORPICKER : [DecoratedInputModel](./DecoratedInputModel)
 
-The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a calendar style datepicker, and displays the date in an input field. **&lt;DATEPICKER/>** uses [DateFormat](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
+The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a color selector dialog (show in example #1 below).
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+|                 |        |         | 
+
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|                 |             |
+
+## Examples
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example2.xml)
+
+For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
+
+## Other Widgets You May Find Useful:
+- [Layout Basics](./Layout-Basics)
+- [Row](./Row)
+- [Column](./Column)
+- [Stack](./Stack)
