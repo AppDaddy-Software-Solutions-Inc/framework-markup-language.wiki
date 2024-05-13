@@ -1,4 +1,4 @@
-## Overview
+## INPUT : [DecoratedInputModel](./DecoratedInputModel)
 
 The [`INPUT`](./Input) widget creates an editable text field to take in, edit, update, validate and mask  user data. The [`INPUT`](./Input) widget is a `FormField` widget, but can be used outside of a [`FORM`](./Form) as well.
 
