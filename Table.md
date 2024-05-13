@@ -49,9 +49,9 @@ This is the simplest example where all data in the datasource will be displayed.
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example1.png)
+![Table](https://fml.dev/images/docs/table-example-01.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-01.xml)
 
 ###### (*Example 2*)
 Here is that same example using the [`<NODATA/>`](./NoData) widget to display a default table body when the datasource has no data. This is handy when building the table from a dynamic datasource like [`<GET/>`](./Get). In this example, we have simply set `rows="0"` on the [`<TESTDATA/>`](./TestData) widget in order to return an empty dataset.
@@ -69,9 +69,9 @@ Here is that same example using the [`<NODATA/>`](./NoData) widget to display a 
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example2.png)
+![Table](https://fml.dev/images/docs/table-example-02.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-02.xml)
 
 
 ###### (*Example 3*)
@@ -92,9 +92,9 @@ Building off of example1, we can specify the header cell contents using the a [`
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example3.png)
+![Table](https://fml.dev/images/docs/table-example-03.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example3.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-03.xml)
 
 ###### (*Example 4*)
 Building off of example3, we can add a mix of static and dynamic columns. Notice the first [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. Since it does not reference a dynamic `[*]` value, it is considered static and creates a column in front of the other columns headers that are dynamically created from the datasource.
@@ -117,9 +117,9 @@ Building off of example3, we can add a mix of static and dynamic columns. Notice
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example4.png)
+![Table](https://fml.dev/images/docs/table-example-04.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example4.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-04.xml)
 
 ###### (*Example 5*)
 Table columns do not have to be dynamically created. They can be created either as a mix of static and dynamic [`<TD/>` - Table Header Cell](./Table-Header-Cell) widgets or by creating a `<TD\>' for each cell as shown in this example. 
@@ -144,9 +144,9 @@ Table columns do not have to be dynamically created. They can be created either 
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example5.png)
+![Table](https://fml.dev/images/docs/table-example-05.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example5.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-05.xml)
 
 ###### (*Example 6*)
 This example builds off of example5 and introduces the table [`<TR/>`](./Table-Row) row and [`<TD/>`](./Table-Row-Cell) cell widgets. Custom row cells are created by using custom widgets inside of the table row [`<TD/>`](./Table-Row-Cell) cell widgets. In this example, we create 2 custom renderers for the row cells. Notice the `{data.user}` dotnotation. This binds data from the row to the corresponding widget values. In this example we create a custom [`<BUTTON/>`](./Button) in the first column that displays detailed user information in an [`alert`](./Event) when clicked.
@@ -181,9 +181,9 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example6.png)
+![Table](https://fml.dev/images/docs/table-example-06.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example6.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-06.xml)
 
 ###### (*Example 7*)
 This example builds off of example6 and show simple in-place editing of a row's cell value. Individual row cells can be set to editable if using the `editable="true"` attribute on the corresponding [`<TD/>` - Table Header Cell](./Table-Header-Cell) widget. One important note, the row cell must NOT define custom widgets. As data is edited, the individual cell's [`onchange`](./Event) event string is executed and the value is written back to the datasource. 
@@ -225,9 +225,9 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example7.png)
+![Table](https://fml.dev/images/docs/table-example-07.png)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example7.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-07.xml)
 
 ### Other Documentation You May Find Useful
 - [`<TG/>` - Table Header Group](./Table-Header-Group)
