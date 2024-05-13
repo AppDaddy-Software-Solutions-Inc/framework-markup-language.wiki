@@ -1,10 +1,10 @@
-## Overview
+## TIMER : [BaseWidget](./BaseWidget) 
 
-The `TIMER` widget is used to fire a set of events after an elapsed period of time.
+The **&lt;TIMER/>** widget is used to fire a set of events after an elapsed period of time.
 
 #### Restrictions:
 
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes :(inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | enabled   | boolean  | true | Enables / Disables the timer | false
