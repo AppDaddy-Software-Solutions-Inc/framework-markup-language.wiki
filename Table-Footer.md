@@ -1,24 +1,6 @@
 ## TF : [BOX](./Box)
 
-The [`TF`](./Table-Footer) widget defines the table footer layout (optional).
-
-## Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| data 	| Datasource| null 	| Datasource that delivers the table data | ✔ |
-| pagesize 		| int 		| Total row count | Rows to show per page on a paged table | |
-| paged 		| bool 		| true 	| Create the table as paged or not | |
-| width 		| int 		| null 	| Width of table | ✔ |
-| height 		| int 		| null 	| Height of table | ✔ |
-| color 		| Color 	| Theme | Background color of table  | |
-| bordercolor 	| Color 	| Theme | Color of table borders | |
-| selectedcolor | Color 	| Theme | Color of selected row(s) | |
-| selectedbordercolor | Color 	| Theme | Color of border on all cells in selected row(s) | |
-| oncomplete 	| Event 	| n/a	| Event to trigger on complete | |
-| pad 			| string 	| "proportionately" | Column Padding: none, first, last, evenly, proportionately | |
-| sortbuttons 	| bool 		| true | Shows the sorting buttons on the column header | |
-| scrollbuttons | bool 		| false | Shows the buttons to scroll the table | |
-| scrollshadows | bool 		| false | Shows the shadows indicating scrollable area | |
+The [`TF`](./Table-Footer) widget defines the table footer layout (optional). 
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
