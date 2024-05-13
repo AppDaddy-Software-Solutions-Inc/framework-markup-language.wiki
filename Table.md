@@ -49,7 +49,7 @@ This is the simplest example where all data in the datasource will be displayed.
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-01.png)
+![Table](https://fml.dev/images/docs/table-example1.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-01.xml)
 
@@ -69,7 +69,7 @@ Here is that same example using the [`<NODATA/>`](./NoData) widget to display a 
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-02.png)
+![Table](https://fml.dev/images/docs/table-example2.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-02.xml)
 
@@ -92,7 +92,7 @@ Building off of example1, we can specify the header cell contents using the a [`
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-03.png)
+![Table](https://fml.dev/images/docs/table-example3.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-03.xml)
 
@@ -117,7 +117,7 @@ Building off of example3, we can add a mix of static and dynamic columns. Notice
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-04.png)
+![Table](https://fml.dev/images/docs/table-example4.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-04.xml)
 
@@ -144,7 +144,7 @@ Table columns do not have to be dynamically created. They can be created either 
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-05.png)
+![Table](https://fml.dev/images/docs/table-example5.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-05.xml)
 
@@ -181,7 +181,7 @@ This example builds off of example5 and introduces the table [`<TR/>`](./Table-R
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-06.png)
+![Table](https://fml.dev/images/docs/table-example6.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-06.xml)
 
@@ -225,7 +225,7 @@ The [`onchange`](./Event) event fires in the following order and aborts immediat
 ```
 
 ###### *Outputs*
-![Table](https://fml.dev/images/docs/table-example-07.png)
+![Table](https://fml.dev/images/docs/table-example7.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/table-example-07.xml)
 
