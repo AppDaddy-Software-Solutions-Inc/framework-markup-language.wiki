@@ -11,7 +11,6 @@ The base class from which all widgets that can be used to collect data inside or
 | hint     | string |         |   The hint text displayed within the widget when the value is blank.  ||
 | editable | bool   | true |   If the field is editable. Allows for highlighting of text and focus of the field.  ||
 | enabled  | bool   | true |   If the field is editable and has styling to denote disabled, as well as blocks focus. ||
-| onchange   | string   | null     | The EVENT string to be executed when the SELECT is changed. | |
 
 
 ## Attributes (if part of a parent `FORM`)
@@ -22,6 +21,12 @@ The base class from which all widgets that can be used to collect data inside or
 | alarming  | bool   | false |   If the field has an alarm that is being triggered.  ||
 | error | bool   | false   |   Set to true to display error border and text.  ||
 | errortext | string | '' |   The error text displayed below the widget when `error` is true.  ||
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onchange   | The EVENT string to be executed when the input is changed. | |
+
 
 
 ### Other Links You May Find Useful:
