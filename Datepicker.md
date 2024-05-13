@@ -25,7 +25,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 |---------|---------|---------|-------------|:---:|
 | border | string | all | "all", "underline", "none" | |
 | bordercolor |   | Theme | The color of the dialog's border | |
-| borderwidth | 2 | Theme | The width of the dialog's border | |
+| borderwidth | int | 1 | The width of the dialog's border | |
 | radius | int | 5 | The radius of the border. | |
 | textcolor | List, colors | Theme | Input font color | |
 
