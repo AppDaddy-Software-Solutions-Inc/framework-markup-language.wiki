@@ -13,7 +13,7 @@ The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormFie
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-|   show()        |             |
+|   show()        | Launches the color selector dialog. |
 
 ## Examples
 
