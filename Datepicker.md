@@ -18,6 +18,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | newest | string | ''  | The newest date available when picking from the calendar in the expected format. |
 | oldest | string | ''  | The oldest date available when picking from the calendar in the expected format. |
 | clear  | bool   | false  | If the widget displays a clear field button |
+| value2 | string | |  The initial or edited value of the upper date range field. The `value` field is the lower date range. Applies to `type="range"` only. |
 
 ## Examples
 
