@@ -92,7 +92,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 
 ###### *Example #4 : box with prototype*
 
-BOX content can be dynamically created using a prototype. BOX's (rows, columns, stacks) can define a single child (in this example `<COLUMN/>` has a single `<BOX/>` child) and a `data` tag pointing to the datasource (data="db1"). For each row in the datasource `db1`, a corresponding `<BOX/>' and all of its child widgets will be created. Data can be bound using the {data.<fieldname>} syntax.
+BOX content can be dynamically created using a prototype. BOX's (rows, columns, stacks) can define a single child (in this example `<COLUMN/>` has a single `<BOX/>` child) and a `data` tag pointing to the datasource (data="db1"). For each row in the datasource `db1`, a corresponding `<BOX/>' and all of its child widgets will be created. Data can be bound using the `{data.<fieldname>}` syntax.
 
 ```xml
 <FML title="BOX (example4)" linkable="true" layout="stack" center="true">
