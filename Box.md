@@ -90,6 +90,38 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example3.xml)
 
+###### *Example #4 : box with prototype*
+```xml
+<FML title="BOX (example4)" linkable="true" layout="stack" center="true">
+
+  <TESTDATA id="db1" rows="25" delay="1"/>
+
+  <!-- Column with Prototype  Widget - Driven by Data -->
+  <SCROLLER expand="false">
+    <COLUMN data="db1" expand="false" width="145">
+      <BOX width="145" height="100" bordercolor="amber" layout="column" padding="10" margin="10" borderlabel="{data.first} {data.last}">
+        <TEXT>First: {data.first}</TEXT>
+        <TEXT>Last: {data.last}</TEXT>
+        <ICON value="waving_hand" color="orange"/>
+      </BOX>
+    </COLUMN>
+  </SCROLLER>
+
+  <BUSY visible="{db1.busy}"/>
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example4.xml)
+
+###### *Example #5 : box with blur*
+```xml
+<FML title="BOX (example1)" linkable="true" center="true" keywords="blur box border">
+  <BOX color="#FFCC3E" margin="50" bordercolor="#FC2D25" radius="0" borderwidth="25" center="true" blur="10">
+      <IMAGE url="https://pad.fml.dev/images/pdf.svg" width="200"/>  
+  </BOX>  
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example5.xml)
+
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
 - [Row](./Row)
