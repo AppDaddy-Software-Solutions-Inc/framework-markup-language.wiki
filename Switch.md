@@ -1,4 +1,4 @@
-SWITCH : [FormField](./FormField)
+## SWITCH : [FormField](./FormField)
 
 The **&lt;SWITCH/>** is a really simple animated switch button that holds a true/false value.
 
