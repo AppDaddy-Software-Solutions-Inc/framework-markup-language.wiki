@@ -22,7 +22,7 @@ If multiple [`TEXT`](./Text) styles, colors, or sizes are required within the sa
 
 For restrictions workaround see [(*Character Restrictions*)](#character-restrictions-within-a-text-element-string)
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 
 > **Note the attributes shared by span* (marked with a ✅)
 
