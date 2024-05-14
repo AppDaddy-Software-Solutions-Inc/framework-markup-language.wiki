@@ -17,7 +17,7 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-|                 |             | 
+|  oninitialized  |  A list of `;` seperated event(s) to execute when the video player is initialized       | 
 
 ## Methods
 | Name            | Description |
