@@ -91,6 +91,9 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example3.xml)
 
 ###### *Example #4 : box with prototype*
+
+BOX content can be dynamically created using a prototype. BOX's (rows, columns, stacks) can define a single child (in this example `<COLUMN/>` has a single `<BOX/>` child) anf a `data` tag poiunting to the datasource (data="db1"). 
+
 ```xml
 <FML title="BOX (example4)" linkable="true" layout="stack" center="true">
 
