@@ -10,7 +10,7 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | url | string  | null  | The url the video will be retrieved from. |
-| controls | bool | true | If controls are displayed on the video. |
+| controls | bool | true | If video control buttons are displayed  |
 | loop | bool | false | If the video loops once playing. |
 
 ## Events
