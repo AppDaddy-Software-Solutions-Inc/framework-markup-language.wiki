@@ -14,6 +14,16 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 | loop | bool | false | If the video loops once playing. |
 | oninitialized| event | null | The event string executed when the videoplayer initializes. |
 
+## Events
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|                 |             |
+
 ## Examples
 
 #### Video Example
