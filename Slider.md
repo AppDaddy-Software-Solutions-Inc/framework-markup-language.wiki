@@ -1,4 +1,4 @@
-SLIDER : [FormField](./FormField)
+## SLIDER : [FormField](./FormField)
 
 The **&lt;SLIDER/>** creates a user interactable sliding interface for quickly indicating numeric value(s).
 
