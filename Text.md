@@ -1,4 +1,5 @@
-## Overview  <!-- omit in toc -->
+## TEXT : [ViewableWidget](./ViewableWidget)
+
 The [`TEXT`](./text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the [`TEXT`](./Text) element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters. To mix differing styles within the same run of text, each [`TEXT`](./Text) widget can be concatenated together using [`SPAN`](./Span).
 
 By default [`TEXT`](./Text) uses the base theme and style which matches the rest of your app and is intended for outputting general text. It can be easily modified using a few parameters to adjust it for its purpose such as a title, subscript, emphasis, etc. The parameters apply to the full string of text within the element tags so to highlight a single word in a paragraph with italics you need to use [inline styling](#inline-styling-parameters) or break the text into multiple customized [`TEXT`](./Text) element wrappers.
