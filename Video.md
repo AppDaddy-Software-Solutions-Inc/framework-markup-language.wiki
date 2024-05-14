@@ -12,7 +12,6 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 | url | string  | null  | The url the video will be retrieved from. |
 | controls | bool | true | If controls are displayed on the video. |
 | loop | bool | false | If the video loops once playing. |
-| oninitialized| event | null | The event string executed when the videoplayer initializes. |
 
 ## Events
 | Name            | Description |
