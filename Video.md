@@ -22,7 +22,12 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-|                 |             |
+| play()          | Starts the video player from the beginning |
+| stop()          | Stops the video player (if playing) and resets to the start position |
+| pause()         | Stops the video player  |
+| resume()        | Starts the video player from its current position |
+| rewind()        | Starts the video player from the beginning |
+| seek(int position)  | Starts the video player from the specified position |
 
 ## Examples
 
