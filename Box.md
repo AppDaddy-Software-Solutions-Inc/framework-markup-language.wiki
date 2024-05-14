@@ -15,7 +15,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, a **&lt;BOX/>** expands both horizontally and vertically to fill the available space. If either of the available vertical or horizontal space is infinite, typically when wrapped in a [**&lt;SCROLLER/>**](./Scroller), the **&lt;BOX/>** will shrink rather than expand in that axis. |
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
-| blur            | bool   | false   | Blurs the table |
+| blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list of up to 4 colors (top, right, bottom, left) |
 | borderwidth     | double | 1       | The width of the widgets borders |
