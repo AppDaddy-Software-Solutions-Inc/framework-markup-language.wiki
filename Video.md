@@ -1,6 +1,4 @@
-
-
-## Overview
+## VIDEO : [ViewableWidget](./ViewableWidget)
 
 The [`VIDEO`](./Vide) widget displays a video from a `url` with associated controls.
 
@@ -8,7 +6,7 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 #### Restrictions:
 -The `VIDEO` once loaded will remain in memory until the application reloads.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | url | string  | null  | The url the video will be retrieved from. |
