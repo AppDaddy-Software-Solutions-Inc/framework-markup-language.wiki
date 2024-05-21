@@ -12,6 +12,7 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 | url | string  | null  | The url the video will be retrieved from. |
 | controls | bool | true | If video control buttons are displayed  |
 | loop | bool | false | If the video loops once playing. |
+| volume | double | 1.0 | Sound volume. Can be 0.0 -> 1.0 |
 
 ## Events
 | Name            | Description |
