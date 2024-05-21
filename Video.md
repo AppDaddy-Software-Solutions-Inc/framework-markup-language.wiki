@@ -14,6 +14,7 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 | loop | bool | false | If the video loops once playing. |
 | volume | double | 1.0 | Sound volume. Can be 0.0 -> 1.0 |
 | speed | double | 1.0 | Playback speed |
+| autoplay | bool | false | Start playing video immediately after load |
 
 ## Events
 | Name            | Description |
