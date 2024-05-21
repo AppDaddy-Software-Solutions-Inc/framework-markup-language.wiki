@@ -16,6 +16,11 @@ The [`VIDEO`](./Vide) widget displays a video from a `url` with associated contr
 | speed | double | 1.0 | Playback speed |
 | autoplay | bool | false | Start playing video immediately after load |
 
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| playing         | bool   | false   | If video is playing |
+
 ## Events
 | Name            | Description |
 |-----------------|-------------|
