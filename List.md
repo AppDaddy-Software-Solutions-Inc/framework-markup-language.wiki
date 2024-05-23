@@ -1,4 +1,4 @@
-## LIST : [ViewableWidget](./ViewableWidget)
+## LIST : [BOX](./Box)
 
 The **&lt;LIST/>** widget is used to display a set of of one or more [**&lt;ITEM/>**](./ListItem)'s. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from a **[datasource](./Datasources)**). 
 
