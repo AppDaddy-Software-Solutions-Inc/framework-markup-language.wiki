@@ -17,7 +17,10 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 | reverse | bool | false| if the list scrolls and builds from bottom up | |
 | direction | string ("vertical", "horizontal") | "vertical" | The orientation of the list's items | |
 
-
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| selected        |        |         | The data element of the selected list. This cam be used in binding using the {selected.xxx} syntax where xxx is the name of the field in the corrsponding record |
 
 ## Examples
 
