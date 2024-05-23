@@ -16,8 +16,8 @@ The list `<ITEM/>` widget is used to define each item in the list or a prototype
 | Name            | Description |
 |-----------------|-------------|
 | onclick  | A list of `;` seperated action(s) to execute when the item is clicked | 
-| oninsert | A list of `;` seperated action(s) to execute after a new item is added to the list using the `insert()` method | 
-| ondelete | A list of `;` seperated action(s) to execute afater the item is removed from the list using the `delete()` method | 
+| oninsert | A list of `;` seperated action(s) to execute after a new item is added to the list using the LIST's `insert()` method | 
+| ondelete | A list of `;` seperated action(s) to execute afater the item is removed from the list using the LIST's `delete()` method | 
 
 ### Other Documentation You May Find Useful
 - [`<LIST/>` - List](./List)
