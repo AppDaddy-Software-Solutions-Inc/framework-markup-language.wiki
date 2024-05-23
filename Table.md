@@ -18,6 +18,11 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 | textsize        | int       | 12   | The default text size for header and row cells. Note, this only applies for simple grid cells. Grid cells defined using custom FML widgets ignore this |
 | textcolor       | color     | true | The default text color for header and row cells `<TD/>`. Note, this only applies to simple grid cells with a defined `field` attribute. Row cells with custom markup ignore this value |
 
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| selected        |        |         | The data element of the selected list. This cam be used in binding using the {selected.xxx} syntax where xxx is the name of the field in the corrsponding record |
+
 ## Events
 | Name            | Description |
 |-----------------|-------------|
