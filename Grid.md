@@ -93,8 +93,6 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example1.xml)
 
 ### Other Widgets You May Find Useful
+- [ITEM](./GridItem)
 - [Datasources](./Datasources)
-- [`BUTTON`](./Button)  
-- [`BOX`](./Box)
-- [`COLUMN`](./Column)  
 - [`ROW`](./Row)
