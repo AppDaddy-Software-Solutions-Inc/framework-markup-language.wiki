@@ -25,12 +25,14 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| export(format, filename)  | Exports the table to file. Valid formats are adobe `pdf` (default), comma seperated `csv` or `raw`.  When `raw` is used, the tables datasource is exported |
-| insert(data, index) | Inserts a new row at the specified `index`. If `index` is not specified, the row is inserted immediately after the current row. New rows are created as a copy of the first row in the table using the supplied `data`. The `data` parameter can be either json or xml and is automatically added to the `datasource`. |
-| delete(index)       | Deletes the row at the specified `index` and removes the corresponding row from the `datasource`. If `index` is not specied, it deletes the current row. |
-| move(indexFrom, indexTo)      | Moves the row at position `indexFrom` to position `indexTo`. The associated rows in the `datasource` are also moved |
-| autosize(fit)   | Sizes the columns widths to the specified "fit", where fit can "scale", "equal" or "fit". Refere to `<TH/>` |
-
+| select(index)   | Selects the list item at the specified `index` |
+| deselect(index)   | Deselects the list item at the specified `index` |
+| clear() | deselects any/all selected items |
+| insert(data, index) | Inserts a new item at the specified `index`. If `index` is not specified, the item is inserted in the first position. New items are created as a copy of the first item in the table using the supplied `data`. The `data` parameter can be either json or xml and is automatically added to the `datasource`. |
+| delete(index)       | Deletes the item at the specified `index`, fires the `ondelete` handler of the item (if sepcified) and removes the corresponding item from the `datasource`. |
+| move(indexFrom, indexTo)      | Moves the item at position `indexFrom` to position `indexTo`. The associated item in the `datasource` are also moved |
+| scroll(pixels)      | Scrolls the list +/- pixels specified in the direction of the primary axis |
+| scrollTo(id, value)      | Scrolls the list to the item with the specified id and value (if supplied). Can be 'top', 'bottom', 'start' or 'end'  |
 
 ## Examples
 
