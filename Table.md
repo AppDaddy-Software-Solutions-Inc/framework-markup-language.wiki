@@ -21,7 +21,7 @@ The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, l
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| selected        |        |         | The data element of the selected list. This cam be used in binding using the {selected.xxx} syntax where xxx is the name of the field in the corrsponding record |
+| selected        |        |         | The data element of the selected list. This cam be used in binding using the `{selected.xxx}` syntax where `xxx` is the name of the field in the corresponding record |
 
 ## Events
 | Name            | Description |
