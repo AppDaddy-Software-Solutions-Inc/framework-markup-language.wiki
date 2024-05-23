@@ -22,6 +22,16 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 |-----------------|--------|---------|-------------|
 | selected        |        |         | The data element of the selected list. This cam be used in binding using the `{selected.xxx}` syntax where `xxx` is the name of the field in the corresponding record |
 
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+| export(format, filename)  | Exports the table to file. Valid formats are adobe `pdf` (default), comma seperated `csv` or `raw`.  When `raw` is used, the tables datasource is exported |
+| insert(data, index) | Inserts a new row at the specified `index`. If `index` is not specified, the row is inserted immediately after the current row. New rows are created as a copy of the first row in the table using the supplied `data`. The `data` parameter can be either json or xml and is automatically added to the `datasource`. |
+| delete(index)       | Deletes the row at the specified `index` and removes the corresponding row from the `datasource`. If `index` is not specied, it deletes the current row. |
+| move(indexFrom, indexTo)      | Moves the row at position `indexFrom` to position `indexTo`. The associated rows in the `datasource` are also moved |
+| autosize(fit)   | Sizes the columns widths to the specified "fit", where fit can "scale", "equal" or "fit". Refere to `<TH/>` |
+
+
 ## Examples
 
 ###### *Example #1 : a simple list*
