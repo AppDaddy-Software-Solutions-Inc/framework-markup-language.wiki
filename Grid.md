@@ -14,12 +14,17 @@ Any
 #### Children:
 [`ITEM`](#Widget-(`ITEM`)-Attributes)
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data | URL | n/a | Data source | |
 | scrollshadows | bool | false | Shadows to indicate scrollable | |
 | direction | string | "Vertical" | Direction of grid list | |
+
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| selected        |        |         | The data element of the selected list. This cam be used in binding using the `{selected.xxx}` syntax where `xxx` is the name of the field in the corresponding record |
 
 ## Widget (`ITEM`) Attributes
 
