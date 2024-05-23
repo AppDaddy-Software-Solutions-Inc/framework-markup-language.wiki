@@ -34,6 +34,7 @@ The `ITEM` is a wrapper for children of grid. When driven from a [Datasources](.
 |---------|---------|---------|-------------|:---:|
 | height | int | n/a | Height of each `ITEM`, see [restriction](#Restrictions) |✔|
 | width | int | n/a | Width of each `ITEM`, see [restriction](#Restrictions) |✔|
+| selected | bool | false | Item is selected | |
 
 ## Examples
 
