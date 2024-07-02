@@ -6,6 +6,7 @@ The list `<ITEM/>` widget is used to define each item in the list or a prototype
 |---------|---------|---------|-------------|:---:|
 | title | string |  | Used as the title for collapsable lists | |
 | selectable | bool | true | If the item can be **"selected"** and referenced using the "selected" property of the list. | |
+| post      | bool   | false| The [DATASOURCE](./datasource) that is used to save the data when the form is completed. Every row in the table is treated as a [FORM](./form)|  
 
 ## Properties
 | Name            | Values | Default | Description |
