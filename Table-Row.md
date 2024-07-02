@@ -7,7 +7,7 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 |-----------------|--------|---------|-------------|----------|
 | editable        | bool   | false | All columns are editable. Individual header cells may override this |
 | draggable       | bool   | false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list |  |
-| postbroker      | bool   | false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list |  
+| post      | bool   | false| Each row in the table is treated as a form. The postbroker|  
 
 
 ## Events
