@@ -11,7 +11,7 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | id  | string   | null   | The Id of the form used for databinding.  | . |
-| post | string | null | The `DATASOURCE` that is used to save the data when the form is completed.| |
+| post | string | null | The [`DATASOURCE`](./datasource) that is used to save the data when the form is completed.| |
 | type | string  | 'false'  | The type of form being used.| |
 | mandatory | bool  | false  | If this form will pop an alert if not filled.| |
 | geocode | bool  | false  | Submits a users gps location on each field with the form if enabled.| |
