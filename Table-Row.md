@@ -6,7 +6,7 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | editable        | bool   | false | All columns are editable. Individual header cells may override this |
-| draggable       | bool   | false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list |  |
+| draggable       | bool   | false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list. Refer to drag/drop events in the inherited [ViewableWidget](./ViewableWidget) class |  |
 | post      | bool   | false| The [DATASOURCE](./datasource) that is used to save the data when the form is completed. Every row in the table is treated as a [FORM](./form)|  
 
 
