@@ -16,7 +16,6 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 | onchange        | When a field is edited, this event fires |
 | oninsert        | When a new row is inserted, this event fires |
 | ondelete        | When a row is deleted, this event fires |
-| oncomplete      |  |
 | onclick         |  |
 
 ### Other Documentation You May Find Useful
