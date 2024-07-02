@@ -5,6 +5,7 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
+| draggable       | bool| false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list |  |
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
