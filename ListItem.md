@@ -1,5 +1,5 @@
 ## ITEM : [BOX](./Box)
-The list `<ITEM/>` widget is used to define each item in the list or a prototype for lists tied to `data`.
+The list `<ITEM/>` widget is used to define each item in the list or a prototype for lists tied to `data`. Each item has its own [SCOPE](./scope)
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
