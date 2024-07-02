@@ -7,6 +7,17 @@ The [`TR`](./Table-Row) widget defines a row in either the table header or table
 |-----------------|--------|---------|-------------|----------|
 | editable        | bool   | false | All columns are editable. Individual header cells may override this |
 | draggable       | bool   | false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list |  |
+| postbroker      | bool   | false| If draggable is set, the tables rows can be re-ordered by dragging the row to the specified position in the list |  
+
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onchange        | When a field is edited, this event fires |
+| oninsert        | When a new row is inserted, this event fires |
+| ondelete        | When a row is deleted, this event fires |
+| oncomplete      |  |
+| onclick         |  |
 
 ### Other Documentation You May Find Useful
 - [`<TABLE/>` - Table](./Table)
