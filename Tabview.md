@@ -12,8 +12,8 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 |-----------------|--------|---------|-------------|:--------:|
 | datasource (data)     | string | | The id of the [**datasource**](./Datasources) used to build the tabview. This is optional. If used, the first [`<TAB/>`](./Tab) is used as a `prototype`.| |
 | index  | int   | 0   | The selected tab index |  |
-| bar  | bool   | true   | Show tabviews tab selector bar. When set to `false`, tab navigation is done programatically using methods described below  |  |
-| menu    | bool  | true | Show tab bar drop down menu displaying the tab list | |
+| bar  | bool   | true   | Display the `<TABVIEW/>` tab selector bar. When `false`, tab navigation is done programatically using methods described below |  |
+| menu    | bool  | true | Display the `<TABVIEW/>` navigation menu | |
 | allowback | bool  | true | When true, calling back() deletes the current tab if closeable (or nearest closeable [`<TAB/>`](./Tab)). When the tab list is empty or there are no remaining closeable tabs, a subsequent call to back() navigates back to the previous page | |
 
 ## Methods
