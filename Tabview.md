@@ -10,8 +10,22 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| tabbar  | bool   | true   | Whether or not to show the tabs and tab bar  |  |
-| tabbutton | bool  | true | Whether or not to show a dropdown of all the tabs in a collapsable popover | |
+| datasource (data)     | string | | The id of the [**datasource**](./Datasources) used to build the tabview. | |
+| index  | int   | 0   | The selected tab index |  |
+| tabbar  | bool   | true   | Show tab bar  |  |
+| tabbutton | bool  | true | Show tab bar drop down button | |
+| allowback | bool  | true | Whne true, calling back() deletes the current tab (or nearest <TAB/> that is "closeable"). | |
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+| open(identifier)   | Where `identifier` is the id (string) of an existing [`TAB`](./Tab), the index (int) of the `<TAB/>` or the url of the tab |
+| close(identifier)  | Where `identifier` is the id (string) of an existing [`TAB`](./Tab), the index (int) of the `<TAB/>` or the url of the tab |
+| add(url,title,closeable,icon)  | Where `url` is a valid string url of the `TEMPLATE` to display, `title` (string) of the [`TAB`](./Tab) text, `icon` (string) of the [`TAB`](./Tab) icon (optional), and if the [`TAB`](./Tab) is `closeable` (bool) |
+| next()             | Selects/ and displays the next [`TAB`](./Tab) in the tab view (wraps). This can also be accomplished by incrementing the `index` property.
+| prev()             | Selects/ and displays the previous tab in the [`TAB`](./Tab) view (wraps). This can also be accomplished by incrementing the `index` property.
+| first()             | Selects/ and displays the first tab in the [`TAB`](./Tab) view. This can also be accomplished by incrementing the `index` property.
+| last()             | Selects/ and displays the last [`TAB`](./Tab) in the tab view. This can also be accomplished by incrementing the `index` property.
 
 ## Examples
 ### Tabview example inside a Splitview opening tabs from a Treeview
@@ -50,6 +64,7 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/tabview-example1.xml)
 
 ## Other Widgets You May Find Useful:
+- [`TAB`](./Tab)
 - [`TREEVIEW`](./Treeview)
 - [`SPLITVIEW`](./Splitview)
 
