@@ -14,7 +14,7 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 | index  | int   | 0   | The selected tab index |  |
 | tabbar  | bool   | true   | Show tab bar  |  |
 | tabbutton | bool  | true | Show tab bar drop down button | |
-| allowback | bool  | true | Whne true, calling back() deletes the current tab (or nearest <TAB/> that is "closeable"). | |
+| allowback | bool  | true | When true, calling back() deletes the current tab if closeable (or nearest closeable [`<TAB/>`](./Tab)). When the tab list is empty or there are no remaining closeable tabs, a subsequent call to back() navigates back to the previous page | |
 
 ## Methods
 | Name            | Description |
