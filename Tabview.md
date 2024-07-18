@@ -10,7 +10,7 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| datasource (data)     | string | | The id of the [**datasource**](./Datasources) used to build the tabview. | |
+| datasource (data)     | string | | The id of the [**datasource**](./Datasources) used to build the tabview. This is optional. If used, the first [`<TAB/>`](./Tab) is used as a `prototype`.| |
 | index  | int   | 0   | The selected tab index |  |
 | tabbar  | bool   | true   | Show tab bar  |  |
 | tabbutton | bool  | true | Show tab bar drop down button | |
