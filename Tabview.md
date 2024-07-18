@@ -19,13 +19,13 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| open(identifier)   | Where `identifier` is the id (string) of an existing [`TAB`](./Tab), the index (int) of the `<TAB/>` or the url of the tab |
-| close(identifier)  | Where `identifier` is the id (string) of an existing [`TAB`](./Tab), the index (int) of the `<TAB/>` or the url of the tab |
-| add(url,title,closeable,icon)  | Where `url` is a valid string url of the `TEMPLATE` to display, `title` (string) of the [`TAB`](./Tab) text, `icon` (string) of the [`TAB`](./Tab) icon (optional), and if the [`TAB`](./Tab) is `closeable` (bool) |
-| next()             | Selects/ and displays the next [`TAB`](./Tab) in the tab view (wraps). This can also be accomplished by incrementing the `index` property.
-| prev()             | Selects/ and displays the previous tab in the [`TAB`](./Tab) view (wraps). This can also be accomplished by incrementing the `index` property.
-| first()             | Selects/ and displays the first tab in the [`TAB`](./Tab) view. This can also be accomplished by incrementing the `index` property.
-| last()             | Selects/ and displays the last [`TAB`](./Tab) in the tab view. This can also be accomplished by incrementing the `index` property.
+| open(identifier)   | Where `identifier` is the id (string) of an existing [`<TAB/>`](./Tab), the index (int) of the [`<TAB/>`](./Tab) or the url of the tab |
+| close(identifier)  | Where `identifier` is the id (string) of an existing [`<TAB/>`](./Tab), the index (int) of the [`<TAB/>`](./Tab) or the url of the [`<TAB/>`](./Tab) |
+| add(url,title,closeable,icon)  | Where `url` is a valid string url of the `TEMPLATE` to display, `title` (string) of the [`TAB`](./Tab) text, `icon` (string) of the [`TAB`](./Tab) icon (optional), and if the [`<TAB/>`](./Tab) is `closeable` (bool) |
+| next()             | Selects/ and displays the next [`<TAB/>`](./Tab) in the tab view (wraps). This can also be accomplished by incrementing the `index` property.
+| prev()             | Selects/ and displays the previous tab in the [`<TAB/>`](./Tab) view (wraps). This can also be accomplished by incrementing the `index` property.
+| first()             | Selects/ and displays the first tab in the [`<TAB/>`](./Tab) view. This can also be accomplished by incrementing the `index` property.
+| last()             | Selects/ and displays the last [`<TAB/>`](./Tab) in the tab view. This can also be accomplished by incrementing the `index` property.
 
 ## Examples
 ### Tabview example inside a Splitview opening tabs from a Treeview
