@@ -11,6 +11,7 @@ The **&lt;TYPEAHEAD/>** widget creates a dropdown that can contain hardcoded [&l
 | tags   | string   |      | A comma separated list of tags to use when searching |
 | data | string   |      | The Datasource that populates the `OPTION` | |
 | width    | int   |      | The width of the select. The default is the size of the largest `OPTION` child | |
+| allowinput | bool |  false  | If an enterable query is able to be added as a value option upon pressing enter. | |
 
 ## Examples
 ###### (*fig. a*)
