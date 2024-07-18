@@ -27,8 +27,9 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 | first()             | Selects/ and displays the first tab in the [`<TAB/>`](./Tab) view. This can also be accomplished by incrementing the `index` property.
 | last()             | Selects/ and displays the last [`<TAB/>`](./Tab) in the tab view. This can also be accomplished by incrementing the `index` property.
 
-## Examples
-### Tabview example inside a Splitview opening tabs from a Treeview
+## Example 1
+
+### TABVIEW inside a Splitview opening tabs from a Treeview
 ```xml
 <FML>
     <SPLITVIEW width="230">
@@ -60,8 +61,28 @@ The [`TABVIEW`](./Tabview) widget creates a tab for each page opened by using a 
 
 ![Example](https://fml.dev/images/docs/treeview-tabview.png)
 
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/tabview-example1.xml)
+
+## Example 2
+
+### Dynamic TABVIEW tied to a data source
+
+```xml
+<FML title="TABVIEW (example2)" linkable="true">   
+	<TESTDATA  id="db1" rows="10"/>
+	<TABVIEW id="people" datasource="db1" tabbutton="true" tabbar="true">
+		<TAB icon="save" title="{data.first} {data.last}">
+			<ICON value="save" size="80"/>
+			<ROW>
+				<TEXT value="Name" color="gray"/>
+				<TEXT value="{data.first} {data.first}" bold="true"/>
+			</ROW>			
+		</TAB>
+	</TABVIEW>
+</FML>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/tabview-example2.xml)
 
 ## Other Widgets You May Find Useful:
 - [`TAB`](./Tab)
