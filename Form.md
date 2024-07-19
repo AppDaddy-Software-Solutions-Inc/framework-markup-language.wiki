@@ -15,8 +15,6 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 | type | string  | 'false'  | The type of form being used.| |
 | mandatory | bool  | false  | If this form will pop an alert if not filled.| |
 | geocode | bool  | false  | Submits a users gps location on each field with the form if enabled.| |
-| oncomplete | string/Event  | null  | Executes an event string when the complete() event is successful.| |
-| onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
 | showexception | bool  | true  | If the system alert will pop on an exception.| |
 | warnonexit | bool  | true  | If the form is dirty, a a warning dialog is automatically displayed prompting the user to continue or cancel.| |
 
@@ -25,6 +23,12 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | dirty  | bool   | false   | If the form is marked as dirty by its fields. Can be set and observed manually by using {id.dirty}.  | . |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| oncomplete | Executes an event string when the complete() event is successful.| 
+| onfail | Events to be executed if one or more POSTBROKERS tied to the form fail.| 
 
 ## Methods
 | Name            | Type   | Description |
