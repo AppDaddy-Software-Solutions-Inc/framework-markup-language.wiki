@@ -18,6 +18,8 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 | oncomplete | string/Event  | null  | Executes an event string when the complete() event is successful.| |
 | onfail | string/Event  | null  | Events to be executed if one or more POSTBROKERS tied to the form fail.| |
 | showexception | bool  | true  | If the system alert will pop on an exception.| |
+| warnonexit | bool  | true  | If the form is dirty, a a warning dialog is automatically displayed prompting the user to continue or cancel.| |
+
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
