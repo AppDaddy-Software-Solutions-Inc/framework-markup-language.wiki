@@ -17,7 +17,7 @@ None
 | row | string | n/a 	| Field to build rows from | ✔ |
 | column | string | n/a | Field to build columns from | ✔ |
 | field | string | n/a 	| Field to sum/avg against rows & columns | ✔ |
-| addsummaryrows| bool| false 	| If true, 2 rows are added to the end of the data "AVG" and "TOTAL" showing columns summaries for each | ✔ |
+| addsummaryrows| bool| false 	| If true, 2 rows are added to the end of the data set. Rows "AVG" and "TOTAL" show the columns summary for each |  |
 
 ## Examples
 
