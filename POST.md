@@ -34,7 +34,8 @@ The [`POST`](./Post) widget is used to automatically build a posting document wi
 ## Attributes :: [HttpDataSource](./HttpDataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| body            | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually, or attribute when creating the body automatically via a [`FORM`](./Form) |
+| body            | string    | null   | The tags wrapping a custom posting body for the POST widget. |
+| root | string    | null   | The outer wrapper of the posting document tags. Used as an XML tag when defining a document manually. |
 
 ## Methods :: [HttpDataSource](./HttpDataSource) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
