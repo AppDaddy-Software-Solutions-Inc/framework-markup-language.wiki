@@ -29,6 +29,7 @@
 - **[CHECKBOX](./Checkbox)**
 - **[COLORPICKER](./Colorpicker)**
 - **[DATEPICKER](./Datepicker)**
+- **[FILEPICKER](./Filepicker)**
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
 - **[INPUT](./Input)**
