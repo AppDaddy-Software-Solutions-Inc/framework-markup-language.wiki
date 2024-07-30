@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native filepicker allowing the user to store a single or multiple files. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and stores the data within itself.
+The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native filepicker allowing the user to upload one or more files. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and stores the data within itself.
 
 #### Restrictions:
 - You should never use an `evaluation` or `event` on the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
