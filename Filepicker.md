@@ -11,7 +11,7 @@ The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native 
 |-----------------|--------|---------|-------------|:--------:|
 | id          | string     | null   | The id of the widget used for databinding. |
 | enabled | bool | true | If the datasource is enabled. | |
-| icon | string | | If icon is supplied, an `<ICON/>` is injected into the code with a `<LINK>` which, when clicked, launches the picker. Normally you would create you own markup and the required lauch event(s) to envoke.| |
+| icon | string | | If icon is supplied, an `<ICON/>` is injected into the code with a `<LINK>` which, when clicked, launches the picker. Normally you would create you own markup with the necessary wiring to launch the datasource.| |
 | allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | ondismissed    | string/Event   | null  |  The string of events the broker will execute upon dismissal of its picker window.  |
