@@ -28,7 +28,7 @@
 | opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
 | rotate          | double     | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
 | flip            | string (vertical, horizontal)    |   | Flips the widget across the specofied axis  |
-| resizeable      | bool    | false  | Creates a widget with resize handfles, that when dragged change the widgets with and height.  |
+| resizeable      | bool    | false  | Creates a widget with a resize handle, that when dragged, changes the widgets width and height.  |
 
 ## Properties
 | Name            | Values | Description |
