@@ -38,10 +38,8 @@
 | visiblewidth    | double   | Percent (0-100) of the widget's width that is visible on screen  |
 | viewwidth       | double   | The width in screen pixels of the rendered widget  |
 | viewheight      | double   | The height in screen pixels of the rendered widget  |
-| viewx           | double   | The global x coordiate of the rendered widget  |
-| viewy           | double   | The global y coordiate of the rendered widget  |
-| x           | double   | The local x coordinate offset from the of the rendered widgets parent  |
-| y           | double   | The local y coordinate offset from the of the rendered widgets parent  |
+| viewx           | double   | The horizontal pixel offset of the rendered widget relative to its parent |
+| viewy           | double   | The vertical pixel offset of the rendered widget relative to its parent |
 
 ## Events
 | Name            | Description |
