@@ -40,6 +40,8 @@
 | viewheight      | double   | The height in screen pixels of the rendered widget  |
 | viewx           | double   | The global x coordiate of the rendered widget  |
 | viewy           | double   | The global y coordiate of the rendered widget  |
+| x           | double   | The local x coordinate offset from the of the rendered widgets parent  |
+| y           | double   | The local y coordinate offset from the of the rendered widgets parent  |
 
 ## Events
 | Name            | Description |
