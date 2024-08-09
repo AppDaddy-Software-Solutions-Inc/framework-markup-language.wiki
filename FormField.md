@@ -11,6 +11,7 @@ The base class from which all widgets that can be used to collect data inside or
 | hint     | string |         |   The hint text displayed within the widget when the value is blank.  ||
 | editable | bool   | true |   If the field is editable. Allows for highlighting of text and focus of the field.  ||
 | enabled  | bool   | true |   If the field is editable and has styling to denote disabled, as well as blocks focus. ||
+| meta-<name> | string |  |   Where `-<name>` is optional. For each unique `meta` tag, a new bindable property is created by the same `<name>`. In the case where the tag contains no `-<name>` extension, the name defaults to `meta`. So for example, if meta="123" is used, a bindable property called "meta" is created. If `<... meta-tag1="hello" meta-tag2="world" />` is specified, two bindable properties are created, `<id>.tag1` and `<id>.tag2` where `<id>` is the `id` of the form field. When posting a form using the submit() or complete() methods on `<FORM/>`, the attribute `tag1="hello"` and `tag2="world"` are appended to the serialized field. ||
 
 
 ## Attributes (if part of a parent `FORM`)
