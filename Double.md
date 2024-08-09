@@ -2,6 +2,12 @@
 
 The **&lt;DOUBLE/>** widget is analogous the using the **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to type `double` with floating point decimal. 
 
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| precison  | int  | null     | If set to a non=negative, the value is rounded to the number of decimals specified |  |
+
+
 ## Other Widgets You May Find Useful:
 - [`VARIABLE`](./Variable)
 - [`CONSTANT`](./Constant)
