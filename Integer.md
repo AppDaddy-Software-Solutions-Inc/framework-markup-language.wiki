@@ -1,6 +1,6 @@
 ## INTEGER : [VARIABLE](./Variable)
 
-The **&lt;INT/>** or **&lt;INTEGER/>** widget is analogous the using **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to a values type `integer`. 
+The **&lt;INT/>** or **&lt;INTEGER/>** widget is analogous the using the **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to type `integer`. 
 
 ## Other Widgets You May Find Useful:
 - [`VARIABLE`](./Variable)
