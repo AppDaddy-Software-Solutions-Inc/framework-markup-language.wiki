@@ -1,6 +1,6 @@
-## VAR : [Widget](./Widget)
+## VARIABLE : [Widget](./Widget)
 
-The **&lt;VAR/>** or **&lt;VARIABLE/>** widget is used to hold constant, bound or calculated values of any type.
+The **&lt;VARIABLE/>** or **&lt;VAR/>** widget is used to hold constant, bound or calculated values of any type.
 
 #### Restrictions:
 - It is important to be cautious of the navigation stack as **&lt;VAR/>** s are disposed with their template framework and hold values if the page is still open even if behind the current navigation.
