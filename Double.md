@@ -1,6 +1,6 @@
 ## DOUBLE: [VARIABLE](./Variable)
 
-The **&lt;DOUBLE/>** widget is analogous the using **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to a values of type `double` with floating poiunt decimal. 
+The **&lt;DOUBLE/>** widget is analogous the using the **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to type `double` with floating point decimal. 
 
 ## Other Widgets You May Find Useful:
 - [`VARIABLE`](./Variable)
