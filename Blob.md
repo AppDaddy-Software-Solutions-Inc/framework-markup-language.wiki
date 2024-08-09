@@ -54,7 +54,6 @@ The **&lt;BLOB/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;BLOB/>*
 - [`INTEGER`](./Integer)
 - [`DOUBLE`](./Double)
 - [`BOOLEAN`](./Boolean)
-- [`CONSTANT`](./Constant)
 - [`Databinding`](./Databinding-Basics)
 - [`Events`](./Event)
 
