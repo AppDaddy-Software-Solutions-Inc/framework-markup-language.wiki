@@ -1,4 +1,4 @@
-## VAR : [BaseWidget](./BaseWidget)
+## VAR : [Widget](./Widget)
 
 The **&lt;VAR/>** widget is a purely functional widget that holds a bindable value.
 
