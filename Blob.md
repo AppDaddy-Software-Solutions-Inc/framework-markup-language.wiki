@@ -1,23 +1,11 @@
 ## BLOB : [VARIABLE](./Variable)
 
-The **&lt;VAR/>** widget is a purely functional widget that holds a bindable value.
-
-#### Restrictions:
-- It is important to be cautious of the navigation stack as **&lt;VAR/>** s are disposed with their template framework and hold values if the page is still open even if behind the current navigation.
-
-## Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| value  | int  | null     | The value of the variable, can be an eval that returns a value. | ✔️ |
-| readonly | bool | false | Readonly variables are only set once and cannot be changed after the initial value is assigned | |
-| onchange  | string | null     | A string of events that will execute AFTER the value has changed. | |
-| global | bool | false | Sets if the var is accessible across all templates. | |
-| return | string | null | When the current scope is popped (ex: on back()) this creates a VAR in the new scope with an id of the string | |
+The **&lt;BLOB/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;BLOB/>** widget does not decode binding strings. This is helpful when the developer wishes to store strings that may contain {} syntax.
 
 ## Examples
 
-###### (*fig. a*)
-`VAR` used to hold a selection state and a calculated value 
+###### (*Example 1*)
+
 ```xml
 <FML title="VAR (example1)" linkable="true">
 
@@ -40,10 +28,10 @@ The **&lt;VAR/>** widget is a purely functional widget that holds a bindable val
 
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/variable-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/stack-example2.xml)
 
 ## Other Widgets You May Find Useful:
-- [`BLOB`](./Blob)
+- [`VARIABLE`](./Variable)
 - [`INTEGER`](./Integer)
 - [`DOUBLE`](./Double)
 - [`BOOLEAN`](./Boolean)
