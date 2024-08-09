@@ -1,4 +1,4 @@
-## BLOB : [VARIABLE](./Variable)
+## CONST : [VARIABLE](./Variable)
 
 The **&lt;CONST/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;CONST/>** widget can only be set once. Using **&lt;CONST/>** is the same as using  **&lt;CONST readonly="true"/>** syntax.
 
