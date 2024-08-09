@@ -11,7 +11,7 @@ The **&lt;VAR/>** widget is a purely functional widget that holds a bindable val
 | value  | int  | null     | The value of the variable, can be an eval that returns a value. | ✔️ |
 | readonly | bool | false | Readonly variables are only set once and cannot be changed after the initial value is assigned | |
 | onchange  | string | null     | A string of events that will execute AFTER the value has changed. | |
-| encode  | string | json/xml  | When used, values are `encoded` (escaped) to avoid special characters  | |
+| encode  | string | json/xml  | When used, values are `encoded` (escaped) to avoid special characters that might otherwise impact on the application. This is especially true when posting data using the `FORM` widget.  | |
 | return | string | null | When the current scope is popped (ex: on back()) this creates a VAR in the new scope with the same id as `return` | |
 
 ## Examples
