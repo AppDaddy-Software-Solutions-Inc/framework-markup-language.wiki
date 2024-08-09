@@ -7,23 +7,41 @@ The **&lt;BLOB/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;BLOB/>*
 ###### (*Example 1*)
 
 ```xml
-<FML title="VAR (example1)" linkable="true">
+<FML id="f1" title="STACK (example2)" linkable="true" keywords="drag,resize">
 
-    <VAR id="tab" value="" onchange="count.set({count} + 1)" />
-    <VAR id="count" value="0" />
+  <POS top="20" left="20">
+    <BUTTON onclick="f1.addchild({v2})" type="outline" padding="10">  
+    <ICON icon="add"/>
+    <TEXT value="Add Icon"/>
+     </BUTTON>
+    </POS>    
 
-    <BOX center="true">
-        <BOX layout="row" expand="false"  halign="between" color="{THEME.onprimary}" radius="20">
-            <BTN type="={tab} == 1 ? elevated : outlined" label="Tab 1" onclick="tab.set(1)" />
-            <BTN type="={tab} == 2 ? elevated : outlined" label="Tab 2" onclick="tab.set(2)" />
-            <BTN type="={tab} == 3 ? elevated : outlined" label="Tab 3" onclick="tab.set(3)" />
-        </BOX>
-        <BOX width="200" height="100" center="true">
-            <TEXT visible="=!noe({tab})" value="Selected Tab: **{tab}**" />
-            <TEXT visible="=!noe({tab})" value="Swapped Tabs: **{count}**" />
-        </BOX>
-    </BOX>
 
+  <POS top="50" left="20">
+    <BUTTON onclick="f1.addchild({v1})"  type="outline" padding="10">  
+    <ICON icon="add"/>
+    <TEXT value="Add Box"/>
+     </BUTTON>
+    </POS>
+  
+  <BLOB id="v1">
+    <value>
+    <POS id="p2" top="10" left="10" draggable="true" scope="s1">
+      <BOX id="b2" expand="false" resizeable="true" bordercolor="red" width="100" height="20" color="transparent" center="true">
+        <TEXT value="({p2.viewx},{p2.viewy}) , ({p2.viewwidth},{p2.viewheight})" size="12" margin="10"/>
+      </BOX>
+    </POS>
+    </value>
+  </BLOB>
+
+  <BLOB id="v2">
+    <value>
+    <POS id="i2" top="10" left="10" draggable="true" scope="s1">
+      <ICON id="b2" icon="save" resizeable="true" size="24" color="red"/>
+    </POS>
+    </value>
+  </BLOB>
+  
 </FML>
 
 ```
