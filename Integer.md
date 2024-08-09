@@ -6,7 +6,6 @@ The **&lt;INT/>** or **&lt;INTEGER/>** widget is analogous the using **&lt;VAR/>
 - [`VARIABLE`](./Variable)
 - [`CONSTANT`](./Constant)
 - [`BLOB`](./Blob)
-- [`INTEGER`](./Integer)
 - [`DOUBLE`](./Double)
 - [`BOOLEAN`](./Boolean)
 - [`Databinding`](./Databinding-Basics)
