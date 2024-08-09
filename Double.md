@@ -5,7 +5,7 @@ The **&lt;DOUBLE/>** widget is analogous the using the **&lt;VAR/>** widget. Unl
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| precison  | int  | null     | If set to a non=negative, the value is rounded to the number of decimals specified |  |
+| precison  | int  | null     | If set to a non-negative number, the variable is rounded to the number of decimals specified |  |
 
 
 ## Other Widgets You May Find Useful:
