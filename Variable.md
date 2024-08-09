@@ -1,6 +1,6 @@
 ## VAR : [Widget](./Widget)
 
-The **&lt;VAR/>** widget is a purely functional widget that holds a bindable value.
+The **&lt;VAR/>** or **&lt;VARIABLE/>** widget is a purely functional widget that holds a bindable value.
 
 #### Restrictions:
 - It is important to be cautious of the navigation stack as **&lt;VAR/>** s are disposed with their template framework and hold values if the page is still open even if behind the current navigation.
