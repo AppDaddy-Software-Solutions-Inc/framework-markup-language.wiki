@@ -50,6 +50,7 @@ The **&lt;BLOB/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;BLOB/>*
 
 ## Other Widgets You May Find Useful:
 - [`VARIABLE`](./Variable)
+- [`CONSTANT`](./Constant)
 - [`INTEGER`](./Integer)
 - [`DOUBLE`](./Double)
 - [`BOOLEAN`](./Boolean)
