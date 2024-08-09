@@ -42,8 +42,11 @@ The **&lt;VAR/>** widget is a purely functional widget that holds a bindable val
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/variable-example1.xml)
 
 ## Other Widgets You May Find Useful:
+- [`BLOB`](./Blob)
+- [`INTEGER`](./Integer)
+- [`DOUBLE`](./Double)
+- [`BOOLEAN`](./Boolean)
+- [`CONSTANT`](./Constant)
 - [Databinding](./Databinding-Basics)
 - [`Events`](./Event)
-- [`LIST`](./List)
-- [`TABLE`](./Table)
 
