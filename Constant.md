@@ -8,7 +8,6 @@ The **&lt;CONST/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;CONST/
 - [`INTEGER`](./Integer)
 - [`DOUBLE`](./Double)
 - [`BOOLEAN`](./Boolean)
-- [`CONSTANT`](./Constant)
 - [`Databinding`](./Databinding-Basics)
 - [`Events`](./Event)
 
