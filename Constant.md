@@ -1,4 +1,4 @@
-## CONST : [VARIABLE](./Variable)
+## CONSTANT : [VARIABLE](./Variable)
 
 The **&lt;CONSTANT/>** or **&lt;CONST/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;CONST/>** widget can only be set once. Using **&lt;CONST/>** is analogous to using  **&lt;VAR readonly="true"/>**.
 
