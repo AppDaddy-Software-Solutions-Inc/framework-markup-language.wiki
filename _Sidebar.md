@@ -65,6 +65,11 @@
 - **[TIMER](./Timer)**
 - **[TRIGGER](./Trigger)**
 - **[VARIABLE](./Variable)**
+- **[CONSTANT](./Constant)**
+- **[BLOB](./Blob)**
+- **[INTEGER](./Integer)**
+- **[DOUBLE](./Double)**
+- **[BOOLEAN](./Boolean)**
 
 ### Data Sources
 - **[Overview](./Datasources)**
