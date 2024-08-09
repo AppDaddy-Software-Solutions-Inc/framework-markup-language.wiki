@@ -7,7 +7,6 @@ The **&lt;DOUBLE/>** widget is analogous the using **&lt;VAR/>** widget. Unlike 
 - [`CONSTANT`](./Constant)
 - [`BLOB`](./Blob)
 - [`INTEGER`](./Integer)
-- [`DOUBLE`](./Double)
 - [`BOOLEAN`](./Boolean)
 - [`Databinding`](./Databinding-Basics)
 - [`Events`](./Event)
