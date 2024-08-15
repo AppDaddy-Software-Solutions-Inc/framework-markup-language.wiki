@@ -55,6 +55,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | pi  | n/a | The value pi. |
 | replace(value, pattern, replacewith) | String | Replace all pattern matched value within a string value with a replace value |
 | round(value, precision, pad)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| split(value, character, index)  | string, string, int | Returns the index of the string after splitting by character pattern. |
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
 | toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
