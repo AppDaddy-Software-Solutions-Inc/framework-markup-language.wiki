@@ -4,7 +4,7 @@ The `<PACKAGE/>` element dynamically loads custom content (functions and viewabl
 
 `<PACKAGE/>` is a third party integration of the [`dart_eval`](https://pub.dev/packages/dart_eval) package written by ['Ethan Blake`](https://pub.dev/publishers/ethanblake.xyz/packages). Many thanks!
 
-To learn more about building your own dynamic content and linking it into FML at runtime, refer to the [`flutter_eval`](https://pub.dev/packages/flutter_eval) package on flutter's [`pub.dev`](https://pub.dev) site.
+To learn more about building your own dynamic content and linking it into FML, refer to the [`flutter_eval`](https://pub.dev/packages/flutter_eval) package on flutter's [`pub.dev`](https://pub.dev) site.
 
 ## Restrictions
 
