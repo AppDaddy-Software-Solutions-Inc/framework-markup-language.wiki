@@ -35,6 +35,7 @@
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
 - **[INPUT](./Input)**
+- **[PLUGIN](./Plugin)**
 - **[RADIO](./Radio)**
 - **[SCRIBBLE](./Scribble)**
 - **[SELECT](./Select)**
@@ -43,6 +44,7 @@
 - **[TEXT](./Text)**
 - **[TYPEAHEAD](./Typeahead)**
 - **[VIDEO](./Video)**
+- **[WIDGET](./Plugin)**
 
 ### Navigation
 - **[BREADCRUMB](./Breadcrumb)**
