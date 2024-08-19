@@ -1,7 +1,6 @@
 ## PACKAGE : [Widget](./Widget)
 
-The `<PACKAGE/>` element loads dynamic `flutter` and allows the user to define custom content (functions and viewable content). Packages can be specified either from inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. To learn more about building dynamic content refer to the `[FLUTTER_VAL]`(https://pub.dev/packages/flutter_eval) package on 
-`[Pub.dev]`(https://pub.dev).
+The `<PACKAGE/>` element loads dynamic `flutter` and allows the user to define custom content (functions and viewable content). Packages can be specified either from inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. To learn more about building dynamic content refer to the [`FLUTTER_EVAL`](https://pub.dev/packages/flutter_eval) package on fluuter's [`pub.dev`](https://pub.dev) site.
 
 ## Attributes
 
