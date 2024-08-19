@@ -21,6 +21,7 @@ The `<PLUGIN/>` or `<WIDGET/>` element renders a widget from a dynamic [`<PACKAG
   <BUTTON label="Click Me" onclick="t1.set(pkg1.MyFunctions.sayGoodbye('Cruel World'))"/>
 
   <!-- Custom Widget -->
+  <TEXT id="text" value="This is what shows in the red box. get('text') is called from within the dynamic widget."/>    
   <WIDGET id="w1" plugin="pkg1.MyWidget({$id},{$get},{$set})"/>	
 
   <!-- Custom Form Field Control -->
