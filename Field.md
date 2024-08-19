@@ -18,7 +18,7 @@ The [`FIELD`](./Field) widget creates a simple field inside of a `<FORM/>`. '<FI
 | post | bool | true | If the field will post to the FORM. | |
 | alarming | bool | false | If field has an alarm going off, at the widget, alarm, or FORM level. | |
 | dirty | bool | false | If the fields value has been saved. | |
-| plugin | String |  | If specified, the field is created as a [`PLUGIN`](./Plugin) as `plugin="<pkgName>.<className>(p1, p2, ...)" where <pkgName> is the `id` of the [`PACKAGE`](./Package), <className> is the class of the Staefull or Stateless widget and p1, p2, ... pn are the parameters passed to the class when it is created. Note: All parameters must be passed in order and be of the same type including named and optional parameters.| |
+| plugin | String |  | If specified, the field is created as a [`PLUGIN`](./Plugin) as `plugin="<pkgName>.<className>(p1, p2, ...)` where <pkgName> is the `id` of the [`PACKAGE`](./Package), <className> is the class of the Statefull or Stateless widget and p1, p2, ... pn are the parameters passed to the class when it is created. Note: All parameters must be passed in order and be of the same type including named and optional parameters.| |
 
 ## Examples
 
