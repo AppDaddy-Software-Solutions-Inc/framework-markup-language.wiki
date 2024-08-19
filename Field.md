@@ -25,8 +25,26 @@ The [`FIELD`](./Field) widget creates a simple field inside of a `<FORM/>`. '<FI
 ###### (*fig. a*)
 A field taking in data to be posted. 
 ```xml
+<FML title="PLUGIN (example1)" linkable="true" keywords="package pkg plugin field" layout="column">
+  
+  <PKG id="pkg1" url="/plugins/my_plugin_package.evc" name="package:my_plugin_package/main.dart"/>  
+
+    <FORM>
+    <!-- Custom Function Example -->
+    <TEXT id="t1" value="=pkg1.MyFunctions.sayHello('Cruel World')"/>
+    <BUTTON label="Click Me" onclick="t1.set(pkg1.MyFunctions.sayGoodbye('Cruel World'))"/>
+
+    <!-- Custom Widget -->
+    <WIDGET id="w1" plugin="pkg1.MyWidget({$id},{$get},{$set})"/>  
+
+    <!-- Custom Form Field Control -->
+    <TEXT id="t2" value="{f1.value}"/>
+    <FIELD id="f1" plugin="pkg1.MyField({$id},{$get},{$set})" value="999"/>  
+  </FORM>
+  
+</FML>
 ``` 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/input-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/plugin-example1.xml)
 
 ### Other Pages You May Find Useful:
 - [`ALARM`](./Alarm)
