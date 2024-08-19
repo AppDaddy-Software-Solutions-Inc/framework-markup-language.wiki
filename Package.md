@@ -111,6 +111,8 @@ class MyFunctions  {
 }
 ```
 
+Compile the above code to .evc using:
+
 ```dart
 $dart_eval compile -o my_plugin_package.evc
 ```
