@@ -20,8 +20,7 @@ The `<PACKAGE/>` element loads dynamic `flutter` and allows the user to define c
 
 ## Examples
 
-#### Package Created from .evc byte code. 
-The `dart` code for this example can be [`found here`](https://pad.fml.dev/plugins/my_plugin_pkg.txt)
+#### Package Created from .evc byte code. The `dart` code used for this example can be [`found here`](https://pad.fml.dev/plugins/my_plugin_pkg.txt) and is compiled using command line syntax `dart_eval compile -o my_plugin_package.evc`.
 
 ```xml
 <PKG id="pkg1" url="/plugins/my_plugin_package.evc" name="package:my_plugin_package/main.dart"/>	
