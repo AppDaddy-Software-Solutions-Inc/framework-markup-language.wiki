@@ -1,6 +1,14 @@
 ## PACKAGE : [Widget](./Widget)
 
-The `<PACKAGE/>` element loads dynamic `flutter` and allows the user to define custom content (functions and viewable content). Packages can be specified either from inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. To learn more about building your own dynamic content refer to the [`flutter_eval`](https://pub.dev/packages/flutter_eval) package on fluuter's [`pub.dev`](https://pub.dev) site.
+The `<PACKAGE/>` element dynamically loads custom content (functions and viewable content) into FML. Packages can be created using either inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. Pre-compiled .evc code is more efficient. 
+
+`<PACKAGE/>` is a third party integration of the [`dart_eval`](https://pub.dev/packages/dart_eval) package written by ['Ethan Blake`](https://pub.dev/publishers/ethanblake.xyz/packages). Many thanks!
+
+To learn more about building your own dynamic content and linking it into FML at runtime, refer to the [`flutter_eval`](https://pub.dev/packages/flutter_eval) package on flutter's [`pub.dev`](https://pub.dev) site.
+
+## Restrictions
+
+As noted, [`flutter_eval`](https://pub.dev/packages/flutter_eval) supports most flutter material widgets and dart syntax. Please refer to the [`language reference`](https://pub.dev/packages/dart_eval#language-feature-support-table) on the packages support page.
 
 ## Attributes
 
