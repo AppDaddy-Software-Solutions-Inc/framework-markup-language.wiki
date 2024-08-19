@@ -123,5 +123,6 @@ An example of a the automatic built posting body using complete(). The data body
 - [`RADIO`](./Radio)
 - [`SCRIBBLE`](./Scribble)
 - [`SELECT`](./Select)
+- [`FIELD`](./Field)
 - [`SLIDER`](./Slider)
 - [`SWITCH`](./Switch)
