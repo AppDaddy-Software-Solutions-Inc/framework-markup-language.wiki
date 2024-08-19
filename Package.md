@@ -8,7 +8,7 @@ To learn more about building your own dynamic content and linking it into FML, r
 
 ## Restrictions
 
-As noted, [`flutter_eval`](https://pub.dev/packages/flutter_eval) supports most flutter material widgets and dart syntax. Please refer to the [`language reference`](https://pub.dev/packages/dart_eval#language-feature-support-table) support page.
+As noted, [`flutter_eval`](https://pub.dev/packages/flutter_eval) supports most flutter material widgets and dart syntax. Please refer to the [`language reference`](https://pub.dev/packages/dart_eval#language-feature-support-table) support page. All custom classes inside of the `flutter` code must be wrapped inside of a `$Closure` or an approprate bridge json defined.
 
 ## Attributes
 
