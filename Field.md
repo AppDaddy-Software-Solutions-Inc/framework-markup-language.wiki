@@ -23,7 +23,7 @@ The [`FIELD`](./Field) widget creates a simple field inside of a `<FORM/>`. '<FI
 ## Examples
 
 ###### (*fig. a*)
-A field taking in data to be posted. 
+A field with a user defined plugin
 ```xml
 <FML title="PLUGIN (example1)" linkable="true" keywords="package pkg plugin field" layout="column">
   
