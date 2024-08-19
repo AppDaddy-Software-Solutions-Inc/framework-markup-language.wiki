@@ -153,3 +153,10 @@ class MyWidget extends StatelessWidget {
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/plugin-example2.xml)
+
+
+## Other Widgets You May Find Useful:
+- [Databinding](./Databinding-Basics)
+- [`Package`](./Package)
+- [`Evaluation`](./Evaluation)
+
