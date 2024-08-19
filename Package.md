@@ -2,7 +2,7 @@
 
 The `<PACKAGE/>` or `<PKG/>` element dynamically loads custom content (functions and viewable content) into FML. Packages can be created using either inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. Pre-compiled .evc code is more efficient. 
 
-`<PACKAGE/>` is a third party integration of the [`dart_eval`](https://pub.dev/packages/dart_eval) package written by ['Ethan Blake`](https://pub.dev/publishers/ethanblake.xyz/packages). Many thanks!
+`<PACKAGE/>` is a third party integration of the [`dart_eval`](https://pub.dev/packages/dart_eval) package written by [`Ethan Blake`](https://pub.dev/publishers/ethanblake.xyz/packages). Many thanks!
 
 To learn more about building your own dynamic content and linking it into FML, refer to the [`flutter_eval`](https://pub.dev/packages/flutter_eval) package on flutter's [`pub.dev`](https://pub.dev) site.
 
