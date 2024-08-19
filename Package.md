@@ -46,31 +46,24 @@ The `dart` code used for this example can be [`found here`](https://pad.fml.dev/
 ```xml
 <PKG id="pkg1" name="package:example/main.dart">	
 <dart>
-		<![CDATA[
-		import 'package:flutter/material.dart';    
-		class MyWidget extends StatelessWidget {
+<![CDATA[
+import 'package:flutter/material.dart';    
+
+class MyWidget extends StatelessWidget {
 		  MyWidget(this.name);
 		  final String name;
 
-		  @override
-		  Widget build(BuildContext context) {
-			return Padding(
-			  padding: EdgeInsets.all(5.0),
-			  child: Column(mainAxisSize: MainAxisSize.min, 
-			  children: [
-				  Container(
-					color: Colors.red,
-					child: Text('The name is ' + name)
-				  )
-				],
-				mainAxisAlignment: MainAxisAlignment.center,
-				crossAxisAlignment: CrossAxisAlignment.center,
-			  )
-			);
+  @override
+  Widget build(BuildContext context) {
+     return Padding(padding: EdgeInsets.all(5.0),
+	            child: Column(mainAxisSize: MainAxisSize.min, 
+	            children: [Container(color: Colors.red,child: Text('The name is ' + name))],
+                    mainAxisAlignment: MainAxisAlignment.center,
+		    crossAxisAlignment: CrossAxisAlignment.center));
 		  }
-		}
-		]]>
-		</dart>
+}
+]]>
+</dart>
 </PKG>
 
 <!-- Custom Widget -->
