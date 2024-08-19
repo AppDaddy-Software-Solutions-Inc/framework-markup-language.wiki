@@ -157,5 +157,5 @@ class MyWidget extends StatelessWidget {
 ## Other Widgets You May Find Useful:
 - [`<PLUGIN/>`](./Plugin)
 - [Databinding](./Databinding-Basics)
-- [`Evaluations`](./Eval)
+- [Evaluations](./Eval)
 
