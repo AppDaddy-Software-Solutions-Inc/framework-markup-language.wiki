@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FIELD`](./Field) widget creates a generic field inside of a `<FORM/>`. A '<FIELD/>' has no corresponding view unless it is backed by a user defined plugin [`<PACKAGE/>`](./Package). 
+The [`FIELD`](./Field) widget creates a simple field inside of a `<FORM/>`. '<FIELD/>' has no corresponding view (invisible) unless it is backed by a plugin [`<PACKAGE/>`](./Package). 
 
 #### Restrictions:
 - Outside of a FORM, use [VAR](./Variable).
@@ -18,7 +18,7 @@ The [`FIELD`](./Field) widget creates a generic field inside of a `<FORM/>`. A '
 | post | bool | true | If the field will post to the FORM. | |
 | alarming | bool | false | If field has an alarm going off, at the widget, alarm, or FORM level. | |
 | dirty | bool | false | If the fields value has been saved. | |
-| touched | bool | false | If the field has been touched by the user. | |
+| plugin | String |  | If specified, the field is created as a `<WIDGET/>` | |
 
 ## Examples
 
@@ -32,5 +32,6 @@ A field taking in data to be posted.
 - [`ALARM`](./Alarm)
 - [`FORM`](./Form)
 - [`PACKAGE`](./Package)
+- [`WIDGET`](./Widget)
 - [`SELECT`](./Select)
 - [`TYPEAHEAD`](./Typeahead)
