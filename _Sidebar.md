@@ -30,6 +30,7 @@
 - **[COLORPICKER](./Colorpicker)**
 - **[DATEPICKER](./Datepicker)**
 - **[FILEPICKER](./Filepicker)**
+- **[FIELD](./Field)**
 - **[ICON](./Icon)**
 - **[IMAGE](./Image)**
 - **[INPUT](./Input)**
