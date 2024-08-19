@@ -65,6 +65,8 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | toString(value) / tostr(value) | String | Change a value to a string |
 | toUpper(value)  | string |   Converts the value to uppercase. |
 | truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| <pkg><method>(p1, p2, ... pn)  | dynamic | Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`] and returns the dynamic result.
+
 
 ## Examples
 
