@@ -16,6 +16,7 @@ As noted, [`flutter_eval`](https://pub.dev/packages/flutter_eval) supports most 
 |---------|---------|---------|-------------|
 | url     | String  |         | The url of the .evc compiled `flutter` package |
 | dart    | String  |         | The pre-compiled `flutter` package |
+| defer   | bool    | false   | Packages, by default, are compiled (inline dart) or downloaded (.evc byte code) before the [`<FRAMEWORK/>'](./Framework) is rendered. This can sometimes be slow and delay content loading while the package is being processed. In some situations we may wish to defer loading of the package until it is required. This is typical when the content is a widget. |
 
 ## Properties
 
