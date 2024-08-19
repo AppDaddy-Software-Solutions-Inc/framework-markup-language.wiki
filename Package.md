@@ -111,7 +111,7 @@ class MyFunctions  {
 }
 ```
 
-Compile the above code to .evc using:
+Compile the above code to .evc byte code from the command line using:
 
 ```dart
 $dart_eval compile -o my_plugin_package.evc
