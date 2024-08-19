@@ -1,6 +1,6 @@
 ## PLUGIN : [ViewableWidget](./ViewableWidget)
 
-The `<PLUGIN/>` element loads and compiles and renders a dynamic widget created from inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. To learn more about building dynamic content refer to the `[FLUTTER_VAL]`(https://pub.dev/packages/flutter_eval) package on 
+The `<PLUGIN/>` or `<WIDGET/>` element loads and compiles and renders a dynamic widget created from inline flutter `dart` code or downloaded from a remote source compiled to `.evc` byte code. To learn more about building dynamic content refer to the `[FLUTTER_VAL]`(https://pub.dev/packages/flutter_eval) package on 
 `[Pub.dev]`(https://pub.dev).
 
 ## Attributes
