@@ -1,6 +1,6 @@
 ## Overview
 
-The [`FIELD`](./Field) widget creates an empty value container to be added into the FORM during autobuild and autoposting as well as validation and alarming.
+The [`FIELD`](./Field) widget creates a generic field inside of a `<FORM/>`. A '<FIELD/>' has no corresponding view unless it is backed by a user defined plugin [`<PACKAGE/>`](./Package). 
 
 #### Restrictions:
 - Outside of a FORM, use [VAR](./Variable).
@@ -31,5 +31,6 @@ A field taking in data to be posted.
 ### Other Pages You May Find Useful:
 - [`ALARM`](./Alarm)
 - [`FORM`](./Form)
+- [`PACKAGE`](./Package)
 - [`SELECT`](./Select)
 - [`TYPEAHEAD`](./Typeahead)
