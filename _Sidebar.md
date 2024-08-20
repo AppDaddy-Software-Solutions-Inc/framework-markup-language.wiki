@@ -45,7 +45,7 @@
 - **[TEXT](./Text)**
 - **[TYPEAHEAD](./Typeahead)**
 - **[VIDEO](./Video)**
-- **[WIDGET](./Plugin)**
+- **[WIDGET](./Plugin)** _**(new!)**_
 
 ### Navigation
 - **[BREADCRUMB](./Breadcrumb)**
