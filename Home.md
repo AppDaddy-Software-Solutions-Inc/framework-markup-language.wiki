@@ -1,6 +1,8 @@
 # ![logo](https://fml.dev/images/fml-logo-50x50.png) Framework Markup Language
 
-Welcome to the **Framework Markup Language** wiki! Here you can find documentation and examples showing how to use **FML** to build your own solutions. 
+Welcome to the **Framework Markup Language** wiki! 
+
+Here you can find documentation and examples showing how to use **FML** to build your own solutions. 
 
 * Don't know where to start? Check out the **[_quick start guide_](./Quick-Start-Guide)**
 
