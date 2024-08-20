@@ -2,7 +2,7 @@
 
 Welcome to the **Framework Markup Language** wiki! 
 
-Here you can find documentation and examples showing how to use **FML** to build your own solutions. 
+Here you can find detailed documentation and examples showing how to use **FML** to build your own cross platform applications. 
 
 * Don't know where to start? Check out the **[_quick start guide_](./Quick-Start-Guide)**
 
