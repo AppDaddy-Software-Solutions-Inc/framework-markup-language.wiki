@@ -156,4 +156,4 @@
 
 
 ### Other
-### [Resouce Guides](./Resources)
+- [Resouce Guides](./Resources)
