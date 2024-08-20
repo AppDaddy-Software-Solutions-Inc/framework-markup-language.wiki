@@ -1,4 +1,4 @@
-# Links
+# Quick Links
 
 ### Template
 - **[FML](./Fml)**
