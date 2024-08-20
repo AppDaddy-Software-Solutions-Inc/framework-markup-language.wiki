@@ -4,11 +4,11 @@
 
 Welcome to the **Framework Markup Language** wiki! Here you can find specific documentation and examples outlining the usage of **FML**, its widgets, syntax and the solutions it enables while building your own application(s). 
 
-* Don't know where to start? Check out the **[_quick start guide_](./Quick-Start-Guide)**
+* Don't know where to start? Check out the ***[_quick start guide_](./Quick-Start-Guide)**
 
-* View, create or modify live examples using **[_fmlpad_](https://pad.fml.dev/)**
+* View, create or modify live examples using ***[_fmlpad_](https://pad.fml.dev/)**
 
-* Check out our **[_home_](https://fml.dev/)** page _(written in FML)_
+* Check out our **[_home_](https://fml.dev/) *** page _(written in FML)_
 
 * Download the **[_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
 <br><br>
