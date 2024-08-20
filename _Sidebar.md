@@ -114,6 +114,7 @@
   - **[PIVOT](./Pivot)**
   - **[SORT](./Sort)**
   - **[SUBQUERY](./Subquery)**
+
 - **Image Transforms**
   - **[CROP](./Crop)**
   - **[FLIP](./Flip)**
