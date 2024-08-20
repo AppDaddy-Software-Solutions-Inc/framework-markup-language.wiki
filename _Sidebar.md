@@ -124,8 +124,7 @@
 - [Janitor Service](./Janitor)
 - [Mirror Service](./Mirror)
 
-# ![logo](https://fml.dev/images/logo-25x25.png) Getting Started
-### Basics
+### Getting Started
 - [Quick Start](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
@@ -136,6 +135,7 @@
 - [Authentication](./Authentication)
 - [Server Configuration](./Backend-server-configuration)
 - [Offline Use](./Offline)
+- [Resource Guides](./Resources)
 
 ### Scripting & Syntax
 - [Code Style Guide](./Style-Guide)
@@ -153,7 +153,3 @@
 - [Evaluators](./Eval)
 - [Themes](./Theme)
 - [Colors](./Colors)
-
-
-### Other
-- [Resouce Guides](./Resources)
