@@ -147,12 +147,12 @@
 - [Themes](./Theme)
 
 ### Scripting & Syntax
-- [DATA BINDING](./Data-Binding)
-- [DATA SOURCE](./DataSources)
-- [EVENTS](./Event)
-- [EVALUATORS](./Eval)
-- [THEMES](./Theme)
-- [COLORS](./Colors)
+- [Data Binding](./Data-Binding)
+- [Data Sources](./DataSources)
+- [Events](./Event)
+- [Evaluators](./Eval)
+- [Themes](./Theme)
+- [Colors](./Colors)
 
 
 ### Other
