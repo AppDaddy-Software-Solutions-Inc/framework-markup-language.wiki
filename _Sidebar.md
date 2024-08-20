@@ -2,7 +2,7 @@
 
 ### Template
 - **[FML](./Fml)**
-- **[PACKAGE](./Package)** (new!)
+- **[PACKAGE](./Package)**  _**(new!)**_
 
 ### Layout
 - **[BOX](./Box)**
