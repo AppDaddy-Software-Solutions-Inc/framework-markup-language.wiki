@@ -1,4 +1,4 @@
-![logo](https://fml.dev/images/icon.png) 
+![logo](https://fml.dev/images/icon-192.png) 
 # Framework Markup Language
 
 ###### _Note: This wiki is currently under significant revision to prepare for the FML 3.0 release. Please keep this in mind when using 2.0 vs 3.0-prerelease versions_ ######
