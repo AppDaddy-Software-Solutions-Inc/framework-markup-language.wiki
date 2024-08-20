@@ -140,16 +140,9 @@
 ### Scripting & Syntax
 - [Code Style Guide](./Style-Guide)
 - [Colors](./Colors)
-- [Databinding](./Databinding)
+- [Data Binding](./Databinding)
 - [Global Bindings](./Global-Bindings)
+- [Data Sources](./DataSources)
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
-
-### Scripting & Syntax
-- [Data Binding](./Data-Binding)
-- [Data Sources](./DataSources)
-- [Events](./Event)
-- [Evaluators](./Eval)
-- [Themes](./Theme)
-- [Colors](./Colors)
