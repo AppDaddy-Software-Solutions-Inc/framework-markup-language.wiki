@@ -1,7 +1,5 @@
 # ![logo](https://fml.dev/images/fml-logo-50x50.png) Framework Markup Language
 
-###### _Note: This wiki is currently under significant revision to prepare for the FML 3.0 release. Please keep this in mind when using 2.0 vs 3.0-prerelease versions_ ######
-
 Welcome to the **Framework Markup Language** wiki! Here you can find specific documentation and examples outlining the usage of **FML**, its widgets, syntax and the solutions it enables while building your own application(s). 
 
 * Don't know where to start? Check out the **[_quick start guide_](./Quick-Start-Guide)**
