@@ -1,4 +1,3 @@
-![logo](https://fml.dev/images/icon.png) 
 ### Template
 - **[FML](./Fml)**
 - **[PACKAGE](./Package)**
