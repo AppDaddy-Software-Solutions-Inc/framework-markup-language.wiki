@@ -155,5 +155,4 @@
 - [COLORS](./Colors)
 
 
-# ![logo](https://fml.dev/images/logo-25x25.png) Resources
-- [Guides](./Resources)
+# [Guides](./Resources)
