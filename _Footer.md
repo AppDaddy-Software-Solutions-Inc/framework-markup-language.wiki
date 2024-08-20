@@ -1,1 +1,1 @@
-![logo](https://fml.dev/images/fml-logo-50x50.png) FML is a community driven product of [AppDaddy Software Solutions Inc](https://appdaddy.co) and is licensed under the following fair source [license](https://fml.dev/license.pdf)
+*Framewrok Markup Langauge* is a community driven product of [AppDaddy Software Solutions Inc](https://appdaddy.co) and is licensed under the following fair source [license](https://fml.dev/license.pdf)
