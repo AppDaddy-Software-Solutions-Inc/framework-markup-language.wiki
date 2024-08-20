@@ -155,4 +155,5 @@
 - [COLORS](./Colors)
 
 
-### [Guides](./Resources)
+### Other
+### [Resouce Guides](./Resources)
