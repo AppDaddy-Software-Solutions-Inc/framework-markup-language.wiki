@@ -14,9 +14,7 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 * Let's meet! Schedule a **[_meeting_](https://scheduler.zoom.us/fml)** with us!
 
-<a target="_blank" href="https://scheduler.zoom.us/fml"/>
-<img src="https://fml.dev/images/appointment.png"
-</a>
+<a target="_blank" href="https://scheduler.zoom.us/fml"/><img src="https://fml.dev/images/appointment.png" height="50"/></a>
 
 <br><br>
 <a target="_blank" href="https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US"><img src="https://fml.dev/images/playstorewht.svg" height="50"/></a> &nbsp;&nbsp;
