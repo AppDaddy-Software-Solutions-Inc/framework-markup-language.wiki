@@ -5,9 +5,8 @@
 - **[PACKAGE](./Package)**  _**(new!)**_
 
 <details>
-<summary>
-<h2>Layout
-</summary>
+<summary><h2>Layout</summary>
+
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
