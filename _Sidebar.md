@@ -1,6 +1,6 @@
 # Quick Links
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) FML Widgets
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Widgets
 - [Widgets](./Widget-Structure)
 - **[&lt;FML/&gt;](./Fml)**
 - **[&lt;PACKAGE/&gt;](./Package)**  _**(new!)**_
