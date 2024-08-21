@@ -1,10 +1,10 @@
 # Quick Links
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) FML Page
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Top Level Widgets
 - **[&lt;FML/&gt;](./Fml)**
 - **[&lt;PACKAGE/&gt;](./Package)**  _**(new!)**_
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout Widgets
 - **[&lt;BOX/&gt;](./Box)**
 - **[&lt;CHART/&gt;](./Chart)**
 - **[&lt;COLUMN/&gt;](./Column)**
@@ -26,7 +26,7 @@
 - **[&lt;TABVIEW/&gt;](./Tabview)**
 - **[&lt;TREEVIEW/&gt;](./Treeview)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Controls
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Control Widgets
 - **[&lt;BUTTON/&gt;](./Button)**
 - **[&lt;CHECKBOX/&gt;](./Checkbox)**
 - **[&lt;COLORPICKER/&gt;](./Colorpicker)**
@@ -47,13 +47,13 @@
 - **[&lt;VIDEO/&gt;](./Video)**
 - **[&lt;WIDGET/&gt;](./Plugin)** _**(new!)**_
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation Widgets
 - **[&lt;BREADCRUMB/&gt;](./Breadcrumb)**
 - **[&lt;GESTURE/&gt;](./Gesture)**
 - **[&lt;LINK/&gt;](./Link)**
 - **[&lt;POPOVER/&gt;](./Popover)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Animation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Animation Widgets
 - **[&lt;ANIMATE/&gt;](./Animate)**
 - **[&lt;FADE/&gt;](./Fade-Animation)**
 - **[&lt;FLIP/&gt;](./Flip-Animation)**
