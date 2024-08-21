@@ -64,7 +64,7 @@
 - **[TRANSFORM](./Transform-Animation)**
 - **[TWEEN](./Tween-Animation)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Utility Widgets
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Other Widgets
 - **[BUSY](./Busy)**
 - **[INCLUDE](./Include)**
 - **[TIMER](./Timer)**
