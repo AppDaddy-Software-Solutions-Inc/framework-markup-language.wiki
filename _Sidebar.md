@@ -1,4 +1,8 @@
-## Links
+<details open>
+<summary>
+
+# Quick Links
+</summary>
 
 <details>
 <summary>
@@ -161,4 +165,5 @@
 - [Evaluations](./Eval)
 - [Themes](./Theme)
 
+</details>
 
