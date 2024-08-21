@@ -2,8 +2,8 @@
 
 <details>
 <summary>### Template</summary>
-- **[FML](./Fml)**
-- **[PACKAGE](./Package)**  _**(new!)**_
+**[FML](./Fml)**
+**[PACKAGE](./Package)**  _**(new!)**_
 </details>
 
 ### Layout
