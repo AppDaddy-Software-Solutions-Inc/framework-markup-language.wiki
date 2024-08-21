@@ -1,10 +1,10 @@
 # Quick Links
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup Language
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) FML Page
 - **[FML](./Fml)**
 - **[PACKAGE](./Package)**  _**(new!)**_
 
-### Layout
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
@@ -26,7 +26,7 @@
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
 
-### Controls
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Controls
 - **[BUTTON](./Button)**
 - **[CHECKBOX](./Checkbox)**
 - **[COLORPICKER](./Colorpicker)**
@@ -47,13 +47,13 @@
 - **[VIDEO](./Video)**
 - **[WIDGET](./Plugin)** _**(new!)**_
 
-### Navigation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation
 - **[BREADCRUMB](./Breadcrumb)**
 - **[GESTURE](./Gesture)**
 - **[LINK](./Link)**
 - **[POPOVER](./Popover)**
 
-### Animation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Animation
 - **[ANIMATE](./Animate)**
 - **[FADE](./Fade-Animation)**
 - **[FLIP](./Flip-Animation)**
@@ -64,7 +64,7 @@
 - **[TRANSFORM](./Transform-Animation)**
 - **[TWEEN](./Tween-Animation)**
 
-### Utility Widgets
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Utility Widgets
 - **[BUSY](./Busy)**
 - **[INCLUDE](./Include)**
 - **[TIMER](./Timer)**
@@ -76,28 +76,28 @@
 - **[DOUBLE](./Double)**
 - **[BOOLEAN](./Boolean)**
 
-### Data Sources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Sources
 - **[Overview](./Datasources)**
 
-### Static Datasources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Static Datasources
 - **[DATA](./Data)**
 - **[LOCAL](./Local)**
 - **[LOG](./Log)**
 - **[STASH](./Stash)**
 
-### HTTP Datasources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) HTTP Datasources
 - **[DELETE](./Delete)**
 - **[GET](./Get)**
 - **[PATCH](./Patch)**
 - **[POST](./Post)**
 - **[PUT](./Put)**  
 
-### TCP Datasources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) TCP Datasources
 - **[MQTT](./MQTT)**
 - **[SOCKET](./Socket)**
 - **[SSE](./SSE)**
 
-### Hardware Datasources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Hardware Datasources
 - **[CAMERA](./Camera)**
 - **[FILEPICKER](./Filepicker)**
 - **[GPS](./GPS)**
@@ -105,7 +105,7 @@
 - **[BEACON](./Beacon)**
 - **[ZEBRA](./Zebra)**
 
-### Data Manipulation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Manipulation
 - **Data Transforms**
   - **[CALC](./Calc)**
   - **[DISTINCT](./Distinct)**
@@ -121,25 +121,25 @@
   - **[GRAYSCALE](./GrayScale)**
   - **[RESIZE](./Resize)**
 
-### Background Services
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Background Services
 - [Postmaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Mirror Service](./Mirror)
 
-### Getting Started
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Getting Started
 - [Quick Start](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 
-### Setup & Services
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Setup & Services
 - [Navigation](./Navigation)
 - [Authentication](./Authentication)
 - [Server Configuration](./Backend-server-configuration)
 - [Offline Use](./Offline)
 - [Resource Guides](./Resources)
 
-### Scripting & Syntax
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Scripting & Syntax
 - [Code Style Guide](./Style-Guide)
 - [Colors](./Colors)
 - [Data Binding](./Databinding)
@@ -148,5 +148,3 @@
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
-
-
