@@ -1,6 +1,6 @@
 # Quick Links
 
-### ![logo](https://fml.dev/images/fml-logo-20x20.png) Framework Markup Language
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup Language
 - **[FML](./Fml)**
 - **[PACKAGE](./Package)**  _**(new!)**_
 
