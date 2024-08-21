@@ -5,7 +5,7 @@
 - **[PACKAGE](./Package)**  _**(new!)**_
 
 <details>
-<summary><h2>![logo](https://fml.dev/images/fml-logo-50x50.png)Layout</summary>
+<summary><img src="https://fml.dev/images/fml-logo-50x50.png)"/> <h2>Layout</summary>
 
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
