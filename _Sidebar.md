@@ -1,6 +1,6 @@
 ## Links
 
-<img src="https://fml.dev/images/fml-logo-20x20x.png"/>### Markup
+### Markup
 <details>
 <summary/>
 - **[FML](./Fml)**
