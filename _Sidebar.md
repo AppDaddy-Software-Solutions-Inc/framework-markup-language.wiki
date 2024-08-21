@@ -3,8 +3,7 @@
 <details>
 <summary>
 <img height="24" src="https://fml.dev/images/fml-logo-50x50.png"/>
-
-### Markup
+<p style="font-size:20px">Markup</p>
 </summary>
 
 - **[FML](./Fml)**
