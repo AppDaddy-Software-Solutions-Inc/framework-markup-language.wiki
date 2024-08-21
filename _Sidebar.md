@@ -2,6 +2,7 @@
 
 <details height="10">
 <summary>
+<img src="https://fml.dev/images/fml-logo-20x20.png"/>
 <h2>Markup</h2>
 </summary>
 
@@ -10,7 +11,7 @@
 </details>
 <details>
 <summary>
-<img height="12" src="https://fml.dev/images/fml-logo-50x50.png"/>
+<img src="https://fml.dev/images/fml-logo-20x20.png"/>
 <h2>Layout
 </summary>
 
