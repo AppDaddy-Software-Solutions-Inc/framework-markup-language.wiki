@@ -1,8 +1,8 @@
 # Quick Links
 
-<details height="10">
+<details>
 <summary>
-<img height="12" src="https://fml.dev/images/fml-logo-50x50.png"/>
+<img height="24" src="https://fml.dev/images/fml-logo-50x50.png"/>
 Markup
 </summary>
 
