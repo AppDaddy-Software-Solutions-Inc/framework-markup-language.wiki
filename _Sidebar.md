@@ -1,7 +1,7 @@
 ## Links
 
 <details height="10">
-<summary><img height="20" src="https://fml.dev/images/fml-logo-20x20.png"/><h2>Markup</h2></summary>
+<summary><h2>Markup</h2></summary>
 
 - **[FML](./Fml)**
 - **[PACKAGE](./Package)**  _**(new!)**_
