@@ -81,7 +81,6 @@
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Sources
 </summary>
-<details>
 
 **[Overview](./Datasources)**
 
@@ -97,6 +96,7 @@
 - **[STASH](./Stash)**
 </details>
 </details>
+
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) HTTP Datasources
 - **[DELETE](./Delete)**
