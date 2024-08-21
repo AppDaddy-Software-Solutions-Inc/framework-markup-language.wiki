@@ -76,14 +76,27 @@
 - **[DOUBLE](./Double)**
 - **[BOOLEAN](./Boolean)**
 
+<details>
+<summary>
+
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Sources
-- **[Overview](./Datasources)**
+</summary>
+<details>
+
+**[Overview](./Datasources)**
+
+<details>
+<summary>
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Static Datasources
+</summary>
+
 - **[DATA](./Data)**
 - **[LOCAL](./Local)**
 - **[LOG](./Log)**
 - **[STASH](./Stash)**
+</details>
+</details>
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) HTTP Datasources
 - **[DELETE](./Delete)**
