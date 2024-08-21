@@ -4,7 +4,8 @@
 - **[FML](./Fml)**
 - **[PACKAGE](./Package)**  _**(new!)**_
 
-### Layout
+<details>
+<summary><h2>Layout</summary>
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
@@ -25,6 +26,7 @@
 - **[TABLE](./Table)**
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
+</details>
 
 ### Controls
 - **[BUTTON](./Button)**
