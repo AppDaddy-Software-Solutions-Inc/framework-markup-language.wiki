@@ -1,8 +1,8 @@
 # Quick Links
 
 ### Template
-**[FML](./Fml)**
-**[PACKAGE](./Package)**  _**(new!)**_
+- **[FML](./Fml)**
+- **[PACKAGE](./Package)**  _**(new!)**_
 
 ### Layout
 - **[BOX](./Box)**
