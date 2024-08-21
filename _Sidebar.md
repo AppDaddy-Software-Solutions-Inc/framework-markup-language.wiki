@@ -2,9 +2,9 @@
 
 <details>
 <summary>
-<p style="font-size:50px">
+<font size="30">
 <img height="24" src="https://fml.dev/images/fml-logo-50x50.png"/>
-Markup</p>
+Markup</font>
 
 </summary>
 
