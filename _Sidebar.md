@@ -87,25 +87,25 @@
   - **[LOG](./Log)**
   - **[STASH](./Stash)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) HTTP Datasources
-- **[DELETE](./Delete)**
-- **[GET](./Get)**
-- **[PATCH](./Patch)**
-- **[POST](./Post)**
-- **[PUT](./Put)**  
+- **Http Data Sources**
+  - **[DELETE](./Delete)**
+  - **[GET](./Get)**
+  - **[PATCH](./Patch)**
+  - **[POST](./Post)**
+  - **[PUT](./Put)**  
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) TCP Datasources
-- **[MQTT](./MQTT)**
-- **[SOCKET](./Socket)**
-- **[SSE](./SSE)**
+- **Tcp Data Sources**
+  - **[MQTT](./MQTT)**
+  - **[SOCKET](./Socket)**
+  - **[SSE](./SSE)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Hardware Datasources
-- **[CAMERA](./Camera)**
-- **[FILEPICKER](./Filepicker)**
-- **[GPS](./GPS)**
-- **[NFC](./NFC)**
-- **[BEACON](./Beacon)**
-- **[ZEBRA](./Zebra)**
+- **Hardware Data Sources**
+  - **[CAMERA](./Camera)**
+  - **[FILEPICKER](./Filepicker)**
+  - **[GPS](./GPS)**
+  - **[NFC](./NFC)**
+  - **[BEACON](./Beacon)**
+  - **[ZEBRA](./Zebra)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Manipulation
 - **Data Transforms**
