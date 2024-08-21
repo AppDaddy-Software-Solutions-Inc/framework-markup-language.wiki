@@ -8,7 +8,7 @@
 </details>
 <details>
 <summary>
-<img src="https://fml.dev/images/fml-logo-20x20.png"/>
+<img src="https://fml.dev/images/fml-logo-20x20z.png"/>
 <h2>Layout
 </summary>
 
