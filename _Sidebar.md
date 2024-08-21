@@ -6,7 +6,8 @@
 
 <details>
 <summary><h2>Layout</summary>
-<a href="./Box"><h3>BOX</a>**
+
+- **[BOX](./Box)**
 
 - **[CHART](./Chart)**
 
