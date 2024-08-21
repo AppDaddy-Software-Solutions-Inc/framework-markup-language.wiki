@@ -1,6 +1,7 @@
+## Links
+
 <details height="10">
 <summary>
-<img height="12" src="https://fml.dev/images/fml-logo-50x50.png"/>
 <h2>Markup</h2>
 </summary>
 
