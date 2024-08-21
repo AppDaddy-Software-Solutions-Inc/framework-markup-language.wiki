@@ -1,6 +1,5 @@
 <details open>
 <summary>
-
 # Quick Links
 </summary>
 
@@ -40,6 +39,7 @@
 - **[TABLE](./Table)**
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
+</details>
 </details>
 
 ### Controls
@@ -165,5 +165,4 @@
 - [Evaluations](./Eval)
 - [Themes](./Theme)
 
-</details>
 
