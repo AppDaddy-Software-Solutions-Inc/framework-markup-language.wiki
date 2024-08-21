@@ -1,24 +1,10 @@
-<details open>
-<summary>
 # Quick Links
-</summary>
-
-<details>
-<summary>
 
 ### Markup
-</summary>
-
 - **[FML](./Fml)**
 - **[PACKAGE](./Package)**  _**(new!)**_
-</details>
 
-<details>
-<summary>
-<h2>Layout
-<img src="https://fml.dev/images/fml-logo-20x20x.png"/>
-</summary>
-
+### Layout
 - **[BOX](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
@@ -39,8 +25,6 @@
 - **[TABLE](./Table)**
 - **[TABVIEW](./Tabview)**
 - **[TREEVIEW](./Treeview)**
-</details>
-</details>
 
 ### Controls
 - **[BUTTON](./Button)**
