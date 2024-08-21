@@ -6,9 +6,12 @@
 
 <details>
 <summary><h2>Layout</summary>
-- **[BOX](./Box)**
+**[BOX](./Box)**
+
 - **[CHART](./Chart)**
+
 - **[COLUMN](./Column)**
+
 - **[DRAWER](./Drawer)**
 - **[FOOTER](./Footer)**
 - **[FORM](./Form)**
