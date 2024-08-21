@@ -5,7 +5,7 @@
 - **[PACKAGE](./Package)**  _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout
-- **[&lt;BOX`/>`](./Box)**
+- **[&lt;BOX/&gt;](./Box)**
 - **[CHART](./Chart)**
 - **[COLUMN](./Column)**
 - **[DRAWER](./Drawer)**
