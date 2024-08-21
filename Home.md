@@ -12,7 +12,7 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 * Download the **[_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
 
-* Schedule a one-on-one **[_meeting_](https://scheduler.zoom.us/fml)** with us!
+* Let's meet! Schedule a **[_meeting_](https://scheduler.zoom.us/fml)** with us!
 
 <br><br>
 <a target="_blank" href="https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US"><img src="https://fml.dev/images/playstorewht.svg" height="50"/></a> &nbsp;&nbsp;
