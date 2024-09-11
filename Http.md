@@ -56,8 +56,8 @@ This example demonstrates sending a single content-type header and authorization
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/delete-example1.xml&amp;title=DELETE&nbsp;Example1)
 
 ```xml
-<HEADER id="content-type" value="application/json"/>
-<HEADER id="authorization" value="Bearer {SYSTEM.jwt}"/>
+<HEADER key="content-type" value="application/json"/>
+<HEADER key="authorization" value="Bearer {SYSTEM.jwt}"/>
 
 ```
 ## Other Widgets You May Find Useful:
