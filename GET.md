@@ -25,7 +25,7 @@ The [`GET`](./Get) widget is used to return a data package to be used and bound 
 #### Restrictions:
 - [`GET`](./Get) must return valid xml or json.
 
-## Attributes :: [HttpDataSource](./HttpDataSource) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | autoexecute     | bool       | true     |   If the widget will fire when the template is first opened or on url change |
