@@ -27,6 +27,9 @@ An **&lt;ICON/>** inside of a [&lt;BUTTON/>](./Button).
 ![Icon Example](https://fml.dev/images/docs/ICON-figa.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example1.xml)
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icons-example1.xml)
+
 ## Other Widgets You May Find Useful:
 - [`BUTTON`](./Button)
 - [`TOOLTIP`](./Tooltip)
