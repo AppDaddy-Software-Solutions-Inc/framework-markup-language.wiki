@@ -1,4 +1,4 @@
-## Overview
+## FILEPICKER: [DataSource](./DataSource)
 
 The [`FILEPICKER`](./Filepicker) widget is a `datasource` that opens the native filepicker allowing the user to upload one or more files. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and stores the file content and details in its `data` element.
 
