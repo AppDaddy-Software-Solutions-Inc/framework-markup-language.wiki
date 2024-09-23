@@ -1,30 +1,52 @@
-## Overview  <!-- omit in toc -->
-The [`ZEBRA`](./Zebra) Datasource is a custom Data Widget that returns barcode data from a Zebra device's laser barcode scanner. Data read by the [`ZEBRA`](./Zebra) widget can be bound to.
+## Overview
 
-#### Restrictions: 
+The [`ZEBRA`](./Zebra) datasource is a that intrface with handheld Zebra Scanners (MC33, TC71, etc). Devices with RFID capabilities use the API1 RFID library. Non-RFID capable zebra devices use DataWedgge.
 
-  - If the device is not a Zebra scanner, or not equipped with the laser, [`CAMERA`](./Camera) can be used with a [`DETECTOR`](./Camera).
 
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| id              | string     | null   | The id of the widget used for databinding. |
+| enabled         | bool | true | If the datasource is enabled. | |
+| autoexecute     | bool   | true      |  If the widget will fire when the template is first opened or on url change |
+| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 
 ## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| connected       | treu/false |  false       | Automatically set to true when the device is connected |
 
-##Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
-| id          | string     | null   | The id of the widget used for databinding. |
-| enabled | bool | true | If the datasource is enabled. | |
+## Events
+| Name            | Description |
+|-----------------|-------------|
 | onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
 | onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
-| autoexecute         | bool   | true      |  If the widget will fire when the template is first opened or on url change |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
-| maxrecords      | int    | 1 | The maximum number of data rows |
 
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|  start(mode,tags)    | where **mode** (optional) is "**scanning**" (default) or "**tracking**" and **tags** (optional) is a comma seperated list of tacks to track. RFID capable devices only. See "**scan()**" and "**track()**" below |
+|  stop()         | Stops "**scanning**" (default) or "**tracking**". RFID capable devices only. |
+|  scan()         | Same as **start("scanning")**. The device continually inventories rfid tags until **stop()** or release of the gun trigger. RFID tags are only delivered to the app once scanning stops. Returned tags are ordered by RSSI (closest to furthest). |
+|  track(tags) | Same as **start("tracking", tags)**. The device tracks only those tags in the comma seperated list of tag epc identifiers. Each time a tag is discoved it is immediately returned to the app. Tracking is continuous until **stop()** or release of the gun trigger. Returned tags are ordered by RSSI (closest to furthest) |
 
-## Data Bindables
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| format || The format of the barcode read. | |
-| barcode || The value of the barcode read. | |
+## Bindables (Barcodes)
+| Name            | Description |
+|-----------------|--------|
+| eventSource     | The source of the read (rfidapi3, datawedge, unknown) |
+| barcode         | The barcode read |
+| seen            | The data and time the barcode was read |
+| format          | The format of the barcode "CODE129, QRCODE, etc) |
+
+## Bindables (RFID Tags)
+| Name            | Description |
+|-----------------|--------|
+| eventSource     | The source of the read (rfidapi3, datawedge, unknown) |
+| epc             | The barcode read |
+| rssi            | The relative signal strength. Values closer to 0 are phisically closer to the reader. |
+| seen            | The data and time the barcode was read |
+| memoryBankData  | The data stored on the tag |
+| lockData  | The lock data stored on the tag |
 
 ## Examples
 
