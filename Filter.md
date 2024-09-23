@@ -1,4 +1,4 @@
-## Overview  <!-- omit in toc -->
+## FILTER : [Widget](./Widget)
 
 A [`FILTER`](./Filter) is always a child of [Datasource](./Datasources). The widget filters the data returned by removing rows that do not equate to `true`. 
 
@@ -7,7 +7,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datas
 #### Restrictions: 
 > The filter can only filter fields in the data using boolean eval expressions with comparison operators
 
-## Widget Attributes
+## Attributes
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
