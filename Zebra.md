@@ -14,13 +14,13 @@ The [`ZEBRA`](./Zebra) datasource is a that intrface with handheld Zebra Scanner
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| connected       | treu/false |  false       | Automatically set to true when the device is connected |
+| connected       | true/false |  false       | Automatically set to true when the device is connected |
 
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onsuccess       | string/Event   | null  |  The string of events the broker will execute upon a successful query.  |
-| onfail          | string/Event   | null  |  The string of events the broker will execute upon a failed query.  |
+| onsuccess       | The event string executed upon a successful query.  |
+| onfail          | The event string executed upon a failed query.  |
 
 ## Methods
 | Name            | Description |
@@ -29,6 +29,8 @@ The [`ZEBRA`](./Zebra) datasource is a that intrface with handheld Zebra Scanner
 |  stop()         | Stops "**scanning**" (default) or "**tracking**". RFID capable devices only. |
 |  scan()         | Same as **start("scanning")**. The device continually inventories rfid tags until **stop()** or release of the gun trigger. RFID tags are only delivered to the app once scanning stops. Returned tags are ordered by RSSI (closest to furthest). |
 |  track(tags) | Same as **start("tracking", tags)**. The device tracks only those tags in the comma seperated list of tag epc identifiers. Each time a tag is discoved it is immediately returned to the app. Tracking is continuous until **stop()** or release of the gun trigger. Returned tags are ordered by RSSI (closest to furthest) |
+|  write(epc (string), epcNew (string), password (int), passwordNew (int), data (string)) | Used to write an epc tag. Parameter epc is the only required parameter. Typically, if the user wishes to change the tags epc, the would call write(epc, epcNew). If the tag is password protected, the password paraneter is required. Unlike traditional passwords, RFID tag passwords are restricted to integer values. To change a passwqord, the user would call write(epc, epc, password, passwordNew, null) where passwordNew is the integer value of the new password. Subsequent calls to write reuired the new password in palce of "password".
+
 
 ## Bindables (Barcodes)
 | Name            | Description |
