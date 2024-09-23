@@ -1,6 +1,6 @@
 ## FILTER : [Widget](./Widget)
 
-A [`FILTER`](./Filter) is always a child of [Datasource](./Datasources). The widget filters the data returned by removing rows that do not equate to `true`. 
+A [`FILTER`](./Filter) is always a child of a [Datasource](./Datasources). Datasource rows are filtered by applying an the filter `eval` expression on each row in the datsource. Only rows that equte to `true` are retained.
 
 The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datasources) that is not relevant or would be a hinderance to the widget you are supplying the data to.
 
