@@ -14,12 +14,12 @@
 | online          | bool   | true      |  If connected to the internet, the transaction executes immediately in the foreground while the user waits for it to complete.   | 
 | offline         | bool   | true      |  If offline="true" the transaction will be written to the persistent cache and executed at a future date by the [`POSTMASTER`](./POSTMASTER) service in the background. This executes immediately if connected to the internet, otherwise, it executes as soon as the device comes back into view of the web. |
 
-## Events
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| start() || Fires the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
-| clear() || Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+| start() | Fires the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
+| stop() | Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| clear() | Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
 
 ## Properties
 | Name            | Type   | Default | Description | Req      |
