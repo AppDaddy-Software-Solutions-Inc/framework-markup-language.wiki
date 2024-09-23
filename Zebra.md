@@ -52,6 +52,8 @@ The [`ZEBRA`](./Zebra) datasource is used to connect with [`Zebra`](https://www.
 
 ## Examples
 
+###### Example #1 : Reading a Barcode
+
 ```xml
 <ZEBRA id="DB1" maxrecords="2"/>
 <BOX>
@@ -61,6 +63,8 @@ The [`ZEBRA`](./Zebra) datasource is used to connect with [`Zebra`](https://www.
 </BOX>
 ```
 An example outlining a bindable uri field called '99' in the NFC data.
+
+###### Example #2 : Reading RFID tags 
 
 ```xml
 <FML title="ZEBRA (example1)" linkable="true" layout="stack" center="true" keywords="epc zebra">
@@ -112,6 +116,7 @@ An example outlining a bindable uri field called '99' in the NFC data.
   </POSITIONED>
 </FML>
 ```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/zebra-example1.xml)
 
 
 ### Other Widgets You May Find Useful
