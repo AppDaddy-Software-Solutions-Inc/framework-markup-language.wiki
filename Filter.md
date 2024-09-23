@@ -15,7 +15,42 @@ The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datas
 | enabled | bool | "true" | boolean expression to (en/dis)able filter | ✔ |
 
 ## Examples
-This example shows how to filter on a datasource 
+
+###### *Example #1 : Filtering on a datasource *
+
+```xml
+<FML>  
+	<ICONS id="icons">
+		<FILTER filter="noe('{filter}') || contains('{data.icon}','{filter}')"/>
+	</ICONS>
+	
+	<ROW>
+		<VAR id="filter"/>
+		<INPUT id="f" length="100" debounce="1" hint="Search Filter"/>
+		<BUTTON label="find" enabled="=!noe({f})" type="elevated" height="55" color="green" onclick="filter.set('{f}')"/>
+	</ROW>
+	
+	<LIST data="icons">
+		<ITEM id="item" width="250" height="250" color="white" center="true" margin="10" radius="25">
+	
+			<ROW align="left" margin="0,0,0,20">
+				<TEXT value="#" bold="true" color="black" selectable="true" size="10"/>
+				<TEXT value="{item.index}" bold="true" color="black" selectable="true" size="12"/>
+			</ROW>
+			
+			<BOX expand="false" elevation="6" color="white" pad="25">
+				<ICON value="{data.icon}" color="#92CDF1" size="75"/>
+			</BOX>
+			
+			<TEXT value="{data.icon}" bold="true" color="black" margin="10" selectable="true"/>
+			
+		</ITEM>
+	</LIST>
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/filter-example1.xml)
+
+###### *Example #2 : Dynamic filtering *
 
 ```xml
 <FML>  
