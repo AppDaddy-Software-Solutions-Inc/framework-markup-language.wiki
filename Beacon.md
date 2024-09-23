@@ -1,4 +1,5 @@
-## Overview  <!-- omit in toc -->
+## BEACON : [DataSource](./DataSource)
+
 The [`BEACON`](./BEACON) datasource widget is used to listen for IBeacon and AltBeacon signals.
 
 #### Restrictions: 
