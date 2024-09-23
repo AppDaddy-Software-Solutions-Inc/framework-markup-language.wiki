@@ -7,6 +7,8 @@ The list `<ITEM/>` widget is used to define each item in the list or a prototype
 | title | string |  | Used as the title for collapsable lists | |
 | selectable | bool | true | If the item can be **"selected"** and referenced using the "selected" property of the list. | |
 | post      | bool   | false| The [DATASOURCE](./datasource) that is used to save the data when the form is completed. Every item is treated as a [FORM](./form)|  
+| width           | int / %    | | The width of the list item expressed in pixels or as a percentage of its parent. Note, for large horizontal list's, scroll performance can be greatly improved by setting a fixed width on the item. |
+| height          | int / %    | | The height of the list item expressed in pixels size or as a percentage of its parent. Note, for large vertical list's, scroll performance can be greatly improved by setting a fixed height on the item.|
 
 ## Properties
 | Name            | Values | Default | Description |
