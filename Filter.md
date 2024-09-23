@@ -16,7 +16,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datas
 
 ## Examples
 
-###### *Example #1 : Filtering on a datasource *
+###### Example #1 : Filtering on a datasource 
 
 ```xml
 <FML>  
@@ -50,7 +50,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datas
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/filter-example1.xml)
 
-###### *Example #2 : Dynamic filtering *
+###### Example #2 : Dynamic filtering 
 
 ```xml
 <FML>  
