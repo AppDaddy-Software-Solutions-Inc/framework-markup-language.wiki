@@ -62,6 +62,58 @@ The [`ZEBRA`](./Zebra) datasource is used to connect with [`Zebra`](https://www.
 ```
 An example outlining a bindable uri field called '99' in the NFC data.
 
+```xml
+<FML title="ZEBRA (example1)" linkable="true" layout="stack" center="true" keywords="epc zebra">
+
+  <VAR id="tags" value="=length({scanner.data})"/>
+  <ZEBRA id="scanner"/>
+
+  <BOX margin="10" padding="5" radius="5" borderlabel="Scanned Tags">
+    <SCROLLER>
+      <BOX radius="5" margin="5" padding="10" expand="false" bordercolor="black" data="scanner" halign="left"> 
+
+        <ROW expand="false">
+          <INPUT id="epc"  value="{data.epc}"  width="250" hint="epc"  editable="false"/>
+        </ROW>
+
+        <ROW expand="false" valign="center" halign="left">
+          <VAR id="x1" value="=substring({epc},14,17)"/>  
+          <VAR id="x2" value="=toInt('0x{x1}') &amp; toInt('0x3ff')"/>    
+            <INPUT id="rssi" value="{data.rssi}" width="100"  hint="rssi" editable="false" size="24"/>
+          <INPUT value="{x2}" width="100" length="24" hint="plant" editable="false"/>
+        </ROW>
+
+        <ROW expand="false" valign="center">
+          <VAR id="x3" value="=substring({epc},8,15)"/>  
+          <VAR id="x4" value="=(toInt('0x{x3}') &amp; toInt('0x3fffffc')) >> 2"/>    
+          <INPUT value="{x4}" width="250" length="24" hint="asset" editable="false"/>
+        </ROW>
+
+        <ROW expand="false" valign="center">
+          <VAR id="x5" value="=substring({epc},17,24)"/>  
+          <VAR id="x6" value="=toInt('0x{x3}')"/>     
+          <INPUT value="{x6}" width="250" length="24" hint="sequence" editable="false"/>
+        </ROW>    
+
+        <ROW center="true">
+          <BUTTON type="elevated" onclick="scanner.clear(); scanning.set(true);  scanner.track('{data.epc}');" label="TRACK" width="200"/>          
+        </ROW>  
+      </BOX>    
+
+    </SCROLLER>        
+  </BOX>
+
+  <BUSY visible="{scanner.busy}" width="50" height="50"/>
+  
+  <POSITIONED bottom="10">
+    <BOOL id="scanning" value="false"/>
+    <BUTTON type="elevated" onclick="scanner.clear(); scanning.set(true);  scanner.start('scanning');" label="START SCANNING" width="200" visible="=!{scanning}" color="green" margin="0,0,10,0"/>  
+    <BUTTON type="elevated" onclick="scanning.set(false); scanner.stop();"  label="STOP"  width="200" visible="={scanning}"  color="red"   margin="0,0,10,0"/>  
+  </POSITIONED>
+</FML>
+```
+
+
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
 - [`CALC`](./Calc)
