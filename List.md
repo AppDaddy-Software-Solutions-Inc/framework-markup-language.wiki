@@ -4,7 +4,7 @@ The **&lt;LIST/>** widget is used to display a set of of one or more [**&lt;ITEM
 
 Unlike [**&lt;ROW/>**](./Row) or [**&lt;COLUMN/>**](./Column) widgets, a **&lt;LIST/>** can have a fixed size (width and/or height) and its child **&lt;ITEM/>**'s scroll into view within those dimensions. 
 
-List are also more efficient for rendering large data sets. FML widgets are created as they scroll into view (lazy loaded).
+**List's are also more efficient for rendering large data sets**. FML widgets are created as they scroll into view (lazy loaded). On large list, scrolling performance can be greatly improved by specifying a **height** (vertical lists) abd/or a **width** (horizontal lists) on the list [`<ITEM/>`](./ListItem).  
 
 When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>** is used as a **"prototype"**. For each row returned in the **datasource**, a corresponding **&lt;ITEM/>** is created from that prototype and its **data** assigned from the row that created it.
 
