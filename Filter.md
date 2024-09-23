@@ -24,7 +24,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datas
 	Filter can be applied to the original data source or to a subset 
 	DATA datasource as we have done here -->
     <DATA id="People" root="SET.ROW">
-        <VALUE>
+        <value>
             <![CDATA[
             <SET>
                 <ROW>
@@ -59,7 +59,7 @@ The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datas
                 </ROW>
             </SET>
             ]]>
-        </VALUE>
+        </value>
         
         <DATA id="Canadians">
             <FILTER filter="={data.COUNTRY} == 'Canada'" />
