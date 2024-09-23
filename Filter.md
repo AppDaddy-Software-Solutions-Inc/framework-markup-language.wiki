@@ -18,9 +18,8 @@ None
 | enabled | bool | "true" | boolean expression to (en/dis)able filter | ✔ |
 
 ## Examples
+This example shows how to filter on a datasource 
 
-###### (*fig. a*)
-[Filter on a DATA datasource](#Examples)
 ```xml
 <FML>  
 	<!-- We used a DATA datasource but any datasource can be used 
@@ -97,6 +96,8 @@ None
     </CENTER>
 </FML>
 ```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icons-example1.xml)
+
 
 ### Other Widgets You May Find Useful
 - [Datasources](./Datasources)
