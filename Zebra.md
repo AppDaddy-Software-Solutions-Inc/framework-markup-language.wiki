@@ -46,7 +46,7 @@ The [`ZEBRA`](./Zebra) datasource is a that intrface with handheld Zebra Scanner
 | eventSource     | The source of the read (rfidapi3, datawedge, unknown) |
 | epc             | The barcode read |
 | rssi            | The relative signal strength. Values closer to 0 are phisically closer to the reader. |
-| seen            | The data and time the barcode was read |
+| seen            | The date and time the rfid tag was detected |
 | memoryBankData  | The data stored on the tag |
 | lockData  | The lock data stored on the tag |
 
