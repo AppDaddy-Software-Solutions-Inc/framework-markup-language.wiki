@@ -1,14 +1,11 @@
 ## Overview  <!-- omit in toc -->
-The [`FILTER`](./Filter) is a child of [Datasources](./Datasources) that filters the data returned by removing rows that do not match the `filter` attribute specifications. The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datasources) that is not relevant or would be a hinderance to the widget you are supplying the data to.
+
+A [`FILTER`](./Filter) is always a child of [Datasource](./Datasources). The widget filters the data returned by removing rows that do not equate to `true`. 
+
+The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datasources) that is not relevant or would be a hinderance to the widget you are supplying the data to.
 
 #### Restrictions: 
 > The filter can only filter fields in the data using boolean eval expressions with comparison operators
-
-#### Parent: 
-[Datasources](./Datasources)
-
-#### Children:
-None
 
 ## Widget Attributes
 
