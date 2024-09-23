@@ -1,6 +1,6 @@
 ## Overview
 
-The [`ZEBRA`](./Zebra) datasource is a that intrface with handheld Zebra Scanners (MC33, TC71, etc). Devices with RFID capabilities use the API1 RFID library. Non-RFID capable zebra devices use DataWedgge.
+The [`ZEBRA`](./Zebra) datasource is used to connect with Zebra handheld scanners (MC33, TC71, etc). 
 
 
 ## Attributes
