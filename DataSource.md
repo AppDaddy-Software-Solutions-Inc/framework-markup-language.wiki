@@ -32,7 +32,8 @@
 | start() | Fires the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() |
 | stop() | Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
 | clear() | Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | 
-| add(jsonOrXml, index) | Adds record **jsonOrXml** to the datasource at the specified **index**. If **index** is not specified, the record is added to the end of the list. | 
+| insert(jsonOrXml, index) | Adds record **jsonOrXml** to the datasource at the specified **index**. If **index** is not specified, the record is added to the end of the list. | 
+| delete(index) | Deletes the record from the datasource at the specified **index**. | 
 | copy(from, to) | Copies the record at index **from** to index **to**. If **to** is not specified, the record is added to the end of the list. | 
 | move(from, to) | Moves the record at index **from** to index **to**. If **to** is not specified, the record is moved to the end of the list. | 
 | reverse() | Reverses the datasource list | 
