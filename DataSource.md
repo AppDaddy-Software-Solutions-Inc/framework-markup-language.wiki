@@ -33,8 +33,8 @@
 | stop() | Stops the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
 | clear() | Clears the datasource. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | 
 | add(jsonOrXml, index) | Adds record **jsonOrXml** to the datasource at the specified **index**. If **index** is not specified, the record is added to the end of the list. | 
-| copy(index, indexTo) | Copies the record at **index** to **indexTo**. If **indexTo** is not specified, the record is added to the end of the list. | 
-| move(index, indexTo) | Moves the record at **index** in the datasource to **indexTo**. If **indexTo** is not specified, the record is moved to the end of the list. | 
+| copy(from, to) | Copies the record at index **from** to index **to**. If **to** is not specified, the record is added to the end of the list. | 
+| move(from, to) | Moves the record at index **from** to index **to**. If **to** is not specified, the record is moved to the end of the list. | 
 | reverse() | Reverses the datasource list | 
 
 ## Other Widgets You May Find Useful:
