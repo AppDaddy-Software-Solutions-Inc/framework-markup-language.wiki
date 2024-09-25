@@ -36,11 +36,6 @@
 | copy(index, indexTo) | Copies the record at **index** in **data* to **indexTo**. If **indexTo** is not specified, the record is added to the end of the list. | 
 | move(index, indexTo) | Moves the record at **index** in **data* to **indexTo**. If **indexTo** is not specified, the record is moved to the end of the list. | 
 | reverse() | Reverses the list | 
-| notify() | Manually notifies any listener of the datasource that **data** has changed  | 
-| deleteFirst() | Deletes the first record in **data** | 
-| deleteLast() | Deletes the last record in **data** | 
-| deleteWhere(eval) | Deletes any record where **eval** equates to `true` | 
-| forEach(eval) | Executes **eval** on each record in **data** | 
 
 ## Other Widgets You May Find Useful:
 - [GET](./GET)
