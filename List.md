@@ -32,7 +32,7 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 | delete(index)       | Deletes the item at the specified `index`, fires the `ondelete` handler of the item (if specified) and removes the corresponding item from the `datasource`. |
 | move(indexFrom, indexTo)      | Moves the item at position `indexFrom` to position `indexTo`. The associated item in the `datasource` are also moved |
 | scroll(pixels)      | Scrolls the list +/- pixels specified in the direction of the primary axis |
-| scrollTo(id, value)      | Scrolls the list to the item with the specified id and value (if supplied). Can be 'top', 'bottom', 'start' or 'end'  |
+| scrollTo(id, value)      | Scrolls the list to the item with the specified id and value (if supplied). Can be 'top', 'bottom', 'start' or 'end'. Note: This is only available when the item size isnt't set to "auto" (variable height or variable width)  |
 
 ## Examples
 
