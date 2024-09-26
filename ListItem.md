@@ -7,8 +7,8 @@ The list `<ITEM/>` widget is used to define each item in the list or a prototype
 | title | string |  | Used as the title for collapsable lists | |
 | selectable | bool | true | If the item can be **"selected"** and referenced using the "selected" property of the list. | |
 | post      | bool   | false| The [DATASOURCE](./datasource) that is used to save the data when the form is completed. Every item is treated as a [FORM](./form)|  
-| width           | int / % / auto   | | The width of the item expressed in pixels or as a percentage of its parent. To allow variable width item lists, set the first item's **width="auto"**. **Note**: For large list's where **width="auto"**, scroll bar perfomance may experience "jank" |
-| height          | int / %    | | The height of the item expressed in pixels or as a percentage of its parent. To allow variable height item lists, set the first item's **height="auto"**. **Note**: For large list's where **height="auto"**, scroll bar perfomance may experience "jank" |
+| width           | int / % / auto   | | The width of the item expressed in pixels or as a percentage of its parent. To allow variable width item lists, set the first item's **width="auto"**. <br>**Note**: For large list's where **width="auto"**, scroll bar perfomance may experience "jank" |
+| height          | int / %    | | The height of the item expressed in pixels or as a percentage of its parent. To allow variable height item lists, set the first item's **height="auto"**. <br> **Note**: For large list's where **height="auto"**, scroll bar perfomance may experience "jank" |
 
 ## Properties
 | Name            | Values | Default | Description |
