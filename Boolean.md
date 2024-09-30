@@ -1,4 +1,4 @@
-## BOOLEAN : [VARIABLE](./Variable)
+## **&lt;BOOLEAN/>** : [**&lt;VARIABLE/>**](./Variable)
 
 The **&lt;BOOL/>** or **&lt;BOOLEAN/>** widget is analogous the using the **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to  type `boolean` (true, false). 
 
