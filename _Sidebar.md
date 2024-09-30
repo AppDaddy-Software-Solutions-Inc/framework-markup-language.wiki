@@ -1,6 +1,6 @@
-# Framework Markup
+# Framework Markup Language
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Language Overview
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Overview
 - [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
 - [Global Bindings](./Global-Bindings)
