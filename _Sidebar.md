@@ -1,6 +1,6 @@
 # Framework Markup
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Language Overview
 - [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
 - [Global Bindings](./Global-Bindings)
