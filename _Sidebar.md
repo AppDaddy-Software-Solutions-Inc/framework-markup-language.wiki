@@ -10,7 +10,7 @@
 - [Themes](./Theme)
 - [Colors](./Colors)
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Page
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template
 - **[&lt;FML/&gt;](./Fml)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout Widgets
