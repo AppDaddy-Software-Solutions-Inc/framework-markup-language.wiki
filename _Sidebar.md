@@ -1,6 +1,6 @@
 # Framework Markup Language
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Into to FML
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
 - [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
 - [Scope](./Scope)
