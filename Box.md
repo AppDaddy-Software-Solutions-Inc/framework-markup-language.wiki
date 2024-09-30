@@ -1,4 +1,4 @@
-## BOX : [ViewableWidget](./ViewableWidget)
+## **&lt;BOX/>** : [**ViewableWidget**](./ViewableWidget)
 
 The **&lt;BOX/>** widget is the base class for several other widgets or can be used on its own. By default, **&lt;BOX/>** has no styling. **&lt;BOX/>** and widgets that derive from **&lt;BOX/>**, can be decorated with a borders, elevations, colors, color gradients, ans well as visual transforms like rotation, opacity and flip. 
 
