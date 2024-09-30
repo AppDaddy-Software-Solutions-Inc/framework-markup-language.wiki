@@ -14,7 +14,7 @@
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Page
 - **[&lt;FML/&gt;](./Fml)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout Widgets
 - **[&lt;BOX/&gt;](./Box)**
 - **[&lt;CHART/&gt;](./Chart)**
 - **[&lt;COLUMN/&gt;](./Column)**
