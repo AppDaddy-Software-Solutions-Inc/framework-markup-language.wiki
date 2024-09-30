@@ -55,7 +55,7 @@
 - **[&lt;SWITCH/&gt;](./Switch)**
 - **[&lt;TYPEAHEAD/&gt;](./Typeahead)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation Widgets
 - **[&lt;BREADCRUMB/&gt;](./Breadcrumb)**
 - **[&lt;GESTURE/&gt;](./Gesture)**
 - **[&lt;LINK/&gt;](./Link)**
@@ -74,7 +74,7 @@
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
 - **[&lt;WIDGET/&gt;](./Plugin)** _**(new!)**_
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Sources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Source Widgets
 
 - **Data Sources**
    - **[Overview](./Datasources)**
@@ -121,7 +121,7 @@
   - **[&lt;GRAYSCALE/&gt;](./GrayScale)**
   - **[&lt;RESIZE/&gt;](./Resize)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Animation
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Animation Widgets
 - **[&lt;ANIMATE/&gt;](./Animate)**
 - **[&lt;FADE/&gt;](./Fade-Animation)**
 - **[&lt;FLIP/&gt;](./Flip-Animation)**
