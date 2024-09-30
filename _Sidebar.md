@@ -1,6 +1,7 @@
 # Quick Links
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Scripting
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup
+- [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
 - [Global Bindings](./Global-Bindings)
 - [Data Sources](./DataSources)
@@ -10,10 +11,8 @@
 - [Code Style Guide](./Style-Guide)
 - [Colors](./Colors)
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup
-- [Widgets](./Widget-Structure)
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup Template
 - **[&lt;FML/&gt;](./Fml)**
-- **[&lt;PACKAGE/&gt;](./Package)**  _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout
 - **[&lt;BOX/&gt;](./Box)**
