@@ -1,5 +1,15 @@
 # Quick Links
 
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Scripting
+- [Data Binding](./Databinding)
+- [Global Bindings](./Global-Bindings)
+- [Data Sources](./DataSources)
+- [Events](./Event)
+- [Evaluations](./Eval)
+- [Themes](./Theme)
+- [Code Style Guide](./Style-Guide)
+- [Colors](./Colors)
+
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup
 - [Widgets](./Widget-Structure)
 - **[&lt;FML/&gt;](./Fml)**
@@ -141,13 +151,3 @@
 - [Server Configuration](./Backend-server-configuration)
 - [Offline Use](./Offline)
 - [Resource Guides](./Resources)
-
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Scripting & Syntax
-- [Code Style Guide](./Style-Guide)
-- [Colors](./Colors)
-- [Data Binding](./Databinding)
-- [Global Bindings](./Global-Bindings)
-- [Data Sources](./DataSources)
-- [Events](./Event)
-- [Evaluations](./Eval)
-- [Themes](./Theme)
