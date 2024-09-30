@@ -1,7 +1,7 @@
 # Framework Markup Language
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
-- [Widgets](./Widget-Structure)
+- [Widgets](./Widgets)
 - [Data Binding](./DataBinding)
 - [Scope](./Scope)
 - [Data Sources](./DataSources)
