@@ -72,7 +72,7 @@
 - **[&lt;INTEGER/&gt;](./Integer)**
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
-- **[&lt;WIDGET/&gt;](./Plugin)** _**(new!)**_
+- **[&lt;PACKAGE/&gt;](./Plugin)** _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Source Widgets
 
