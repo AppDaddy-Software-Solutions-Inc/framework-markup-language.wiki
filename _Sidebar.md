@@ -66,13 +66,15 @@
 - **[&lt;INCLUDE/&gt;](./Include)**
 - **[&lt;TIMER/&gt;](./Timer)**
 - **[&lt;TRIGGER/&gt;](./Trigger)**
+- **[&lt;PACKAGE/&gt;](./Plugin)** _**(new!)**_
+
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Variables
 - **[&lt;VARIABLE/&gt;](./Variable)**
 - **[&lt;CONSTANT/&gt;](./Constant)**
 - **[&lt;BLOB/&gt;](./Blob)**
 - **[&lt;INTEGER/&gt;](./Integer)**
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
-- **[&lt;PACKAGE/&gt;](./Plugin)** _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Source Widgets
 
