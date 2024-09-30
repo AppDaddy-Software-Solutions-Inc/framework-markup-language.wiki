@@ -1,4 +1,4 @@
-## VARIABLE : [Widget](./Widget)
+## **&lt;VARIABLE/>** : [Widget](./Widget)
 
 The **&lt;VARIABLE/>** or **&lt;VAR/>** widget is used to hold constant, bound or calculated values of any type.
 
