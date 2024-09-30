@@ -1,4 +1,4 @@
-## DOUBLE : [VARIABLE](./Variable)
+## **&lt;DOUBLE/>** : [**&lt;VARIABLE/>**](./Variable)
 
 The **&lt;DOUBLE/>** widget is analogous the using the **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to type `double` with floating point decimal. 
 
