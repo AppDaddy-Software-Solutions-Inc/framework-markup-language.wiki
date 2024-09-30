@@ -2,7 +2,7 @@
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
 - [Widgets](./Widget-Structure)
-- [Data Binding](./Databinding)
+- [Data Binding](./DataBinding)
 - [Scope](./Scope)
 - [Data Sources](./DataSources)
 - [Events](./Event)
