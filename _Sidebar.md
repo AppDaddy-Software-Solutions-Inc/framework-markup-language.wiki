@@ -41,7 +41,7 @@
 - **[&lt;TEXT/&gt;](./Text)**
 - **[&lt;VIDEO/&gt;](./Video)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Display Widgets
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Control Widgets
 - **[&lt;BUTTON/&gt;](./Button)**
 - **[&lt;CHECKBOX/&gt;](./Checkbox)**
 - **[&lt;COLORPICKER/&gt;](./Colorpicker)**
