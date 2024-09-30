@@ -1,6 +1,6 @@
 # Framework Markup Language
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Structure
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Overview
 - [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
 - [Scope](./Scope)
