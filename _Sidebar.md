@@ -10,7 +10,7 @@
 - [Themes](./Theme)
 - [Colors](./Colors)
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Widget
 - **[&lt;FML/&gt;](./Fml)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout Widgets
@@ -35,26 +35,26 @@
 - **[&lt;TABVIEW/&gt;](./Tabview)**
 - **[&lt;TREEVIEW/&gt;](./Treeview)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Controls
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Display Widgets
+- **[&lt;ICON/&gt;](./Icon)**
+- **[&lt;IMAGE/&gt;](./Image)**
+- **[&lt;TEXT/&gt;](./Text)**
+- **[&lt;VIDEO/&gt;](./Video)**
+
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Display Widgets
 - **[&lt;BUTTON/&gt;](./Button)**
 - **[&lt;CHECKBOX/&gt;](./Checkbox)**
 - **[&lt;COLORPICKER/&gt;](./Colorpicker)**
 - **[&lt;DATEPICKER/&gt;](./Datepicker)**
 - **[&lt;FILEPICKER/&gt;](./Filepicker)**
 - **[&lt;FIELD/&gt;](./Field)**
-- **[&lt;ICON/&gt;](./Icon)**
-- **[&lt;IMAGE/&gt;](./Image)**
 - **[&lt;INPUT/&gt;](./Input)**
-- **[&lt;PLUGIN/&gt;](./Plugin)**
 - **[&lt;RADIO/&gt;](./Radio)**
 - **[&lt;SCRIBBLE/&gt;](./Scribble)**
 - **[&lt;SELECT/&gt;](./Select)**
 - **[&lt;SLIDER/&gt;](./Slider)**
 - **[&lt;SWITCH/&gt;](./Switch)**
-- **[&lt;TEXT/&gt;](./Text)**
 - **[&lt;TYPEAHEAD/&gt;](./Typeahead)**
-- **[&lt;VIDEO/&gt;](./Video)**
-- **[&lt;WIDGET/&gt;](./Plugin)** _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation
 - **[&lt;BREADCRUMB/&gt;](./Breadcrumb)**
@@ -73,6 +73,7 @@
 - **[&lt;INTEGER/&gt;](./Integer)**
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
+- **[&lt;WIDGET/&gt;](./Plugin)** _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Sources
 
