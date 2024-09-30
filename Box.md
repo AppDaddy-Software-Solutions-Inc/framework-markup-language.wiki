@@ -17,12 +17,12 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
 | blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
-| bordercolor     | string |         | The Color of the widgets borders, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
+| bordercolor     | string |         | The [**color**](Colors) of the box border, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
 | borderlabel     | string |         | Simple inline border label|
 | borderwidth     | double | 1       | The width of the widgets borders |
 | radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
-| shadowcolor     | string |         | The color of the widgets shadow, takes hex, RGB, and color name |
+| shadowcolor     | string |         | The [**color**](Colors) of the widgets shadow, takes hex, RGB, and color name |
 | shadowx         | string |         | The shadow x offset |
 | shadowy         | string |         | The shadow y offset |
 | center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
