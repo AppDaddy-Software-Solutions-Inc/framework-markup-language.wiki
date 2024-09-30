@@ -1,4 +1,4 @@
-## FOOTER : [BOX](./Box)
+## **&lt;FOOTER/>** : [**&lt;BOX/>**](./BOX)
 
 The **&lt;FOOTER/>** widget is used inside of the [**&lt;FML/>**](./Fml) template to denote the bottom footer. Footers are statically positioned at the bottom of the page and typically contain multiple child widgets.
 
