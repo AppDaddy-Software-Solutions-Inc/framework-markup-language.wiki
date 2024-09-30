@@ -3,6 +3,7 @@
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Overview
 - [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
+- [Scope](./Scope)
 - [Global Bindings](./Global-Bindings)
 - [Data Sources](./DataSources)
 - [Events](./Event)
