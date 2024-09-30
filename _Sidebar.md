@@ -8,7 +8,6 @@
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
-- [Code Style Guide](./Style-Guide)
 - [Colors](./Colors)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Page
