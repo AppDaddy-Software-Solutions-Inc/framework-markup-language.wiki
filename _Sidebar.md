@@ -1,6 +1,6 @@
-# Quick Links
+# Framework Markup
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
 - [Widgets](./Widget-Structure)
 - [Data Binding](./Databinding)
 - [Global Bindings](./Global-Bindings)
@@ -11,7 +11,7 @@
 - [Code Style Guide](./Style-Guide)
 - [Colors](./Colors)
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Framework Markup Template
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Page
 - **[&lt;FML/&gt;](./Fml)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout
