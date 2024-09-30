@@ -6,6 +6,7 @@ This is an inherited class and cannot be created directly in markup.
 | Name            | Type   | Default  | Description | Req      |
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
+| color           | color  |         | The [**color**](Colors) of the widget. This can be a hex, RGB, or color name single value or a comma seperated list of up to 4 colors (for gradients) | 
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
 | width           | int / %    | | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
@@ -24,7 +25,6 @@ This is an inherited class and cannot be created directly in markup.
 | candrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
 | tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip. See [Tooltip](./Tooltip)|
 | data               | id        |   | The ID of the [datasource](./Datasource). When specified, the widget is treated as a "prototype" and for each row retuned in the data set, a corresponding widget is created using the widget as a template. Used to create multiple children from the prototype child. |
-| color           | color  |         | The [**color**](Colors) of the widget. This can be a hex, RGB, or color name single value or a comma seperated list of up to 4 colors (for gradients) | 
 | opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
 | rotate          | double     | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
 | flip            | string (vertical, horizontal)    |   | Flips the widget across the specofied axis  |
