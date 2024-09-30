@@ -4,7 +4,7 @@ The list `<ITEM/>` widget is used to define each item in the list or a prototype
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| selectable | bool | true | If the item can be **"selected"** and referenced using the "selected" property of the list. | |
+| selectable | bool | true | If the item can be **"selected"** and referenced using the "selected" property of the [&lt;GRID/&gt;](./Grid). | |
 | post      | bool   | false| Every item in the grid is treated as an individual [&lt;FORM/&gt;](./Form). The [datasource](./datasource) specified in `post` is fired when `form.complete()` is executed.|  
 | width           | int / % / auto   | | The width of the item expressed in pixels or as a percentage of its parent. To allow variable width item grids, set the first item's **width="auto"**. <br>**Note**: For large list's where **width="auto"**, scroll bar perfomance may experience "jank" |
 | height          | int / % / auto   | | The height of the item expressed in pixels or as a percentage of its parent. To allow variable height item lists, set the first item's **height="auto"**. <br> **Note**: For large list's where **height="auto"**, scroll bar perfomance may experience "jank" |
