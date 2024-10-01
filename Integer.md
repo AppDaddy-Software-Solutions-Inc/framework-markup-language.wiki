@@ -1,4 +1,4 @@
-## **&lt;INTEGER/>** : [**&lt;VAR/>**](./Variable)
+## **&lt;INTEGER/>** : [**&lt;VARIABLE/>**](./Variable)
 
 The **&lt;INTEGER/>** or **&lt;INT/>** widget is analogous the using the **&lt;VAR/>** widget. Unlike **&lt;VAR/>** however, values are restricted to type `integer`. 
 
