@@ -11,6 +11,13 @@ The **&lt;TIMER/>** widget is used to fire a set of events after an elapsed peri
 | action    | string   | null | A string of events that will execute AFTER the timer has elapsed. | true
 | frequency | integer  | null | Specifies the time in milliseconds between timer action. Can alos be expressed in seconds by appending s onto the value (10s) | true
 
+## Events
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| start() || Starts the timer using &lt;id>.start() | |
+| stop() || Stops the timer, cancelling it, using &lt;id>.stop() | |
+| restart() || Restarts the timer, using &lt;id>.restart() | |
+
 ## Examples
 
 ###### (*fig. a*)
