@@ -1,4 +1,4 @@
-## COLORPICKER : [FormField](./FormField)
+## **&lt;COLORPICKER/>** : [FormField](./FormField)
 
 The **&lt;COLORPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a color selector dialog (show in example #1 below).
 
