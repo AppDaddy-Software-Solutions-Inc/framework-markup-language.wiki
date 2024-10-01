@@ -1,6 +1,6 @@
 ## **&lt;TYPEAHEAD/>** : [FormField](./FormField)
 
-The **&lt;TYPEAHEAD/>** widget creates a dropdown that can contain hardcoded [&lt;OPTION/>](./Option) values and can be queried as an input. 
+The **&lt;TYPEAHEAD/>** widget creates a dropdown that contains pone or more [&lt;OPTION/>](./Option)'s.
 
 #### Restrictions:
 - If populating the **&lt;TYPEAHEAD/>** from a Datasource using `data=` ensure to have exactly one [&lt;OPTION/>](./Option) child with bindings matching the data.
