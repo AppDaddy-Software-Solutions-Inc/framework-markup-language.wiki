@@ -1,6 +1,6 @@
 ## **&lt;GRID/>** : [**&lt;BOX/>**](./Box)
 
-The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.
+The **&lt;GRID/>** widget is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.
 
 #### Restrictions: 
 - The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
