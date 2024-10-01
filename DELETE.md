@@ -1,6 +1,4 @@
-## DELETE : [Http](./Http)
-
-## Overview
+## **&lt;DELETE/>** : [**Http**](./Http)
 
 The [`DELETE`](./Delete) datasource widget is used to delete data via an API endpoint using the standard HTTP DELETE method.  Like all HTTP methods, [`DELETE`](./Delete) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
