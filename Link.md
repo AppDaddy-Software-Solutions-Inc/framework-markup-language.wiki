@@ -1,6 +1,6 @@
-## Overview
+## **&lt;LINK/>** : [**ViewableWidget**](./ViewableWidget)
 
-The [`LINK`](./Link) widget creates a clickable wrapper around a widget. 
+The &kt;LINK/> widget creates a clickable wrapper around a widget. 
 
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
