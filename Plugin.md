@@ -1,4 +1,4 @@
-## PLUGIN : [ViewableWidget](./ViewableWidget)
+## **&lt;PACKAGE/>** : [**ViewableWidget**](./ViewableWidget)
 
 The `<PLUGIN/>` or `<WIDGET/>` element renders a widget from a dynamic [`<PACKAGE/>`](./Package). To learn more about building dynamic content refer to the [`FLUTTER_EVAL`](https://pub.dev/packages/flutter_eval) package on 
 `[Pub.dev]`(https://pub.dev).
