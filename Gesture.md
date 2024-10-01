@@ -1,6 +1,6 @@
-## Overview
+## **&lt;GESTURE/>** : [**ViewableWidget**](./ViewableWidget)
 
-The [`GESTURE`](./Gesture) widget creates a interactable wrapper around a widget, allowing a widget to listen for gestures and call an event when a specified gesture occurs
+The &lt;GESTURE/> widget creates a interactable wrapper around a widget, allowing a widget to listen for gestures and call an event when a specified gesture occurs
 
 #### Restrictions:
 - Consider widgets such as [`<BUTTON/>`] if simple tap and click interactions are needed. 
