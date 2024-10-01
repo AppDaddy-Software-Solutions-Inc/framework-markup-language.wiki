@@ -1,5 +1,5 @@
+## **&lt;MODAL/>** : [**&lt;BOX/>**](./Box)
 
-### Overview
 The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and closed. 
 
 ### Restrictions
