@@ -1,4 +1,4 @@
-## BUTTON : [BOX](./Box)
+## **&lt;BUTTON/>** : [&lt;BOX/>](./Box)
 
 The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to execute an event with a tap/click to perform one or more actions. **&lt;BUTTON/>** accepts any widgets as children to stylize the widget.
 
