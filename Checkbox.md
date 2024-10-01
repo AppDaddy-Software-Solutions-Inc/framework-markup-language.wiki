@@ -1,4 +1,4 @@
-## CHECKBOX : [FormField](./FormField)
+## **&lt;CHECKBOX/>** : [FormField](./FormField)
 
 The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [&lt;OPTION/>](./Option) widgets with one or more checkable boxes. The **&lt;CHECKBOX/>** returns its value(s) as a list.
 
