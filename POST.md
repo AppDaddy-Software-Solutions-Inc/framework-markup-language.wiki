@@ -1,5 +1,4 @@
-![logo](https://fml.dev/images/logo-125x125.png) 
-## Overview
+## **&lt;POST/>** : [**Http**](./Http)
 
 The [`POST`](./Post) datasource widget is used to create or update data via an API endpoint using the standard HTTP POST method. Like all HTTP methods, [`POST`](./Post) can also return bindable response data upon succeeding. Data can be posted and returned as JSON or XML(default).
 
