@@ -1,4 +1,4 @@
-## TIMER : [BaseWidget](./BaseWidget) 
+## **&lt;TIMER/>** : [**Widget**](./Widget)
 
 The **&lt;TIMER/>** widget is used to fire a set of events after an elapsed period of time.
 
