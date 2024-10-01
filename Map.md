@@ -1,9 +1,6 @@
 ## **&lt;MAP/>** : [**&lt;BOX/>**](./Box)
 
-The **&lt;MAP/>** widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can display [`MARKER`](./Marker)'s as well as one or more map [`LAYER`](./Layer)'s.
-
-#### Restrictions:
-- [`MAP`](./Map) will reload [`MARKER`](./Marker)'s when data droven markers change. 
+The **&lt;MAP/>** widget is used to display a map. It is based off of ['leaflet.js'](https://leafletjs.com/). 
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req |
@@ -57,7 +54,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/map-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [`MARKER`](./Marker)
-- [`LAYER`](./Layer)
+- [**&lt;MARKER/>**](./Marker)
+- [**&lt;LAYER/>**](./Layer)
 - [Datasources](./Datasources)
 
