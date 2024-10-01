@@ -20,20 +20,18 @@ Static &lt;TYPEAHEAD/>'s list all possible [&lt;OPTION/>](Typeahead-Option)'s as
 ###### (*fig. a*)
 A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
 ```xml
-<FML>
-  <GET id="MONTHS" url="https://pad.fml.dev/templates/examples/data/monthdata.xml"/>
-    <BOX center="true">    
-        <COL center="true">
-             <TEXT value="Simple Typeahead"/>        
-             <TYPEAHEAD id="monthselector" data="MONTHS">
-                <OPTION value="{data.month}" label="{data.month}">
-                  <TAG value="{data.num}"/>
-                  <TAG value="{data.month}" type="startswith"/>
-               </OPTION>                
-            </TYPEAHEAD>
-        </COL>
-    
-    </BOX>
+<FML title="TYPEAHEAD (example1)" linkable="true" layout="column">
+
+ <GET id="MONTHS" url="https://pad.fml.dev/templates/examples/data/monthdata.xml"/>
+ 
+ <TEXT value="Simple Typeahead"/>        
+ <TYPEAHEAD id="monthselector" data="MONTHS">
+	<OPTION value="{data.month}" label="{data.month}">
+	  <TAG value="{data.num}"/>
+	  <TAG value="{data.month}" type="startswith"/>
+   </OPTION>                
+  </TYPEAHEAD>
+  
 </FML>
 ```
 ###### (*img. a*)
