@@ -1,4 +1,4 @@
-## TEXT : [ViewableWidget](./ViewableWidget)
+## **&lt;TEXT/>** : [ViewableWidget](./ViewableWidget)
 
 The [`TEXT`](./text) element creates a text widget that displays stylized characters or emojis. Some widgets provide ways to add a label or title that automatically formats a string of text for you; the [`TEXT`](./Text) element is for adding a text string anywhere with a much higher degree of styling and formatting configured by its parameters. To mix differing styles within the same run of text, each [`TEXT`](./Text) widget can be concatenated together using [`SPAN`](./Span).
 
