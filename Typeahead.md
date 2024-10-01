@@ -18,13 +18,19 @@ The **&lt;TYPEAHEAD/>** widget creates a dropdown that can contain hardcoded [&l
 A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
 ```xml
 <FML>
-	<GET id="MONTHS" root="ROWS.ROW" url="https://pad.fml.dev/templates/examples/data/monthdata.xml"/>
-	<COL center="true">
-		<TEXT value="Typeahead"/>        
-		<TYPEAHEAD id="monthselector" data="MONTHS">
-			<OPTION value="{data.num}" label="{data.month}" tags="{data.num}, {data.month}"/>
-		</TYPEAHEAD>
-	</COL>
+  <GET id="MONTHS" url="https://pad.fml.dev/templates/examples/data/monthdata.xml"/>
+    <BOX center="true">    
+        <COL center="true">
+             <TEXT value="Simple Typeahead"/>        
+             <TYPEAHEAD id="monthselector" data="MONTHS">
+                <OPTION value="{data.month}" label="{data.month}">
+                  <TAG value="{data.num}"/>
+                  <TAG value="{data.month}"/>
+               </OPTION>                
+            </TYPEAHEAD>
+        </COL>
+    
+    </BOX>
 </FML>
 ```
 ###### (*img. a*)
