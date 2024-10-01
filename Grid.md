@@ -1,6 +1,6 @@
 ## **&lt;GRID/>** : [**&lt;BOX/>**](./Box)
 
-The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [**&lt;ITEM/>**](./GridItem)'s
+The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [**&lt;ITEM/>**](./GridItem)'s. Grid's can be statically defined by listing one or more item's or dynamically by defining a single **prototype** item and specifying a [**datasource**](./DataSources) on the **data** attribute.
 
 #### Restrictions: 
 - The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
