@@ -1,5 +1,4 @@
-![logo](https://fml.dev/images/logo-125x125.png) 
-## Overview
+## **&lt;PATCH/>** : [**Http**](./Http)
 
 The [`PATCH`](./Patch) datasource widget is used to update a piece of data via an API endpoint using the standard HTTP PATCH method, similar to [`PUT`](./Put) but more selective and thus using less bandwidth. Like all HTTP methods, [`PATCH`](./Patch) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
