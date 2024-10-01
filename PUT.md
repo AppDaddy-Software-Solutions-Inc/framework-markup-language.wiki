@@ -1,5 +1,4 @@
-![logo](https://fml.dev/images/logo-125x125.png) 
-## Overview
+## **&lt;PUT/>** : [**Http**](./Http)
 
 The [`PUT`](./Put) datasource widget is used to create or update data via an API endpoint using the standard HTTP PUT method. Like all HTTP methods, [`PUT`](./Put) can also return bindable response data upon succeeding. Response can be returned as JSON or XML(default).
 
