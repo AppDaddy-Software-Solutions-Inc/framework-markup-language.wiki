@@ -19,7 +19,8 @@ Static &lt;TYPEAHEAD/>'s list all possible [&lt;OPTION/>](Typeahead-Option)'s as
 ## Examples
 
 
-###### *Example #1 : A dynamic `TYPEAHEAD` populated by [**datasource**](./Datasources#Data)*
+###### *Example #1 : A dynamic `TYPEAHEAD` populated by [**datasource**](./Datasources#Data)* using [**this**](https://pad.fml.dev/templates/examples/data/monthdata.xml) data.
+
 ```xml
 <FML title="TYPEAHEAD (example1)" linkable="true" layout="column">
 
