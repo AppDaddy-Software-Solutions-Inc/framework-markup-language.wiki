@@ -1,4 +1,5 @@
-## POPOVER : [VisibleWidget](./VisibleWidget)
+## **&lt;POPOVER/>** : [**ViewableWidget**](./ViewableWidget)
+
 The [`POPOVER`](./Popover) widget allows a user to open and display a popover option by tapping an icon. The `POPOVER` items should be related to the icon. `POPOVER` takes two or more `ITEM` children placing them in a build-in button list. 
 
 #### Restrictions: 
