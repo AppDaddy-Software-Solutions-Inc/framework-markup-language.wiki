@@ -17,8 +17,9 @@ Static &lt;TYPEAHEAD/>'s list all possible [&lt;OPTION/>](Typeahead-Option)'s as
 | allowinput | bool |  false  | If an enterable query is able to be added as a value option upon pressing enter. | |
 
 ## Examples
-###### (*fig. a*)
-A dynamic `TYPEAHEAD` populated by **datasource** (./Datasources#Data)
+
+
+###### *Example #1 : A dynamic `TYPEAHEAD` populated by **datasource** (./Datasources#Data)*
 ```xml
 <FML title="TYPEAHEAD (example1)" linkable="true" layout="column">
 
