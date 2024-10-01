@@ -2,18 +2,8 @@
 
 The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [**&lt;ITEM/>**](./GridItem)'s. Grid's can be statically defined by listing one or more item's or dynamically by defining a single **prototype** item and specifying a [**datasource**](./DataSources) on the **data** attribute.
 
-#### Restrictions: 
-- The `height` or `width` attribute on `ITEM` is required for the cross-directional axis
+The `height` (for vertically scrolling grids) or `width` (for horizontally scrolling grids) is required on the `ITEM` and must be smaller than the minimum screen size
 
-- The `GRID` `ITEM`s must be smaller than the minimum screen size
-
-- The direction indicates its forced extent and the cross-axis is its fit extent, so a horizontal direction `GRID` will try and fit items vertically and then force another column of items when there is no more room.
-
-#### Parent: 
-Any
-
-#### Children:
-[`ITEM`](#Widget-(`ITEM`)-Attributes)
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
