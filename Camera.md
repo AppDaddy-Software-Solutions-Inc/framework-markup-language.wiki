@@ -1,4 +1,4 @@
-## CAMERA : [DataSource](./DataSource)
+## **&lt;CAMERA/>** : [**DataSource**](./DataSource)
 
 The [`CAMERA`](./Camera) is a [Datasource](./Datasources), as well as a interactable graphical widget. When a device has a camera this widget will give access to the hardware and any subsequent data from it (pictures/stream). The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
 
