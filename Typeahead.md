@@ -25,7 +25,7 @@ A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searc
              <TYPEAHEAD id="monthselector" data="MONTHS">
                 <OPTION value="{data.month}" label="{data.month}">
                   <TAG value="{data.num}"/>
-                  <TAG value="{data.month}"/>
+                  <TAG value="{data.month}" type="startswith"/>
                </OPTION>                
             </TYPEAHEAD>
         </COL>
