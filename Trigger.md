@@ -1,4 +1,4 @@
-## TRIGGER
+## **&lt;TRIGGER/>** : [**Widget**](./Widget)
 
 **&lt;TRIGGER/>** is called by an event and performs like a if(default), type == 'multi' / elseif, type == 'single'. Trigger takes children of &lt;CASE/>. 
 
