@@ -18,7 +18,7 @@ Static &lt;TYPEAHEAD/>'s list all possible [&lt;OPTION/>](Typeahead-Option)'s as
 
 ## Examples
 ###### (*fig. a*)
-A `TYPEAHEAD` populated by [`DATA`](./Datasources#Data) Datasource that is searchable
+A dynamic `TYPEAHEAD` populated by **datasource** (./Datasources#Data)
 ```xml
 <FML title="TYPEAHEAD (example1)" linkable="true" layout="column">
 
