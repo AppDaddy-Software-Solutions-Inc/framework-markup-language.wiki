@@ -1,7 +1,6 @@
+## **&lt;MAP/>** : [**&lt;BOX/>**](./Box)
 
-## Overview
-
-The [`MAP`](./Map) widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can display [`MARKER`](./Marker)'s as well as one or more map [`LAYER`](./Layer)'s.
+The **&lt;MAP/>** widget displays a Map window based off of ['leaflet.js'](https://leafletjs.com/). The [`MAP`](./Map) widget can display [`MARKER`](./Marker)'s as well as one or more map [`LAYER`](./Layer)'s.
 
 #### Restrictions:
 - [`MAP`](./Map) will reload [`MARKER`](./Marker)'s when data droven markers change. 
