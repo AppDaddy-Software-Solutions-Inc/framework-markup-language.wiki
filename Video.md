@@ -1,4 +1,4 @@
-## VIDEO : [ViewableWidget](./ViewableWidget)
+## **&lt;VIDEO/>** : [ViewableWidget](./ViewableWidget)
 
 The [`VIDEO`](./Vide) widget displays a video from a `url` with associated controls.
 
