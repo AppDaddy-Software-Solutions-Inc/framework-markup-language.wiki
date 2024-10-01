@@ -1,4 +1,5 @@
-## Overview  <!-- omit in toc -->
+## **&lt;GRID/>** : [**&lt;BOX/>**](./Box)
+
 The [`GRID`](./Grid) is an adaptive layout widget that lists many widgets in both directions regardless of screen size. It is a very consistent widget at the cost of some control over `ROW`/`COLUMN`.
 
 #### Restrictions: 
