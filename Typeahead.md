@@ -1,4 +1,4 @@
-## TYPEAHEAD : [FormField](./FormField)
+## **&lt;TYPEAHEAD/>** : [FormField](./FormField)
 
 The **&lt;TYPEAHEAD/>** widget creates a dropdown that can contain hardcoded [&lt;OPTION/>](./Option) values and can be queried as an input. 
 
