@@ -1,4 +1,4 @@
-## Overview
+## **&lt;PAGER/>** : [**&lt;BOX/>**](./Box)
 
 The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the user to flip between pages. At the bottom is a page indicator which also serves as a way to navigate, pages can be navigated by events as well.
 
