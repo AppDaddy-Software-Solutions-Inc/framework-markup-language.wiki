@@ -1,4 +1,4 @@
-## SCRIBBLE : [FormField](./FormField)
+## **&lt;SCRIBBLE/>** : [FormField](./FormField)
 
 The **&lt;SCRIBBLE/>** widget allows a user to draw within the widget and is a form field. **&lt;SCRIBBLE/>** drawings can be uploaded as UTF8 encoded PNG images.
 
