@@ -1,12 +1,6 @@
+## **&lt;MENU/>** : [**&lt;BOX/>**](./Box)
 
-
-### Overview
 The `MENU` widget displays a responsive full screen tiled menu. 
-
-### Restrictions
-- `MENU` may only have `ITEM` children.
-- Opening an internal template with the relative url will add it to the [Navigation](./Navigation) stack but a full url will open in your device browser. 
-
 
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 
