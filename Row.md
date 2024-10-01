@@ -1,4 +1,4 @@
-## ROW : [BOX](./BOX)
+## **&lt;ROW/>** : [**&lt;BOX/>**](./Box)
 
 The **&lt;ROW/>** widget lays out its children horizontally. When not given a width and/or height, the row will grow to its parents size in the horizontal, and shrink to its largest child in the vertical. 
 
