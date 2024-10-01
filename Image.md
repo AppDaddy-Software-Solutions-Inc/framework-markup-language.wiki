@@ -1,4 +1,4 @@
-## IMAGE : [ViewbleWidget](./ViewableWidget)
+## **&lt;IMAGE/>** : [ViewableWidget](./ViewableWidget)
 
 The [`IMAGE`](./Image) widget displays an image from a `url`.
 
