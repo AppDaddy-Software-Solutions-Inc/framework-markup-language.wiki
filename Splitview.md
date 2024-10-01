@@ -1,4 +1,4 @@
-## Overview
+## **&lt;SPLITVIEW/>** : [**&lt;BOX/>**](./Box)
 
 The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically into 2 views. The vertical divider can be moved along the horizontal axis to grow/shrink each view respectively which is particularity useful on large landscape displays. Its immediate children are `VIEW`s which can contain user customizable dashboards, especially combined with [`TREEVIEW`](./Treeview) and [`TABVIEW`](./Tabview) as shown [here](#splitview-containing-a-treeview-and-a-tabview).
 
