@@ -1,4 +1,4 @@
-## SSE : [DataSource](./DataSource)
+## **&lt;SSE/>** : [**DataSource**](./DataSource)
 
 The [`SSE`](./SSE) opens a connection between the application and an API that receives server side events notifications asynchronously.
 
