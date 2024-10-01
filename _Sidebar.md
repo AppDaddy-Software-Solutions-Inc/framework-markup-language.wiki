@@ -132,9 +132,9 @@
 - **[&lt;TWEEN/&gt;](./Tween-Animation)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Background Services
-- [Postmaster Service](./Postmaster)
-- [Janitor Service](./Janitor)
-- [Mirror Service](./Mirror)
+- [Postmaster](./Postmaster)
+- [Janitor](./Janitor)
+- [Mirror](./Mirror)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Getting Started
 - [Quick Start](./Quick-Start-Guide)
