@@ -1,8 +1,8 @@
 ## **&lt;TYPEAHEAD/>** : [FormField](./FormField)
 
-The **&lt;TYPEAHEAD/>** widget creates a dropdown that contains one or more [&lt;OPTION/>](./Option)'s.
+The &lt;TYPEAHEAD/> widget creates a dropdown that contains one or more [&lt;OPTION/>](./Option)'s.
 
-A **&lt;TYPEAHEAD/>** can be either static or dynamic. Static **&lt;TYPEAHEAD/>**'s list all possible [**&lt;OPTION/>**](Typeahead-Option)'s as children of the **&lt;TYPEAHEAD/>**. Dynamic **&lt;TYPEAHEAD/>**s are created by defining a single prototype [**&lt;OPTION/>**](Typeahead-Option) and using the **&lt;TYPEAHEAD/>**'s **data** attribute to tie it to a [**datasource**](./DataSources).
+A &lt;TYPEAHEAD/> can be either static or dynamic. Static **&lt;TYPEAHEAD/>**'s list all possible [**&lt;OPTION/>**](Typeahead-Option)'s as children of the **&lt;TYPEAHEAD/>**. Dynamic **&lt;TYPEAHEAD/>**s are created by defining a single prototype [**&lt;OPTION/>**](Typeahead-Option) and using the **&lt;TYPEAHEAD/>**'s **data** attribute to tie it to a [**datasource**](./DataSources).
 
 
 
