@@ -1,4 +1,4 @@
-## SOCKET : [DataSource](./DataSource)
+## **&lt;SOCKET/>** : [**DataSource**](./DataSource)
 
 The [`SOCKET`](./Socket) opens a websocket between the application and an API that can both send and receive calls continuously.
 
