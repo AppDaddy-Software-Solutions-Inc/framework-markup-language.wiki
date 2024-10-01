@@ -1,4 +1,4 @@
-## BEACON : [DataSource](./DataSource)
+## **&lt;BEACON/>** : [DataSource](./DataSource)
 
 The [`BEACON`](./BEACON) datasource widget is used to listen for IBeacon and AltBeacon signals.
 
