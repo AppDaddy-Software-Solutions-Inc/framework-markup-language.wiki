@@ -1,4 +1,4 @@
-## INCLUDE: [Widget](./Widget)
+## **&lt;INCLUDE/>** : [**Widget**](./Widget)
 
 The [`<INCLUDE/>`](./Include) widget takes an external xml file and inserts it into the [`FRAMEWORK`](./Framework) that houses the [`INCLUDE`](./Include). It is important to remember that the widgets within an [`INCLUDE`](./Include) file must be treated as if they were written within the template, and thus must follow the FML rules, such as unique `id`'s.
 
