@@ -78,9 +78,6 @@
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Source Widgets
 
-- **Data Sources**
-   - **[Overview](./Datasources)**
-
 - **Static Data Sources**
   - **[&lt;DATA/&gt;](./Data)**
   - **[&lt;LOCAL/&gt;](./Local)**
