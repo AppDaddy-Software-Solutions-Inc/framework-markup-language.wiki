@@ -1,4 +1,4 @@
-## GPS : [DataSource](./DataSource)
+## **&lt;GPS/>** : [**DataSource**](./DataSource)
 
 The [`GPS`](./GPS) Datasource returns the location services data on the device that can be bound to.
 
