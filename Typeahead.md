@@ -12,9 +12,8 @@ Static &lt;TYPEAHEAD/>'s list all possible [&lt;OPTION/>](Typeahead-Option)'s as
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| tags   | string   |      | A comma separated list of tags to use when searching |
 | data | string   |      | The Datasource that populates the `OPTION` | |
-| width    | int   |      | The width of the select. The default is the size of the largest `OPTION` child | |
+| width    | int   |      | The width of the &lt;TYPEAHEAD/>. The default is the size of the largest `OPTION` child | |
 | allowinput | bool |  false  | If an enterable query is able to be added as a value option upon pressing enter. | |
 
 ## Examples
