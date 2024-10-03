@@ -6,15 +6,14 @@ This datasource is used to connect with [`Zebra`](https://www.zebra.com/us/en/pr
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| id              | string     | null   | The id of the widget used for databinding. |
-| enabled         | bool | true | If the datasource is enabled. | |
-| autoexecute     | bool   | true      |  If the widget will fire when the template is first opened or on url change |
-| type            | string   | null   | `replace`, `lifo`, `fifo`, `append`, `prepend`. Defines the data aggregation strategy for data returned from initial and subsequent calls. `replace` (default) replaces all data after each subsequent call. `lifo` (last in first out), `fifo` (first in first out), `append` and `prepend` are all used in conjunction with the `maxrecords` attribute |
 
 ## Properties
-| Name            | Values | Default | Description |
+| Name            | Type | Default | Description |
 |-----------------|--------|---------|-------------|
-| connected       | true/false |  false       | Automatically set to true when the device is connected |
+| connected       | boolean |  false       | Automatically set to true when the device is connects to the zebra library. If not a zebra capable device, connected will always be false. |
+| scanning        | boolean |  false       | Automatically set to true when the device is scanning for tags |
+| tracking        | boolean |  false       | Automatically set to true when the device is tracking tags |
+| busy            | boolean |  false       | Automatically set to true when the device is tracking tags or scanning |
 
 ## Events
 | Name            | Description |
