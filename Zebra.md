@@ -18,8 +18,7 @@ This datasource is used to connect with [`Zebra`](https://www.zebra.com/us/en/pr
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onsuccess       | The event string executed upon a successful query.  |
-| onfail          | The event string executed upon a failed query.  |
+
 
 ## Methods
 | Name            | Description |
