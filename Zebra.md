@@ -6,6 +6,7 @@ This datasource is used to connect with [`Zebra`](https://www.zebra.com/us/en/pr
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
+| mode          | string ("barcode","rfid","mixed")| "mixed"  | In "mixed" mode, both rfid tags and barcodes are returned to the datasource when scanned or discovered. In "barcode" mode, only scanned barcodes are returned and "rfid" tags are ignored. Similarly, In "rdif" mode, only discovered rfid "tags" are returned to the datasource and scanned "barcodes"are ignored.  |
 
 ## Properties
 | Name            | Type | Default | Description |
