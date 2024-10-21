@@ -8,46 +8,52 @@ The properties are defined below. All properties are defined a XML elements and 
 ## Properties
 | Name            | Default | Description |
 |-----------------|--------|-------------|
-|REFRESH          | false | If the page template is should be reloaded on each and every visit. If set to <b>true</b>, every time the page is opened, FML attempts to replas the page from the server. When set to <b>false</b>, the page is only loaded on the users first visit to the page, unless it has not already been cached from a previous session. 
-
+|REFRESH          | false | If the page template is should be reloaded on each and every visit. When set to <b>true</b>, every time the page is opened, FML attempts to replas the page from the server. When set to <b>false</b>, the page is only loaded on the users first visit to the page, unless it has not already been cached from a previous session. 
+| SINGLE_PAGE_APPLICATION | false | If the user can navigate to individual pages without going through the home page. When set to <b>true</b>, FML will not allow navigation to a page other than the <b>HOME_PAGE</b> unless the page header is marked <b>linkable="true"</b>. When set to <b>false</b> (the dafault), FML will allow navigation to a sub-page other than the <b>HOME_PAGE</b> unless the page header is marked <b>linkable="false"</b>.
+|                 |       | 
+|NAME             |       | The app's name. This is used in various spots
+|COMPANY          |       | The name of the company
+|COMPANY          |       | The name of the company
 
 ## Example config.xml file
 
 ```
- <CONFIG>
+ <CONFIG>        
         <REFRESH value="true"/>
+        <SINGLE_PAGE_APPLICATION value="false"/>
 
-        <NAME value="TEST"/> 
-        <COMPANY value="Test Application"/>
+        <COMPANY value="AppDaddt Software"/>
+        <NAME value="FML"/> 
         <LOGO value="resources/images/small-logo.png"/>
 		
         <ICON value="resources/images/appdaddy-head-color.svg"/>
-		<ICON_LIGHT	value="resources/images/appdaddy-black.svg"/>
-		<ICON_DARK value="resources/images/appdaddy-white.svg"/>
+	<ICON_LIGHT	value="resources/images/appdaddy-black.svg"/>
+	<ICON_DARK value="resources/images/appdaddy-white.svg"/>
 
-		<!-- Splash Screen Settings -->
-               <SPLASH value="images/logo.svg"/>
-               <SPLASH_WIDTH value="25%"/>
-               <SPLASH_DURATION value="2"/>
-               <SPLASH_BACKGROUND value="#FDFCF6"/>
+	<!-- Splash Screen Settings -->
+        <SPLASH value="images/logo.svg"/>
+        <SPLASH_WIDTH value="25%"/>
+        <SPLASH_DURATION value="2"/>
+        <SPLASH_BACKGROUND value="#FDFCF6"/>
 		
-		<!-- Theme -->
-		<COLOR value="#47c4fb"/>
-		<!--LLoyds color #03694b-->
-		<BRIGHTNESS value="light"/> <!-- dark/light/system/platform --> 
-		<FONT value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
-		<TRANSITION value="platform"/>
+	<!-- Theme -->
+	<COLOR value="#47c4fb"/>
+	<BRIGHTNESS value="light"/> <!-- dark/light/system/platform --> 
+	<FONT value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
+	<TRANSITION value="platform"/>
 
-		<HOME_PAGE value="resources/main.xml"/>
-		<LOGIN_PAGE value="templates/login.xml"/>
+	<!-- Default Pages -->
+        <HOME_PAGE value="resources/main.xml"/>
+	<LOGIN_PAGE value="templates/login.xml"/>
 		
-		<MIRROR_API value="resources/list"/>
+	<!-- Mirror API end point -->
+	<MIRROR_API value="resources/list"/>
 		
-		<!-- Default true. On user "refresh" in browser, if set to false, the page currently shown will reload. If true or omitted the home page loads. --> 
-		<SHOW_HOME_PAGE_ON_REFRESH value="false"/>
+	<!-- Default true. On user "refresh" in browser, if set to false, the page currently shown will reload. If true or omitted the home page loads.> 
+        <SHOW_HOME_PAGE_ON_REFRESH value="false"/>
 		
-		<!-- Authentication -->
-		<FIREBASE_API_KEY value="AIzaSyCkWjzo9j6BQZfc1xYsRkpRsgKnovWo3II"/>
-		<FIREBASE_AUTH_DOMAIN value="immersive-learning-platform.firebaseapp.com"/>
+	<!-- Firebase Authentication -->
+	<FIREBASE_API_KEY value="AIzaSyCkWjzo9j6BQZfc1xYsRkpRsgKnovWo3II"/>
+	<FIREBASE_AUTH_DOMAIN value="immersive-learning-platform.firebaseapp.com"/>
     </CONFIG>
 ```
