@@ -70,6 +70,6 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [Box](./Box)
-- [Row](./Row)
-- [Stack](./Stack)
+- [&lt;BOX/>](./Box)
+- [&lt;ROW/>](./Row)
+- [&lt;STACK/>](./Stack)
