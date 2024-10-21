@@ -49,10 +49,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 ###### *Example #2 : simple elevated button*
 
 ```xml
-<BUTTON id="outlinedbtn" type="outlined" onclick="{outlinedbtn.type} == 'outlined' ? outlinedbtn.type.set('elevated') : outlinedbtn.type.set('outlined')" radius="36" color="green">
-    <ICON icon="keyboard_arrow_right" color="lightgreen" />
-        Outlined Button
-</BUTTON>
+<BUTTON id="elevatedbtn" type="elevated" label="*Elevated Button*" onclick="elevatedbtn.color.set('random'); txt.color.set('random');" radius="36" color="grey" />
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example2.xml)
