@@ -32,7 +32,7 @@ The properties are defined below. All properties are defined a XML elements and 
 |LOGIN_PAGE   |  | The page to launch when the user has not been authenticated and the page template header specifies <b>rights=""</b>. If not specified or the page template cannot be loaded, the <b>ERROR_PAGE</b> is displayed. The login page must provide an/all logic to authenticate the user and return a valid JWT <b>json web token</b> including a <b>rights<b> claim in the public section of the JWT.
 |ERROR_PAGE   |  | The page to launch when an error occurs. If not specified, the built in error template is displayed along with the error encountered.
 |                 |       | 
-|MIRROR   |   | The default api end point to return a list of assets including the asset url and last modified date. This is used for caching templates and images for offline use and/or to improve app performance. Tnis only applies on mobile and is only used when <b>REFRESH</b> is true.
+|MIRROR   |   | The default api end point, which when called by the FML client service, returns a complete list of all assets used by the application including templates and images. The listing must include both the assets url as well as its last modified date. The mirror service is used for caching templates and images for offline use and/or to improve app performance. This only applies on mobile and is only used when <b>REFRESH</b> is true.
 
 ## Example config.xml file
 
