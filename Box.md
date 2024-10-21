@@ -128,6 +128,6 @@ BOX content can be dynamically created using a prototype. BOX's (rows, columns, 
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [Row](./Row)
-- [Column](./Column)
-- [Stack](./Stack)
+- [&lt;ROW/>](./Row)
+- [&lt;COLUMN/>](./Column)
+- [&lt;STACK/>](./Stack)
