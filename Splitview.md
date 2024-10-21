@@ -175,5 +175,5 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 ## Other Widgets You May Find Useful:
 - [&lt;TREEVIEW/>](./Treeview)
 - [&lt;TABVIEW/>](./Tabview)
-- [Datasources](./Datasources)
+- [Data Sources](./Datasources)
 
