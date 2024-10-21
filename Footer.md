@@ -38,6 +38,6 @@ If your footer is used on multiple pages, you may want to consider using an [**&
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [BREADCRUMB](./Breadcrumb)
-- [HEADER](./Header)
+- [&lt;BREADCRUMB/>](./Breadcrumb)
+- [&lt;HEADER/>](./Header)
 
