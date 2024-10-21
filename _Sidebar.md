@@ -143,7 +143,7 @@
 - [Layout Basics](./Layout-Basics)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Setup & Services
-- [Config.xl](./Config)
+- [Config.xml](./Config)
 - [Page Navigation](./Navigation)
 - [Authentication](./Authentication)
 - [Server Configuration](./Backend-server-configuration)
