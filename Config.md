@@ -67,7 +67,7 @@ The properties are defined below. All properties are defined a XML elements and 
         <SHOW_HOME_PAGE_ON_REFRESH value="false"/>
 		
 	<!-- Firebase Authentication -->
-	<FIREBASE_API_KEY value="AIzaSyCkWjzo9j6BQZfc1xYsRkpRsgKnovWo3II"/>
+	<FIREBASE_API_KEY value="your firebase api key here"/>
 	<FIREBASE_AUTH_DOMAIN value="immersive-learning-platform.firebaseapp.com"/>
     </CONFIG>
 ```
