@@ -8,14 +8,11 @@ The [`SPLITVIEW`](./Splitview) widget divides the horizontal space vertically in
 - `VIEWS` in `SPLITVIEW` will always be resizable based on ratio of one to the other. 
 - If using a `TABVIEW` in one of the views, `open()` events, regardless of the scope they are called in, will open a new tab rather than a new page framework.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | direction       | string (vertical, horizontal)  | horizontal  | The spliview orientation (top/bottom or left/right) | |
-| width           | double  | null   | The initial left pane size when direction is "horizontal". Overrides ratio. Can be a percentage (ex. 25%) | |
-| height          | double  | null   | The initial top pane size when direction is "vertical". Overrides ratio. Can be a percentage (ex. 25%) | |
 | ratio           | double (0.0 - 1.0)  | 0.5    | The initial percentage size of top/left pane relative to the bottom/right pane| |
-| visible         | bool    | true | If the widget is visible.| |
 
 ## Examples
 
