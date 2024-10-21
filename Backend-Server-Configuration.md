@@ -34,47 +34,8 @@ One exception, FML Applications can be ran without a backend (and fully offline)
     *If you intend to develop on localhost you will need to configure the web service response headers **allow origin** to avoid CORS errors* 
 
 ### config.xml
-|name|type|description|
-|:-|-:|:-|
-|`APP_ICON` | (string, url) |  This is the store icon used for multi page applications |
-|`APPLICATION_NAME` | (string) |  This is the store application name displayed for multi page applications |
-|`BRIGHTNESS` | (string, light/dark) |  Theme default brightness |
-|`COLOR_SCHEME` | (string) |  Theme default color scheme |
-|`FONT` | (string, google font) |  Theme default font |
-|`HOME_PAGE` | (string, url) | The first page of your application, placed on the bottom of the navigation stack even when a template is directly linked |
-|`LOGIN_PAGE` | (string, url) | If the page rights are specified and the user has not logged on, this page is displayed |
-|`UNAUTHORIZED_PAGE` | (string, url) |  If the page rights exceed the user rights this page is displayed |
-|`MIRROR_API` | (string, url) |  The url of the server side mirror. This is used to download and cache assets and templates for offline use. Please refer to  |
-|`REFRESH` | (bool default false) |  If true, ever template requested is downloaded from the FML server. If false or omitted, the template is pulled from the FML server on the initial reuest and cached locally. Subsequent requests for the same template are taken from the cache. |
-|`FIREBASE_API_KEY` | (string) |  used for Social Media Login via the Logon() event |
-|`FIREBASE_AUTH_DOMAIN` | (string) |  Used for Social mdeia Login  via the Logon() event |
-|`FML_VERSION` | (string, semantic v.) | *WIP* Use to denote the FML engine version to be used to render the widget |
 
-
-
-Example config for `fml.dev`
-```xml
-<FML>
-    <CONFIG>
-        <APPLICATION_NAME   value="Flutter Markup Language" />
-        <COMPANY_NAME       value="AppDaddy" />
-        <COMPANY_LOGO       value="resources/images/logo.png" />
-        <APP_ICON	    value="resources/images/icon.png" />
-		
-        <!-- Theme -->
-        <COLOR_SCHEME       value="lightblue" />
-        <BRIGHTNESS         value="light" /> <!-- dark/light/system/platform -->
-        <FONT               value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
-    
-            <!-- Page Defaults -->
-        <DEFAULT_PAGE       value="templates/home.xml" />
-        <HOME_PAGE          value="templates/home.xml" />
-        <LOGIN_PAGE         value="templates/login.xml"/>
-        
-        <REFRESH            value="true"/>
-    </CONFIG>
-</FML>
-```
+Please refer to the (config.xml[./Config) page.
 
 ### Documentation you may find useful
 [Authentication](./Authentication)
