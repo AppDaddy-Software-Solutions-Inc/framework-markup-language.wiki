@@ -1,4 +1,4 @@
-The &lt;POSITIONED/>, &lt;POS/> or &lt;POSITION/> widget is used to orient its children within its parent [&lt;STACK/>](./Stack).  
+The &lt;POSITIONED/>, &lt;POS/> or &lt;POSITION/> widget is used to orient its children within the parent [&lt;STACK/>](./Stack).  
 
 #### Restrictions:
 - Can only occur as a direct child of [`<STACK/>`](./Stack). Ignored otherwise.
