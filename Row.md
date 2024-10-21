@@ -139,8 +139,8 @@ For in-depth alignment details see, [Layout Basics](./Layout-Basics)
 
 ## Other Widgets You May Find Useful:
 - [Layout Basics](./Layout-Basics)
-- [Box](./Box)
-- [Column](./Column)
-- [Stack](./Stack)
+- [&lt;BOX/>](./Box)
+- [&lt;COLUMN/>](./Column)
+- [&lt;STACK/>](./Stack)
 
 
