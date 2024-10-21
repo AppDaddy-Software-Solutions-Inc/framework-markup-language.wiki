@@ -1,59 +1,84 @@
-## Overview
-THIS WIDGET IS IN DEVELOPMENT
+## **&lt;IFRAME/>** : [ViewableWidget](./ViewableWidget)
 
-The [`IFRAME`](./Iframe) widget renders an inline frame within the widget across all devices.
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*img. a*)](#img-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-[`IFRAME`](./Iframe) allows for rendering of an inline frame within an application from a specified source.
-
-#### Ideals:
-- [`IFRAME`](./Iframe) is used to display inline frames that are needed to be brought within an FML application and bind to its data.
+The [`IFRAME`](./Iframe) widget is used to render web content.
 
 #### Restrictions:
-- [`IFRAME`](./Iframe) should ensure that a connection can be established to the url provided, ideally the file will be located within the application.
-- The iFrame source should follow all [`guidelines`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) regarding iFrames.
-
-
+- If an `IMAGE`'s `fit` is set to height or width it will override the opposing value when trying to set its size.
+-`IMAGE` will size to its actual size by default, it will not expand to its parent but it will shrink to fit rather than overflow.
+- The `IMAGE` once loaded will remain in memory until the application reloads.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id              | string | null   | The id of the container used for databinding. It is inherited from the base ['WIDGET']|
-| visible         | bool   | true   | The visibility of the widget.|
-| url | url | '' | The source of the iFrame.|
+| url | string  | null  | The url the image will be retrieved from. |
+| opacity | int | null | The opacity of the image. |
+| fit | string  | 'cover'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
+| interactive | bool | false | Allows for pinch/pan gestures on mobile and drag/scroll on web & desktop |
 
 ## Examples
 
-An XML example of a [`IFRAME`](./Iframe) displaying a banking portal within the application and returning data.
- 
-###### (*fig. a*)
+#### Image with text 
 ```xml
 <FML>
-     <TEXT value="requestid {frame1.requestid}" />
-     <TEXT value="institution {frame1.institution}" />
-     <TEXT value="step {frame1.step}" />       
-     <BOX id="frame1container" width="90%" height="85%" visible="true" color="#f5f7fc">
-            <IFRAME id="frame1" url="flinks.html" width="100%" height="100%"/>					
-     </BOX>
+    <BOX layout="stack" width="256" height="256">
+        <IMAGE url="resources/images/doge.png" width="256" height="256" />
+        <POS bottom="10" left="110">
+            <TEXT value="**woof**" />
+        </POS>
+    </BOX>
 </FML>
 ```
-###### (*img. a*)
-![HTML Example](https://fml.dev/images/docs/HTML-figa.png)
 
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
+
+![Image w/ Text](https://fml.dev/images/docs/image.png)
+
+#### Image Fit
+Graphic result of different `fit` attribute values 
+![Image Fit](https://fml.dev/images/docs/image-fit.png)
+
+#### Image Rotation
+```xml
+<FML title="IMAGE (example2)" linkable="true">
+
+    <SCROLLER>
+        <BOX center="true">
+            <BOX height="300" width="300" radius="30">
+                <VAR id="angle" value="=round({angleslider}, 2)" />
+                <STACK height="300" width="300">
+                    <IMAGE url="https://pad.fml.dev/images/gauge.png?v=1234" />
+                    <POSITION bottom="80" left="100">
+                        <BOX height="40" width="100" color="#000000" />
+                    </POSITION>
+                    <POSITION bottom="0">
+                        <BOX height="80" width="300" color="#AF1D1D1D,#000000" start="top" end="bottom"/>
+                    </POSITION>
+                    <IMAGE url="https://pad.fml.dev/images/needle.png" rotation="{angle}"/>
+                    <POSITION bottom="0">
+                        <SLIDER id="angleslider" color="orange" minimum="-120" maximum="120" divisions="60" range="false" value="0" width="300" />
+                    </POSITION>
+                    <POSITION bottom="58" left="90">
+                        <TEXT value="{angle} degrees" color="white" size="24" bold="true" />
+                    </POSITION>
+                    <POSITION bottom="40" left="40">
+                        <TEXT value="Slide to rotate the needle image" color="white" shadowcolor="black" elevation="3" size="16" />
+                    </POSITION>
+                </STACK>
+            </BOX>
+        </BOX>
+    </SCROLLER>
+
+
+</FML>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example2.xml&amp;title=Image&nbsp;Example2)
+
+![Image Rotation](https://fml.dev/images/docs/image-rotate.gif)
 
 ## Other Widgets You May Find Useful:
-- [HTML](./HTML)
-- [Datasources](./Datasources)
+- [`BOX`](./Box)
+- [`LINK`](./Link)
+- [`STACK`](./Stack)
+- [`TEXT`](./Text)
 
