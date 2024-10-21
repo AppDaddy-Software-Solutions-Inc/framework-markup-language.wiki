@@ -31,6 +31,8 @@ The properties are defined below. All properties are defined a XML elements and 
 |START_PAGE   |  main.xml | The default start page. If not specified, <b>main.xml</b> is used unless the user specifies the start page in the app's url when a new app is added (mobile and desktop) or in the url when navigating in the browser.
 |LOGIN_PAGE   |  | The page to launch when the user has not been authenticated and the page template header specifies <b>rights=""</b>. If not specified or the page template cannot be loaded, the <b>ERROR_PAGE</b> is displayed. The login page must provide an/all logic to authenticate the user and return a valid JWT <b>json web token</b> including a <b>rights<b> claim in the public section of the JWT.
 |ERROR_PAGE   |  | The page to launch when an error occurs. If not specified, the built in error template is displayed along with the error encountered.
+|                 |       | 
+|MIRROR   |   | The default api end point to return a list of assets including the asset url and last modified date. This is used for caching templates and images for offline use and/or to improve app performance. Tnis only applies on mobile and is only used when <b>REFRESH</b> is true.
 
 ## Example config.xml file
 
@@ -63,10 +65,7 @@ The properties are defined below. All properties are defined a XML elements and 
 		
 	<!-- Mirror API end point -->
 	<MIRROR value="resources/list"/>
-		
-	<!-- Default true. On user "refresh" in browser, if set to false, the page currently shown will reload. If true or omitted the home page loads.> 
-        <SHOW_HOME_PAGE_ON_REFRESH value="false"/>
-		
+			
 	<!-- Firebase Authentication -->
 	<FIREBASE_API_KEY value="your firebase api key here"/>
 	<FIREBASE_AUTH_DOMAIN value="immersive-learning-platform.firebaseapp.com"/>
