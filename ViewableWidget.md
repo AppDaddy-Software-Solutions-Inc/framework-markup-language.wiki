@@ -52,6 +52,6 @@ This is an inherited class and cannot be created directly in markup.
 
 ### Other Links You May Find Useful:
 - [Layout Basics](./Layout-Basics)
+- [DataSource](./DataSource)
 - [Events](./Event)
 - [Evaluations](./Eval)
-- [Data Sources](./Datasource)
