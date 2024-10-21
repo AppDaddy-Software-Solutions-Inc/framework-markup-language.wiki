@@ -117,7 +117,4 @@ This is an example of a live chat style template, where a user can send and rece
 ```
 
 ### Other Widgets You May Find Useful
-- [Datasources](./Datasources)
-- [`CALC`](./Calc)
-- [`PIVOT`](./Pivot)
-- [`SORT`](./Sort)
+- [DataSource](./DataSource)
