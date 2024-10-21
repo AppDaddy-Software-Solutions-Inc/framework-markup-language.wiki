@@ -35,7 +35,7 @@ One exception, FML Applications can be ran without a backend (and fully offline)
 
 ### config.xml
 
-Please refer to the (config.xml[./Config) page.
+Please refer to the (config.xml)[./Config) page.
 
 ### Documentation you may find useful
 [Authentication](./Authentication)
