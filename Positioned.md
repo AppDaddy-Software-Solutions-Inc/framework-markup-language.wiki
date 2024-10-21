@@ -13,7 +13,7 @@ The &lt;POSITIONED/>, &lt;POS/> or &lt;POSITION/> widget is used to orient its c
 | xoffset         | int    | null    | The amount of offset on the x axis from the center of the `STACK` |
 | yoffset         | int    | null    | The amount of offset on the y axis from the center of the `STACK` |
 | depth           | int    | null    | Override the render order of the widget in the stack. |
-| draggable       | bool   | false   | When specified, the child can be repositioned withion the stack. To access the coordinates and size, refer to bindables `viewx`, `viewy`, `viewwidth` and `viewheight` |
+| draggable       | bool   | false   | When specified, the child can be repositioned by dragging the content. To access the coordinates and size, refer to bindables `viewx`, `viewy`, `viewwidth` and `viewheight` |
 
 > a `depth="2"` will render before a `depth="3"` regardless of the order in the template effectively layering the widget with `depth="3"` overtop.
 
