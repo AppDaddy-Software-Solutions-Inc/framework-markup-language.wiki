@@ -43,11 +43,11 @@ The **&lt;VARIABLE/>** or **&lt;VAR/>** widget is used to hold constant, bound o
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/variable-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [`CONSTANT`](./Constant)
-- [`BLOB`](./Blob)
-- [`INTEGER`](./Integer)
-- [`DOUBLE`](./Double)
-- [`BOOLEAN`](./Boolean)
 - [`Databinding`](./Databinding-Basics)
 - [`Events`](./Event)
+- [&lt;CONST/>](./Constant)
+- [&lt;BLOB/>](./Blob)
+- [&lt;INTEGER/>](./Integer)
+- [&lt;DOUBLE/>](./Double)
+- [&lt;BOOLEAN/>](./Boolean)
 
