@@ -68,8 +68,8 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example3.xml)
 
 ### Other Links You May Find Useful:
-- [Event](./Event)
-- [Eval](./Eval)
+- [Events](./Event)
+- [Evaluations](./Eval)
 - [&lt;BOX/>](./Box)
 - [&lt;TEXT/>](./Text)
 - [&lt;LINK/>](./Link)
