@@ -30,6 +30,6 @@ The &lt;BREADCRUMB/> widget returns a clickable navigation breadcrumb trail that
 ![Breadcrumb Example](https://fml.dev/images/docs/breadcrumb.png)
 
 ## Other Widgets You May Find Useful:
-- [`HEADER`](./Header)
-- [`FOOTER`](./Footer)
+- [&lt;HEADER/>](./Header)
+- [&lt;FOOTER/>](./Footer)
 
