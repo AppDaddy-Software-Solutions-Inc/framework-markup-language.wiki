@@ -39,7 +39,6 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 ## Examples
 
 ###### *Example #1 : simple elevated button*
-
 ![Elevated Button](https://fml.dev/images/docs/buttonelevated.png)
 ```xml
 <BUTTON id="elevatedbtn" type="elevated" onclick="elevatedbtn.color.set('random');" radius="36" color="random">
@@ -47,9 +46,9 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
     Elevated Button
 </BUTTON> 
 ```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example3.xml)
 
-###### *Example #2 : simple outlined button*
-
+###### *Example #1 : simple text button*
 ![Outlined Button](https://fml.dev/images/docs/buttonoutlined.png)
 ```xml
 <BUTTON id="outlinedbtn" type="outlined" onclick="{outlinedbtn.type} == 'outlined' ? outlinedbtn.type.set('elevated') : outlinedbtn.type.set('outlined')" radius="36" color="green">
@@ -57,8 +56,18 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
         Outlined Button
 </BUTTON>
 ```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example1.xml)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example3.xml)
+
+###### *Example #3 : simple outlined button*
+![Outlined Button](https://fml.dev/images/docs/buttonoutlined.png)
+```xml
+<BUTTON id="outlinedbtn" type="outlined" onclick="{outlinedbtn.type} == 'outlined' ? outlinedbtn.type.set('elevated') : outlinedbtn.type.set('outlined')" radius="36" color="green">
+    <ICON icon="keyboard_arrow_right" color="lightgreen" />
+        Outlined Button
+</BUTTON>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example2.xml)
 
 ### Other Links You May Find Useful:
 - [Event](./Event)
