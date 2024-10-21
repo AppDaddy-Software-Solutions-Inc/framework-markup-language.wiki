@@ -20,7 +20,7 @@ The properties are defined below. All properties are defined a XML elements and 
 |FONT             | ICON  | Font is the default theme font.
 |                 |       | 
 |SPLASH           |       | The url of the default splash image. This is displayed when the application is lauched (desktop and mobile) or on initial navigation to the web page. If not specified, no splash screen od displayed.
-|SPLASH_BACKGROUND |   | The color of the splash background. If not specified the default THEME default surface color is used.
+|SPLASH_BACKGROUND |   | The [color](./Colors) of the splash background. If not specified the default THEME default surface color is used.
 |SPLASH_WIDTH      |   | The width of the spalsh image. If not supplied, the SPLASH image is displayed full size.
 |SPLASH_DURATION   |  2 | The minium number of seconds to display the splash screen. When set to "0", or when <b>SPLASH</b> has not been set, no splash screen od displayed.  
 |                 |       | 
