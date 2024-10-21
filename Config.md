@@ -15,8 +15,8 @@ The properties are defined below. All properties are defined a XML elements and 
 |ICON_LIGHT       | ICON  | The url of the icon to use when the application theme is set to <b>light</b> (default).
 |ICON_DARK        | ICON  | The url of the icon to use when the application theme is set to <b>dark</b>.
 |                 |       | 
-|BRIGHTNESS       | light | Brightness set the defualt theme brightness and can be set to either <b>light</b> or <b>dark</b>. This value can also be changed using <b>THEME.set("brightness",value)</b>.
-|COLOR            |       | Color is the default theme color. This value can also be changed using <b>THEME.set("color",value)</b> where value is a valid [color](./Color) setting.
+|BRIGHTNESS       | light | Brightness set the defualt theme brightness and can be set to either <b>light</b> or <b>dark</b>. This value can also be changed by calling <b>theme("brightness",value)</b>.
+|COLOR            |       | Color is the default theme color. This value can also be changed calling by <b>theme("color",value)</b>. where value is a valid [color](./Color) setting.
 |FONT             | ICON  | Font is the default theme font.
 |                 |       | 
 |SPLASH           |       | The url of the default splash image. This is displayed when the application is lauched (desktop and mobile) or on initial navigation to the web page. If not specified, no splash screen od displayed.
