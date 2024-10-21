@@ -1,8 +1,6 @@
-## TESTDATA
+## &lt;TESTDATA/> : [Datasource](./Datasource)
 
-## Overview  <!-- omit in toc -->
-
-The [`<TESTDATA/>`](./TESTDATA) datasource is used exclusively for prototyping and testing purposes. 
+The &lt;TESTDATA/> datasource is used exclusively for prototyping and testing purposes. 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
