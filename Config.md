@@ -1,6 +1,6 @@
 ## CONFIG.xml
 
-When the user connects an app to the FML store (mobile and desktop), or navigates to a web site in their browser, the FML looks for the file <b>config.xml</b> in order to configure the application. <b>Config.xml</b> contains information on which page to load first, which page to use for login purposes, how pages refresh as well as default theme information.
+When the user connects an app to the FML store (mobile and desktop), or navigates to a web site in their browser, the FML engine first looks for the file <b>config.xml</b> in order to configure the application. <b>Config.xml</b> contains information on which page to load first, which page to use for login purposes, how pages refresh as well as default theme information.
 
 The properties are defined below. All properties are defined a XML elements and are defined in <b>uppercase</b>.
 
