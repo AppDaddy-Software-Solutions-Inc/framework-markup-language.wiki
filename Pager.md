@@ -94,6 +94,7 @@ The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the u
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/pager-example1.xml)
 
 ## Other Widgets You May Find Useful:
+- [&lt;PAGE/>](./Page)
 - [&lt;FORM/>](./Form)
 - [Events](./Event)
 
