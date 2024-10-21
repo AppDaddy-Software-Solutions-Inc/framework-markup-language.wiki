@@ -119,7 +119,4 @@ An example outlining a bindable uri field called '99' in the NFC data.
 
 
 ### Other Widgets You May Find Useful
-- [Datasources](./Datasources)
-- [`CALC`](./Calc)
-- [`PIVOT`](./Pivot)
-- [`SORT`](./Sort)
+- [Data Sources](./Datasources)
