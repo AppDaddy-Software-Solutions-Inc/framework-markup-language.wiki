@@ -20,7 +20,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The `open()` url can also be used to pass [datasources](./Datasource) and data forward to templates that are within the application using url parameters added using a question mark. [Datasources](./Datasource) can be passed using `data=_id,_id,_id`, with comma seperated strings being each sources id from the current template that is preforming the `open()` event. Other parameters can be assigned and renamed using `_name=value`. These can be chained together using `& or &amp;` for a near unlimited passing of data. For more in depth information on passing data values, you can visit [databinding](./databinding).
 
-** It is reccomended that all passed in binding names and id's start with an _.
+** It is recommended that all passed in binding names and id's start with an _.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The modal parameter on open accepts a boolean value, and dictates if the relative url will be opened and added to the stack, or displayed as a `MODAL` overlay. In the case of the MODAL widget, id.open() without any parameters will cause the modal to open. In the case where it is desired to open an existing template as a MODAL, the url can pass width= and height= as parameters to the open command.
 
