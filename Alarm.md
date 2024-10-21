@@ -36,6 +36,8 @@ n/a
 </FML>
 ```
 
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/typeahead-example2.xml)
+
 ## Other Widgets You May Find Useful:
 - [Form](./Form)
 - [Eval](./Eval)
