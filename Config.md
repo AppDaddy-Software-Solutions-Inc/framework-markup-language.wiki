@@ -8,17 +8,24 @@ The properties are defined below. All properties are defined a XML elements and 
 ## Properties
 | Name            | Default | Description |
 |-----------------|--------|-------------|
-|NAME             |       | The app's name. This is used in various spots
 |COMPANY          |       | The name of the company
+|NAME             |       | The app's name. This is used in various spots within FML.
 |                 |       | 
 |ICON             |       | The url of the default icon. This is used in the mobile FML store when a new application is added.
 |ICON_LIGHT       | ICON  | The url of the icon to use when the application theme is set to <b>light</b> (default).
 |ICON_DARK        | ICON  | The url of the icon to use when the application theme is set to <b>dark</b>.
 |                 |       | 
+|SPLASH           |       | The url of the default splash image. This is displayed when the application is lauched (desktop and mobile) or on initial navigation to the web page. If not specified, no splash screen od displayed.
+|SPLASH_BACKGROUND |   | The color of the splash background. If not specified the default THEME default surface color is used.
+|SPLASH_WIDTH      |   | The width of the spalsh image. If not supplied, the SPLASH image is displayed full size.
+|SPLASH_DURATION   |  2 | The minium number of seconds to display the splash screen. When set to "0", or when <b>SPLASH</b> has not been set, no splash screen od displayed.  
+|                 |       | 
 |REFRESH          | false | If the page template is should be reloaded on each and every visit. When set to <b>true</b>, every time the page is opened, FML attempts to replas the page from the server. When set to <b>false</b>, the page is only loaded on the users first visit to the page, unless it has not already been cached from a previous session. 
 | SINGLE_PAGE_APPLICATION | false | If the user can navigate to individual pages without going through the home page. When set to <b>true</b>, FML will not allow navigation to a page other than the <b>HOME_PAGE</b> unless the page header is marked <b>linkable="true"</b>. When set to <b>false</b> (the dafault), FML will allow navigation to a sub-page other than the <b>HOME_PAGE</b> unless the page header is marked <b>linkable="false"</b>.
 |                 |       | 
-
+|START_PAGE   |  main.xml | The default start page. If not specified, <b>main.xml</b> is used unless the user specifies the start page in the app's url when a new app is added (mobile and desktop) or in the url when navigating in the browser.
+|LOGIN_PAGE   |  | The page to launch when the user has not been authenticated and the page template header specifies <b>rights=""</b>. If not specified or the page template cannot be loaded, the <b>ERROR_PAGE</b> is displayed. The login page must provide an/all logic to authenticate the user and return a valid JWT <b>json web token</b> including a <b>rights<b> claim in the public section of the JWT.
+|ERROR_PAGE   |  | The page to launch when an error occurs. If not specified, the built in error template is displayed along with the error encountered.
 
 ## Example config.xml file
 
