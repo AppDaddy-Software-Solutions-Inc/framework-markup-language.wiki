@@ -18,6 +18,7 @@ The properties are defined below. All properties are defined a XML elements and 
 |BRIGHTNESS       | light | Brightness set the defualt theme brightness and can be set to either <b>light</b> or <b>dark</b>. This value can also be changed by calling <b>theme("brightness",value)</b>.
 |COLOR            |       | The default theme [color](./Colors). This value can also be changed calling by <b>theme("color",value)</b>.
 |FONT             | ICON  | Font is the default theme font.
+|TRANSITION             | platform  | The default page transition when navigating between pages.  Note, for mobile apps on IOS, using anytghing other than <b>platform</b> may defeat back swipe when naigating back a page. Valid values are <b>  platform, none, fade, slide, slideright, slideleft, zoom, and rotate</b>. 
 |                 |       | 
 |SPLASH           |       | The url of the default splash image. This is displayed when the application is lauched (desktop and mobile) or on initial navigation to the web page. If not specified, no splash screen od displayed.
 |SPLASH_BACKGROUND |   | The [color](./Colors) of the splash background. If not specified the default THEME default surface color is used.
