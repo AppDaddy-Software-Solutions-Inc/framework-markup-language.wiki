@@ -38,16 +38,15 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 ## Examples
 
-###### *Example #1 : simple elevated button*
+###### *Example #1 : simple text button*
 
-![Elevated Button](https://fml.dev/images/docs/buttonelevated.png)
 ```xml
   <BUTTON label="Text Button" onclick="toast('Clicked!', 1)" radius="36" color="orange" />
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example3.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example1.xml)
 
-###### *Example #1 : simple text button*
+###### *Example #2 : simple elevated button*
 
 ```xml
 <BUTTON id="outlinedbtn" type="outlined" onclick="{outlinedbtn.type} == 'outlined' ? outlinedbtn.type.set('elevated') : outlinedbtn.type.set('outlined')" radius="36" color="green">
@@ -56,7 +55,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 </BUTTON>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example2.xml)
 
 ###### *Example #3 : simple outlined button*
 
@@ -69,7 +68,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 </BUTTON>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example3.xml)
 
 ### Other Links You May Find Useful:
 - [Event](./Event)
