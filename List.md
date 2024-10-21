@@ -140,4 +140,4 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 
 ### Other Widgets You May Find Useful
 - [`<ITEM/>`](./ListItem)  
-- [DATASOURCE](./Datasources)
+- [Datasources](./Datasources)
