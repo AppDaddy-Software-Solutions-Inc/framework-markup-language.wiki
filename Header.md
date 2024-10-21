@@ -66,10 +66,6 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 ![Example](https://fml.dev/images/docs/header.gif)
 
 ## Other Widgets You May Find Useful:
-- [BREADCRUMB](./Breadcrumb)
-- [FOOTER](./Footer)
-- [IMAGE](./Image)
-- [IMAGE](./Image)
-- [STACK](./Stack)
-- [TEXT](./Text)
+- [&lt;BREADCRUMB/>](./Breadcrumb)
+- [&lt;FOOTER/>](./Footer)
 
