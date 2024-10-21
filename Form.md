@@ -16,7 +16,7 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 | mandatory | bool  | false  | If this form will pop an alert if not filled.| |
 | geocode | bool  | false  | Submits a users gps location on each field with the form if enabled.| |
 | showexception | bool  | true  | If the system alert will pop on an exception.| |
-| warnonexit | bool  | true  | If the form is dirty, a a warning dialog is automatically displayed prompting the user to continue or cancel.| |
+| warnonexit | bool  | true  | If the form is dirty, a warning dialog is automatically displayed prompting the user to continue or cancel.| |
 
 
 ## Properties
