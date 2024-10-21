@@ -1,6 +1,4 @@
-## Positioned
-
-Positions widgets a distance from the edge(s) of a `STACK` or offset from the center, can also be used to dictate a `depth` depth to manually describe the order of layers within the parent `STACK`.  
+The <POSITIONED/> widgets a distance from the edge(s) of a `STACK` or offset from the center, can also be used to dictate a `depth` depth to manually describe the order of layers within the parent `STACK`.  
 
 #### Restrictions:
 - Can only occur as a direct child of [`<STACK/>`](./Stack). Ignored otherwise.
