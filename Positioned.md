@@ -3,7 +3,7 @@
 The &lt;POSITIONED/>, &lt;POSITION/> or &lt;POS/> widget is used to orient its children within the parent [&lt;STACK/>](./Stack).  Multiple widgets can be positioned within a stack and overlap according to the phsyical order specified with the parent or by using the <b>depth="n"</b> attribute.
 
 #### Restrictions:
-- Can only occur as a direct child of [`<STACK/>`](./Stack). Ignored otherwise.
+- Must be a direct child of the parent [`<STACK/>`](./Stack). 
 
 ### Attributes
 | Name            | Type   | Default | Description | Req      |
