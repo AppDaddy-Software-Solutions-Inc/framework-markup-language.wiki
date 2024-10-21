@@ -33,6 +33,7 @@
 - **[&lt;TABLE/&gt;](./Table)**
 - **[&lt;TABVIEW/&gt;](./Tabview)**
 - **[&lt;TREEVIEW/&gt;](./Treeview)**
+- **[&lt;WEBVIEW/&gt;](./WebView)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Display Widgets
 - **[&lt;ICON/&gt;](./Icon)**
