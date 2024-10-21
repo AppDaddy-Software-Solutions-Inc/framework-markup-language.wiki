@@ -24,5 +24,6 @@ The list `<ITEM/>` widget is used to define each item in the grid or a prototype
 
 ### Other Documentation You May Find Useful
 - [&lt;GRID/>](./Grid)
+- [&lt;LIST/>](./List)
 
 
