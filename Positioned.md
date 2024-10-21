@@ -1,6 +1,6 @@
 ## &lt;POSITIONED/> : [ViewableWidget](https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/ViewableWidget)
 
-The &lt;POSITIONED/>, &lt;POS/> or &lt;POSITION/> widget is used to orient its children within the parent [&lt;STACK/>](./Stack).  
+The &lt;POSITIONED/>, &lt;POSITION/> or &lt;POS/> widget is used to orient its children within the parent [&lt;STACK/>](./Stack).  
 
 #### Restrictions:
 - Can only occur as a direct child of [`<STACK/>`](./Stack). Ignored otherwise.
