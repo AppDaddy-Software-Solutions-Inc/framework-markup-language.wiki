@@ -23,6 +23,6 @@ The list `<ITEM/>` widget is used to define each item in the grid or a prototype
 | ondelete | A list of `;` seperated action(s) to execute afater the item is removed from the list using the LIST's `delete()` method | 
 
 ### Other Documentation You May Find Useful
-- [`<GRID/>` - Grid](./Grid)
+- [&lt;GRID/>](./Grid)
 
 
