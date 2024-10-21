@@ -139,6 +139,6 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/list-example3.xml)
 
 ### Other Widgets You May Find Useful
-- [`<ITEM/>`](./ListItem)  
+- [&lt;ITEM/>](./ListItem)  
 - [&lt;GRID/>](./Grid)
 - [Datasources](./Datasources)
