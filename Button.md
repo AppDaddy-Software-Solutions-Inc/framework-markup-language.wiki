@@ -22,19 +22,23 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 
 #### Button Types
+
 ###### Text 
+
 [Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
 **&lt;TEXT/>** child or directly insert text as a child. 
 
 ###### Elevated
+
 [Elevated](#elevated-button) buttons are indicative of a 3d button to give a strong indication they are interactable. Tip: You can style an elevated button into a traditional 'FAB' using radius.
 
 ###### Outlined
+
 [Outlined](#outlined-button) buttons are transparent in the center letting the background through with a thin border. They are good for highlighting an action subtly with a short straightforward text child. 
 
 ## Examples
 
-###### (*Elevated Button*)
+###### *Example #1 : simple elevated button*
 
 ![Elevated Button](https://fml.dev/images/docs/buttonelevated.png)
 ```xml
@@ -44,9 +48,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 </BUTTON> 
 ```
 
----
-
-###### (*Outlined Button*)
+###### *Example #2 : simple outlined button*
 
 ![Outlined Button](https://fml.dev/images/docs/buttonoutlined.png)
 ```xml
@@ -55,8 +57,6 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
         Outlined Button
 </BUTTON>
 ```
-
----
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example3.xml)
 
