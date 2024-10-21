@@ -8,23 +8,24 @@ The properties are defined below. All properties are defined a XML elements and 
 ## Properties
 | Name            | Default | Description |
 |-----------------|--------|-------------|
+|NAME             |       | The app's name. This is used in various spots
+|COMPANY          |       | The name of the company
+|                 |       | 
+|ICON             |       | The url of the default icon. This is used in the mobile FML store when a new application is added.
+|ICON_LIGHT       | ICON  | The url of the icon to use when the application theme is set to <b>light</b> (default).
+|ICON_DARK        | ICON  | The url of the icon to use when the application theme is set to <b>dark</b>.
+|                 |       | 
 |REFRESH          | false | If the page template is should be reloaded on each and every visit. When set to <b>true</b>, every time the page is opened, FML attempts to replas the page from the server. When set to <b>false</b>, the page is only loaded on the users first visit to the page, unless it has not already been cached from a previous session. 
 | SINGLE_PAGE_APPLICATION | false | If the user can navigate to individual pages without going through the home page. When set to <b>true</b>, FML will not allow navigation to a page other than the <b>HOME_PAGE</b> unless the page header is marked <b>linkable="true"</b>. When set to <b>false</b> (the dafault), FML will allow navigation to a sub-page other than the <b>HOME_PAGE</b> unless the page header is marked <b>linkable="false"</b>.
 |                 |       | 
-|NAME             |       | The app's name. This is used in various spots
-|COMPANY          |       | The name of the company
-|COMPANY          |       | The name of the company
+
 
 ## Example config.xml file
 
 ```
  <CONFIG>        
-        <REFRESH value="true"/>
-        <SINGLE_PAGE_APPLICATION value="false"/>
-
         <COMPANY value="AppDaddt Software"/>
         <NAME value="FML"/> 
-        <LOGO value="resources/images/small-logo.png"/>
 		
         <ICON value="resources/images/appdaddy-head-color.svg"/>
 	<ICON_LIGHT	value="resources/images/appdaddy-black.svg"/>
@@ -42,9 +43,11 @@ The properties are defined below. All properties are defined a XML elements and 
 	<FONT value="Roboto"/> <!-- Case Sensitive https://fonts.google.com/ Fonts -->
 	<TRANSITION value="platform"/>
 
-	<!-- Default Pages -->
+	<!-- Template Pages and Page Behavior -->
         <HOME_PAGE value="resources/main.xml"/>
 	<LOGIN_PAGE value="templates/login.xml"/>
+        <REFRESH value="true"/>
+        <SINGLE_PAGE_APPLICATION value="false"/>
 		
 	<!-- Mirror API end point -->
 	<MIRROR_API value="resources/list"/>
