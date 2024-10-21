@@ -61,7 +61,7 @@ The properties are defined below. All properties are defined a XML elements and 
         <SINGLE_PAGE_APPLICATION value="false"/>
 		
 	<!-- Mirror API end point -->
-	<MIRROR_API value="resources/list"/>
+	<MIRROR value="resources/list"/>
 		
 	<!-- Default true. On user "refresh" in browser, if set to false, the page currently shown will reload. If true or omitted the home page loads.> 
         <SHOW_HOME_PAGE_ON_REFRESH value="false"/>
