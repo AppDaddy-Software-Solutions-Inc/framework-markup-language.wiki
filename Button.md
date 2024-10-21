@@ -63,6 +63,6 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 ### Other Links You May Find Useful:
 - [Event](./Event)
 - [Eval](./Eval)
-- [Box](./Box)
-- [Text](./Text)
-- [Link](./Link)
+- [&lt;BOX/>](./Box)
+- [&lt;TEXT/>](./Text)
+- [&lt;LINK/>](./Link)
