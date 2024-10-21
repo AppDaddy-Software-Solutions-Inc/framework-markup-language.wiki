@@ -5,7 +5,7 @@ The &lt;GESTURE/> widget creates a interactable wrapper around a widget, allowin
 #### Restrictions:
 - Consider widgets such as [`<BUTTON/>`] if simple tap and click interactions are needed. 
 
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | enabled | bool  | 'true'  | Whether or not you can interact with the gesture. |
