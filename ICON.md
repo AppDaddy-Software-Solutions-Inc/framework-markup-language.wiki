@@ -1,6 +1,6 @@
 ## **&lt;ICON/>** : [ViewableWidget](./ViewableWidget)
 
-The &lt;ICON/> widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html). A list of icons can be found [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icons-example2.xml)
+The &lt;ICON/> widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html). A list of icons can be found [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml)
 
 
 #### Restrictions:
