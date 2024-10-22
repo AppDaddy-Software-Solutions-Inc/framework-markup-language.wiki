@@ -14,7 +14,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | mask  | string |  | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
 | keyboardinput | string | next | *mobile* keyboard input action (next, done, go, search, send) | |
 | keyboardtype | string | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
-| clear | bool | false | If true, the clear button is visible. | |
+| clear | bool | false | If true, the clear button is enabled and when clicked clears the input field. | |
 | debounce | int | 1000 | Duration in milliseconds where a pause in typing longer that this value, automatically commits the string. When set to 0, the typed value is committed only after the field loses focus  | |
 |  <h3>Size</h3> 
 | length | int |  | The max length in characters allowed. | |
