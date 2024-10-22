@@ -11,7 +11,7 @@ By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, an
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string ("row","column","stack")| "column"  | Default layout inside the box |
+| layout          | string | "column"  | Default layout inside the box, Valid entries are <b>"row","column", or "stack"</b> |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, a **&lt;BOX/>** expands both horizontally and vertically to fill the available space. If either of the available vertical or horizontal space is infinite, typically when wrapped in a [**&lt;SCROLLER/>**](./Scroller), the **&lt;BOX/>** will shrink rather than expand in that axis. |
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
