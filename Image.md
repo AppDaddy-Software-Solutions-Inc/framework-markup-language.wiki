@@ -13,7 +13,7 @@ The [`IMAGE`](./Image) widget displays an image from a `url`.
 |-----------------|--------|---------|-------------|:--------:|
 | url | string  | null  | The url the image will be retrieved from. |
 | opacity | int | null | The opacity of the image. |
-| fit | string  | 'cover'   | The fit of the image. 'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none'|
+| fit | string  | cover   | The fit of the image. <b>'cover', 'height', 'width', 'fill', 'contain', 'scale', 'none' </b>|
 | interactive | bool | false | Allows for pinch/pan gestures on mobile and drag/scroll on web & desktop |
 
 ## Examples
