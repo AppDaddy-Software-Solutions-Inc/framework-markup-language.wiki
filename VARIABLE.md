@@ -16,8 +16,7 @@ The &lt;VARIABLE/> or &lt;VAR/> widget is used to hold constant, bound or calcul
 
 ## Examples
 
-###### (*fig. a*)
-`VAR` used to hold a selection state and a calculated value 
+###### Example #1 : Using a variable to hold a selection state and a calculated value 
 ```xml
 <FML title="VAR (example1)" linkable="true">
 
@@ -39,7 +38,6 @@ The &lt;VARIABLE/> or &lt;VAR/> widget is used to hold constant, bound or calcul
 </FML>
 
 ```
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/variable-example1.xml)
 
 ## Other Widgets You May Find Useful:
