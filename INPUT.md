@@ -5,29 +5,17 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 #### Restrictions:
 
 ## Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| onchange | event |  | The string of events executed on value change. | |
-| onfocus  | event |  | The string of events executed when the input receives focus. | |
-| onblur   | event |  | The string of events executed when the input loses focus. | |
-| debounce | int | 1000 | Duration in milliseconds where a pause in typing longer that this value, automatically commits the string. When set to 0, the typed value is committed only after the field loses focus  | |
-
-## Entry Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| allow | string | All | regex characters to allow | |
-| deny | string | None | regex characters to block | |
-| type | string | null | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int', 'expire'. | |
-| mask | string | null | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| allow | string |  | regex expression which defines allowable input characters | |
+| deny | string |  | regex expression which defines restricted input characters | |
+| type | string |  | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int', 'expire'. | |
+| mask | string |  | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
 | keyboardinput | string | next | *mobile* keyboard input action (next, done, go, search, send) | |
 | keyboardtype | string | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
 | clear | bool | false | If the clear button is shown. | |
-| length | int | null | The max length in characters allowed. | |
-
-
-## Style Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
+| length | int |  | The max length in characters allowed. | |
+| debounce | int | 1000 | Duration in milliseconds where a pause in typing longer that this value, automatically commits the string. When set to 0, the typed value is committed only after the field loses focus  | |
 | width | int | 200/width of parent | width of the input field | |
 | size | int | 16 | Input font size | |
 | bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
@@ -41,6 +29,24 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | halign | string | start | alignment of input  (start/end/center) | |
 | padding | int | 2 | The padding around the characters in the field. | |
+
+
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onchange | The string of events executed on value change. | |
+| onfocus  | The string of events executed when the input receives focus. | |
+| onblur   | The string of events executed when the input loses focus. | |
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|                 |             |
 
 ## Examples
 
