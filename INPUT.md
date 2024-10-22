@@ -53,8 +53,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 
 ## Examples
 
-###### (*fig. a*)
-3 inputs using the various attributes and showing the error state. 
+###### Example #1 - 3 inputs using the various attributes and showing the error state. 
 ```xml
 <FML>
     <BOX center="true">
@@ -65,7 +64,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 </FML>
 ``` 
 
-###### (*img. a*)
+###### Example #2 
 ![INPUT Example](https://fml.dev/images/docs/INPUT-figa.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/input-example1.xml)
