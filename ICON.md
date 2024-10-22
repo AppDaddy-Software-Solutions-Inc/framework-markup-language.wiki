@@ -3,10 +3,6 @@
 The &lt;ICON/> widget creates an icon from the [`flutter icons library`](https://api.flutter.dev/flutter/material/Icons-class.html). 
 A complete list of FML icons and their names can be found [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml).
 
-
-#### Restrictions:
-- The **&lt;ICON/>** can only be monochrome and is limited to the built in library. Consider [&lt;IMAGE/>](./Image) for more detailed graphics.
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
