@@ -2,7 +2,7 @@
 
 The &lt;SCROLLER/> or &lt;SCROLL/> widget creates a directional scrollable area for its children.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout | string   | column | Direction to be scrollable + children laid out, can be `column`, `col` or `row`.  | . |
