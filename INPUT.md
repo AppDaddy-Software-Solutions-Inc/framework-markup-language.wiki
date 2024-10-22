@@ -26,7 +26,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | borderwidth | 1 | Theme | The border width | |
 | radius | int | 2 | The radius of the border. | |
 |  |  |  |  | |
-| hint | string |  | The hint text to display when the inpout is empty | |
+| hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
 | icon | string | n/a | Icon to prefix the input with | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
