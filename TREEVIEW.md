@@ -1,6 +1,6 @@
 ## **&lt;TREEVIEW/>** : [**&lt;BOX/>**](./Box)
 
-The [`TREE`](./Tree) widget creates a nestable list of clickable `NODE` links. 
+The &lt;TREEVIEW/> widget creates a nestable list of clickable `NODE` links. 
 
 #### Restrictions:
 - `TREEVIEW` may only contain `NODE`s as direct children.
