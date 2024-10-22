@@ -1,8 +1,8 @@
 ## **&lt;BOX/>** : [**ViewableWidget**](./ViewableWidget)
 
-The &lt;BOX/> widget is the base class for several other widgets or can be used on its own. By default, **&lt;BOX/>** has no styling. **&lt;BOX/>** and widgets that derive from **&lt;BOX/>**, can be decorated with a borders, elevations, colors, color gradients, ans well as visual transforms like rotation, opacity and flip. 
+The &lt;BOX/> widget is the base class for several other widgets or can be used on its own. By default, &lt;BOX/> has no styling. &lt;BOX/> and widgets that derive from &lt;BOX/>, can be decorated with a borders, elevations, colors, color gradients, ans well as visual transforms like rotation, opacity and flip. 
 
-By default, **&lt;BOX/>** lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal directions to fill its parent. 
+By default, &lt;BOX/> lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal directions to fill its parent. 
 
 #### Restrictions:
 - An unbounded child widget like [`<ROW/>`](./Row) or [`<COLUMN/>`](./Column) will force the box to grow in the unbounded direction, even if expand is set to false.
