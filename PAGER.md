@@ -1,6 +1,6 @@
 ## **&lt;PAGER/>** : [**&lt;BOX/>**](./Box)
 
-The [`PAGER`](./Pager) widget with `PAGE`s creates a paged layout allowing the user to flip between pages. At the bottom is a page indicator which also serves as a way to navigate, pages can be navigated by events as well.
+The &lt;PAGER/> widget creates a paged layout allowing the user to flip between pages. At the bottom is a page indicator which also serves as a way to navigate, pages can be navigated by events as well.
 
 #### Restrictions:
 - Pager allows the user to go back and forward, if you need a solution that does not allow the user to go back consider programmatically hiding sections or using multiple templates and manipulating the [`NAVIGATION`](./Navigation) stack
