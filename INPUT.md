@@ -34,7 +34,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | halign | string | start | alignment of input  (start/end/center) | |
 | padding | int | 2 | The padding around the characters in the field. | |
 | textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
-| case | string | mixed | Valid values are "upper", "lower", "mixed" | |
+| case | string | mixed | Valid values are <b>"upper", "lower", "mixed"</b>| |
 
 ## Properties
 | Name            | Values | Default | Description |
