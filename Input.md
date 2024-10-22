@@ -61,7 +61,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/input-example1.xml)
 
 ### Other Pages You May Find Useful:
-- [`ALARM`](./Alarm)
-- [`FORM`](./Form)
-- [`SELECT`](./Select)
-- [`TYPEAHEAD`](./Typeahead)
+- [&lt;ALARM/>](./Alarm)
+- [&lt;FORM/>](./Form)
+- [&lt;SELECT/>](./Select)
+- [&lt;TYPEAHEAD/>](./Typeahead)
