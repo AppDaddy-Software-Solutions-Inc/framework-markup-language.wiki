@@ -1,1 +1,1 @@
-[Framework Markup Language](https://fml.dev) is a community driven product created by [AppDaddy Software Solutions Inc](https://appdaddy.co) and is licensed under a [fair source license agreement](https://fml.dev/license.pdf).
+[Framework Markup Language](https://fml.dev) is an open source programming language created by [AppDaddy Software Solutions Inc](https://appdaddy.co) and is licensed under a [fair source license agreement](https://fml.dev/license.pdf).
