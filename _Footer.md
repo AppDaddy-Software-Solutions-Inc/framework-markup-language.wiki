@@ -1,1 +1,1 @@
-*Framework Markup Langauge* is a community driven product of [AppDaddy Software Solutions Inc](https://appdaddy.co) and is licensed under the following fair source [license](https://fml.dev/license.pdf) agreement.
+*Framework Markup Langauge* is a community driven product created by [AppDaddy Software Solutions Inc](https://appdaddy.co) and is licensed under the following fair source [license](https://fml.dev/license.pdf) agreement.
