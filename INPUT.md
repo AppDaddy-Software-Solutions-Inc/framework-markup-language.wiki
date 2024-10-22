@@ -21,6 +21,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | width | int | 200 | width of the input field. Expands to fill its parent unless the parent had an infinite width in which case the input is limited to 200 pixels. | |
 | size | int | 16 | Input font size | |
 | lines | int | 1 | Number of lines the input can run  | |
+| dense | bool | false | Set true for a more compact version of the input for small areas | |
 | <h3>Borders</h3> 
 | border | string | null | "outline", "none", null | |
 | bordercolor | string | Theme | The border color. Can be a single value or set of 4 comma serarated values for each inpout state "enabled, disabled, focus, error" | |
@@ -30,7 +31,6 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
 | icon | string | n/a | Icon to prefix the input with | |
-| dense | bool | false | Set true for a more compact version of the input for small areas | |
 | halign | string | start | alignment of input  (start/end/center) | |
 | padding | int | 2 | The padding around the characters in the field. | |
 | textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
