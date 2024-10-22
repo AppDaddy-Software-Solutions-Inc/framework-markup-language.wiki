@@ -20,7 +20,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | width | int | 200 | width of the input field. Expands to fill its parent unless the parent had an infinite width in which case the input is limited to 200 pixels. | |
 | size | int | 16 | Input font size | |
 | lines | int | 1 | Number of lines the input can run  | |
-| <b>Border</b> 
+| ##Borders 
 | border | string | null | "outline", "none", null | |
 | bordercolor | string | Theme | The border color. Can be a single value or set of 4 comma serarated values for each inpout state "enabled, disabled, focus, error" | |
 | borderwidth | 1 | Theme | The border width | |
