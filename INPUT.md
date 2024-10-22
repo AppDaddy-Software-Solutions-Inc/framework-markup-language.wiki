@@ -15,7 +15,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | keyboardtype | string | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
 | clear | bool | false | If the default inout clear button is displayed. | |
 | debounce | int | 1000 | Duration in milliseconds where a pause in typing longer that this value, automatically commits the string. When set to 0, the typed value is committed only after the field loses focus  | |
-|  |  |  |  | |
+|  <h3>Size</h3> 
 | length | int |  | The max length in characters allowed. | |
 | width | int | 200 | width of the input field. Expands to fill its parent unless the parent had an infinite width in which case the input is limited to 200 pixels. | |
 | size | int | 16 | Input font size | |
