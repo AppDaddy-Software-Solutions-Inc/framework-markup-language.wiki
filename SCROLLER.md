@@ -1,6 +1,6 @@
 ## **&lt;SCROLLER/>** : [**&lt;BOX/>**](./Box)
 
-The [`SCROLL`](./Scroller) widget creates a directional scrollable area for its children.
+The &lt;SCROLLER/> or &lt;SCROLL/> widget creates a directional scrollable area for its children.
 
 #### Restrictions:
 - Avoid nesting too many scrollers or the UX will be frustrating.
