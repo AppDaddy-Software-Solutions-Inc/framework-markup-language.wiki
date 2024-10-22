@@ -2,8 +2,7 @@
 
 The `MENU` widget displays a responsive full screen tiled menu. 
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
-
+## Attributes
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
 | title           | string |     |
