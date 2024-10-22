@@ -21,8 +21,8 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | lines | int | 1 | Number of lines the input can run  | |
 |  |  |  |  | |
 | border | string | null | "outline", "none", null | |
-| bordercolor | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
-| borderwidth | List | Theme | The bordercolor, ="enabled, disabled, focus, error" | |
+| bordercolor | string | Theme | The border color. Can be a single value or set of 4 comma serarated values for each inpout state "enabled, disabled, focus, error" | |
+| borderwidth | 1 | Theme | The border width | |
 | radius | int | 2 | The radius of the border. | |
 |  |  |  |  | |
 | hint | string |  | The hint text to display when the inpout is empty | |
