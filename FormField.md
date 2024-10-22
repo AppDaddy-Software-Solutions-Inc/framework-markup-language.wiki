@@ -8,7 +8,6 @@ The base class from which all widgets that can be used to collect data inside or
 | value | string | |  The initial or edited value of the field. |
 | default | string |  |   The value if `value` is null or missing.  |
 | visible  | bool   | true    | Widget is visible or hidden. <br>**Note:** Hidden fields are not posted unless **post=true**  |
-| hint     | string |         |   The hint text displayed within the widget when the value is blank.  ||
 | editable | bool   | true |   If the field is editable. Allows for highlighting of text and focus of the field.  ||
 | enabled  | bool   | true |   If the field is editable and has styling to denote disabled, as well as blocks focus. ||
 | meta`-<name>` | string |  |   Where `-<name>` is optional. A bindable property is created for each unique meta tag. The tag is addressable using its name `<id>.<name>`. If no `-<name>` extension is specified, the name defaults to `meta`. So for example, if meta="123" is used, a bindable property `<id>.meta` is created with a value=123. If multiple tags are specified, such as `<... meta-tag1="hello" meta-tag2="world" />`, bindable properties are created for each. In this example, `<id>.tag1` and `<id>.tag2`. `<id>` is the id of the encapsulating form field. When saving a [&lt;FORM/&gt;](./Form), each meta tag is serialized as as an attribute of the element. In this example, the attributes `tag1="hello"` and `tag2="world"` are appended to the serialized field. Meta tag names are ignored if the name collides with another attributes name ||
