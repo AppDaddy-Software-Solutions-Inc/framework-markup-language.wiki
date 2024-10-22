@@ -1,6 +1,5 @@
 ## **&lt;TABLE/>** : [**&lt;BOX/>**](./Box)
 
-## Overview  <!-- omit in toc -->
 The [`<TABLE/>`](./Table) is used to display data in a tabular format. Tables, like [`<LIST/>`](./List), are the best way to display large amounts related data in a separated and comparable way.
 
 ## Attributes
