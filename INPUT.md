@@ -7,8 +7,9 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| onchange | event | null | The string of events executed on value change. | |
-| onfocuslost | event | null | The string of events executed when focus is lost. | |
+| onchange | event |  | The string of events executed on value change. | |
+| onfocus  | event |  | The string of events executed when the input receives focus. | |
+| onblur   | event |  | The string of events executed when the input loses focus. | |
 
 ## Entry Attributes
 | Name    | Type    | Default | Description | Req |
