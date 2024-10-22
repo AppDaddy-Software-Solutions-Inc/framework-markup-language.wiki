@@ -1,6 +1,6 @@
 ## **&lt;WEBVIEW/>** : [ViewableWidget](./ViewableWidget)
 
-The &lt;WEBVIEW/> or &lt;IFRAME/> widget is used to display web content.
+The &lt;WEBVIEW/> or &lt;IFRAME/> (legacy) widget is used to display web content.
 
 
 ## Attributes
