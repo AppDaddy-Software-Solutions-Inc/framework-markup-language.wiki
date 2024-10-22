@@ -5,8 +5,7 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 ### Restrictions
 - Ensure the `MODAL` is a direct child of the template.
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
-
+## Attributes
 | Name   | Type    | Default | Req |
 |--------|---------|---------|:---:|
 | title  | string  |   n/a   |     |
