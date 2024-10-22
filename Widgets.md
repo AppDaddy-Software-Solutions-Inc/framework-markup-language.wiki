@@ -78,8 +78,4 @@ A [BOX](./Box)  widget with multiple attributes.
 
 A databound [`TEXT`](./Text) widget that returns a color based on the users input.
 
-## Other Widgets You May Find Useful:
-- [BOX](./Box)
-- [GET](./GET) 
-- [TEMPLATE](./Template)
 
