@@ -13,7 +13,7 @@ When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>*
 | collapsed | bool | false| If set to true creates a collapsed list | |
 | selectable | bool | false| If set to true,  [**&lt;ITEM/>**](./ListItem)'s in the list can be **"selected"** and referenced using the "selected" property of the list. | |
 | reverse | bool | false| if the list scrolls and builds from bottom up | |
-| direction | string ("vertical", "horizontal") | "vertical" | The orientation of the list's items | |
+| direction | string | vertical | The orientation of the list's items, either "vertical" or "horizontal" | |
 
 ## Properties
 | Name            | Values | Default | Description |
