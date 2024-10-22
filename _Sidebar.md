@@ -4,7 +4,7 @@
 - [Widgets](./Widgets)
 - [Data Binding](./DataBinding)
 - [Scope](./Scope)
-- [Data Sources](./DataSources)
+- [DataSource](./DataSource)
 - [Events](./Event)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
