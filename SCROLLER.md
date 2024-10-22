@@ -2,9 +2,6 @@
 
 The &lt;SCROLLER/> or &lt;SCROLL/> widget creates a directional scrollable area for its children.
 
-#### Restrictions:
-- Avoid nesting too many scrollers or the UX will be frustrating.
-
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
