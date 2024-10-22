@@ -1,6 +1,6 @@
 ## **&lt;BOX/>** : [**ViewableWidget**](./ViewableWidget)
 
-The &lt;BOX/> widget is the base class for several other widgets or can be used on its own. By default, &lt;BOX/> has no styling. &lt;BOX/> and widgets that derive from &lt;BOX/>, can be decorated with a borders, elevations, colors, color gradients, ans well as visual transforms like rotation, opacity and flip. 
+In addition to being the base class for several other widgets, like &lt;ROW/> and &lt;COLUMN/>, the &lt;BOX/> widget can be used independentaly to lay out it children. 
 
 By default, &lt;BOX/> lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal directions to fill its parent. 
 
