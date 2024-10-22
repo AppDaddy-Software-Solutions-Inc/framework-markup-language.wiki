@@ -2,7 +2,7 @@
 
 The **&lt;MAP/>** widget is used to display a map. It is based off of ['leaflet.js'](https://leafletjs.com/). 
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes :: [VisibleWidget](./VisibleWidget)
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:--------:|
 | zoom            | int    | 16      | The initial zoom level of the map view: 1 - 20.       |
