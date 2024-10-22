@@ -13,8 +13,7 @@ The **&lt;ICON/>** widget creates an icon from the [`flutter icons library`](htt
 
 ## Examples
 
-###### (*fig. a*)
-An **&lt;ICON/>** inside of a [&lt;BUTTON/>](./Button). 
+###### *Example #1 : An icon inside of a [&lt;BUTTON/>](./Button). 
 ```xml
 <FML title="ICON (example1)" linkable="true" center="true">
   <BUTTON onclick="toast('Saved')">
@@ -22,13 +21,9 @@ An **&lt;ICON/>** inside of a [&lt;BUTTON/>](./Button).
   </BUTTON>
 </FML>
 ```  
-
-###### (*img. a*)
 ![Icon Example](https://fml.dev/images/docs/ICON-figa.png)
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example1.xml)
-
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icons-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [`BUTTON`](./Button)
