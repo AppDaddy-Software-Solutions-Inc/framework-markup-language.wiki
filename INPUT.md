@@ -7,6 +7,7 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
+| <h3>Behavior</h3> 
 | type  | string |  | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int' | | 
 | allow | string |  | A regex expression which defines allowable input characters | |
 | deny  | string |  | A regex expression which defines restricted input characters | |
