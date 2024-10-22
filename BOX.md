@@ -4,9 +4,7 @@ In addition to being the base class for several other widgets, like &lt;ROW/> an
 
 By default, &lt;BOX/> lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal axis to fill its parent. 
 
-#### Restrictions:
-- An unbounded child widget like [`<ROW/>`](./Row) or [`<COLUMN/>`](./Column) will force the box to grow in the unbounded direction, even if expand is set to false.
-- If the box widget is not given a size constraint in either direction (width or height) it will grow to fill its parent, or if **expand** is set to **"false"** the widget will shrink to fit it largest childs size in both axis.
+If the box widget is not given a size constraint in either direction (width or height) it will grow to fill its parent (if the parent is bounded), or if **expand** is set to **"false"** the widget will shrink to fit it largest childs size in both axis.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
