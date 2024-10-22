@@ -4,7 +4,7 @@ In addition to being the base class for several other widgets, like &lt;ROW/> an
 
 By default, &lt;BOX/> lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal axis to fill its parent. 
 
-If the box widget is not given a size constraint in either direction (width or height) it will grow to fill its parent (if the parent is bounded), or if **expand** is set to **"false"** the widget will shrink to fit it largest childs size in both axis.
+By default, the &lt;BOX/> widget expands in both the vertical and horizontal directions to fill its parent container. If **expand** is set to **"false"** the widget will shrink to fit it largest child.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
