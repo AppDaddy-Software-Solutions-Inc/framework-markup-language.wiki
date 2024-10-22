@@ -7,9 +7,10 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| type | string |  | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int', | allow | string |  | regex expression which defines allowable input characters | |
-| deny | string |  | regex expression which defines restricted input characters | |
-| mask | string |  | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
+| type  | string |  | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int' | | 
+| allow | string |  | A regex expression which defines allowable input characters | |
+| deny  | string |  | A regex expression which defines restricted input characters | |
+| mask  | string |  | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
 | keyboardinput | string | next | *mobile* keyboard input action (next, done, go, search, send) | |
 | keyboardtype | string | text | *mobile* keyboard display type (text/url/name/number/numeric/datetime/emailaddress/phone/streetaddress/multiline) | |
 | clear | bool | false | If the default inout clear button is displayed. | |
