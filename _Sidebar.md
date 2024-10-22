@@ -77,7 +77,7 @@
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) DataSource
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) DataSources
 
 - **Static Data Sources**
   - **[&lt;DATA/&gt;](./Data)**
