@@ -27,13 +27,14 @@ The [`INPUT`](./Input) widget creates an editable text field to take in, edit, u
 | bordercolor | string | Theme | The border color. Can be a single value or set of 4 comma serarated values for each inpout state "enabled, disabled, focus, error" | |
 | borderwidth | 1 | Theme | The border width | |
 | radius | int | 2 | The radius of the border. | |
-| <h3>Decoration</h3> 
+| <h3>Display</h3> 
 | hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
 | icon | string | n/a | Icon to prefix the input with | |
 | halign | string | start | alignment of input  (start/end/center) | |
 | padding | int | 2 | The padding around the characters in the field. | |
 | textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
+| capitalization | string | mixed | Valid values are "uppercase", "lowercase", "mixed" | |
 
 ## Properties
 | Name            | Values | Default | Description |
