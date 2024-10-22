@@ -2,7 +2,7 @@
 
 In addition to being the base class for several other widgets, like &lt;ROW/> and &lt;COLUMN/>, the &lt;BOX/> widget can be used independentaly to lay out it children. 
 
-By default, &lt;BOX/> lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal directions to fill its parent. 
+By default, &lt;BOX/> lays out its children vertically, aligned top-left, and expands in both the vertical and horizontal axis to fill its parent. 
 
 #### Restrictions:
 - An unbounded child widget like [`<ROW/>`](./Row) or [`<COLUMN/>`](./Column) will force the box to grow in the unbounded direction, even if expand is set to false.
