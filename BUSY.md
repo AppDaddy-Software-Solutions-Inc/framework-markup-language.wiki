@@ -13,7 +13,7 @@ The &lt;BUSY/> widget expands to fill an area with a transparent box and a loadi
 
 ## Examples
 
-###### *Example #1 : [`BUSY`](./Busy) based on a [`GET`](./Get) datasource. 
+###### *Example #1 :  &lt;BUSY/> based on a [ &lt;GET/>](./Get) datasource. 
 ```xml
 <FML title="BUSY (example1)" linkable="true">
   <GET id="get1" autoexecute="false" url="testurl.com" onsuccess="b1.visible.set(false);" onfail="b1.visible.set(false);toast('Data Load Failed');"/>
