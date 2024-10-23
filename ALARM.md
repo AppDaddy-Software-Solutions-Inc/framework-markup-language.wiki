@@ -20,7 +20,7 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onalarm         | Fires when the <b>alarming</b> state changes from false to true. | 
+| onalarm         | Fires when the <b>alarming</b> state changes to true. | 
 
 ## Examples
 
