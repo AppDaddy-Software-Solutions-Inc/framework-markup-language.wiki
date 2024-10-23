@@ -45,6 +45,8 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 ###### *Example #2 : simple elevated button*
 
+![Outlined Button](https://fml.dev/images/docs/buttonelevated.png)
+
 ```xml
 <BUTTON id="elevatedbtn" type="elevated" label="*Elevated Button*" onclick="elevatedbtn.color.set('random'); txt.color.set('random');" radius="36" color="grey" />
 ```
