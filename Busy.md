@@ -10,7 +10,7 @@ The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | size | int | 20 | The size of the busy spinner.|
-| color | color | THEME.primary | The color of the busy spinner.|
+| color | color |  | The color of the busy spinner.|
 | modal | bool    | false | Creates a barrier to prevent users from clicking through the busy spinner. |
 
 ## Examples
