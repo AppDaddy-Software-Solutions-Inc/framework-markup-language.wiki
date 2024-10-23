@@ -29,8 +29,8 @@ If multiple alarms are specified, they are executed in the order in which they a
     <OPTION value="yes"/>
     <OPTION value="no"/>
 
-    <ALARM value="={this}=='yes'" text="You selected yes"/>
-    <ALARM value="={this}=='no'"  text="You selected no"/>
+    <ALARM alarm="={this}=='yes'" text="You selected yes"/>
+    <ALARM alarm="={this}=='no'"  text="You selected no"/>
 </TYPEAHEAD>
 ```
 
