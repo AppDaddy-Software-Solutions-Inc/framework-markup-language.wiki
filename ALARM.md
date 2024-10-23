@@ -16,7 +16,7 @@ If multiple alarms are specified, they are executed in the order in which they a
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| value        |        |         | The <b>value</b> or <b>{this}</b> property is alarms parent [form field](./FormField) <b>value</b>. |
+| value        |        |         | The <b>value</b> ({this}) pproperty holds the alarm's parent [form field](./FormField) <b>value</b> and can be used in the <b>alarm</b> string as shown in *example1*. |
 
 ## Events
 | Name            | Description |
