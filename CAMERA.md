@@ -26,7 +26,9 @@ Evaluations or events based on &lt;CAMERA/>'s <b>value</b?> is not recommened si
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-|                 |             |
+| start           | Launches the onboard or attached camera and displays the cameras video display stream. |
+| stop            | Stops the camera's video display stream. |
+| snapshot        | Takes a snapshot (picture) of the current video display screen and saves it to [file](./File) |
 
 ## Data Point
 | Name            | Type   | Description |
