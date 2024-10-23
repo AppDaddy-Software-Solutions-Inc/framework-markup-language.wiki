@@ -4,8 +4,9 @@ The &lt;CAMERA/> widget is somewhat unique in that is used both as a visual widg
 
 Other widgets like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>snapshot</b>'s taken from the camera.
 
-Image transforms like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>snapshot</b>'s taken from the camera.
+Image transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;GRAYSCALE/&gt;](./GrayScale) and [&lt;RESIZE/&gt;](./Resize) can be nested indie of the &lt;CAMERA/> itself or inside of other [data sources](./DataSource) to manipulate the caputured image.
 
+Detectors transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;GRAYSCALE/&gt;](./GrayScale) and [&lt;RESIZE/&gt;](./Resize) can be nested indie of the &lt;CAMERA/> itself or inside of other [data sources](./DataSource) to manipulate the caputured image.
 
 On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect to the attached or embedded device's <b>webcam</b>. On <b>mobile</b> devices, the &lt;CAMERA/> widget attempts to connect to the device's internal <b>camera</b>.     
 
@@ -93,3 +94,7 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 - [BARCODE](./Barcode)
 - [BIOMETRIC](./Biometric)
 - [OCR](./OCR)
+- **[&lt;CROP/&gt;](./Crop)**
+- **[&lt;FLIP/&gt;](./Flip)**
+- **[&lt;GRAYSCALE/&gt;](./GrayScale)**
+- **[&lt;RESIZE/&gt;](./Resize)**
