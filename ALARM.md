@@ -8,7 +8,7 @@
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
 
-The alarm widget can be embedded iside of any form any [`form field`](./FormField). The alrm is used primarily for display and validation purposes within a [&tl;FORM/>](./Form). The alarm's text field is displayed when its *value* evaluates to *true*. Forms typically cannot be completed if any one of its fields contain an alarm which is in an *alamring* state.
+The alarm widget can be embedded iside of any form any [`form field`](./FormField). The alrm is used primarily for display and validation purposes within a [&lt;FORM/>](./Form). The alarm's text field is displayed when its *value* evaluates to *true*. Forms typically cannot be completed if any one of its fields contain an alarm which is in an *alamring* state.
 
 If multiple alarms are specified, alarms are executed in the order they are defined and execution stops if the alarm is *alarming*.
 
