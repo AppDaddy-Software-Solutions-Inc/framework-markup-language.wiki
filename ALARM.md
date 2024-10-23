@@ -2,7 +2,7 @@
 
 The alarm widget can be embedded inside of any [FormField](./FormField) widget. It is used to display validation messages and for validating it's parent [&lt;FORM/>](./Form) during <b>submit()</b>. 
 
-The alarm is considered to be *alarming* when its *value* is *true*. Forms cannot be submitted if one or more of its fields are in an *alarming* state.
+The alarm is considered to be <b>alarming</b> when its <b>value</b> is <b>true</b>. Forms cannot be submitted if one or more of its fields are in an *alarming* state.
 
 If multiple alarms are specified, alarms are executed in the order in which they are defined and execution stops if the alarm is *alarming*.
 
