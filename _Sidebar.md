@@ -41,7 +41,7 @@
 - **[&lt;TEXT/&gt;](./Text)**
 - **[&lt;VIDEO/&gt;](./Video)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Control Widgets
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Form Field Widgets
 - **[&lt;BUTTON/&gt;](./Button)**
 - **[&lt;CHECKBOX/&gt;](./Checkbox)**
 - **[&lt;COLORPICKER/&gt;](./Colorpicker)**
@@ -55,6 +55,7 @@
 - **[&lt;SLIDER/&gt;](./Slider)**
 - **[&lt;SWITCH/&gt;](./Switch)**
 - **[&lt;TYPEAHEAD/&gt;](./Typeahead)**
+- **[&lt;ALARM/&gt;](./Alarm)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation Widgets
 - **[&lt;BREADCRUMB/&gt;](./Breadcrumb)**
