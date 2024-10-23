@@ -13,9 +13,7 @@ The &lt;BUSY/> widget expands to fill an area with a transparent box and a loadi
 
 ## Examples
 
-An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`](./Post) datasource. It is important we remember to handle removal of busy with all possible occurrences for a widget.
- 
-###### (*fig. a*)
+###### *Example #1 : [`BUSY`](./Busy) based on a [`GET`](./Get) datasource. 
 ```xml
 <FML title="BUSY (example1)" linkable="true">
   <GET id="get1" autoexecute="false" url="testurl.com" onsuccess="b1.visible.set(false);" onfail="b1.visible.set(false);toast('Data Load Failed');"/>
@@ -27,11 +25,8 @@ An XML example of a [`BUSY`](./Busy) being set by requesting data from a [`GET`]
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/busy-example1.xml)
 
-###### (*img. a*)
 ![Busy Example](https://fml.dev/images/docs/BUSY-figa.png)
 
-
 ## Other Widgets You May Find Useful:
-- [Button](./Button)
-- [Datasources](./Datasources)
+- [DataSource](./Datasource)
 
