@@ -34,12 +34,9 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
 | stop            | Stops the camera's video display stream. |
 | snapshot        | Takes a snapshot (picture) of the current video display screen and saves it to [file](./File) |
 
-
-
-
 ## Examples
 
-###### (*Camera With and IMAGE and INPUT to post and display*)
+###### Example #1 : Camera With a picture-in-picture [&lt;IMAGE/>](./Image) and [&lt;FORM/>](./Form)
 ```xml
 <FML>
 	<!--CAMERA-->
@@ -66,12 +63,6 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
 </FML>
 
 ```
-
-###### (*Camera*)
-![Camera tied to an image and link](https://fml.dev/images/docs/CAMERA-figa.png)
-
-###### (*QR Code Reader*)
-![Camera interface](https://fml.dev/images/docs/CAMERA-figb.png)
 
 ### Other Widgets You May Find Useful
 - [Evaluations](./Eval)
