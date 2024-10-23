@@ -8,7 +8,7 @@ Typically, access to a files properties are done through the containing widgets 
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
 | file            | string |         | The [base64 encoded](https://www.base64encode.org/enc/url) file data url |
-| type            | string |         | The file content mime type | 
+| type            | string |         | The file's mime type | 
 | size            | int    |         | The size in bytes of the file | 
-| name            | string |         | The file file name including the file extension |
-| extension       | string |         | The file extension | |
+| name            | string |         | The file's full name including the file extension |
+| extension       | string |         | The file's extension | |
