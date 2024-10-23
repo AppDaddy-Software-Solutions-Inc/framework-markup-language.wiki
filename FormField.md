@@ -17,8 +17,9 @@ The base class from which all widgets that can be used to collect data inside or
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | post    | bool    | true | Whether or not the widget will post to a postbroker. 'true' will always post even when visible="false", 'false' will never post. |
-| mandatory | bool  | false | Pops an alarm if the field is blank when `complete()` is called when in a form. ||
-| alarming  | bool   | false |   If the field has an alarm that is being triggered.  ||
+| mandatory | bool   | false | Pops an alarm if the field is blank when `complete()` is called when in a form. ||
+| alarm     | string |       |   Holds the <b>id</b> of the &lt;ALARM/> (if defined) in the <b>alarming</b> state  ||
+| alarming  | bool   | false |   If the field has an &lt;ALARM/> in the <b>alarming</b> state.  ||
 | error | bool   | false   |   Set to true to display error border and text.  ||
 | errortext | string |  |   The error text displayed below the widget when `error` is true.  ||
 
