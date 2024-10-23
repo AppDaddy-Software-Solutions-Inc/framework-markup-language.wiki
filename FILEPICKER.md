@@ -12,8 +12,7 @@ The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to sel
 ## Events
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
-| start() || Starts the filepicker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.start() | |
-| stop() || Stops the filepicker. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.stop() | |
+| launch() || Opens the filepicker. 
 
 
 ## Examples
