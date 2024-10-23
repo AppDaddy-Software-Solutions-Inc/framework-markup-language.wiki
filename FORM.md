@@ -31,13 +31,13 @@ The [`<FORM/>`](./Form) widget wraps its children in a specialized box that allo
 | onfail | Events to be executed if one or more POSTBROKERS tied to the form fail.| 
 
 ## Methods
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| save()          |        | Saves the form to the local hive for later processing. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.save() | |
-| complete()      |        | Completes the form and fires the post brokers to submit field data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.complete() | |
-| clear()      |        | Clears all input fields in the form. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
-| clean()      |        | Marks all input fields as clean (dirty=false) and marks the form as dirty=false. This is differs from simply setting the forms `dirty` field to false in that form fields dirty fields are not cleared. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clean() | |
-| validate()      |        | Validates the form. Stops the event stream if validation fails. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.validate() | |
+| Name            | Description |
+|-----------------|-------------|
+| save()          |Saves the form to the local hive for later processing. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.save() | |
+| complete()      |Completes the form and fires the post brokers to submit field data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.complete()|
+| clear()      |   Clears all input fields in the form. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
+| clean()      |   Marks all input fields as clean (dirty=false) and marks the form as dirty=false. This is differs from simply setting the forms `dirty` field to false in that form fields dirty fields are not cleared. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clean() | 
+| validate()      | Validates the form. Stops the event stream if validation fails. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.validate() | |
 
 
 ## Examples
