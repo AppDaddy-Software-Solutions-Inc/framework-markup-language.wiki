@@ -9,7 +9,7 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| value           | string |   n/a   | An evaluation string which must evaluate to a boolean value. The evaluation strings result is reflected in the  alarm's *alarming* property  | ✔ |
+| value           | string |   n/a   | An evaluation string which must evaluate to a boolean value. The result is reflected in the  alarm's *alarming* property  | ✔ |
 | text | string   |    | The text to display when in the *alarming* state | ✔ |
 
 ## Properties
