@@ -8,7 +8,7 @@ On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect
 
 The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
-[Evaluations](./Eval) or [events](./Event) based on the &lt;CAMERA/>'s <b>value</b?> is not recommened for performance reasons.
+For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on the &lt;CAMERA/>'s <b>value</b> is not recommended.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
