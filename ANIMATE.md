@@ -4,7 +4,7 @@ The &lt;ANIMATE/> widget is used to combine multiple animations together. Animat
 
 When animations are created individually, they each operate independent of one another and must be <b>started</b> or <b>stopped</b> using their <b>id</b>. 
 
-When animations are combined together within an &lt;ANIMATE/> widget, they are operate in parrallel as a single animation.
+When animations are combined together inside &lt;ANIMATE/>, they execute in parallel as a single animation.
 
 Animations can be started in several ways:
 
