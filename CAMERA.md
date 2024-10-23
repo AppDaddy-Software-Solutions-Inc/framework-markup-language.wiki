@@ -6,9 +6,9 @@ Other widgets like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>sna
 
 On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect to the attached or embedded device's <b>webcam</b>. On <b>mobile</b> devices, the &lt;CAMERA/> widget attempts to connect to the device's internal <b>camera</b>.     
 
-Image transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;GRAYSCALE/&gt;](./GrayScale) and [&lt;RESIZE/&gt;](./Resize) can be nested inside of the &lt;CAMERA/> itself or inside of other [data sources](./DataSource) to manipulate the caputured image.
+Image transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;GRAYSCALE/&gt;](./GrayScale) and [&lt;RESIZE/&gt;](./Resize) can be nested inside of the &lt;CAMERA/> itself or inside of other connected [data sources](./DataSource) to manipulate the photo.
 
-Image detectors such as [&lt;BARCODE/&gt;](./Barcode), and [&lt;OCR/&gt;](./OCR) nested inside of the &lt;CAMERA/> widget are used to perform machine learning tasks like barcode and text detection.
+Image detectors such as [&lt;BARCODE/&gt;](./Barcode), and [&lt;OCR/&gt;](./OCR) nested inside of the &lt;CAMERA/> widget can be used to perform machine learning tasks like barcode detection and text recognition.
 
 The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
