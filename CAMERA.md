@@ -38,30 +38,40 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
 
 ###### Example #1 : Camera With a picture-in-picture [&lt;IMAGE/>](./Image) and [&lt;FORM/>](./Form)
 ```xml
-<FML>
-	<!--CAMERA-->
-	<COL halign="center">
+  <POST id="ds1" url="https://fml.dev/api/demo/user/image" onsuccess="alert('success','{ds1.statusmessage}')" onfail="alert('error','{ds1.statusmessage}')">
+    <BODY>
+    <![CDATA[
+    <User>
+      <email>test@imageupload.com</email>
+      <picture>{wc1.data.file}</picture>
+    </User>
+    ]]>
+    </BODY>
+  </POST>
 
-		<BUTTON onclick="c1.visible.set(true);c1.stop();">
-			<BOX expand="false" border="all" bordercolor="=!noe({c1.data.file}) ? green : 'red'" pad="20">
-				<ICON icon="camera" visible="=noe({c1.data.file})"/>
-				<IMAGE url="{c1.data.file}" visible="=!noe({c1.data.file})"/>
-			</BOX>
-		</BUTTON>
+  <VAR id="istaking" value="true"/>
+  <VAR id="browser" value="={SYSTEM.useragent} != desktop"/>
 
-		<TEXT value="Image captured, tap to retake" color="grey" visible="=!noe({c1.data.file})"/>
-	</COL>
-	<INPUT id="F20060" visible="false" post="true" value="={c1.data.file}"/>
-        <!--CAMERA MUST be in the outer most level of the stack to appear full screen-->
-	<CAMERA id="c1" visible="false" onsuccess="c1.visible.set(false);c1.stop();" onfail="toast('Camera error, please retry')" enabled="{c1.visible}">
-		<POS right="0">
-			<BUTTON onclick="c1.visible.set(false);c1.stop();">
-				<ICON icon="close" color="white"/>
-			</BUTTON>
-		</POS>
-	</CAMERA>
+  <POS left="0" right="0" top="0" bottom="0">
+      <BUSY id="b1" visible="true" size="48"/>
+  </POS>
+    
+    <!-- Main Camera -->
+  <CAMERA id="wc1" oninitialized="istaking.set(false)" onsuccess="ds1.start();" onfail="alert('We were unable to access your camera, please enter your details or try again.')" enabled="=!{ds1.busy}" width="100%" height="100%" controls="true">
+
+    <!-- Picture in Picture -->
+    <PAD all="25">
+            <BOX expand="false" width="200" border="all" pad="10" radius="5" visible="=!noe({wc1.data.file})">
+        <IMAGE url="{wc1.data.file}"/>
+      </BOX>
+    </PAD>
+
+    <BOX center="true">
+      <BUSY id="busy" visible="{ds1.busy}" width="100%" height="100%"/>
+    </BOX>
+
+  </CAMERA>
 </FML>
-
 ```
 
 ### Other Widgets You May Find Useful
