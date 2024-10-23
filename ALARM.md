@@ -15,7 +15,7 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| alarming        | boolean | false | Set by the evaluation string             |
+| alarming        | boolean | false | Set by the *value* attributes evaluation result             |
 
 ## Events
 | Name            | Description |
