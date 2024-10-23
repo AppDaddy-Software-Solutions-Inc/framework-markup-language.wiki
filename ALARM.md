@@ -9,8 +9,8 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| value           | string |   n/a   | An evaluation string which must evaluate to a boolean value. The result is reflected in the  alarm's *alarming* property  | ✔ |
-| text | string   |    | The text to display when in the *alarming* state | ✔ |
+| value           | string |   n/a   | An evaluation string which must evaluate to a <b>boolean</b> value. The result is reflected in the alarm's <b>alarming</b> property  | ✔ |
+| text | string   |    | The text to display when in the <b>alarming</b> state | ✔ |
 
 ## Properties
 | Name            | Values | Default | Description |
@@ -20,7 +20,7 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onalarm         | Fires when the *alarming* state changes from false to true. | 
+| onalarm         | Fires when the <b>alarming</b> state changes from false to true. | 
 
 ## Examples
 
