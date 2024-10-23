@@ -20,7 +20,7 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onalarm         | A list of ; seperated action(s) to execute when the <b>alarming</b> state changes to true. | 
+| onalarm         | A list of `;` seperated action(s) to execute when the <b>alarming</b> state changes to true. | 
 
 ## Examples
 
