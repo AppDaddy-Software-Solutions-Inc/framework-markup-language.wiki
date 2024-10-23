@@ -1,8 +1,8 @@
 ## **&lt;CAMERA/>** : [**Widget**](./Widget) : [**File**](./File)
 
-The &lt;CAMERA/> widget is somewhat unqiue in that is both a visual display widget as well as a [file](./File) based [data source](./Datasource). 
+The &lt;CAMERA/> widget is somewhat unique in that is used both as a visual widget as well as a [file](./File) [data source](./Datasource). 
 
-Other widgets like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>snapshots</b> taken from the camera.
+Other widgets like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>snapshot</b>'s taken from the camera.
 
 On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect to the attached or embedded device's <b>webcam</b>. On <b>mobile</b> devices, the &lt;CAMERA/> widget attempts to connect to the device's internal <b>camera</b>.     
 
