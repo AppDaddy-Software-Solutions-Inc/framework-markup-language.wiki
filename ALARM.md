@@ -16,7 +16,7 @@ If multiple alarms are specified, they are executed in the order in which they a
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| value        |        |         | The <b>value</b>, *{this}* or *{this.value}* property holds the alarm's parent [form field](./FormField) <b>value</b> and can be used in the <b>alarm</b> string as shown in *example1*. |
+| value        |        |         | The <b>value</b>, *{this}* or *{this.value}* property holds the alarm's parent [form field](./FormField) <b>value</b> and can be used in the <b>alarm</b> string as shown in *example #1* below. |
 
 ## Events
 | Name            | Description |
@@ -25,7 +25,7 @@ If multiple alarms are specified, they are executed in the order in which they a
 
 ## Examples
 
-###### *Example #1 : multiple alarms within a [&LT;TYPEAHEAD/>](./TypeAhead)
+###### Example #1 : multiple alarms within a [&LT;TYPEAHEAD/>](./TypeAhead)
 
 ```xml
 <TYPEAHEAD id="typeahead2">
