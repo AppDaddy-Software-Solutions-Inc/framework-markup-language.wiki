@@ -1,16 +1,22 @@
-## &lt;ANIMATE/> : [ViewableWidget](./ViewableWidget)
+## &lt;ANIMATE/> : [Widget](./Widget)
 
-The **&lt;ANIMATE/>** widget can be a child for any [ViewableWidget](./ViewableWidget) allowing a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [&lt;SLIDE/>](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When **&lt;ANIMATE/>** is used, when supplied children such as [&lt;SLIDE/>](./Slide) and [&lt;FLIP/>](./Flip), they are compounded to act synchronously together on the animate() call. Animations are triggered by [Events](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
+The &lt;ANIMATE/> widget is used to combine multiple animations together. Animations can be a created inside of any [viewable widget](./ViewableWidget). A [viewable widget](./ViewableWidget) can contain one or more animations, either individually, like [&lt;SLIDE/>](./Slide) or [&lt;FADE/>](./Fade), or collectively using &lt;ANIMATE/>.
 
-Animation children such as [&lt;FADE/>](./Fade), [&lt;SLIDE/>](./Slide) and [&lt;TWEEN/>](./Tween) can be supplied as the individual animation, or given as children to the **&lt;ANIMATE/>** widget to sync them together.
+When animations are created individually, they each operate independent of one another and must be <b>started</b> or <b>stopped</b> using their <b>id</b>. 
 
-#### Restrictions:
-- **&lt;ANIMATE/>** should be used when there are multiple animation or transition children acting in unison on a widget. For example [&lt;FADE/>](./Fade) and [&lt;SIZE/>](./Size).
-- **&lt;ANIMATE/>**, Like [&lt;TOOLTIP/>](./Tooltip) is a child of the widget it affects, and can only take other Animations as it's children.
-- **&lt;ANIMATE/>** always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
-- **&lt;ANIMATE/>** will do nothing if not given children.
-- Animations should never be given to a widget if not used.
-- If only single transition effects are desired per `animate()` call, use them directly instead of **&lt;ANIMATE/>**.
+When animations are combined together within an &lt;ANIMATE/> widget, they are operate in parrallel as a single animation.
+
+Animations can be started in several ways:
+
+- by calling <b>animate()</b> on the [viewable widget](./ViewableWidget). If the parent contains multiple animations, only the first animation is started.
+- by calling <b>animate(id)</b> on the [viewable widget](./ViewableWidget) where <b>id</b> is the id of the animation start.
+- by calling <b>start(id)</b> where <b>id</b> is the id of the animation start.
+
+Animations will play until <b>stop()</b> is called, or until they reach their intended final position. 
+
+&lt;ANIMATE/> should be used when there are multiple animations or transitions you wish to apply to a single widget. For example [&lt;FADE/>](./Fade) and [&lt;SIZE/>](./Size).
+
+&lt;ANIMATE/> always ticks between 0 and 1, assigning values and offsets to its children can influence when each child begins and ends, and their max or min start and end values. 
 
 
 #### Restrictions:
@@ -18,28 +24,6 @@ Animation children such as [&lt;FADE/>](./Fade), [&lt;SLIDE/>](./Slide) and [&lt
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-|                 |        |         | 
-
-## Properties
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-|                 |        |         |             |
-
-## Events
-| Name            | Description |
-|-----------------|-------------|
-|                 |             | 
-
-## Methods
-| Name            | Description |
-|-----------------|-------------|
-|                 |             |
-
-
-
-## Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|:--------:|
 | curve | string  | linear  | The animation curve for all of the children.| |
 | duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
 | autoplay | bool  | false  | Start animation upon building the widget. | |
