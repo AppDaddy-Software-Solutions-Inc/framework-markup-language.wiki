@@ -1,6 +1,6 @@
 ## **&lt;FILEPICKER/>** : : [**Widget**](./Widget) : [**File**](./File)
 
-The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to select a file. It is somewhat unique in that is both a display widget as well as a [file](./File) data source. 
+The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to select a file from the underlying operating system. It is somewhat unique in that is both a display widget as well as a [file](./File) data source. 
 
 
 ## Attributes
