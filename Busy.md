@@ -1,16 +1,14 @@
 ## **&lt;BUSY/>** : [**ViewableWidget**](./ViewableWidget)
 
-The [`BUSY`](./Busy) widget expands to fill an area with a transparent box and a loading spinner. [`BUSY`](./Busy) is a purely a visual widget designed to notify a user that an action is in progress. [`BUSY`](./Busy) can take children and will put them in a [`STACK`](./Stack).
+The &lt;BUSY/> widget expands to fill an area with a transparent box and a loading spinner. &lt;BUSY/> is a purely a visual widget designed to notify a user that an action is in progress. &lt;BUSY/> can have children. The default child layout is [&lt;STACK/>](./Stack)
 
-#### Restrictions:
-- [`BUSY`](./Busy) will block interaction with its underlying siblings if in a stack, and therefore must always be set correctly.
-- [`BUSY`](./Busy) will expand to fill its parent.
+[`BUSY`](./Busy) will expand to fill its parent.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| size | int | 20 | The size of the busy spinner.|
-| color | color |  | The color of the busy spinner.|
+| size | int | 32 | The size of the busy spinner. |
+| color | color |  | The color of the busy spinner. |
 | modal | bool    | false | Creates a barrier to prevent users from clicking through the busy spinner. |
 
 ## Examples
