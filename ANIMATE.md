@@ -32,9 +32,9 @@ Animations will play until <b>stop()</b> is called, or until they reach their in
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onstart | The event string that triggers when the animation is called to play in either direction. | |
-| oncomplete The event string that triggers when the animation completes in the forward direction. | |
-| ondismiss | The event string that triggers when the animation completes in the reverse direction. | |
+| onstart | The event string that triggers when the animation is called to play in either direction. | 
+| oncomplete The event string that triggers when the animation completes in the forward direction. | 
+| ondismiss | The event string that triggers when the animation completes in the reverse direction. | 
 
 ## Methods
 | Name            |  Description |
