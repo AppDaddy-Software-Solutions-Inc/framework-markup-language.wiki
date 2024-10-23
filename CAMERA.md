@@ -10,7 +10,7 @@ Image transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;
 
 The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
-For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on the &lt;CAMERA/>'s <b>value</b> is not recommended.
+For performance reasons, [evaluations](./Eval) and [events](./Event) should avoid binding to the &lt;CAMERA/>'s <b>value</b>.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
