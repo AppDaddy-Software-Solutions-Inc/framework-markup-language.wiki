@@ -1,10 +1,32 @@
-The alarm widget can be embedded iside of any form any [`form field`](./FormField). The alrm is used primarily for display and validation purposes within a [&tl;FORM/>](./Form). The alarm's text field is displayed when its *value* evaluates to *true*.
+## Name : [Inherited](./Inherited)
 
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| error     | bool |   n/a  | Eval to trigger the alarm | ✔ |
-| errortext | string |   n/a  | The error text to display when the alarm is sounding | ✔ |
-| value | String |   n/a  | the value of the parent. This allows the {this} keyword to be used on the alarm | ✔ |
+
+#### Restrictions:
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+|                 |        |         | 
+
+The alarm widget can be embedded iside of any form any [`form field`](./FormField). The alrm is used primarily for display and validation purposes within a [&tl;FORM/>](./Form). The alarm's text field is displayed when its *value* evaluates to *true*. Forms typically cannot be completed if any one of its fields contain an alarm which is in an *alamring* state.
+
+If multiple alarms are specified, alarms are executed in the order they are defined and execution stops if the alarm is *alarming*.
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| value           | string |   n/a   | An evaluation string which must evaluate to a boolean value. The result is saved in the alarm's *alarming* property  | ✔ |
+| text | string   |    | The text to display when in the *alarming* state | ✔ |
+
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| alarming        | boolean | false | Set by the evaluation string             |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onalarm         | Fires when the *alarming* state changes from false to true. | 
 
 ## Examples
 
@@ -13,8 +35,8 @@ The alarm widget can be embedded iside of any form any [`form field`](./FormFiel
 <FML>
     <FORM>
         <TYPEAHEAD id="typeahead2">
-		<ALARM error="={this}=='yes'" errortext="This field is yes"/>
-		<ALARM error="={this}=='no'" errortext="This field is no"/>
+		<ALARM value="={this}=='yes'" text="This field is yes"/>
+		<ALARM value="={this}=='no'"  text="This field is no"/>
 
 		<OPTION value="yes"/>
 		<OPTION value="no"/>
@@ -27,5 +49,5 @@ The alarm widget can be embedded iside of any form any [`form field`](./FormFiel
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/typeahead-example2.xml)
 
 ## Other Widgets You May Find Useful:
-- [Form](./Form)
-- [Eval](./Eval)
+- [&LT;FORM/>](./Form)
+- [Evaluation](./Eval)
