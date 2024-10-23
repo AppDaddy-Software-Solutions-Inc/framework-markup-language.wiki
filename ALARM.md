@@ -27,16 +27,14 @@ If multiple alarms are specified, alarms are executed in the order in which they
 ###### *Example #1 : multiple alarms within a [&LT;TYPEAHEAD/>](./TypeAhead)
 
 ```xml
-<FML>
-  <TYPEAHEAD id="typeahead2">
+<TYPEAHEAD id="typeahead2">
     <OPTION value="clear"/>
     <OPTION value="yes"/>
     <OPTION value="no"/>
 
     <ALARM value="={this}=='yes'" text="This field is yes"/>
     <ALARM value="={this}=='no'"  text="This field is no"/>
-  </TYPEAHEAD>
-</FML>
+</TYPEAHEAD>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/typeahead-example2.xml)
