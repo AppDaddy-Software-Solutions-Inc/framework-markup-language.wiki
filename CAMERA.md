@@ -1,8 +1,6 @@
 ## **&lt;CAMERA/>** : [**DataSource**](./DataSource)
 
-The &lt;CAMERA/> can be used as both a [data source](./Datasource) or as a [display widget](./ViewableWidget).  
-
-When a device has a camera this widget will give access to the hardware and any subsequent data from it (pictures/stream). The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
+The &lt;CAMERA/> is somewhat unique in that it can be used as a [display widget](./ViewableWidget) or a [data source](./Datasource) to supply data to other widgets like [&lt;IMAGE/>](./Image).   
 
 #### Restrictions: 
 - The widget must be in a visible area on the stack. If Fullscreen is desired, it must be a direct child of [`TEMPLATE`](./Template) at the top position of the [`STACK`](./Stack)
