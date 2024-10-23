@@ -1,12 +1,14 @@
-## **&lt;CAMERA/>** : [**Widget**](./Widget)
+## **&lt;CAMERA/>** : [**Widget**](./Widget) : [**File**](./File)
 
-The &lt;CAMERA/> widget is both a display widget and [file](./File) based [data source](./Datasource). When used like a [data source](./Datasource), other widgets like [&lt;IMAGE/>](./Image) can display images captured from the &lt;CAMERA/>.
+The &lt;CAMERA/> widget is somewhat unqiue in that is both a visual display widget as well as a [file](./File) based [data source](./Datasource). 
 
-On desktop and on web, the &lt;CAMERA/> widget attempts to connect to the attached or embedded device's <b>web camera</b>. On mobile devices, the &lt;CAMERA/> widget attempts to connect to the device's <b>camera</b> itself.     
+Other widgets like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>snapshots</b> taken from the camera.
+
+On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect to the attached or embedded device's <b>webcam</b>. On <b>mobile</b> devices, the &lt;CAMERA/> widget attempts to connect to the device's internal <b>camera</b>.     
 
 The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
-Evaluations or events based on &lt;CAMERA/>'s <b>value</b?> is not recommened since it is a significantly large string.
+[Evaluations](./Eval) or [events](./Event) based on the &lt;CAMERA/>'s <b>value</b?> is not recommened for performance reasons.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -117,7 +119,8 @@ The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File
 
 
 ### Other Widgets You May Find Useful
-- [Datasources](./Datasources)
+- [Evaluations](./Eval)
+- [Datasources](./Datasource)
 - [BUTTON](./Button)  
 - [BARCODE](./Barcode)
 - [BIOMETRIC](./Biometric)
