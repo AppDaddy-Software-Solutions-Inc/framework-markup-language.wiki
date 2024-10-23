@@ -1,6 +1,6 @@
 ## **&lt;CAMERA/>** : [**Widget**](./Widget) : [**File**](./File)
 
-The &lt;CAMERA/> widget is somewhat unique in that is used both as a visual widget as well as a [file](./File) [data source](./Datasource). 
+The &lt;CAMERA/> widget is somewhat unique in that is used both as a visual widget as well as a [file](./File) data source. 
 
 Other widgets like [&lt;IMAGE/>](./Image) can use &lt;CAMERA/> to display <b>snapshot</b>'s taken from the camera.
 
