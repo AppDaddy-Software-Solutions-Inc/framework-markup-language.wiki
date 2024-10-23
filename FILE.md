@@ -4,7 +4,7 @@ The file datasource is used to capture information from both the [&lt;CAMERA/>](
 
 Typically, access to a files properties are done through the containing widgets <b>data</b> property using <b>{data.property}</b> [binding](./DataBinding) syntax, where <b>property</b> is property's <b>name</b> as shown below.
 
-Image detectors such as [&lt;BARCODE/&gt;](./Barcode), and [&lt;OCR/&gt;](./OCR) nested inside of the &lt;CAMERA/> widget can be used to perform machine learning tasks like barcode detection and text recognition. 
+Image detectors such as [&lt;BARCODE/&gt;](./Barcode), and [&lt;OCR/&gt;](./OCR) nested inside of the widget can be used to perform machine learning tasks like barcode detection and text recognition. 
 
 ## Properties
 | Name            | Values | Default | Description |
