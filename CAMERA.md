@@ -73,6 +73,7 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
   </CAMERA>
 </FML>
 ```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/camera-example1.xml)
 
 ### Other Widgets You May Find Useful
 - [Evaluations](./Eval)
