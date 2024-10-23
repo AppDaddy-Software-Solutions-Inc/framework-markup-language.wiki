@@ -13,7 +13,7 @@ Evaluations or events based on &lt;CAMERA/>'s <b>value</b?> is not recommened si
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | controls | bool | true | Adds a shutter button |  |
-| oninitialized | string | n/a | [Event](./Event) string to execute on initialization | |
+| oninitialized | string | n/a | A list of `;` seperated [Event](./Event)'s to execute when the camera is first initialization | |
 
 ## Data Point
 | Name            | Type   | Description |
