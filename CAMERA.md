@@ -18,7 +18,7 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 ## Properties
 | Name            | Default | Description |
 |-----------------|---------|-------------|
-| data            |         | References a [**File**](./File). Use <b>{data.property}</b> [binding](./DataBinding) syntax to access the files properties.      |
+| data            |         | References the [**File**](./File) image saved when a pciture is taken. Use <b>{data.property}</b> [binding](./DataBinding) syntax to access the files properties.      |
 
 ## Events
 | Name            | Description |
