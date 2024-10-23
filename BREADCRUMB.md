@@ -1,6 +1,6 @@
 ## **&lt;BREADCRUMB/>** : [**ViewableWidget**](./ViewableWidget)
 
-The &lt;BREADCRUMB/> widget returns a clickable navigation breadcrumb trail that sequentially displays the history of pages navigated to. 
+The &lt;BREADCRUMB/> widget returns a clickable navigation breadcrumb trail that sequentially displays the page naivgation history. 
 
 #### Restrictions:
 - Breadcrumb text does not wrap.
