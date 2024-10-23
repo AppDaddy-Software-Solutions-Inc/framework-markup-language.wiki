@@ -10,5 +10,5 @@ Typically, access to a files properties are done through the containing widgets 
 | file            | string |         | The base64 represntaion of the file |
 | type            | string |         | The file content mime type | 
 | size            | int    |         | The size in bytes of the file | 
-| name            | string |         | The name of the file inclduing the extension |
+| name            | string |         | The name of the file including the extension |
 | extension       | string |         | The file extension | |
