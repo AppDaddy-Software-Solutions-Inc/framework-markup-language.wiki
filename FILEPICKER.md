@@ -14,6 +14,10 @@ The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to sel
 |-----------------|--------|-------------|
 | launch() || Opens the filepicker. 
 
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| launch() || Opens the filepicker. 
 
 ## Examples
 
