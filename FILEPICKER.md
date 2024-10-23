@@ -8,17 +8,17 @@ The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to sel
 |-----------------|--------|---------|-------------|:--------:|
 | allow | string |  | The filetype extensions allowed by the filepicker, comma seperated string. | |
 
-
 ## Events
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| launch()        |        | Opens the filepicker |
-
-## Methods
 | Name            | Description   |
 |-----------------|---------------|
 | onstart | A list of `;` seperated [event](./Events)'s to [evaluate](./Eval)'s and execute when the filepicker is launched |
 | ondismissed | A list of `;` seperated [event](./Events)'s to [evaluate](./Eval)'s and execute when the filepicker closes |
+
+## Methods
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| launch()        |        | Opens the filepicker |
+
 
 ## Examples
 
