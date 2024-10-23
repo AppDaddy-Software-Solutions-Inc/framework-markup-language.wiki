@@ -28,14 +28,14 @@ If multiple alarms are specified, alarms are executed in the order in which they
 
 ```xml
 <FML>
-        <TYPEAHEAD id="typeahead2">
-		<ALARM value="={this}=='yes'" text="This field is yes"/>
-		<ALARM value="={this}=='no'"  text="This field is no"/>
+  <TYPEAHEAD id="typeahead2">
+    <OPTION value="clear"/>
+    <OPTION value="yes"/>
+    <OPTION value="no"/>
 
-		<OPTION value="yes"/>
-		<OPTION value="no"/>
-		<OPTION value="clear"/>
-	 </TYPEAHEAD>
+    <ALARM value="={this}=='yes'" text="This field is yes"/>
+    <ALARM value="={this}=='no'"  text="This field is no"/>
+  </TYPEAHEAD>
 </FML>
 ```
 
