@@ -10,8 +10,8 @@ The &lt;BREADCRUMB/> widget returns a clickable navigation breadcrumb trail that
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | height          | int    | 25      | The height of the breadcrumb bar |
-| color           | string | black   | The Color of the breadcrumb text, takes hex, RGB, and color names. |
-| backgroundcolor | string | transparent   | The Color of the breadcrumb bar, takes hex, RGB, and color names. |
+| color           | string | black   | The [**color**](Colors) of the breadcrumb text |
+| backgroundcolor | string | transparent   | The [**color**](Colors) of the breadcrumb bar |
 | opacity         | double | null    | The opacity of the breadcrumb background. |
 
 ## Examples
