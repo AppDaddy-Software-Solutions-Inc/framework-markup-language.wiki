@@ -6,7 +6,7 @@ The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to sel
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| allow | string | '' | The filetype extensions allowed by the filepicker, comma seperated string. | |
+| allow | string |  | The filetype extensions allowed by the filepicker, comma seperated string. | |
 
 
 ## Events
