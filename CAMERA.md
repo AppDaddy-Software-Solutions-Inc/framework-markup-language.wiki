@@ -8,7 +8,7 @@ On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect
 
 Image transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;GRAYSCALE/&gt;](./GrayScale) and [&lt;RESIZE/&gt;](./Resize) can be nested inside of the &lt;CAMERA/> itself or inside of other connected [data sources](./DataSource) to manipulate the photo.
 
-Image detectors such as [&lt;BARCODE/&gt;](./Barcode), and [&lt;OCR/&gt;](./OCR) nested inside of the &lt;CAMERA/> widget can be used to perform machine learning tasks like barcode detection and text recognition.
+Image detectors such as [&lt;BARCODE/&gt;](./Barcode), and [&lt;OCR/&gt;](./OCR) nested inside of the &lt;CAMERA/> widget can be used to perform machine learning tasks like barcode detection and text recognition. 
 
 The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
@@ -27,7 +27,7 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| oninitialized | A list of `;` seperated [Event](./Event)'s to execute when the camera is first initialization | |
+| oninitialized | A list of `;` seperated [event](./Event)'s to execute when the camera is first initialization | |
 
 ## Methods
 | Name            | Description |
@@ -36,19 +36,8 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 | stop            | Stops the camera's video display stream. |
 | snapshot        | Takes a snapshot (picture) of the current video display screen and saves it to [file](./File) |
 
-## Detector
-The [`DETECTOR`](./Camera) is a child of [`CAMERA`](./Camera) or [`FILE`](./File) used to retrieve `text`, `barcode`, or `face` data from its parent's `file` or stream. Currently only works in mobile or mobile-browser platforms.
 
-## Detector Attributes
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| id | string | n/a | Datasource id to allow binding | ✔ |
-| source | string | any | the source of the image to detect, can be `any`, `stream`, or `image`. |  |
-| type | string | n/a | the type of detection. Can be `barcode`, `face` or `text`. | ✔  |
-| detected | event | n/a | The event string executed on a detection | |
-| tryharder | bool | false | If the detector will try more often with more transforms on the image to attempt to read it. This is less preformant | |
-| invert | bool | true | If the image or stream will be inverted during the read attempt. | |
-| enabled | bool | n/a | If the detector is enabled. | |
+
 
 ## Examples
 
