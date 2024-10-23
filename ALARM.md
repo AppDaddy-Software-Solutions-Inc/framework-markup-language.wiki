@@ -4,7 +4,7 @@ The alarm widget can be embedded inside of any [form field](./FormField) widget.
 
 The alarm is considered to be <b>alarming</b> when its <b>value</b> is <b>true</b>. Forms cannot be submitted if one or more of its fields are in an <b>alarming</b> state.
 
-If multiple alarms are specified, they are executed in the order in which they are defined and execution stops when the first alarm is found that is in the <b>alarming</b> state.
+If multiple alarms are specified, they are executed in the order in which they are defined and execution stops when the first alarm in the <b>alarming</b> state is encountered. This becomes the active alarm.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
