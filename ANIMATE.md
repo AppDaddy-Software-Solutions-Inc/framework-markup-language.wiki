@@ -37,9 +37,9 @@ Animations will play until <b>stop()</b> is called, or until they reach their in
 | ondismiss | The event string that triggers when the animation completes in the reverse direction. | |
 
 ## Methods
-| Name            | Type   | Description |
-|-----------------|--------|-------------|
-| start()         |        | Plays the animation in its current direction, at its current position. If it has completed, start() will reverse the animation direction.  | |
+| Name            |  Description |
+|-----------------|-------------|
+| start()         | Starts the animation at its current position. If it has completed, the animation will play in reverse.  | |
 | stop()         |        | Stops the animation at its current position (0 -> 1). | |
 | reset()         |        | Resets the animation to position 0. | |
 
