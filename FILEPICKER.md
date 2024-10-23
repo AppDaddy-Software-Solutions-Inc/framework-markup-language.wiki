@@ -2,9 +2,6 @@
 
 The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to select a file. It is somewhat unique in that is both a display widget as well as a [file](./File) data source. 
 
-#### Restrictions:
-- You should never use an `evaluation` or `event` on the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
-- In order to include the file in a [`FORM`](./Form), a hidden [`INPUT`](./Input) bound to the [`FILEPICKER`](./Filepicker) value should be used.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
