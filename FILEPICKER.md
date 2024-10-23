@@ -1,6 +1,8 @@
 ## **&lt;FILEPICKER/>** : : [**Widget**](./Widget) : [**File**](./File)
 
-The [`FILEPICKER`](./Filepicker) widget is both a `datasource` that opens the native filepicker allowing the user to upload one or more files. When a file is chosen, [`FILEPICKER`](./Filepicker) encodes the file in base 64 and stores the file content and details in its `data` element.
+The &lt;FILEPICKER/> widget is somewhat unique in that is used both as a visual widget as well as a [file](./File) data source. 
+
+The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to select a file. 
 
 #### Restrictions:
 - You should never use an `evaluation` or `event` on the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
