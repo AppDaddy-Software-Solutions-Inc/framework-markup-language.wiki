@@ -22,7 +22,7 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 ## Properties
 | Name            | Default | Description |
 |-----------------|---------|-------------|
-| data            |         | References the [**File**](./File) image saved when a pciture is taken. Use <b>{data.property}</b> [binding](./DataBinding) syntax to access the files properties.      |
+| data            |         | References the [file](./File) saved when a picture is taken. Use <b>{data.property}</b> or <b>{id.data.property}</b> [binding](./DataBinding) syntax to access the files properties where <b>id</b> is the id of the camera.  |
 
 ## Events
 | Name            | Description |
