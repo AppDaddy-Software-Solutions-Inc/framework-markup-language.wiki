@@ -2,10 +2,6 @@
 
 The &lt;BREADCRUMB/> widget is used to display and navigate the page navigation history. 
 
-#### Restrictions:
-- Breadcrumb text does not wrap.
-- Takes up a lot of horizontal space, consider a [`BUTTON`](./Button)'s `onclick="back()"` event for navigating in vertical layouts.
-
 ## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
