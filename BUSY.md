@@ -7,9 +7,9 @@ The &lt;BUSY/> widget expands to fill an area with a transparent box and a loadi
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| size | int | 32 | The size of the busy spinner. |
-| color | color |  | The color of the busy spinner. |
-| modal | bool    | false | Creates a barrier to prevent users from clicking through the busy spinner. |
+| size            | int    | 32      | The size of the busy spinner. |
+| color           | color  |         | The [**color**](Colors) of the busy spinner. |
+| modal           | bool   | false   | Creates a modal barrier to prevent users from clicking through the busy spinner. |
 
 ## Examples
 
