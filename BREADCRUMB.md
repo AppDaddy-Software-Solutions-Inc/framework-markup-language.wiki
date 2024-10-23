@@ -2,13 +2,13 @@
 
 The &lt;BREADCRUMB/> widget is used to display and navigate the page navigation history. 
 
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| height          | int    | 25      | The height of the breadcrumb bar |
-| color           | string | black   | The [**color**](Colors) of the breadcrumb text |
-| backgroundcolor | string | transparent   | The [**color**](Colors) of the breadcrumb bar |
-| opacity         | double | null    | The opacity of the breadcrumb background. |
+| height          | int    | 25      | The height of the bar |
+| color           | string | black   | The [**color**](Colors) of the text |
+| backgroundcolor | string | transparent   | The [**color**](Colors) of the bar |
+| opacity         | double | null    | The opacity of the background |
 
 ## Examples
 ###### (*Basic Breadcrumb*)
