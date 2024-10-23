@@ -15,9 +15,10 @@ The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to sel
 | launch() || Opens the filepicker. 
 
 ## Methods
-| Name            | Type   | Description |
+| Name            | Description |
 |-----------------|--------|-------------|
-| launch() || Opens the filepicker. 
+| onstart || A list of `;` seperated [event](./Events)'s to [evaluate](./Eval)'s and execute when the filepicker is launched
+| ondismissed || A list of `;` seperated [event](./Events)'s to [evaluate](./Eval)'s and execute when the filepicker closes
 
 ## Examples
 
