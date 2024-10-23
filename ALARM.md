@@ -8,14 +8,16 @@
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
 
-The alarm widget can be embedded iside of any form any [`form field`](./FormField). The alrm is used primarily for display and validation purposes within a [&lt;FORM/>](./Form). The alarm's text field is displayed when its *value* evaluates to *true*. Forms typically cannot be completed if any one of its fields contain an alarm which is in an *alamring* state.
+The alarm widget is embedded inside of a [`form field`](./FormField) and is used to display validation messages and for validating a [&lt;FORM/>](./Form) when completed. 
 
-If multiple alarms are specified, alarms are executed in the order they are defined and execution stops if the alarm is *alarming*.
+The alarm is considered to be *alarming* when its *value* attribute evaluates to *true*. Forms cannot be completed if one or more of its form fields are in an *alarming* state.
+
+If multiple alarms are specified, alarms are executed in the order in which they are listed and execution stops if the alarm is *alarming*.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| value           | string |   n/a   | An evaluation string which must evaluate to a boolean value. The result is saved in the alarm's *alarming* property  | ✔ |
+| value           | string |   n/a   | An evaluation string which must evaluate to a boolean value. The evaluation strings result is reflected in the  alarm's *alarming* property  | ✔ |
 | text | string   |    | The text to display when in the *alarming* state | ✔ |
 
 ## Properties
@@ -30,10 +32,10 @@ If multiple alarms are specified, alarms are executed in the order they are defi
 
 ## Examples
 
-###### Form with 3 fields checking the length of an input and for unique selections 
+###### *Example #1 : multiple alarms within a [&LT;TYPEAHEAD/>](./TypeAhead)
+
 ```xml
 <FML>
-    <FORM>
         <TYPEAHEAD id="typeahead2">
 		<ALARM value="={this}=='yes'" text="This field is yes"/>
 		<ALARM value="={this}=='no'"  text="This field is no"/>
@@ -42,7 +44,6 @@ If multiple alarms are specified, alarms are executed in the order they are defi
 		<OPTION value="no"/>
 		<OPTION value="clear"/>
 	 </TYPEAHEAD>
-    </FORM>
 </FML>
 ```
 
