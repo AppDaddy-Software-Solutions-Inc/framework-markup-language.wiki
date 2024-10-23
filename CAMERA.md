@@ -1,11 +1,10 @@
 ## **&lt;CAMERA/>** : [**DataSource**](./DataSource)
 
-The &lt;CAMERA/> is somewhat unique in that it can be used as a [display widget](./ViewableWidget) or a [data source](./Datasource) to supply data to other widgets like [&lt;IMAGE/>](./Image).   
+The &lt;CAMERA/> widget is both a [display widget](./ViewableWidget) and a [file](./File) [data source](./Datasource). Used like a [data source](./Datasource), other widgets like [&lt;IMAGE/>](./Image) can render the and display images captuired from the &lt;CAMERA/>.   
 
-#### Restrictions: 
-- The widget must be in a visible area on the stack. If Fullscreen is desired, it must be a direct child of [`TEMPLATE`](./Template) at the top position of the [`STACK`](./Stack)
-- Like [`FILE`](./file), [`CAMERA`](./Camera) should not do an eval or event on its value, only straight bindings as parsing the base64 string is not efficient.
+The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
+Evaluations or events based on &lt;CAMERA/>'s <b>value</b?> is not recommened since it is a significantly large string.
 
 ## Attributes
 
