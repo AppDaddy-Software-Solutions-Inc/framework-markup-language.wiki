@@ -47,7 +47,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example2)
 
 
-###### *Example #3 : a dynamically sized box with wrapping children*
+###### Example #3 : a dynamically sized box with wrapping children
 ```xml
 <FML>
     <!-- Try resizing the display by dragging the splitter handle left/right or by resizing your browser -->
