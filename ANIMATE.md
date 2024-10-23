@@ -8,9 +8,9 @@ When animations are combined together inside &lt;ANIMATE/>, they execute in para
 
 Animations can be started in several ways:
 
-- by calling <b>animate()</b> on the [viewable widget](./ViewableWidget). If the parent contains multiple animations, only the first animation is started.
-- by calling <b>animate(id)</b> on the [viewable widget](./ViewableWidget) where <b>id</b> is the id of the animation start.
-- by calling <b>start(id)</b> where <b>id</b> is the id of the animation start.
+- by calling <b>animate()</b> on the parent [viewable widget](./ViewableWidget). If the parent contains multiple animations, only the first animation is started.
+- by calling <b>animate(id)</b> on the parent [viewable widget](./ViewableWidget) where <b>id</b> is the id of the animation start.
+- by calling <b>start(id)</b> where <b>id</b> is the id of the animation itself.
 
 Animations will play until <b>stop()</b> is called, or until they reach their intended final position. 
 
