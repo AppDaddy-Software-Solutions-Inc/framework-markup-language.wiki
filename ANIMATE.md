@@ -1,4 +1,4 @@
-ANIMATE : [ViewableWidget](./ViewableWidget)
+## &lt;ANIMATE/> : [ViewableWidget](./ViewableWidget)
 
 The **&lt;ANIMATE/>** widget can be a child for any [ViewableWidget](./ViewableWidget) allowing a user to add multiple Animations together, syncing with an `animate()` event call. When using individual animations such as [&lt;SLIDE/>](./Slide) as direct children of a viewable widget, they will each act as their own separate animation and require separate calls. When **&lt;ANIMATE/>** is used, when supplied children such as [&lt;SLIDE/>](./Slide) and [&lt;FLIP/>](./Flip), they are compounded to act synchronously together on the animate() call. Animations are triggered by [Events](./Event) `<id>.animate('animationid'), <animationid>.animate()` or `autoplay=true`. Animations will tick until `stop()` is called, or they reach their intended final position. Animations can be called in three ways. Calling `id.animate()`, with the id being the Animations parent, will animate the widget's first animation child if an ID of an animation is not specified such as `id.animate('animationid')`. If the prefix id is that of the animation, such as `animationid.animate()` it will call that animation directly and animate the parent.
 
@@ -11,6 +11,31 @@ Animation children such as [&lt;FADE/>](./Fade), [&lt;SLIDE/>](./Slide) and [&lt
 - **&lt;ANIMATE/>** will do nothing if not given children.
 - Animations should never be given to a widget if not used.
 - If only single transition effects are desired per `animate()` call, use them directly instead of **&lt;ANIMATE/>**.
+
+
+#### Restrictions:
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+|                 |        |         | 
+
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|                 |             |
+
+
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
