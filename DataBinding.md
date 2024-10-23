@@ -1,4 +1,4 @@
-The [`GLOBAL BINDINGS`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] [`STASH`] [`GLOBAL`] and [`CLOCK.`] are used to access these bindings. 
+[`GLlobal Bindings`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] [`STASH`] [`GLOBAL`] and [`CLOCK.`] are used to access these bindings. 
 
 #### Table of Contents <!-- omit in toc -->
 
