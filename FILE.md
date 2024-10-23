@@ -7,7 +7,7 @@ Typically, access to a files properties are done through the containing widgets 
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| file            | string |         | The base64 represntaion of the file |
+| file            | string |         | The base64 encoded url |
 | type            | string |         | The file content mime type | 
 | size            | int    |         | The size in bytes of the file | 
 | name            | string |         | The file file name including the file extension |
