@@ -73,14 +73,9 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 ###### (*QR Code Reader*)
 ![Camera interface](https://fml.dev/images/docs/CAMERA-figb.png)
 
-
 ### Other Widgets You May Find Useful
 - [Evaluations](./Eval)
 - [Datasources](./Datasource)
-- [BUTTON](./Button)  
-- [BARCODE](./Barcode)
-- [BIOMETRIC](./Biometric)
-- [OCR](./OCR)
 - **[&lt;CROP/&gt;](./Crop)**
 - **[&lt;FLIP/&gt;](./Flip)**
 - **[&lt;GRAYSCALE/&gt;](./GrayScale)**
