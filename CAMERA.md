@@ -1,6 +1,8 @@
 ## **&lt;CAMERA/>** : [**Widget**](./Widget)
 
-The &lt;CAMERA/> widget is both a [display widget](./ViewableWidget) and a [file](./File) [data source](./Datasource). Used like a [data source](./Datasource), other widgets like [&lt;IMAGE/>](./Image) can render the and display images captuired from the &lt;CAMERA/>.   
+The &lt;CAMERA/> widget is both a display widget and [file](./File) based [data source](./Datasource). When used like a [data source](./Datasource), other widgets like [&lt;IMAGE/>](./Image) can display images captured from the &lt;CAMERA/>.
+
+On desktop and on web, the &lt;CAMERA/> widget attempts to connect to the attached or embedded device's <b>web camera</b>. On mobile devices, the &lt;CAMERA/> widget attempts to connect to the device's <b>camera</b> itself.     
 
 The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
 
