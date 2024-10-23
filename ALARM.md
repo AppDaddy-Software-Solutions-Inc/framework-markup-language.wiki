@@ -1,20 +1,8 @@
-## Overview  <!-- omit in toc -->
-
-[`ALARM`](./Alarm) is used in [`FORM`](./Form) to monitor user input and enable validation and/or feedback in real-time. For simple or individual cases, the `error` and `errortext` attributes can be used on the FormField.
-
-#### Restrictions: 
-Alarms (within a parent) and the parent itself must have unique ids
-Alarms can be a child of any Form Field widget.
-
-##### Children:
-n/a
-
-## Widget Parameters
+The alarm widget can be embedded iside of any form any [`form field`](./FormField). The alrm is used primarily for display and validation purposes within a [&tl;FORM/>](./Form). The alarm's text field is displayed when its *value* evaluates to *true*.
 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| id | string |   n/a  | id of the Alarm for referencing | ✔ |
-| error | bool |   n/a  | Eval to trigger the alarm | ✔ |
+| error     | bool |   n/a  | Eval to trigger the alarm | ✔ |
 | errortext | string |   n/a  | The error text to display when the alarm is sounding | ✔ |
 | value | String |   n/a  | the value of the parent. This allows the {this} keyword to be used on the alarm | ✔ |
 
