@@ -1,10 +1,10 @@
 ## &lt;ALARM/> : [Widget](./Widget)
 
-The alarm widget is embedded inside of a [`form field`](./FormField) and is used to display validation messages and for validating a [&lt;FORM/>](./Form) when completed. 
+The alarm widget is embedded inside of any [FormField](./FormField) widget. The alarm widget is used to display validation messages and for validating a parent [&lt;FORM/>](./Form) during *submit()*. 
 
-The alarm is considered to be *alarming* when its *value* attribute evaluates to *true*. Forms cannot be completed if one or more of its form fields are in an *alarming* state.
+The alarm is considered to be *alarming* when its *value* is *true*. Forms cannot be submitted if one or more of its fields are in an *alarming* state.
 
-If multiple alarms are specified, alarms are executed in the order in which they are listed and execution stops if the alarm is *alarming*.
+If multiple alarms are specified, alarms are executed in the order in which they are defined and execution stops if the alarm is *alarming*.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
