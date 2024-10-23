@@ -1,8 +1,6 @@
 ## **&lt;FILEPICKER/>** : : [**Widget**](./Widget) : [**File**](./File)
 
-The &lt;FILEPICKER/> widget is somewhat unique in that is used both as a visual widget as well as a [file](./File) data source. 
-
-The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to select a file. 
+The &lt;FILEPICKER/> widget opens the native filepicker allowing the user to select a file. It is somewhat unique in that is used both as a visual widget as well as a [file](./File) data source. 
 
 #### Restrictions:
 - You should never use an `evaluation` or `event` on the `file` attribute of [`FILEPICKER`](./Filepicker) as it is not performant to parse an entire base64 string.
