@@ -39,7 +39,8 @@
 - **[&lt;ICON/&gt;](./Icon)**
 - **[&lt;IMAGE/&gt;](./Image)**
 - **[&lt;TEXT/&gt;](./Text)**
-- **[&lt;VIDEO/&gt;](./Video)**
+- **[&lt;CAMERA/&gt;](./Camera)**
+- **[&lt;VIDEO/&gt;](./Video)**  
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Form Field Widgets
 - **[&lt;BUTTON/&gt;](./Button)**
