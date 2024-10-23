@@ -13,6 +13,10 @@ If multiple alarms are specified, they are executed in the order in which they a
 | alarm           | string |   n/a   | An evaluation string which must evaluate to a <b>boolean</b>. The result is reflected in the alarm's <b>alarming</b> property  | ✔ |
 | text | string   |    | The text to display when in the <b>alarming</b> state |  |
 
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+| value        |        |         | The <b>value</b> or <b>{this}</b> property is alarms parent [form field](./FormField) <b>value</b>. |
 
 ## Events
 | Name            | Description |
