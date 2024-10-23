@@ -1,6 +1,8 @@
 ## **File** : [**DataSource**](./DataSource)
 
-The file datasource is used to capture information from both the [&lt;CAMERA/>](./Camera) and [&lt;FILEPICKER/>](./FilePicker) widgets. Typically, file properties are accessed using <b>{data.property}</b> [binding](./DataBinding) syntax, where <b>property</b> is as shown below.
+The file datasource is used to capture information from both the [&lt;CAMERA/>](./Camera) and [&lt;FILEPICKER/>](./FilePicker) widgets. It is <u>never</u> used directly. 
+
+Typically, access to a files properties are done through the containing widgets <b>data</b> property using <b>{data.property}</b> [binding](./DataBinding) syntax, where <b>property</b> is properties <b>name</b> as shown below.
 
 ## Properties
 | Name            | Values | Default | Description |
