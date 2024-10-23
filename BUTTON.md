@@ -37,6 +37,8 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 ###### *Example #1 : simple text button*
 
+![Outlined Button](https://fml.dev/images/docs/buttontext.png)
+
 ```xml
   <BUTTON label="Text Button" onclick="toast('Clicked!', 1)" radius="36" color="orange" />
 ```
