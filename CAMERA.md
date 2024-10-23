@@ -18,7 +18,7 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 ## Properties
 | Name            | Default | Description |
 |-----------------|---------|-------------|
-| data            |         |             |
+| data            |         | References a [**File**](./File). Properties             |
 
 ## Events
 | Name            | Description |
