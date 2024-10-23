@@ -78,7 +78,7 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
 ### Other Widgets You May Find Useful
 - [Evaluations](./Eval)
 - [Datasources](./Datasource)
-- **[&lt;CROP/&gt;](./Crop)**
-- **[&lt;FLIP/&gt;](./Flip)**
-- **[&lt;GRAYSCALE/&gt;](./GrayScale)**
-- **[&lt;RESIZE/&gt;](./Resize)**
+- [&lt;CROP/&gt;](./Crop)
+- [&lt;FLIP/&gt;](./Flip)
+- [&lt;GRAYSCALE/&gt;](./GrayScale)
+- [&lt;RESIZE/&gt;](./Resize)
