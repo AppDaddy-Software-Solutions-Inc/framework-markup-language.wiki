@@ -1,12 +1,4 @@
-## Name : [Inherited](./Inherited)
-
-
-#### Restrictions:
-
-## Attributes
-| Name            | Type   | Default | Description | Req      |
-|-----------------|--------|---------|-------------|----------|
-|                 |        |         | 
+## &lt;ALARM/> : [Widget](./Widget)
 
 The alarm widget is embedded inside of a [`form field`](./FormField) and is used to display validation messages and for validating a [&lt;FORM/>](./Form) when completed. 
 
