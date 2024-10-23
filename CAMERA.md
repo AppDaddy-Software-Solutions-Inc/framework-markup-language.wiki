@@ -9,11 +9,24 @@ The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscr
 Evaluations or events based on &lt;CAMERA/>'s <b>value</b?> is not recommened since it is a significantly large string.
 
 ## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+| controls        | bool   | true    | Show the default shutter button | |  
 
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| controls | bool | true | Adds a shutter button |  |
-| oninitialized | string | n/a | A list of `;` seperated [Event](./Event)'s to execute when the camera is first initialization | |
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| oninitialized | A list of `;` seperated [Event](./Event)'s to execute when the camera is first initialization | |
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|                 |             |
 
 ## Data Point
 | Name            | Type   | Description |
