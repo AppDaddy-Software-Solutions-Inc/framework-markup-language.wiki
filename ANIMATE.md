@@ -25,7 +25,7 @@ Animations will play until <b>stop()</b> is called, or until they reach their in
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | curve | string  | linear  | The animation curve for all of the children. See <b>Transition Curves</b> below.| |
-| duration | int(ms)  | 1000  | The duration an animation has to complete in milliseconds | |
+| duration | int  | 1000  | The duration in milliseconds an animation will run | |
 | autoplay | bool  | false  | Start animation upon building the widget. | |
 | runonce | bool | false | If the animation should only run a single time when animate() is called or autoplay is triggered. Subsequent animate() calls will not run once this has triggered. | |
 | onstart | event | | The event string that triggers when the animation is called to play in either direction. | |
