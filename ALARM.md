@@ -16,6 +16,7 @@ If multiple alarms are specified, they are executed in the order in which they a
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
+| alarm           | string  |       | The <b>id</b> of the currently active alarm. If |
 | alarming        | boolean | false | Automatically set by the <b>value</b> evaluation result |
 
 ## Events
