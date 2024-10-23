@@ -28,9 +28,13 @@ Animations will play until <b>stop()</b> is called, or until they reach their in
 | duration | int  | 1000  | The duration in milliseconds an animation will run | |
 | autoplay | bool  | false  | Start animation upon building the widget. | |
 | runonce | bool | false | If the animation should only run a single time when animate() is called or autoplay is triggered. Subsequent animate() calls will not run once this has triggered. | |
-| onstart | event | | The event string that triggers when the animation is called to play in either direction. | |
-| oncomplete | event | | The event string that triggers when the animation completes in the forward direction. | |
-| ondismiss | event | | The event string that triggers when the animation completes in the reverse direction. | |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+| onstart | The event string that triggers when the animation is called to play in either direction. | |
+| oncomplete The event string that triggers when the animation completes in the forward direction. | |
+| ondismiss | The event string that triggers when the animation completes in the reverse direction. | |
 
 ## Methods
 | Name            | Type   | Description |
