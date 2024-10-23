@@ -73,3 +73,4 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 - [&lt;BOX/>](./Box)
 - [&lt;TEXT/>](./Text)
 - [&lt;LINK/>](./Link)
+- [&lt;GESTURE/>](./Gesture)
