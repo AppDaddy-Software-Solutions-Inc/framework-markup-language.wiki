@@ -16,9 +16,9 @@ For performance reasons, [Evaluations](./Eval) and/or [events](./Event) based on
 | controls        | bool   | true    | Show the default shutter button | |  
 
 ## Properties
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-| data            |        |         |             |
+| Name            | Default | Description |
+|-----------------|---------|-------------|
+| data            |         |             |
 
 ## Events
 | Name            | Description |
