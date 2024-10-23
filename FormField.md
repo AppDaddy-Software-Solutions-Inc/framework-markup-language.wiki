@@ -16,10 +16,10 @@ The base class from which all widgets that can be used to collect data inside or
 ## Attributes (if part of a parent `FORM`)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| post    | bool    | true | Whether or not the widget will post to a postbroker. 'true' will always post even when visible="false", 'false' will never post. |
+| post    | bool    | true | Normally, <b>visible</b> form fields that are part of a &lt;FORM/>(./Form) are included in the default posting body of the form when the form is <b>submitted</b>. When <b>post</b> is <b>true</b>, the field will always be included regardless of its visibility. When <b>post</b> is <b>false</b>, the field will ignored when the postiong body ios constructed. |
 | mandatory | bool   | false | Pops an alarm if the field is blank when `complete()` is called when in a form. ||
-| alarm     | string |       |   Holds the <b>id</b> of the &lt;ALARM/> (if defined) in the <b>alarming</b> state  ||
-| alarming  | bool   | false |   If the field has an &lt;ALARM/> in the <b>alarming</b> state.  ||
+| alarm     | string |       |   Holds the <b>id</b> of the &lt;ALARM/>(./Alarm) (if defined) in the <b>alarming</b> state  ||
+| alarming  | bool   | false |   If the field has an &lt;ALARM/>(./Alarm) in the <b>alarming</b> state.  ||
 | error | bool   | false   |   Set to true to display error border and text.  ||
 | errortext | string |  |   The error text displayed below the widget when `error` is true.  ||
 
