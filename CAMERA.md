@@ -1,6 +1,6 @@
 ## **&lt;CAMERA/>** : [**DataSource**](./DataSource)
 
-The &lt;CAMERA/> can be used as both a [data source](./Datasource) or as a [visible widget](./VisibleWidget).  
+The &lt;CAMERA/> can be used as both a [data source](./Datasource) or as a [display widget](./ViewableWidget).  
 
 When a device has a camera this widget will give access to the hardware and any subsequent data from it (pictures/stream). The [`CAMERA`](./Camera) is used to get image data from a user's device, it outputs utf8 encoded base64 .jpg files.
 
