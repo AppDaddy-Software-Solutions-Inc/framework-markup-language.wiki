@@ -25,7 +25,7 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| oninitialized | A list of `;` seperated [event](./Event)'s to execute when the camera is first initialization | |
+| oninitialized | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the camera is first initialization | |
 
 ## Methods
 | Name            | Description |
