@@ -8,7 +8,7 @@ On <b>desktop</b> and on <b>web</b>, the &lt;CAMERA/> widget attempts to connect
 
 Image transforms such as [&lt;CROP/&gt;](./Crop), [&lt;FLIP/&gt;](./Flip), [&lt;GRAYSCALE/&gt;](./GrayScale) and [&lt;RESIZE/&gt;](./Resize) can be nested inside of the &lt;CAMERA/> itself or inside of other connected [data sources](./DataSource) to manipulate the photo.
 
-The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the [`TEMPLATE`](./Template) at the top position of the [&lt;STACK/>](./Stack)
+The &lt;CAMERA/> widget must be in a visible area on the stack. If in <b>fullscreen</b> mode, it must be a direct child of the FML [template](./FML) at the top position of the [&lt;STACK/>](./Stack)
 
 For performance reasons, [evaluations](./Eval) and [events](./Event) should avoid binding to the &lt;CAMERA/>'s <b>value</b>.
 
