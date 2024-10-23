@@ -1,4 +1,4 @@
-## **&lt;CAMERA/>** : [**DataSource**](./DataSource)
+## **&lt;CAMERA/>** : [**FILE**](./File)
 
 The &lt;CAMERA/> widget is both a [display widget](./ViewableWidget) and a [file](./File) [data source](./Datasource). Used like a [data source](./Datasource), other widgets like [&lt;IMAGE/>](./Image) can render the and display images captuired from the &lt;CAMERA/>.   
 
