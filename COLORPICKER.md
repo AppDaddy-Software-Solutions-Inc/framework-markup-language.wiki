@@ -14,7 +14,7 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 ## Attributes (style)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| bordercolor | | Theme | The color of the dialog's border | |
+| bordercolor | | Theme | The [**color**](Colors) of the dialog's border | |
 | radius | int | 5 | The radius of the border. | |
 | border | string | null | "all", "none" | |
 
