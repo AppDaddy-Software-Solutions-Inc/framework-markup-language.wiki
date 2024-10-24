@@ -28,5 +28,5 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/colorpicker-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [&lt;DATEPICKER](./DatePicker)
+- [&lt;DATEPICKER/>](./DatePicker)
 - [color](./Colors)
