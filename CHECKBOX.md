@@ -15,7 +15,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 | layout          | string | column  | Determines how checkboxs are laid one relative to one another. Values are <b>row</b> or **column**    | 
 | wrap            | boolean | false  | Automatically wraps on screen resize    | 
 | data            | string |         | Dynamic option creation based on a [data source](./Datasource) where <b>id</b> is the **id** of the datasource |
-| startselected   | boolean | false  | Used with dynamic option creation via the **data* attribute. If **true** options created from the prototype will automatically be selected.   | 
+| startselected   | boolean | false  | Used with dynamic option creation via the **data** attribute. If **true** options created from the prototype will automatically be selected.   | 
 
 ## Methods
 | Name            | Description |
