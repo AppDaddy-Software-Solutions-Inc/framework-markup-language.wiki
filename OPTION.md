@@ -12,7 +12,7 @@ When used as part of a [&lt;TYPEAHEAD/>](./Typeahead), the option can contain on
 | type            | string |         | empty, nomatch, nodata, prototype |
 | value           | string |         | The **value** of the option when selected. If ommitted, **label** is used in its place.  |
 | label           | string |         | The text value to display. If ommitted, **value** is used in its place. Labels can also be made up of other **widgets** (*example #2).    |
-| selected        | boolean|  false  | Selects the option by default    |
+| selected        | boolean|  false  | Selects the option by default. Not this only applies to the [&lt;CHECKBOX/>](./CheckBox)     |
 
 ## Examples
 
