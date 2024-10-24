@@ -4,7 +4,7 @@ The &lt;CHECKBOX/> or &lt;CHECK/> widget is a group of one or more checkboxes. E
 
 Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value** of the &lt;CHECKBOX/> itself is a comma separated list of the **value** of each [&lt;OPTION/>](./Option) selected. 
 
-[&lt;OPTION/>](./Option)'s can be defined either statically by placing them inside of the &lt;CHECKBOX/> (*see example #1*), or dynamically by creating a single **prototype** [&lt;OPTION/>](./Option) and linking the  checkbox to a [data source](./Datasource) using the checkbox's **data** attribute (*see example #2*). 
+[&lt;OPTION/>](./Option)'s can be defined either statically by placing them inside of the &lt;CHECKBOX/> (*see example #1*), or dynamically by creating a single **prototype** [&lt;OPTION/>](./Option) and linking the  checkbox to a [data source](./Datasource) using the checkbox's **data** attribute (*see example #3*). 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -26,11 +26,11 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 
 ## Examples
 
-###### Example #1 : static checkbox with 4 options
+###### Example #1 : static checkbox with 4 options with attribute value set to a,c
 
 ```xml
 <COL valign="center" halign="between">
-    <CHECKBOX id="checkboxinput" size="65">
+    <CHECKBOX id="checkboxinput" size="65" value="a,c">
         <OPTION value="a" label="A"/>
         <OPTION value="b" label="B"/>
         <OPTION value="c" label="C"/>
@@ -41,6 +41,24 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example1.xml)
+
+###### Example #2 : static checkbox with 4 options with multiple elelment value's set to a,c
+
+```xml
+<COL valign="center" halign="between">
+    <CHECKBOX id="checkboxinput" size="65">
+        <value>a</value> 
+	<value>c</value> 
+        <OPTION value="a" label="A"/>
+        <OPTION value="b" label="B"/>
+        <OPTION value="c" label="C"/>
+        <OPTION value="d" label="D"/>
+    </CHECKBOX>
+    <TEXT value="Checkbox: {checkboxinput}" />
+</COL>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
 
 ###### Example #2 : dynamic checkbox based on a [data source](./DataSource)
 
@@ -96,7 +114,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
     </DATA>
 </FML>
 ```
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
 
 ## Other Widgets You May Find Useful:
 - [Data Source](./Datasource)
