@@ -2,7 +2,7 @@
 
 The &lt;OPTION/> widget is used by the [&lt;CHECKBOX/>](./CheckBox), [&lt;RADIO/>](./Radio), [&lt;SELECT/>](./Select) and [&lt;TYPEAHEAD/>](./Typeahead) widgets to specify selectable options.
 
-Create an &lt;OPTION/> for each distinct **value** you wish to represent. An &lt;OPTION/> can also specify a simple text **label* for display. If **label** is omitted, **value** is used in its place. Alternatively, the option's **label** can be composed of child widgets by placing them inside of the &lt;OPTION/> tag as show in *example #2* below.
+Create an &lt;OPTION/> for each distinct **value** you wish to represent. An &lt;OPTION/> can also specify a simple text **label** to display in place of its **value**. If **label** is omitted, **value** is used in its place. Alternatively, the option's **label** can be composed of child widgets by placing them inside of the &lt;OPTION/> tag as show in *example #2* below.
 
 When used as part of a [&lt;TYPEAHEAD/>](./Typeahead), the option can contain one ore more [&lt;TAG/>](./Tag) widget's. 
 
