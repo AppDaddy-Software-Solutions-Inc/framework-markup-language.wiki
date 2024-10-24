@@ -13,7 +13,9 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 | size            | int    |  24     | The size in pixels of each checkbox   |
 | center          | boolean|  false  | When **true**, the checkboxes are centered within the **layout**   |
 | layout          | string | column  | Determines how checkboxs are laid one relative to one another. Values are <b>row</b> or **column**    | 
+| wrap            | boolean | false  | Automatically wraps on screen resize    | 
 | data            | string |         | Dynamic option creation based on a [data source](./Datasources) where <b>id</b> is the **id** of the datasource |
+| startselected   | boolean | false  | Used with dynamic option creation via the **data* attribute. If **true** options created from the prototype will automatically be selected.   | 
 
 ## Methods
 | Name            | Description |
