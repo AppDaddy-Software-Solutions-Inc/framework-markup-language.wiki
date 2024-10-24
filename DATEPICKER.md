@@ -75,6 +75,8 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 
 ###### Example #5: a date picker in "year" mode
 
+![img](https://pad.fml.dev/templates/examples/datepicker-example5.png)
+
 ```xml
 <DATEPICKER id="dt5" type="date" mode="year" margin="0"/>    
 <TEXT value="{dt5.value}" visible="=!noe({dt5})" margin="5,0,0,0"/>
