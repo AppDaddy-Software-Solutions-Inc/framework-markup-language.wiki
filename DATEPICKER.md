@@ -53,6 +53,8 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 
 ###### Example #3: a time picker
 
+![img](https://pad.fml.dev/templates/examples/datepicker-example3.png)
+
 ```xml
 <DATEPICKER id="dt3" type="time" margin="0" />    
 <TEXT value="Time: {dt3}" visible="=!noe({dt3})" margin="5,0,0,0"/>
