@@ -4,6 +4,8 @@ The &lt;OPTION/> widget is used by the [&lt;CHECKBOX/>](./CheckBox), [&lt;RADIO/
 
 Create an &lt;OPTION/> for each distinct **value** you wish to represent. An &lt;OPTION/> can also specify a simple text **label* for display. If **label** is omitted, **value** is used in its place. The option's **label** can also be made up of other FML child widgets by placing them inside of the &lt;OPTION/> tag as show in *example #2* below.
 
+When used inside of a [<TYPEAHEAD/>](./Typeahead), the option can also contain one ore more [<TAG/>](./Typeahead)'s. 
+
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
