@@ -16,12 +16,12 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 | newest | string |   | The newest allowable date. Must be as defined in the **format** property |
 | clear  | bool   | false  | If a default clear **value** button is displayed |
 | <h3>Style</h3> 
-| border | string | all | **all**, **underline**, **none** | |
-| bordercolor |   | Theme | The color of the dialog's border | |
+| border | string | all | Border type. Can be **all**, **underline** or **none** | |
+| bordercolor |   |  | The [**color**](Colors) of the dialog's border | |
 | borderwidth | int | 1 | The width of the dialog's border | |
 | radius | int | 5 | The radius of the border. | |
-| textcolor | List, colors | Theme | Input font color | |
-| showicon | bool | true | Set to false to hide the icon on the left | |
+| textcolor | | | The [**color**](Colors) of the display text | |
+| showicon | boolean | true | Set to false to hide the icon on the left | |
 
 ## Methods
 | Name            | Description |
