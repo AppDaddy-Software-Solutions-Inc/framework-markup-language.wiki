@@ -18,6 +18,8 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 
 ## Examples
 
+###### Example #1: a simple color picker
+
 ```
 <COLORPICKER id="cp1" value="red" heading="Choose a Color" subheading="Choose a Shade"/>    
 <LINK onclick="cp1.show()">
