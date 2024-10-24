@@ -8,7 +8,7 @@ The &lt;TAG/> widget is used exclusively by the [&lt;TYPEAHEAD/>](./Typeahead) w
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | type            | string | contains | Specifies the comparison method to use when comparing the [&lt;OPTION/>](./Options)'s value to the value typed by the user. Must be one of **contains**, **startswith**, **endwith**, **equal** or **keyword**. |
-| value           | string |         | The **value** of the option when selected. If ommitted, **label** is used in its place.  |
+| ignorecase | boolean | true        | If the comparison should ignore case  |
 | label           | string |         | The text value to display. If ommitted, **value** is used in its place. Labels can also be made up of other **widgets** (*example #2).    |
 | selected        | boolean|  false  | Selects the option by default. Not this only applies to the [&lt;CHECKBOX/>](./CheckBox)     |
 
