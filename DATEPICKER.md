@@ -32,13 +32,13 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 
 ###### Example #1: a simple date and time picker
 
+![img](https://pad.fml.dev/templates/examples/datepicker-example1.png)
+
 ```xml
 <DATEPICKER id="dt1" type="datetime" margin="0" />    
 <TEXT value="=toDate({dt1}, 'yyyy/MM/dd HH:mm', 'MM-dd-yyyy HH:mm')" visible="=!noe({dt1})" margin="5,0,0,0"/>
 <TEXT value="=toDate({dt1}, 'yyyy/MM/dd HH:mm', 'EEEE MMMM d, yyyy - h:mm a')"  visible="=!noe({dt1})" margin="5,0,0,0"/>
 ```
-![img](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example1.png)
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example1.xml)
 
 ###### Example #2: a date picker
