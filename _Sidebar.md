@@ -2,12 +2,12 @@
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
 - [Widgets](./Widgets)
-- [DataBinding](./DataBinding)
-- [DataSource](./DataSource)
+- [Data Binding](./DataBinding)
+- [Data Sources](./DataSource)
 - [Scope](./Scope)
 - [Events](./Event)
 - [Evaluations](./Eval)
-- [Theme](./Theme)
+- [Themes](./Theme)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Widget
 - **[&lt;FML/&gt;](./Fml)**
