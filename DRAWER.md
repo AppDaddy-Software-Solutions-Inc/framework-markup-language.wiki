@@ -22,6 +22,9 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 
 ## Examples
 This Drawer playground lets you get a feel for how drawers work because they are the most interactive layout widget, try it out yourself or view the .gif below 
+
+![Drawer](https://fml.dev/images/docs/drawers.gif)
+
 ```xml
 <FML>
     <DRAWER id="topd" side="top">
@@ -62,8 +65,6 @@ This Drawer playground lets you get a feel for how drawers work because they are
     </POS> 
 </FML>
 ```
-![Drawer](https://fml.dev/images/docs/drawers.gif)
-
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/drawer-example1.xml)
 
