@@ -37,7 +37,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 ###### *Example #1 : simple text button*
 
-![Outlined Button](https://fml.dev/images/docs/buttontext.png)
+![text](https://fml.dev/images/docs/buttontext.png)
 
 ```xml
   <BUTTON label="Text Button" onclick="toast('Clicked!', 1)" radius="36" color="orange" />
@@ -47,7 +47,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 ###### *Example #2 : simple elevated button*
 
-![Outlined Button](https://fml.dev/images/docs/buttonelevated.png)
+![elevated](https://fml.dev/images/docs/buttonelevated.png)
 
 ```xml
 <BUTTON id="elevatedbtn" type="elevated" label="*Elevated Button*" onclick="elevatedbtn.color.set('random'); txt.color.set('random');" radius="36" color="grey" />
