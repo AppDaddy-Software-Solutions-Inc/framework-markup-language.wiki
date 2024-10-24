@@ -9,7 +9,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| value           | list   |         | A comma separated list of one or more values corresponding to the value of each option (*as per example #1*) or individual value elements (*as per example #2*)  |
+| value           | list   |         | A comma separated list of one or more values corresponding to the value of each option (*example #1*) or individual value elements (*example #2*)  |
 | size            | int    |  24     | The size in pixels of each checkbox   |
 | center          | boolean|  false  | When **true**, the checkboxes are centered within the **layout**   |
 | layout          | string | column  | Determines how checkboxs are laid one relative to one another. Values are <b>row</b> or **column**    | 
