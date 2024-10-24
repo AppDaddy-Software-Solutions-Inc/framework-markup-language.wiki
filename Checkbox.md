@@ -1,15 +1,19 @@
 ## **&lt;CHECKBOX/>** : [FormField](./FormField)
 
-The &lt;CHECKBOX/> or &lt;CHECK/> widget is a group of one or more checkboxes. Each checkbox in the group is represented by a checkbox [&lt;OPTION/>](./Option). Each checkbox [&lt;OPTION/>](./Option) contains a **value**. The **value** of the &lt;CHECKBOX/> is a list of comma separated **value**s for each [&lt;OPTION/>](./Option) selected.
+The &lt;CHECKBOX/> or &lt;CHECK/> widget is a group of one or more checkboxes. Each checkbox in the group is represented by a checkbox [&lt;OPTION/>](./Option). 
+
+Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value** of the &lt;CHECKBOX/> itself is a comma separated list of the **value** of each [&lt;OPTION/>](./Option) selected. 
+
+[&lt;OPTION/>](./Option)'s can be defined either statically by placing them inside of the &lt;CHECKBOX/>, or dynamically by creating a single **prototype** [&lt;OPTION/>](./Option) and linking the  checkbox to [data source](./Datasources) ujsing the checkbox's **data** attribute. 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| data            | string |         | Dynamic option creation based on a [data source](./Datasources) where <b>id</b> is the **id** of the datasource |
 | value           | list   |         | A comma separated list of one or more values corresponding to the value of each option |
 | size            | int    |  24     | The size in pixels of each checkbox   |
 | center          | boolean|  false  | When **true**, the checkboxes are centered within the **layout**   |
 | layout          | string | column  | Determines how checkboxs are laid one relative to one another. Values are <b>row</b> or **column**    | 
+| data            | string |         | Dynamic option creation based on a [data source](./Datasources) where <b>id</b> is the **id** of the datasource |
 
 ## Methods
 | Name            | Description |
