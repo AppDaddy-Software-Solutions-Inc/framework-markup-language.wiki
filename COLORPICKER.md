@@ -6,8 +6,8 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | value | | string | The color picker [**color**](Colors) at start or as selected. | |
-| width   | int / % | 44 | The width of the dialog expressed in pixels or as a percentage of its parent. |
-| height  | int / % | 44 | The height of the dialog expressed in pixels size or as a percentage of its parent. |
+| width   | int | 44 | The width of each individual color cell in the dialog |
+| height  | int | 44 | The height of each individual color cell in the dialog |
 | heading | string  | Color | The dialog heading text |
 | subheading | string  | Shade | The dislog subheading text |
 
