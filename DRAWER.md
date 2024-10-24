@@ -10,15 +10,15 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| side | string ("left", "right", "top", "bottom") |  | The position of the drawer | ✔️ |
-| handle | bool  | false  | Create a drag handle for the drawer| |
-| size | string  | 100%  | The max size a drawer can open to | |
+| side            | string  | bottom | The position of the drawer, Valid entries are **left**, **right**, **top** and **bottom** | ✔️ |
+| handle          | boolean | false  | Create a drag handle for the drawer | |
+| size            | string  | 100%   | The max size a drawer can open to | |
 
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| open(&lt;id>)  | Opens the drawer with id=&lt;id> if not already open |
-| close(&lt;id>)  | Closes the drawer with id=&lt;id>if not already closed |
+| open(id)   | Opens the drawer by **id** if not already open |
+| close(id)  | Closes the drawer by **id** if not already closed |
 
 ## Examples
 This Drawer playground lets you get a feel for how drawers work because they are the most interactive layout widget, try it out yourself or view the .gif below 
