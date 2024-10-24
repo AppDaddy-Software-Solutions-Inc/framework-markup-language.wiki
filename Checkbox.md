@@ -6,7 +6,7 @@ The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget is a list of one or more checkb
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | data            | string |         | Dynamic option creation based on a [data source](./Datasources) where <b>id</b> is the **id** of the datasource |
-| value           | list   |         | A single or comma separated list of values |
+| value           | list   |         | A comma separated list of one or more values corresponding to the value of each option |
 | size            | int    |  24     | The size in pixels of each checkbox   |
 | center          | boolean|  false  | When **true**, the checkboxes are centered within the **layout**   |
 | layout          | string | column  | Determines how checkboxs are laid one relative to one another. Values are <b>row</b> or **column**    | 
