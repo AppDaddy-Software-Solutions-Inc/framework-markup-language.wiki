@@ -84,6 +84,18 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example5.xml)
 
+
+###### Example #6: a time picker in "dial" mode
+
+![img](https://pad.fml.dev/templates/examples/datepicker-example6.png)
+
+```xml
+<DATEPICKER id="dt5" type="time" tmode="dial" margin="0"/>    
+<TEXT value="{dt5.value}" visible="=!noe({dt5})" margin="5,0,0,0"/>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example6.xml)
+
 ## Other Widgets You May Find Useful:
 - [&lt;COLORPICKER/>](./ColorPicker)
 - [Date Functions](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/eval/todate-example1.xml)
