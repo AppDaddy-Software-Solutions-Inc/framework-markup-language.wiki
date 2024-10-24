@@ -70,54 +70,54 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ###### Example #4 : dynamic checkbox based on a [data source](./DataSource)
 
 ```xml
-        <CHECKBOX id="monthcheckbox" data="MONTHS">
-            <value>January</value>     
-            <value>March</value>     
-            <OPTION value="{data.month}" label="{data.month}"/>
-        </CHECKBOX>
+<CHECKBOX id="monthcheckbox" data="MONTHS">
+	<value>January</value>     
+	<value>March</value>     
+	<OPTION value="{data.month}" label="{data.month}"/>
+</CHECKBOX>
 
-	<DATA id="MONTHS" root="ROWS.ROW">
-        <value>
-            <![CDATA[<ROWS>
-                <ROW>
-                    <month>January</month>
-                </ROW>
-                <ROW>
-                    <month>February</month>
-                </ROW>
-                <ROW>
-                    <month>March</month>
-                </ROW>
-                <ROW>
-                    <month>April</month>
-                </ROW>
-                <ROW>
-                    <month>May</month>
-                </ROW>
-                <ROW>
-                    <month>June</month>
-                </ROW>
-                <ROW>
-                    <month>July</month>
-                </ROW>
-                <ROW>
-                    <month>August</month>
-                </ROW>
-                <ROW>
-                    <month>September</month>
-                </ROW>
-                <ROW>
-                    <month>October</month>
-                </ROW>
-                <ROW>
-                    <month>November</month>
-                </ROW>
-                <ROW>
-                    <month>December</month>
-                </ROW>
-            </ROWS>]]>
-        </value>
-    </DATA>
+<DATA id="MONTHS" root="ROWS.ROW">
+<value>
+	<![CDATA[<ROWS>
+		<ROW>
+			<month>January</month>
+		</ROW>
+		<ROW>
+			<month>February</month>
+		</ROW>
+		<ROW>
+			<month>March</month>
+		</ROW>
+		<ROW>
+			<month>April</month>
+		</ROW>
+		<ROW>
+			<month>May</month>
+		</ROW>
+		<ROW>
+			<month>June</month>
+		</ROW>
+		<ROW>
+			<month>July</month>
+		</ROW>
+		<ROW>
+			<month>August</month>
+		</ROW>
+		<ROW>
+			<month>September</month>
+		</ROW>
+		<ROW>
+			<month>October</month>
+		</ROW>
+		<ROW>
+			<month>November</month>
+		</ROW>
+		<ROW>
+			<month>December</month>
+		</ROW>
+	</ROWS>]]>
+</value>
+</DATA>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example4.xml)
 
