@@ -8,7 +8,7 @@ The **&lt;FML/>** widget, or commonly referred to as a **"template"**, is the to
 | layout | string  | stack | Valid entries are <b>"row","column", or "stack"</b> |  |
 | title | string  |   | In **web**, the **title** is used to set the browser tabbar title | |
 | version | string  |   | The template version number | |
-| linkable | boolean  |  | Allows user to navigate directly to the page via its url otherwise the home page is displayed. If the [config.xml](./Config) defines **single page application ? false : true | |
+| linkable | boolean  |  | Allows user to navigate directly to the page via its url otherwise the home page is displayed. User to override the **SINGLE_PAGE_APPLICATION** setting in [config.xml](./Config) | |
 | rights | int  |   | If rights are specified (non-null), the current user must be **"connected"** and have **"rights"** greater than or equal to this value in order to view the page. If not connected, the **LOGIN_PAGE** specified in the **config.xml** file is launched. See [authentication](./Authentication) for details. | |
 | orientation | string (landscape, portrait, all) |  "all" | The permitted device orientation. Applies to mobile devices only | |
 
