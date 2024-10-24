@@ -54,6 +54,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
       <TEXT value="=toDate({dt2}, 'yyyy/MM/dd', 'MM-dd-yyyy')"         visible="=!noe({dt2})" margin="5,0,0,0"/>
       <TEXT value="=toDate({dt2}, 'yyyy/MM/dd', 'EEEE MMMM d, yyyy')"  visible="=!noe({dt2})" margin="5,0,0,0"/>
 ```
+
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
 example=templates/examples/datepicker-example2.xml)
 
