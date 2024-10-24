@@ -2,14 +2,14 @@
 
 The &lt;OPTION/> widget is used by the [&lt;CHECKBOX/>](./CheckBox), [&lt;RADIO/>](./Radio), [&lt;SELECT/>](./Select) and [&lt;TYPEAHEAD/>](./Typeahead) widgets to specify selectable options.
 
-Each &lt;OPTION/> contains a single unique **value**. The &lt;OPTION/> can also specify a **label*. If **label** is omitted, the **value** is used in its place. The option **label** can also be made up of other FML child widgets by placing them inside of the &lt;OPTION/> tag (*example #2*).
+Create an &lt;OPTION/> for each distinct **value** you wish to represent. An &lt;OPTION/> can also specify a simple text **label* for display. If **label** is omitted, **value** is used in its place. The option's **label** can also be made up of other FML child widgets by placing them inside of the &lt;OPTION/> tag as show in *example #2* below.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | type            | string |         | empty, nomatch, nodata, prototype |
 | value           | string |         | The **value** of the option when selected. If ommitted, **label** is used in its place.  |
-| label           | string |         | The text to display. If ommitted, **value** is used in its place. Labels can also be made up of other **widgets** (*example #2).    |
+| label           | string |         | The text value to display. If ommitted, **value** is used in its place. Labels can also be made up of other **widgets** (*example #2).    |
 | selected        | boolean|  false  | Selects the option by default    |
 
 ## Examples
