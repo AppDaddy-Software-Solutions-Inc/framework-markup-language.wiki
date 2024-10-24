@@ -28,7 +28,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 
 ## Examples
 
-###### *Example #1 : a simple box*
+###### Example #1 : a simple box
 ```xml
 <FML center="true">
   <BOX color="red" margin="50" bordercolor="yellow" radius="10"/>
@@ -36,7 +36,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example1.xml&amp;title=Box&nbsp;Example1)
 
-###### *Example #2 : a simple box with elevation and percent sizing*
+###### Example #2 : a simple box with elevation and percent sizing
 ```xml
 <FML align="center">
   <BOX color="lightblueaccent" width="50%" height="50%" center="true" radius="10" elevated="1">
@@ -89,7 +89,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example3.xml)
 
-###### *Example #4 : box with prototype*
+###### Example #4 : box with prototype
 
 BOX content can be dynamically created using a prototype. BOX's (rows, columns, stacks) can define a single child (in this example `<COLUMN/>` has a single `<BOX/>` child) and a `data` tag pointing to the datasource (data="db1"). For each row in the datasource `db1`, a corresponding `<BOX/>` and all of its child widgets will be created. Data can be bound using the `{data.<fieldname>}` syntax.
 
