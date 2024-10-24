@@ -10,9 +10,6 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 | height  | int / % | 44 | The height of the dialog expressed in pixels size or as a percentage of its parent. |
 | heading | string  | Color | The dialog heading text |
 | subheading | string  | Shade | The dislog subheading text |
-| border | string | all | <b>all</b>, <b>none</b> | |
-| bordercolor | | Theme | The [**color**](Colors) of the border | |
-| radius | int | 5 | The radius of the border. | |
 
 ## Methods
 | Name            | Description |
