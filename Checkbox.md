@@ -1,20 +1,15 @@
 ## **&lt;CHECKBOX/>** : [FormField](./FormField)
 
-The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget creates a list of [&lt;OPTION/>](./Option) widgets with one or more checkable boxes. The **&lt;CHECKBOX/>** returns its value(s) as a list.
-
-#### Restrictions:
-- If a user is intended to select no more than a single option use a [&lt;RADIO/>](./Radio) or the [&lt;SELECT/>](./Select) widget
-
-#### Children:
-[&lt;OPTION/>](./Option) which takes a value and a label see the [Example](#examples) for use.
+The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget is a list of one or more checkbox [&lt;OPTION/>](./Option)'s. If only a single option is required consider using the [&lt;RADIO/>](./Radio) or the [&lt;SELECT/>](./Select) widgets.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| data            | string  |        | The datasource id for building options dynamically from data. See [Datasources](./Datasources). |
-| value           | List    |        | A single or comma separated list of values |
-| width           | int / % | null   | The width of the widgets text field. |
-| layout          | string  | column | Option layout. "row" or "column". | |
+| data            | string |         | Dynamic option creation based on a [data source](./Datasources) where <b>id</b> is the datasource's id. |
+| value           | list   |         | A single or comma separated list of values |
+| size            | int    |  24     | The size in pixels of each checkbox icon   |
+| center          | boolean|  false  | When **true**, the checkboxes are centered within the **layout**   |
+| layout          | string | column  | Option layout. <b>row</b> or **column**    | 
 
 ## Methods
 | Name            | Description |
