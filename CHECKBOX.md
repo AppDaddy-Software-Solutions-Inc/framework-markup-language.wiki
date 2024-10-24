@@ -59,7 +59,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
 
-###### Example #3 : static checkbox with 4 options with checkbox value set to a,c using the option selected property
+###### Example #3 : static checkbox with 4 options with checkbox value set to a,c using the option's selected property
 
 ```xml
 <COL valign="center" halign="between">
