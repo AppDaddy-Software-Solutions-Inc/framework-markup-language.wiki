@@ -20,6 +20,8 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 
 ###### Example #1: a simple color picker
 
+![img](https://pad.fml.dev/templates/examples/colorpicker-example1.png)
+
 ```
 <COLORPICKER id="cp1" value="red" heading="Choose a Color" subheading="Choose a Shade"/>    
 <LINK onclick="cp1.show()">
