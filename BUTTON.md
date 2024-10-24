@@ -8,7 +8,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 | Name    | Type   | Default | Description | Req |
 |---------|--------|---------|-------------|-----|
 | type    | string |  text       | Valid types are <b>text</b>, <b>outlined</b>, or <b>elevated</b> |   |
-| label   | string |  | Label is a shortcut to supplying the body of the button. A `<BUTTON\>` widget can specify a `label` or can wrap one or more other widgets as its body. |  
+| label   | string |  | Label is a shortcut to supplying the body of the button. A &ltlBUTTON\> widget can specify a **label** or can wrap one or more other widgets as its body. |  
 | enabled | bool   | true | Disables button onclick if set to false. |    |
 | debounce | int | 300 | Subsequent button clicks within the specified period are ignored. Time is in milliseconds. Set debounce=0 to disable.   |    |
 
