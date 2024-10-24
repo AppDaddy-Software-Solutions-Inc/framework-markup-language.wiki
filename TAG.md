@@ -9,7 +9,7 @@ The &lt;TAG/> widget is used exclusively by the [&lt;TYPEAHEAD/>](./Typeahead) w
 |-----------------|--------|---------|-------------|:--------:|
 | type            | string | contains | Specifies the comparison method to use when comparing the [&lt;OPTION/>](./Options)'s value to the value typed by the user. Must be one of **contains**, **startswith**, **endwith**, **equal** or **keyword**. |
 | value           | string |         | The **value* used in the comparison. Normally this is one or more [bound](./DataBinding) values.
-| ignorecase | boolean | true        | If the comparison should ignore case  |
+| ignorecase | boolean | true        | If the comparison is case sensitive |
 
 ## Examples
 
