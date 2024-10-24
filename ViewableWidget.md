@@ -15,11 +15,11 @@ This is an inherited class and cannot be created directly in markup.
 | maxheight       | int / %    | Infinity | The maximum height of the widget |
 | minwidth        | int / %    | 0 | The minimum width of the widget |
 | minheight       | int / %    | 0 | The minimum height of the widget |
+| flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
+| flexfit         | string     | tight| Valid values are: <br>**loose**: child can be at most as large as the available space, but is allowed to be smaller <br>**tight**: child is forced to fill the available space. <br><br>Children with flex factors are alid out from first to last until all reamiing space has been allocated |
 | <h3>Alignment</h3>
 | valign          | string ("start, left, end, right, center, around, between, evenly")     |  | The widgets children vertical alignment |
 | halign          | string ("start, left, end, right, center, around, between, evenly")    |  | The widgets children horizontal alignment |
-| flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
-| flexfit         | string     | tight| Valid values are: <br>**loose**: child can be at most as large as the available space, but is allowed to be smaller <br>**tight**: child is forced to fill the available space. <br><br>Children with flex factors are alid out from first to last until all reamiing space has been allocated |
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | <h3>Drag and Drop</h3>
