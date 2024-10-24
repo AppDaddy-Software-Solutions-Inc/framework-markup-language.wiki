@@ -9,7 +9,7 @@ Unlike other **hidden** [form field](./FormField)'s, the **&lt;FIELD/>** widget 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| plugin | String |  | If specified, the field is created as a [`PLUGIN`](./Plugin) as `plugin="<pkgName>.<className>(p1, p2, ...)` where `<pkgName>` is the `id` of the [`PACKAGE`](./Package), `<className>` is the class of the Statefull or Stateless widget and `(p1, p2, ... pn)` are the parameters passed to the class when it is created. Note: All parameters must be passed in order and be of the same type including named and optional parameters.| |
+| plugin | String |  | If specified, the field is created from the &lt;PLUGIN/>](./Plugin) using **plugin="<pkgName>.<className>(p1, p2, ...)** where **<pkgName>** is the **id** of the &lt;PACKAGE/>](./Package), **<className>** is the class of the statefull or stateless widget and **(p1, p2, ... pn)** are the parameters passed to the class when it is created. <br><br>Note: All parameters must be passed in order and be of the same type including named and optional parameters.| |
 
 ## Examples
 
