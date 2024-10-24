@@ -1,6 +1,6 @@
 ## **&lt;FIELD/>** : [FormField](./FormField)
 
-The **&lt;FIELD/>** widget is used to create a [&lt;FORM/>](./Form) field. The field is hidden unless it is backed by a [plugin](./Package) package. 
+The **&lt;FIELD/>** widget is used to create a [field](./FormField) within a [&lt;FORM/>](./Form). The field is **hidden** unless it is backed by a [plugin](./Package) package. Unlike other **hidden** [form field](./FormField)'s, the **&lt;FIELD/>** widget will always post when the [&lt;FORM/>](./Form) is **submitted**.
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
@@ -9,27 +9,33 @@ The **&lt;FIELD/>** widget is used to create a [&lt;FORM/>](./Form) field. The f
 
 ## Examples
 
-###### Example #1 : A field with a user defined plugin
+###### Example #2 : A form with 2 hidden fields and an input.
 
 ```xml
-<FML title="PLUGIN (example1)" linkable="true" keywords="package pkg plugin field" layout="column">
-  
-  <PKG id="pkg1" url="/plugins/my_plugin_package.evc" name="package:my_plugin_package/main.dart"/>  
+ <FORM>
+    <FIELD id="f1" value="1"/>	
+    <FIELD id="f2" value="2"/>
+    <INPUT id="f3"/>	
+ </FORM>	
+``` 
 
-    <FORM>
+
+###### Example #2 : A field with a user defined plugin
+
+```xml
+ <FORM>
     <!-- Custom Function Example -->
     <TEXT id="t1" value="=pkg1.MyFunctions.sayHello('Cruel World')"/>
     <BUTTON label="Click Me" onclick="t1.set(pkg1.MyFunctions.sayGoodbye('Cruel World'))"/>
 
-    <!-- Custom Widget -->
-    <WIDGET id="w1" plugin="pkg1.MyWidget({$id},{$get},{$set})"/>  
+    <!-- Custom Widget -->   
+    <TEXT id="text" value="This is what shows in the red box. get('text') is called from within the dynamic widget."/>    
+    <WIDGET id="w1" plugin="pkg1.MyWidget({$id},{$get},{$set})"/>	
 
     <!-- Custom Form Field Control -->
     <TEXT id="t2" value="{f1.value}"/>
-    <FIELD id="f1" plugin="pkg1.MyField({$id},{$get},{$set})" value="999"/>  
-  </FORM>
-  
-</FML>
+    <FIELD id="f1" plugin="pkg1.MyField({$id},{$get},{$set})" value="999"/>	
+  </FORM>	
 ``` 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/plugin-example1.xml)
