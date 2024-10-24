@@ -8,12 +8,14 @@ This is an inherited class and cannot be created directly in markup.
 | visible         | bool   | true     | Widget is visible or hidden | |
 | color           | color  |         | The primary [**color**](Colors) of the widget. This can be a hex, rgb, or color name. For grandients, use a comma seperated list of up to 4 colors | 
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
+| <h3>Sizing</h3>
 | width           | int / %    | | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
 | maxwidth        | int / %    | Infinity | The maximum width of the widget |
 | maxheight       | int / %    | Infinity | The maximum height of the widget |
 | minwidth        | int / %    | 0 | The minimum width of the widget |
 | minheight       | int / %    | 0 | The minimum height of the widget |
+| <h3>Alignment</h3>
 | valign          | string ("start, left, end, right, center, around, between, evenly")     |  | The widgets children vertical alignment |
 | halign          | string ("start, left, end, right, center, around, between, evenly")    |  | The widgets children horizontal alignment |
 | flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
