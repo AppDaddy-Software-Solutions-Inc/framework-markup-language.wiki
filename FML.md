@@ -5,7 +5,7 @@ The **&lt;FML/>** widget, or commonly referred to as a **"template"**, is the to
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout | string  | "stack" | Default layout (Override)| |
+| layout | string  | stack | | |
 | title | string  |   | In web, the browsers tabbar title is set to this value | |
 | version | string  |   | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
