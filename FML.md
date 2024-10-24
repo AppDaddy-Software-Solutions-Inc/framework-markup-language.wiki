@@ -6,7 +6,7 @@ The **&lt;FML/>** widget, or commonly referred to as a **"template"**, is the to
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout | string  | stack | Valid entries are <b>"row","column", or "stack"</b> |  |
-| title | string  |   | In web, the browsers tabbar title is set to this value | |
+| title | string  |   | In **web**, the **title** is used to set the browser tabbar title | |
 | version | string  |   | The template version number | |
 | linkable | boolean  | single page application ? false : true | Allows user to navigate directly to the page via its url otherwise the home page is displayed | |
 | rights | int  |   | If rights are specified (non-null), the current user must be **"connected"** and have **"rights"** greater than or equal to this value in order to view the page. If not connected, the **LOGIN_PAGE** specified in the **config.xml** file is launched. See [authentication](./Authentication) for details. | |
