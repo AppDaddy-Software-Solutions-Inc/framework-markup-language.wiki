@@ -30,23 +30,22 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 | textcolor | List, colors | Theme | Input font color | |
 | showicon | bool | true | Set to false to hide the icon on the left | |
 
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|   open()        | Opens the date picker dialog. |
+
 ## Examples
 
-###### (*fig. a*)
-A **&lt;DATEPICKER/>** that is opened.   
+###### Example #1: a simple date picker
+
 ```xml
-<FML title="DATEPICKER (example1)" linkable="true">
-    <SCROLLER>
-       <BOX center="true">
-          <DATEPICKER id="dt1" type="datetime" />
-          <VAR id="datetimeresult" value="{dt1.value}" />
-          <VAR id="format" value="yyyy/MM/dd HH:mm" />
-          <TEXT visible="=noe({datetimeresult})" value="Select a DateTime" />
-          <TEXT value="=toDate({datetimeresult}, {format}, 'MM-dd-yyyy HH:mm')" />
-          <TEXT value="=toDate({datetimeresult}, {format}, 'EEEE MMMM d, yyyy - h:mm a')" />
-     </BOX>
-  </SCROLLER>
-</FML>
+<DATEPICKER id="dt1" type="datetime" />
+<VAR id="datetimeresult" value="{dt1.value}" />
+<VAR id="format" value="yyyy/MM/dd HH:mm" />
+<TEXT visible="=noe({datetimeresult})" value="Select a DateTime" />
+<TEXT value="=toDate({datetimeresult}, {format}, 'MM-dd-yyyy HH:mm')" />
+<TEXT value="=toDate({datetimeresult}, {format}, 'EEEE MMMM d, yyyy - h:mm a')" />
 ```
 
 ###### (*img. a*)
