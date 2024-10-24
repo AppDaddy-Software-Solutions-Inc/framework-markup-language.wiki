@@ -85,7 +85,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example5.xml)
 
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
+- [Data Sources](./Datasource)
 - [Date Functions](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/eval/todate-example1.xml)
 
 
