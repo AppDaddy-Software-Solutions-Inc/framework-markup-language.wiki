@@ -37,25 +37,55 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
 
 ## Examples
 
-###### Example #1: a simple date picker
+###### Example #1: a simple date and time picker
 
 ```xml
-<DATEPICKER id="dt1" type="datetime" />
-<VAR id="datetimeresult" value="{dt1.value}" />
-<VAR id="format" value="yyyy/MM/dd HH:mm" />
-<TEXT visible="=noe({datetimeresult})" value="Select a DateTime" />
-<TEXT value="=toDate({datetimeresult}, {format}, 'MM-dd-yyyy HH:mm')" />
-<TEXT value="=toDate({datetimeresult}, {format}, 'EEEE MMMM d, yyyy - h:mm a')" />
+      <DATEPICKER id="dt1" type="datetime" margin="0" />    
+      <TEXT value="=toDate({dt1}, 'yyyy/MM/dd HH:mm', 'MM-dd-yyyy HH:mm')" visible="=!noe({dt1})" margin="5,0,0,0"/>
+      <TEXT value="=toDate({dt1}, 'yyyy/MM/dd HH:mm', 'EEEE MMMM d, yyyy - h:mm a')"  visible="=!noe({dt1})" margin="5,0,0,0"/>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
+example=templates/examples/datepicker-example1.xml)
+
+###### Example #2: a date picker
+
+```xml
+      <DATEPICKER id="dt2" type="date" margin="0" />    
+      <TEXT value="=toDate({dt2}, 'yyyy/MM/dd', 'MM-dd-yyyy')"         visible="=!noe({dt2})" margin="5,0,0,0"/>
+      <TEXT value="=toDate({dt2}, 'yyyy/MM/dd', 'EEEE MMMM d, yyyy')"  visible="=!noe({dt2})" margin="5,0,0,0"/>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
+example=templates/examples/datepicker-example2.xml)
+
+###### Example #3: a time picker
+
+```xml
+      <DATEPICKER id="dt3" type="time" margin="0" />    
+      <TEXT value="Time: {dt3}" visible="=!noe({dt3})" margin="5,0,0,0"/>
 ```
 
-###### (*img. a*)
-![Datepicker Example](https://fml.dev/images/docs/DATEPICKER-figa.png)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
+example=templates/examples/datepicker-example3.xml)
 
-###### (*img. b*)
-![Timepicker Example](https://fml.dev/images/docs/DATEPICKER-figb.png)
+###### Example #4: a date range picker
 
+```xml
+      <DATEPICKER id="dt4" type="range" margin="0" />    
+      <TEXT value="Range: {dt4.value} to {dt4.value2}" visible="=!noe({dt4})" margin="5,0,0,0"/>
+```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
+example=templates/examples/datepicker-example4.xml)
+
+###### Example #5: a date picker in "year" mode
+
+```xml
+      <DATEPICKER id="dt5" type="date" mode="year" margin="0"/>    
+      <TEXT value="{dt5.value}" visible="=!noe({dt5})" margin="5,0,0,0"/>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
+example=templates/examples/datepicker-example5.xml)
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
