@@ -21,7 +21,7 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 | borderwidth | int | 1 | The width of the dialog's border | |
 | radius | int | 5 | The radius of the border. | |
 | textcolor | | | The [**color**](Colors) of the display text | |
-| showicon | boolean | true | Set to false to hide the icon on the left | |
+| showicon | boolean | true | Show/Hide the prefix calendar icon | |
 
 ## Methods
 | Name            | Description |
