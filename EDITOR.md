@@ -12,7 +12,7 @@ The &lt;EDITOR/> widget is a specialty widget and is rarely used.
 <EDITOR id="editor" language="xml" theme="={theme} ?? solarized-light" value=""/>
 ```
 
-###### Example #2 : Here is the complete [fmlpad](https://pad.fml.dev) template including what is show above in example #1
+###### Example #2 : Here is the entire [fmlpad](https://pad.fml.dev) template
 
 ```
 <FML linkable="true" onstart="theme('{brightness}','{colorscheme}'); noe('{example}') ? p2.set('{STASH.example}') : p2.set('{example}');" title="FmlPad">
