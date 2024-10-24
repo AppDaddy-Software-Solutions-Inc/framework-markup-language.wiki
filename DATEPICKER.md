@@ -8,7 +8,7 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | value | string | |  The initial or selected date or time. When **type="range"**, the **value** property holds the initial or selected lower date range. |
-| value2 | string | |  The initial or selected upper date range. The control **value** property holds the lower date range. Applies to **type="range"** only. |
+| value2 | string | |  The initial or selected upper date range. Applies to **type="range"** only. |
 | type | string | 'date'  | The type of datepicker to be displayed. Can be 'date', 'datetime', 'time', and 'yeartime'. |
 | mode | string | 'calendar' | The display format of the datepicker calendar popup. Can be `input` or `calendar`. To disable the ability for the user to switch between display formats, use `inputonly` or `calendaronly`.  |
 | tmode | string | 'input' | The display format of the datepicker time popup. Can be `input` or `dial`. To disable the ability for the user to switch between display formats, use `inputonly` or `dialonly`.  |
