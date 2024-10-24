@@ -23,7 +23,7 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 ```
 <COLORPICKER id="cp1" value="red" heading="Choose a Color" subheading="Choose a Shade"/>    
 
-<BUTTON onclick="cp1.show()">
+<BUTTON onclick="cp1.show()" type="outlined">
   <ICON icon="palette_sharp" color="{cp1}" size="100"/>
 </BUTTON>
 ```
