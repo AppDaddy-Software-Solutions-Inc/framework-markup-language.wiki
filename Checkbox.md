@@ -24,7 +24,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 
 ## Examples
 
-![Checkbox](https://fml.dev/images/docs/checkbox.png)
+###### Example #1 : static checkbox with 4 options
 
 ```xml
 <COL valign="center" halign="between">
@@ -38,7 +38,8 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 </COL>
 ```
 
-A **&lt;CHECKBOX/>** populated by a [&lt;DATA/>](./Datasources#Data) Datasource
+###### Example #2 : dynamic checkbox based on a [data source](./DataSource)
+
 ```xml
 <FML>
     <COL center="true">
