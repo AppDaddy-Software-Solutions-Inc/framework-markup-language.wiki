@@ -1,5 +1,3 @@
-# Framework Markup Language
-
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Widget
 - **[&lt;FML/&gt;](./Fml)**
 
