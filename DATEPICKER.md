@@ -11,11 +11,10 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 | cmode  | string | calendar |  The mode of datepicker's calendar dialog. Valid entries are **calendar**, **calendaronly**, **input**, **inputonly** and **year**.  |
 | tmode  | string | calendar |  The mode of datepicker's time dialog. Valid entries are **dial**, **dialonly**, **input**, and **inputonly**  |
 | value | string |         | The initial or selected date or time. When **type="range"**, the **value** property holds the initial or selected lower date range. |
-| value2 | string | |  The initial or selected upper date range. Applies to **type="range"** only. |
 | tmode | string | 'input' | The display format of the datepicker time popup. Can be `input` or `dial`. To disable the ability for the user to switch between display formats, use `inputonly` or `dialonly`.  |
 | format  | string | 'yMd' 'HH:mm' 'y/M/d HH:mm' | The input and output date format. Valid formats are defined [here](https://api.flutter.dev/flutter/intl/DateFormat-class.html).  |
-| newest | string |   | The newest allowable date in **format** |
 | oldest | string |   | The oldest allowable date in **format** |
+| newest | string |   | The newest allowable date in **format** |
 | clear  | bool   | false  | If a default clear **value** button is displayed |
 
 ## Attributes (style)
