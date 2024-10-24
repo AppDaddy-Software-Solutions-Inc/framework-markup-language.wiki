@@ -6,7 +6,7 @@ The **&lt;FIELD/>** is **hidden** unless it is backed by a [plugin](./Package) p
 
 Unlike other **hidden** [form field](./FormField)'s, the **&lt;FIELD/>** widget will always post when the [&lt;FORM/>](./Form) is **submitted**.
 
-## Attributes :: [FormField](./FormField) (inherited attributes)
+## Attributes 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | plugin | String |  | If specified, the field is created from the [&lt;PLUGIN/>](./Plugin) using **plugin="<pkgName>.<className>(p1, p2, ...)** where **<pkgName>** is the **id** of the [&lt;PACKAGE/>](./Package), **<className>** is the class of the statefull or stateless widget and **(p1, p2, ... pn)** are the parameters passed to the class when it is created. <br><br>Note: All parameters must be passed in order and be of the same type including named and optional parameters.| |
