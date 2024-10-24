@@ -20,6 +20,7 @@ This is an inherited class and cannot be created directly in markup.
 | flexfit         | string     | tight| Valid values are: <br>**loose**: child can be at most as large as the available space, but is allowed to be smaller <br>**tight**: child is forced to fill the available space. <br><br>Children with flex factors are alid out from first to last until all reamiing space has been allocated |
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
+| <h3>Drag and Drop</h3>
 | draggable         | bool   | false     | Widget can be dragged with the mouse. Refer to `ondrag` and `ondropped` events below| |
 | droppable         | bool   | false     | Widget can be a drop target, allowing draggable widgets to be dropped onto this widget. Refer to the `ondrop` event below | |
 | candrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
