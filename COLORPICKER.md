@@ -5,6 +5,7 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
+| value | | string | Holds the color picker's [**color**](Colors)| |
 | width   | int / % | 44 | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height  | int / % | 44 | The height of the widget expressed in pixels size or as a percentage of its parent. |
 | heading | string  | "Color" | The color pickers heading text |
