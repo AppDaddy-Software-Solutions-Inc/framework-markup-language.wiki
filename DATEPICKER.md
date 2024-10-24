@@ -55,8 +55,7 @@ The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormFiel
       <TEXT value="=toDate({dt2}, 'yyyy/MM/dd', 'EEEE MMMM d, yyyy')"  visible="=!noe({dt2})" margin="5,0,0,0"/>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
-example=templates/examples/datepicker-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example2.xml)
 
 ###### Example #3: a time picker
 
@@ -65,8 +64,7 @@ example=templates/examples/datepicker-example2.xml)
       <TEXT value="Time: {dt3}" visible="=!noe({dt3})" margin="5,0,0,0"/>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
-example=templates/examples/datepicker-example3.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example3.xml)
 
 ###### Example #4: a date range picker
 
@@ -75,8 +73,7 @@ example=templates/examples/datepicker-example3.xml)
       <TEXT value="Range: {dt4.value} to {dt4.value2}" visible="=!noe({dt4})" margin="5,0,0,0"/>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
-example=templates/examples/datepicker-example4.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example4.xml)
 
 ###### Example #5: a date picker in "year" mode
 
@@ -85,8 +82,7 @@ example=templates/examples/datepicker-example4.xml)
       <TEXT value="{dt5.value}" visible="=!noe({dt5})" margin="5,0,0,0"/>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?
-example=templates/examples/datepicker-example5.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/datepicker-example5.xml)
 
 ## Other Widgets You May Find Useful:
 - [Datasources](./Datasources)
