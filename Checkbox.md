@@ -94,13 +94,10 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
     </DATA>
 </FML>
 ```
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
 
----
-
 ## Other Widgets You May Find Useful:
-- [RADIO](./Radio)
-- [SELECT](./Select)
-- [FORM](./Form)
-- [Datasources](./Datasources)
+- [&lt;Data Source](./Datasource)
+- [&lt;FORM/>](./Form)
+- [&lt;RADIO/>](./Radio)
+- [&lt;SELECT/>](./Select)
