@@ -1,0 +1,46 @@
+## **&lt;TAG/>** : [Widget](./Widget)
+
+The &lt;TAG/> widget is used exclusively by the [&lt;TYPEAHEAD/>](./Typeahead) widget as part of an [&lt;OPTION/>](./Options). &lt;TAG/>'s are used as in the search operation in determining if an option should be shown when a user types text into the [&lt;TYPEAHEAD/>](./Typeahead) control. 
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|:--------:|
+| type            | string |         | empty, nomatch, nodata, prototype |
+| value           | string |         | The **value** of the option when selected. If ommitted, **label** is used in its place.  |
+| label           | string |         | The text value to display. If ommitted, **value** is used in its place. Labels can also be made up of other **widgets** (*example #2).    |
+| selected        | boolean|  false  | Selects the option by default. Not this only applies to the [&lt;CHECKBOX/>](./CheckBox)     |
+
+## Examples
+
+###### Example #1 : a checkbox with 4 options
+
+```xml
+    <CHECKBOX id="checkboxinput" size="65">
+        <OPTION value="a" label="A" selected="true"/>
+        <OPTION value="b" label="B"/>
+        <OPTION value="c" label="C" selected="true"/>
+        <OPTION value="d" label="D"/>
+    </CHECKBOX>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
+
+
+###### Example #2 : a checkbox with decorated options 
+
+```xml
+<CHECKBOX id="monthcheckbox" data="MONTHS">
+   <OPTION value="{data.month}" >
+      <ICON icon="calendar_month"/>        
+      <TEXT value="{data.month}"/>            
+   </OPTION>  
+</CHECKBOX>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example4.xml)
+
+## Other Widgets You May Find Useful:
+- [&lt;CHECKBOX/>](./Checkbox)
+- [&lt;RADIO/>](./Radio)
+- [&lt;SELECT/>](./Select)
+- [&lt;TYPEAHEAD/>](./Typeahead)
+- [&lt;TAG/>](./Tag)
