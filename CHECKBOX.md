@@ -62,7 +62,6 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
         <OPTION value="c" label="C" selected="true"/>
         <OPTION value="d" label="D"/>
     </CHECKBOX>
-</COL>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
@@ -71,7 +70,6 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ###### Example #4 : dynamic checkbox based on a [data source](./DataSource)
 
 ```xml
-<FML>
         <CHECKBOX id="monthcheckbox" data="MONTHS">
             <value>January</value>     
             <value>March</value>     
@@ -120,7 +118,6 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
             </ROWS>]]>
         </value>
     </DATA>
-</FML>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example4.xml)
 
