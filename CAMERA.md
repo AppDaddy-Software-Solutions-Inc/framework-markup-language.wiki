@@ -77,7 +77,7 @@ For performance reasons, [evaluations](./Eval) and [events](./Event) should avoi
 
 ### Other Widgets You May Find Useful
 - [Evaluations](./Eval)
-- [Datasources](./Datasource)
+- [Data Sources](./Datasource)
 - [File](./File)
 - [&lt;CROP/&gt;](./Crop)
 - [&lt;FLIP/&gt;](./Flip)
