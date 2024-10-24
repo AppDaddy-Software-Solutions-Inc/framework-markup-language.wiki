@@ -34,10 +34,10 @@ When used as part of a [&lt;TYPEAHEAD/>](./Typeahead), the option can contain on
 
 ```xml
 <CHECKBOX id="monthcheckbox" data="MONTHS">
-        <OPTION value="{data.month}" >
-            <ICON icon="calendar_month"/>        
-           <TEXT value="{data.month}"/>            
-       </OPTION>  
+   <OPTION value="{data.month}" >
+      <ICON icon="calendar_month"/>        
+      <TEXT value="{data.month}"/>            
+    </OPTION>  
 </CHECKBOX>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example4.xml)
