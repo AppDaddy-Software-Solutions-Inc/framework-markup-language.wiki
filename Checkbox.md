@@ -1,6 +1,6 @@
 ## **&lt;CHECKBOX/>** : [FormField](./FormField)
 
-The **&lt;CHECKBOX/>** or **&lt;CHECK/>** widget is a list of one or more checkbox [&lt;OPTION/>](./Option)'s. If only a single option is required consider using the [&lt;RADIO/>](./Radio) or the [&lt;SELECT/>](./Select) widgets.
+The &lt;CHECKBOX/> or &lt;CHECK/> widget is a group of one or more checkboxes. Each checkbox in the group is represented by a checkbox [&lt;OPTION/>](./Option). Each checkbox [&lt;OPTION/>](./Option) contains a **value**. The **value** of the &lt;CHECKBOX/> is a list of comma separated **value**s for each [&lt;OPTION/>](./Option) selected.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
