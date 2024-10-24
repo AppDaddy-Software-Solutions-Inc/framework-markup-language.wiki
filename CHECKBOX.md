@@ -30,7 +30,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 
 ```xml
 <COL valign="center" halign="between">
-    <CHECKBOX id="checkboxinput">
+    <CHECKBOX id="checkboxinput" size="65">
         <OPTION value="a" label="A"/>
         <OPTION value="b" label="B"/>
         <OPTION value="c" label="C"/>
