@@ -14,7 +14,7 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 | newest | string |   | The newest allowable date in **format** |
 | oldest | string |   | The oldest allowable date in **format** |
 | clear  | bool   | false  | If a default clear **value** button is displayed |
-| value2 | string | |  The initial or edited value of the upper date range field. The **value** is the lower date range. Applies to `type="range"` only. |
+| value2 | string | |  The initial or selected upper date range. The control **value** property holds the lower date range. Applies to **type="range"** only. |
 
 ## Attributes (style)
 | Name    | Type    | Default | Description | Req |
