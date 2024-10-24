@@ -19,9 +19,9 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| check           | checks all options in the checkbox control |
-| uncheck         | unchecks all options in the checkbox control |
-| toggle          | toggles the checkbox options. selected optins become unselected and unselected options become selected |
+| check           | checks all options |
+| uncheck         | unchecks all options  |
+| toggle          | toggles the options, sets checked options to unchecked, unchecked options to checked |
 
 ## Examples
 
