@@ -6,6 +6,8 @@ The &lt;EDITOR/> widget is a specialty widget and is rarely used.
 
 ###### Example #1 : A snippet taken from example #2 below showing the &lt;EDITOR/> widget used in  [fmlpad](https://pad.fml.dev)
 
+![img](https://pad.fml.dev/templates/examples/editor-example1.png)
+
 ```
 <EDITOR id="editor" language="xml" theme="={theme} ?? solarized-light" value=""/>
 ```
