@@ -1,14 +1,5 @@
 # Framework Markup Language
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
-- [Widgets](./Widgets)
-- [Data Binding](./DataBinding)
-- [Data Sources](./DataSource)
-- [Scope](./Scope)
-- [Events](./Event)
-- [Evaluations](./Eval)
-- [Themes](./Theme)
-
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Widget
 - **[&lt;FML/&gt;](./Fml)**
 
@@ -145,6 +136,15 @@
 - [Widget Structure](./Widget-Structure)
 - [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
+
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
+- [Widgets](./Widgets)
+- [Data Binding](./DataBinding)
+- [Data Sources](./DataSource)
+- [Scope](./Scope)
+- [Events](./Event)
+- [Evaluations](./Eval)
+- [Themes](./Theme)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Setup & Services
 - [Config.xml](./Config)
