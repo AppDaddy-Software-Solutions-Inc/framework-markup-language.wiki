@@ -13,35 +13,19 @@ The &lt;TAG/> widget is used exclusively by the [&lt;TYPEAHEAD/>](./Typeahead) w
 
 ## Examples
 
-###### Example #1 : a checkbox with 4 options
+###### Example #1 : a typeahead with tags which match on month number or month staring with the letters typed in.
 
 ```xml
-    <CHECKBOX id="checkboxinput" size="65">
-        <OPTION value="a" label="A" selected="true"/>
-        <OPTION value="b" label="B"/>
-        <OPTION value="c" label="C" selected="true"/>
-        <OPTION value="d" label="D"/>
-    </CHECKBOX>
+ <TYPEAHEAD id="monthselector" data="MONTHS">
+  <OPTION value="{data.month}" label="{data.month}">
+    <TAG value="{data.num}"/>
+    <TAG value="{data.month}" type="startswith"/>
+   </OPTION>                
+  </TYPEAHEAD>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
-
-
-###### Example #2 : a checkbox with decorated options 
-
-```xml
-<CHECKBOX id="monthcheckbox" data="MONTHS">
-   <OPTION value="{data.month}" >
-      <ICON icon="calendar_month"/>        
-      <TEXT value="{data.month}"/>            
-   </OPTION>  
-</CHECKBOX>
-```
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example4.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/typeahead-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [&lt;CHECKBOX/>](./Checkbox)
-- [&lt;RADIO/>](./Radio)
-- [&lt;SELECT/>](./Select)
+- [&lt;OPTION/>](./Option)
 - [&lt;TYPEAHEAD/>](./Typeahead)
-- [&lt;TAG/>](./Tag)
