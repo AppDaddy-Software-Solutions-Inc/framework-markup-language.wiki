@@ -64,6 +64,8 @@ The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using t
 
 ###### Example #4: a date range picker
 
+![img](https://pad.fml.dev/templates/examples/datepicker-example4.png)
+
 ```xml
 <DATEPICKER id="dt4" type="range" margin="0" />    
 <TEXT value="Range: {dt4.value} to {dt4.value2}" visible="=!noe({dt4})" margin="5,0,0,0"/>
