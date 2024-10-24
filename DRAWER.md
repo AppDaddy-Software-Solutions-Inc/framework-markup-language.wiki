@@ -21,7 +21,8 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 | close(id)  | Closes the drawer by **id** if not already closed |
 
 ## Examples
-This Drawer playground lets you get a feel for how drawers work because they are the most interactive layout widget, try it out yourself or view the .gif below 
+
+###### Example #1 : A sample layout with drawers on the top, bottom, left and right sides.
 
 ![Drawer](https://fml.dev/images/docs/drawers.gif)
 
