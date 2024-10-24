@@ -2,7 +2,9 @@
 
 The **&lt;FIELD/>** widget is used to create a [field](./FormField) within a [&lt;FORM/>](./Form). 
 
-The **&lt;FIELD/>** is **hidden** unless it is backed by a [plugin](./Package) package. Unlike other **hidden** [form field](./FormField)'s, the **&lt;FIELD/>** widget will always post when the [&lt;FORM/>](./Form) is **submitted**.
+The **&lt;FIELD/>** is **hidden** unless it is backed by a [plugin](./Package) package. 
+
+Unlike other **hidden** [form field](./FormField)'s, the **&lt;FIELD/>** widget will always post when the [&lt;FORM/>](./Form) is **submitted**.
 
 ## Attributes :: [FormField](./FormField) (inherited attributes)
 | Name    | Type    | Default | Description | Req |
