@@ -73,10 +73,10 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 </COL>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
 
 
-###### Example #2 : dynamic checkbox based on a [data source](./DataSource)
+###### Example #4 : dynamic checkbox based on a [data source](./DataSource)
 
 ```xml
 <FML>
@@ -132,7 +132,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
     </DATA>
 </FML>
 ```
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example4.xml)
 
 ## Other Widgets You May Find Useful:
 - [Data Source](./Datasource)
