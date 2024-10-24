@@ -14,18 +14,17 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-|   show()        | Launches the color selector dialog. |
+|   open()        | Opens the color selector dialog. |
 
 ## Examples
 
-###### Example #1: a simple color picker with a button to open it
+###### Example #1: a simple color picker
 
 ```
 <COLORPICKER id="cp1" value="red" heading="Choose a Color" subheading="Choose a Shade"/>    
-
-<BUTTON onclick="cp1.show()" type="outlined">
+<LINK onclick="cp1.show()">
   <ICON icon="palette_sharp" color="{cp1}" size="100"/>
-</BUTTON>
+</LINK>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/colorpicker-example1.xml)
