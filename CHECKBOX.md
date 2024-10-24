@@ -66,6 +66,8 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 <FML>
     <COL center="true">
         <CHECKBOX id="monthcheckbox" data="MONTHS">
+            <value>January</value>     
+            <value>March</value>     
             <OPTION value="{data.month}" label="{data.month}"/>
         </CHECKBOX>
 	</COL>
