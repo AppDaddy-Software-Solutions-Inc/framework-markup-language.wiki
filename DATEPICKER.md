@@ -2,11 +2,7 @@
 
 The **&lt;DATEPICKER/>** widget is a specialized type of [Form Field](./FormField) that opens a calendar style datepicker, and displays the date in an input field. **&lt;DATEPICKER/>** uses the [date format](https://api.flutter.dev/flutter/intl/DateFormat-class.html) class notation from Flutter.
 
-#### Restrictions:
-- The **&lt;DATEPICKER/>** format is 'yMd' by default. 
-- The format can be changed with the `format` attribute.
-- The format is independent of the type, a `type` of `datetime` will still output the `format` if it is set.
-- The input and output formats will always be the same. If required to be different, using [evals](./eval) such as `todate()` and other methods of data manipulation is required.
+The **&lt;DATEPICKER/>** default date format is 'yMd' and can be changed using the **format** property. The format is independent of the type, a `type` of **datetime** will still output as **format** if it is set. The input and output **format**'s will always be the same. If required to be different, using [evaluation](./eval) functions such as **todate()** or other methods of data manipulation as required.
 
 ## Attributes 
 | Name            | Type   | Default | Description | Req      |
