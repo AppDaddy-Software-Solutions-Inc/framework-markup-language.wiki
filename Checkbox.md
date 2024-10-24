@@ -38,6 +38,8 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 </COL>
 ```
 
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example1.xml)
+
 ###### Example #2 : dynamic checkbox based on a [data source](./DataSource)
 
 ```xml
@@ -93,7 +95,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 </FML>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
 
 ---
 
