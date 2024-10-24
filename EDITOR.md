@@ -4,15 +4,13 @@ The &lt;EDITOR/> widget is a specialty widget and is rarely used.
 
 ## Examples
 
-###### Example #1 : A snippet taken from example #2 below showing the &lt;EDITOR/> widget used in [fmlpad](https://pad.fml.dev)
+###### Example #1 : Here is the entire [fmlpad](https://pad.fml.dev) template
 
 ![img](https://pad.fml.dev/templates/examples/editor-example1.png)
 
 ```
 <EDITOR id="editor" language="xml" theme="={theme} ?? solarized-light" value=""/>
 ```
-
-###### Example #2 : Here is the entire [fmlpad](https://pad.fml.dev) template
 
 ```
 <FML linkable="true" onstart="theme('{brightness}','{colorscheme}'); noe('{example}') ? p2.set('{STASH.example}') : p2.set('{example}');" title="FmlPad">
