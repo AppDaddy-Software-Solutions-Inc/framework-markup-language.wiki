@@ -1,11 +1,13 @@
 ## **&lt;TAG/>** : [Widget](./Widget)
 
-The &lt;TAG/> widget is used exclusively by the [&lt;TYPEAHEAD/>](./Typeahead) widget as part of an [&lt;OPTION/>](./Options). &lt;TAG/>'s are used as in the search operation in determining if an option should be shown when a user types text into the [&lt;TYPEAHEAD/>](./Typeahead) control. 
+The &lt;TAG/> widget is used exclusively by the [&lt;TYPEAHEAD/>](./Typeahead) widget and is defined as a child of the controls [&lt;OPTION/>](./Options). 
+
+&lt;TAG/>'s are used during the [&lt;TYPEAHEAD/>](./Typeahead) search operation to determine if the option matches the criteria specified. 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| type            | string |         | empty, nomatch, nodata, prototype |
+| type            | string | contains | Specifies the comparison method when comparing the [&lt;OPTION/>](./Options) value to that typed by the user. Must be one of **contains**, **startswith**, **endwith**, **equal** or **keyword**. |
 | value           | string |         | The **value** of the option when selected. If ommitted, **label** is used in its place.  |
 | label           | string |         | The text value to display. If ommitted, **value** is used in its place. Labels can also be made up of other **widgets** (*example #2).    |
 | selected        | boolean|  false  | Selects the option by default. Not this only applies to the [&lt;CHECKBOX/>](./CheckBox)     |
