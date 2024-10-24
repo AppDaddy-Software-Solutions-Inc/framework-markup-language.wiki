@@ -4,7 +4,7 @@ The &lt;CHECKBOX/> or &lt;CHECK/> widget is a group of one or more checkboxes. E
 
 Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value** of the &lt;CHECKBOX/> itself is a comma separated list of the **value** of each [&lt;OPTION/>](./Option) selected. 
 
-[&lt;OPTION/>](./Option)'s can be defined either statically by placing them inside of the &lt;CHECKBOX/>, or dynamically by creating a single **prototype** [&lt;OPTION/>](./Option) and linking the  checkbox to a [data source](./Datasources) using the checkbox's **data** attribute. 
+[&lt;OPTION/>](./Option)'s can be defined either statically by placing them inside of the &lt;CHECKBOX/>, or dynamically by creating a single **prototype** [&lt;OPTION/>](./Option) and linking the  checkbox to a [data source](./Datasource) using the checkbox's **data** attribute. 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
