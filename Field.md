@@ -9,8 +9,8 @@ The **&lt;FIELD/>** widget is used to create a [&lt;FORM/>](./Form) field. The f
 
 ## Examples
 
-###### (*fig. a*)
-A field with a user defined plugin
+###### Example #1 : A field with a user defined plugin
+
 ```xml
 <FML title="PLUGIN (example1)" linkable="true" keywords="package pkg plugin field" layout="column">
   
@@ -31,6 +31,8 @@ A field with a user defined plugin
   
 </FML>
 ``` 
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/plugin-example1.xml)
 
 
 ### Other Pages You May Find Useful:
