@@ -62,7 +62,7 @@
 - **[&lt;TRIGGER/&gt;](./Trigger)**
 - **[&lt;PACKAGE/&gt;](./Plugin)** _**(new!)**_
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Variables
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Variable Widgets
 - **[&lt;VARIABLE/&gt;](./Variable)**
 - **[&lt;CONSTANT/&gt;](./Constant)**
 - **[&lt;BLOB/&gt;](./Blob)**
@@ -70,7 +70,7 @@
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) DataSources
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Source Widgets
 
 - **Static Data Sources**
   - **[&lt;DATA/&gt;](./Data)**
