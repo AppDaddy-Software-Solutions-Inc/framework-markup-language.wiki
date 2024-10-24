@@ -21,7 +21,7 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 |-----------------|-------------|
 | check           | checks all options in the checkbox control |
 | uncheck         | unchecks all options in the checkbox control |
-| toggle          | toggles the checkbox options. |
+| toggle          | toggles the checkbox options. selected optins become unselected and unselected options become selected |
 
 ## Examples
 
