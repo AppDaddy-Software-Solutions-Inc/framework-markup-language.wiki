@@ -5,12 +5,12 @@ The **&lt;COLORPICKER/>** widget is a specialized widget used to display a color
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| value | | string | Holds the color picker's [**color**](Colors)| |
-| width   | int / % | 44 | The width of the widget expressed in pixels or as a percentage of its parent. |
-| height  | int / % | 44 | The height of the widget expressed in pixels size or as a percentage of its parent. |
-| heading | string  | "Color" | The color pickers heading text |
-| subheading | string  | "Shade" | The color pickers subheading text |
-| bordercolor | | Theme | The [**color**](Colors) of the dialog's border | |
+| value | | string | The color picker [**color**](Colors) at start or as selected. | |
+| width   | int / % | 44 | The width of the dialog expressed in pixels or as a percentage of its parent. |
+| height  | int / % | 44 | The height of the dialog expressed in pixels size or as a percentage of its parent. |
+| heading | string  | "Color" | The dialog heading text |
+| subheading | string  | "Shade" | The dislog subheading text |
+| bordercolor | | Theme | The [**color**](Colors) of the border | |
 | radius | int | 5 | The radius of the border. | |
 | border | string | null | "all", "none" | |
 
