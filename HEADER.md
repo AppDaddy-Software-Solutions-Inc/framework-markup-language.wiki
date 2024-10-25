@@ -85,7 +85,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 </FML>
 ``` 
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example2.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example2.xml?v=2)
 
 
 ## Other Widgets You May Find Useful:
