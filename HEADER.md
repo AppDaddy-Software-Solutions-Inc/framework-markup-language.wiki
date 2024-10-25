@@ -29,7 +29,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 
 ###### Example #2 : header with a scrolling body and [**&lt;FOOTER/>**](./Footer)
 
-![img](https://pad.fml.dev/templates/examples/header-example2.png)
+![img](https://pad.fml.dev/templates/examples/header-example2.png?x=1)
 
 ```xml
 <FML title="HEADER (example2)" keywords="header">
@@ -85,7 +85,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 </FML>
 ``` 
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example2.xml?version=2)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example2.xml)
 
 
 ## Other Widgets You May Find Useful:
