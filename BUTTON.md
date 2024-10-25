@@ -24,7 +24,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 
 ![text](https://fml.dev/images/docs/buttontext.png)
 
-[## Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
+###[Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
 **&lt;TEXT/>** child or directly insert text as a child. 
 
 ###### Elevated
