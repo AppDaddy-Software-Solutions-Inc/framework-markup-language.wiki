@@ -13,6 +13,9 @@ If your &lt;FOOTER/> is used in several [&lt;FML/>](./FML) pages, consider using
 ## Examples
 
 ###### Example #1 : a simple footer
+
+![img](https://pad.fml.dev/templates/examples/footer-example1.png)
+
 ```xml
   <FOOTER height="100" layout="row" color="#0000FF66" valign="center">
 
