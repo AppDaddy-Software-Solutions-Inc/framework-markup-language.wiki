@@ -13,7 +13,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| postbroker      | string |         | A comma `;` separated list of [`data source`](./datasource) **id**'s used when **submitting** to serialized form ||
+| postbroker      | string |         | A comma `;` separated list of [`data source`](./datasource) **id**'s used for **submitting** the form ||
 | post            | bool   |         | The default override for [form field](./FormField)'s which do not define their own **post** property. If null this value is ignored.| |
 | status          | string | incomplete | values are **incomplete** and **complete**. Typically this is modified by the system when the form is successfully submitted. | |
 | mandatory       | bool   | false  | The default for [form field](./FormField)'s which do not define their own **mandatory** property. | |
