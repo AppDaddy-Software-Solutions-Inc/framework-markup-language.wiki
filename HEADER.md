@@ -1,36 +1,17 @@
 ## **&lt;HEADER/>** : [**&lt;BOX/>**](./Box)
 
-The `HEADER` widget is a specialized type of `STACK` that is a direct child of `TEMPLATE`. `HEADER` will always be positioned at the top of the page.
+The &lt;HEADER/> widget is used to display fixed content at the top of the &lt;FML/>(./FML) page. There can be only one &lt;HEADER/> per page. Page &lt;HEADER/>'s are fixed to the top of the page and do not scroll.
 
-#### Table of Contents <!-- omit in toc -->
+If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, consider using the [&lt;INCLUDE/>](./Include) widget to avoid duplicate code. This allows you to write the code once and use it in other templates.
 
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes :: VisibleWidget (inherited attributes)](#attributes--visiblewidget-inherited-attributes)
-- [Examples](#examples)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-- Adds a header containing widget that is permanently affixed to the top of the page regardless of scroll offset.
-
-#### Ideals:
-- If your header is static but is used on many templates consider using an [`INCLUDE`](./Include) to avoid duplicate template code
-- Put the most universal and important features of an app within the header 
-
-#### Restrictions:
-- `HEADER` will not paint if it is not a direct child of the `TEMPLATE`
-- `HEADER` is wraps its children with `STACK` not (the more common) `COLUMN` 
-
-## Attributes :: [VisibleWidget](./VisibleWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id    | string   | null     | The id of the widget used for databinding. |
-| visible  | bool   | true     | The number of pixels from the top of the STACK's parent. |
-| color | color   | null     | The color of the widgets background. |
-| minheight | int   | int  | The minimum height of the widget when it collapses on scroll. |
-| maxheight | int   | null     | The maximum height the widget will start out as. |
+| layout          | string | stack   | The color of the header background. |
+| color           | color  |         | The color of the header background. |
+| height          | int    | 100     | The fixed height of the header. If **minheight** or **maxheight** is defined they override.  |
+| minheight       | int    |         | The minimum height of the header when it collapses on scroll. |
+| maxheight       | int    |         | The maximum height of the header. |
 
 ## Examples
 
@@ -68,4 +49,3 @@ The `HEADER` widget is a specialized type of `STACK` that is a direct child of `
 ## Other Widgets You May Find Useful:
 - [&lt;BREADCRUMB/>](./Breadcrumb)
 - [&lt;FOOTER/>](./Footer)
-
