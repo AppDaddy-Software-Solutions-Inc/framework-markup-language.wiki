@@ -9,9 +9,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 |-----------------|--------|---------|-------------|:--------:|
 | layout          | string | stack   | The color of the header background. |
 | color           | color  |         | The color of the header background. |
-| height          | int    | 100     | The fixed height of the header. If **minheight** or **maxheight** is defined they override.  |
-| minheight       | int    |         | The minimum height of the header when it collapses on scroll. |
-| maxheight       | int    |         | The maximum height of the header. |
+| height          | int    | 100     | The height of the header  |
 
 ## Examples
 
@@ -21,7 +19,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ```xml
 <FML>
-    <HEADER minheight="30" maxheight="100" color="#272727">
+    <HEADER height="150" color="#272727">
         <BOX center="true">
             <TEXT style="h4" color="white">
                 Header Title
