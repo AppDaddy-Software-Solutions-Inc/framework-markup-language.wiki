@@ -25,7 +25,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| dirty  | bool   | false   | If the form is marked as dirty by its fields. Can be set and observed manually by using {id.dirty}.  | . |
+| dirty  | bool   | false   | The field gets marked automatically when one of its [form field](./FormField)'s is *touched**. This can be set manually and observed by using the **{id.dirty}** [bindable](./DataBinding).  | . |
 
 ## Events
 | Name            | Description |
