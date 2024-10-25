@@ -11,7 +11,7 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 |-----------------|--------|---------|-------------|----------|
 | id              | string |         | The id of the widget used for [binding data](./Databinding-Basics). If not specified, a unique id is automatically generated. Auto-generated id's typically start with "auto...".
 | debug           | bool   |  false  | Turns debugging on/off for the specified widget
-| scope           | bool   |  false  | Some widgets like [list item](./ListItem), [table row](./Table-Row), [page](./Page) and  [grid item](./GridItem) are by default created with their own scope. By specifying a scope="name" (where name is the **id** of the scope), the widget will be created in using a new scope with the given **id**. See [Scope Basics](./Scope-Basics) 
+| scope           | string |  false  | Some widgets like [list item](./ListItem), [table row](./Table-Row), [page](./Page) and  [grid item](./GridItem) are by default created with their own [scope](./Scope-Basics). <br><br>For widgets normally created under the parent [scope](./Scope-Basics), specifying a **scope** value forces the widget to be created within a new [scope](./Scope-Basics). <br><br> Use **scope="id"** where id the **id** of the name of the new [scope](./Scope-Basics) to create. 
 
 ## Methods
 | Name            | Description |
