@@ -61,31 +61,27 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 	
 	
 	<!-- The Page Footer -->
-	<FOOTER color="{THEME.surface}" height="100">
-		<BOX center="true">
-			<COLUMN expand="false" halign="center">
-				<BUTTON type="outlined" Xenabled="=!noe('{tabview.url}')" onclick="showtemplate()" color="{THEME.inverseprimary}">
-					<PAD top="7" bottom="7">
-						<ROW expanded="false" valign="center">
-							<ICON icon="preview_rounded" color="{THEME.secondary}"/>
-							<TEXT label="Show Template" color="{THEME.secondary}" />
-						</ROW>
-					</PAD>
-				</BUTTON>
-				<PAD top="10"/>
-				<ROW expand="false" valign="center" wrap="true">
-					<TEXT width="100%" italic="true" size="10" color="{THEME.onsurface}" label="Flutter Markup Language is a Fair-Source and publicly available community product of"/>
-					<PAD right="2"/>
-					<IMAGE url="https://fml.dev/assets/images/appdaddy_icon.png" width="20" height="20"/>
-					<TEXT italic="true" size="10" color="{THEME.onsurface}" label="AppDaddy Software Solutions Inc. To get started using FML visit"/>
-					<PAD right="4"/>
-					<LINK onclick="open('https://fml.dev')">
-						<TEXT size="10" color="blue" label="***FML.DEV***"/>
-					</LINK>
-				</ROW>
-			</COLUMN>
-		</BOX>
+	<FOOTER height="100" layout="row" color="#0000FF66" valign="center">
+
+		<BUTTON type="outlined"  onclick="showtemplate()" margin="10">
+			  <ICON icon="preview_rounded"/>
+			  <TEXT label="Show Template"/>
+		</BUTTON>
+
+		  <TEXT  italic="true" size="10" color="{THEME.onsurface}" label="Flutter Markup Language is a Fair-Source and publicly available community product of"/>
+
+		  <ICON icon="appdaddy"/>
+
+		  <TEXT italic="true" size="10" color="{THEME.onsurface}" label="AppDaddy Software Solutions Inc. To get started using FML visit"/>
+
+		  <PAD right="4"/>
+
+		  <LINK onclick="open('https://fml.dev')">
+			<TEXT size="10" color="blue" label="***FML.DEV***"/>
+		  </LINK>
+		  
 	</FOOTER>
+
 </FML>
 ``` 
 
