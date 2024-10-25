@@ -1,11 +1,8 @@
-## **&lt;FOOTER/>** : [**&lt;BOX/>**](./BOX)
+## **&lt;FOOTER/>** : [**&lt;BOX/>**](./Box)
 
-The **&lt;FOOTER/>** widget is used inside of the [**&lt;FML/>**](./Fml) template to denote the bottom footer. Footers are statically positioned at the bottom of the page and typically contain multiple child widgets.
+The &lt;FOOTER/> widget is used to display fixed content at the bottom of an &lt;FML/>(./FML) page. There can be only one &lt;FOOTER/> per page. Page &lt;FOOTER/>'s are fixed to the bottom of the page and do not scroll.
 
-If your footer is used on multiple pages, you may want to consider using an [**&lt;INCLUDE/>**](./Include) widget to avoid duplicate code. 
-
-#### Restrictions:
-- The **&lt;FOOTER/>** must be a child of the the [**&lt;FML/>**](./Fml) template.
+If your &lt;FOOTER/> is used in several [&lt;FML/>](./FML) pages, consider using the [&lt;INCLUDE/>](./Include) widget to avoid duplicate code. This allows you to write the code once and use it in other templates.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
