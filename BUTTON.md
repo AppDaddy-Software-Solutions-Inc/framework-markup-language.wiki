@@ -27,13 +27,13 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 [Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
 **&lt;TEXT/>** child or directly insert text as a child. 
 
-###### Elevated
+#### Elevated
 
 ![elevated](https://fml.dev/images/docs/buttonelevated.png)
 
 [Elevated](#elevated-button) buttons are indicative of a 3d button to give a strong indication they are interactable. Tip: You can style an elevated button into a traditional 'FAB' using radius.
 
-###### Outlined
+#### Outlined
 
 ![Outlined Button](https://fml.dev/images/docs/buttonoutlined.png)
 
