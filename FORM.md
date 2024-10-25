@@ -46,6 +46,9 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 
 ## Examples
 
+###### *Example #1 : simple text button*
+
+![text](https://fml.dev/images/docs/buttontext.png)
 
 ```xml
 <FML>
@@ -94,30 +97,11 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 	</SCROLLER>
 </FML>
 ```
-###### (*fig. a*)
-An example of a form that can both save and retrieve data. All fields are made to be mandatory, and posting will be blocked if not filled out.
 
-```xml
-<FORM>
-  <input1 type="INPUT">value is here</input1>
-  <date2 type="DATEPICKER">5/30/2023</date2>
-  <select2 type="SELECT" latitude="43.653226" longitude="-79.3831843" altitude="0" epoch="1685719239559" time="2023-06-02 11:20:39.559">clear</select2>
-  <typeahead2 type="TYPEAHEAD">clear</typeahead2>
-  <r1 type="RADIO">no</r1>
-  <c1 type="CHECK" latitude="43.653226" longitude="-79.3831843" altitude="0" epoch="1685719240223" time="2023-06-02 11:20:40.223">no</c1>
-</FORM>
-```
-
-###### (*fig. a*)
-An example of a the automatic built posting body using complete(). The data body must contain the element names that match the ID's
-
-
-###### (*Form*)
-![Simple FORM example](https://fml.dev/images/docs/FORM-figb.png)
-
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/form-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [Data Sources](./Datasources)
+- [Data Sources](./Datasource)
 - [&lt;POST/>](./Post)
 - [&lt;CHECKBOX/>](./Checkbox)
 - [&lt;DATEPICKER/>](./Datepicker)
