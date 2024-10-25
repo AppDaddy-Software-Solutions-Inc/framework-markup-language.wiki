@@ -46,7 +46,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 
 ## Examples
 
-###### *Example #1 : simple text button*
+###### Example #1 : simple form
 
 ![img](https://pad.fml.dev/templates/examples/form-example1.png)
 
