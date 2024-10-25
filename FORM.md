@@ -48,7 +48,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 
 ###### *Example #1 : simple text button*
 
-![text](https://fml.dev/images/docs/buttontext.png)
+![img](https://pad.fml.dev/templates/examples/form-example1.png)
 
 ```xml
 <FML>
