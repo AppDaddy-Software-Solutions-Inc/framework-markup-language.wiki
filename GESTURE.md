@@ -1,4 +1,4 @@
-## **&lt;GESTURE/>** : [**ViewableWidget**](./ViewableWidget)
+## **&lt;GESTURE/>** : [**Widget**](./Widget)
 
 The &lt;GESTURE/> widget creates a interactive gesture wrapper one or more child widgets. Mouse and touch gestures trigger the corresponding event. For simple **onclick** gestures, consider using [&lt;BUTTON/>](./Button) or [&lt;LINK/>](./Link). 
 
