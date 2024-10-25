@@ -1,13 +1,14 @@
 ## **&lt;FORM/>** : [**&lt;BOX/>**](./BOX)
 
-The &lt;FORM/> widget its used to group one or more [form field](./FormField)'s together and **post** their serialized **value**'s to a [data source](./DataSource) when the &lt;FORM/> is submitted via a call to **submit()** method.
+The &lt;FORM/> widget its used to group one or more [form field](./FormField)'s together and **post** their serialized **value**'s to a [data source](./DataSource) when the &lt;FORM/> is submitted via a call to its **submit()** method.
 
-&lt;FORM/> adds additional behaviors to `FormField` children as well as automatically building a [`<POST/>`](./Post) `body`, and filling the fields based on returned data from Datasources using the `FormField`'s `id`s and `value`s. Using the autobuilding to post a FORM also allows for additional metadata to be included as attributes on the posting body.
+When a [form field](./FormField) is changed by the user, the form's **dirty** property is set to **true**. If the form is **dirty**, any attempt to exit the form before calling **save()** or **submit()** invokes the default dialog to **continue** or **quit**. This behavior can be defeated by setting the **warnonexit** property to **false**.
 
-#### Restrictions:
-- [`<FORM/>`](./Form) must be called by its `id` if there are multiple forms on one template.
-- The `dirty` property is set automatically when a field tied to the form is edited. This can also be manipulated manually. See the `clean()` and `clear()` methods below.
-- A [`<FORM/>`](./Form) can only be turned into a posting body by using the `complete()` event.
+The structure of the posting body can be set <u>manually</u> by defining a static &lt;BODY/> tag inside of the &lt;FORM/>. Typically the **body** is formatted in either [xml](https://en.wikipedia.org/wiki/XML) or [json](https://en.wikipedia.org/wiki/JSON).
+
+If no static &lt;BODY/> tag is defined, the form automatically formats the body when **submit()** is called. Any [field](./FormField)'s that have been modified by the user are serialized. Any [field](./FormField)'s that are hidden (**visible=false**) are ignored unless the fields **post** property is **true**.
+
+Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This involves checking to  all **mandatory** fields that are **visible** have a value and none of its field's are **alarming**. &lt;FORM/>'s with missing or incorrect values cannot be submitted.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
