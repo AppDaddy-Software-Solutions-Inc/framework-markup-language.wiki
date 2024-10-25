@@ -15,6 +15,10 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ## Examples
 
+###### Example #1 : a header that expands and contracts with scroll
+
+![Example](https://fml.dev/images/docs/header.gif)
+
 ```xml
 <FML>
     <HEADER minheight="30" maxheight="100" color="#272727">
@@ -44,7 +48,8 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 </FML>
 ``` 
 
-![Example](https://fml.dev/images/docs/header.gif)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example1.xml)
+
 
 ## Other Widgets You May Find Useful:
 - [&lt;BREADCRUMB/>](./Breadcrumb)
