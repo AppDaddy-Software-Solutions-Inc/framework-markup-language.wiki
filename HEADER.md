@@ -55,7 +55,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 </SCROLLER>
 
 <!-- The Page Footer -->
-<INCLUDE url="https://pad.fml.dev/templates/examples/footer-example1.xml"/>
+<INCLUDE url="https://pad.fml.dev/templates/examples/footer-example2.xml"/>
 ``` 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example1.xml)
