@@ -17,7 +17,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 | post            | bool   |         | The default override for [form field](./FormField)'s which do not define their own **post** property. If null this value is ignored.| |
 | status          | string | incomplete | Valid values are **incomplete** and **complete**. Typically this is managed by the system when the form is successfully submitted. Forms which are marked as **complete** <u>cannot</u> be re-submitted | |
 | mandatory       | bool   | false  | The default for [form field](./FormField)'s which do not define their own **mandatory** property. | |
-| autosave        | bool   | false  | When set, any change to a field results in the form being automatically written to storage. This is normally used for **offline** execution or for partially completed forms that are to be compelted at a later date. | |
+| autosave        | bool   | false  | When set, the form is automatically written to permanent storage when a field is changed. This is normally used for **offline** execution or for partially completed forms that are to be compelted at a later date. | |
 | geocode         | bool   | false  | If set, [gps](./GPS)'s data is collected automatically when filling out the form. When a field is changed, the **latitude**, **longitude** and **altitude** is tagged along with the **user** which changed the field and the **time** the field was modified.| |
 | warnonexit      | bool   | true  | If the form is dirty, a warning dialog is automatically displayed prompting the user to continue or cancel.| |
 
