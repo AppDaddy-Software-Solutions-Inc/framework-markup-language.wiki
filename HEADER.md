@@ -28,7 +28,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example1.xml)
 
-###### Example #2 : a header with an scrolling body and [**&lt;FOOTER/>**](./Footer) from [*Example #1*](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
+###### Example #2 : a header with an scrolling body and the [**&lt;FOOTER/>**](./Footer) from [*Example #1*](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
 
 ![Example](https://fml.dev/images/docs/header.gif)
 
