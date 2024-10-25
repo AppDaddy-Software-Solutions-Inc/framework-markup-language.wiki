@@ -27,7 +27,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example1.xml)
 
-###### Example #2 : a header with an scrolling body and the [**&lt;FOOTER/>**](./Footer) from [*Example #1*](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
+###### Example #2 : header with a scrolling body and [**&lt;FOOTER/>**](./Footer)
 
 ![img](https://pad.fml.dev/templates/examples/header-example2.png)
 
