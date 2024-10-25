@@ -10,6 +10,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | column  | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
+| datasource      | string        |   | The **id** of a valid [data source](./Datasource). When specified, the widget is treated as a **prototype** and for each row retuned in the data set, a corresponding widget is created using the this widget as its template.  |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, a **&lt;BOX/>** expands both horizontally and vertically to fill the available space. If either of the available vertical or horizontal space is infinite, typically when wrapped in a [**&lt;SCROLLER/>**](./Scroller), the **&lt;BOX/>** will shrink rather than expand in that axis. |
 | gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
 | gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
