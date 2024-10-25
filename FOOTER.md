@@ -12,25 +12,28 @@ If your &lt;FOOTER/> is used in several [&lt;FML/>](./FML) pages, consider using
 
 ## Examples
 
-###### *Example #1 : a simple footer laid out as a row*
+###### Example #1 : a simple footer
 ```xml
-<FML>
-    <FOOTER height="33" color="#272727" layout="row" valign="center" halign="between">
-            <BUTTON onclick="" value="Home" color="white" type="outlined"/>
-            <BUTTON onclick="" value="Camera" color="white"/>
-            <BUTTON onclick="" value="Form" color="white"/>
-            <BUTTON onclick="" value="Profile" color="white"/>
-    </FOOTER>
+  <FOOTER height="100" layout="row" color="#0000FF66" valign="center">
 
-    <SCROLLER>
-        <BOX center="true" color="#E4E4E4" height="60%">
-            <TEXT style="h6"> Section 1 </TEXT>
-        </BOX>
-        <BOX center="true" color="#EFEFEF" height="60%">
-            <TEXT style="h6"> Section 2 </TEXT>
-        </BOX>
-    </SCROLLER>
-</FML>
+        <BUTTON type="outlined"  onclick="showtemplate()" margin="10">
+              <ICON icon="preview_rounded"/>
+              <TEXT label="Show Template"/>
+        </BUTTON>
+
+          <TEXT  italic="true" size="10" color="{THEME.onsurface}" label="Flutter Markup Language is a Fair-Source and publicly available community product of"/>
+
+          <ICON icon="appdaddy"/>
+
+          <TEXT italic="true" size="10" color="{THEME.onsurface}" label="AppDaddy Software Solutions Inc. To get started using FML visit"/>
+
+          <PAD right="4"/>
+
+          <LINK onclick="open('https://fml.dev')">
+            <TEXT size="10" color="blue" label="***FML.DEV***"/>
+          </LINK>
+          
+  </FOOTER>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
 
