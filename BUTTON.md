@@ -12,7 +12,7 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 | enabled | bool   | true | Disables button onclick if set to false. |    |
 | debounce | int | 300 | Subsequent button clicks within the specified period are ignored. Time is in milliseconds. Set debounce=0 to disable.   |    |
 
-## Events
+## [Events](./Events)
 | Name            | Description |
 |-----------------|-------------|
 | onclick  | A list of `;` seperated [event](./Events)'s to [evaluate](./Eval)'s and execute when the button is clicked. If not supplied the buttons `enabled` property is set to false | 
