@@ -11,8 +11,8 @@ The `height` (for vertically scrolling grids) or `width` (for horizontally scrol
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
 | data | URL | n/a | Data source | |
-| scrollshadows | bool | false | Shadows to indicate scrollable | |
-| direction | string | "Vertical" | Direction of grid list | |
+| scrollshadows | bool | false | Show/Hide scroll shadows | |
+| direction | string | vertical | Direction of grid list, Values are **"vertical"** or **"horizontal"** | |
 
 ## Properties
 | Name            | Values | Default | Description |
