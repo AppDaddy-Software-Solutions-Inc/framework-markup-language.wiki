@@ -44,7 +44,7 @@ A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child 
 | submit()        | Submits the form to each [`data source`](./datasource) defined n the **postbroker** property |
 | clear()         | Clears all form [field](./FormField) values | |
 | clean()         | Sets each form [field](./FormField)'s **dirty** property to **false** and sets the form's **dirty** property to **false**. This is differs from simply setting the forms **dirty** property to **false** in that form field's **dirty** property is not cleared. | 
-| validate()      | Validates the form be ensuring all **mandatory** fields are filled out and checks that all field &lt;ALARMS/>(./Alarm)'s are clear. |
+| validate()      | Validates the form be ensuring all **mandatory** fields are filled out and checks that all field [&lt;ALARM/>](./Alarm)'s are clear. |
 
 ## Examples
 
