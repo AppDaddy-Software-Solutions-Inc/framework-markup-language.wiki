@@ -14,7 +14,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 
 ###### Example #1 : a simple header with an scrolling body
 
-![img](https://pad.fml.dev/templates/examples/header-example1.png)
+![img](https://pad.fml.dev/templates/examples/header-example1.png?x=1)
 
 ```xml
   <HEADER height="133" color="red" layout="row">    
