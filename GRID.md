@@ -1,6 +1,6 @@
 ## **&lt;GRID/>** : [**&lt;BOX/>**](./Box)
 
-The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [&lt;ITEM/>](./GridItem)'s. 
+The &lt;GRID/> widget is an adaptive layout widget made up of one or more grid [&lt;ITEM/>](./GridItem)'s. 
 
 A grid can be either **static** or **dynamic**. 
 
