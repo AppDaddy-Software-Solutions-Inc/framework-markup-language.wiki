@@ -2,7 +2,7 @@
 
 The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [**&lt;ITEM/>**](./GridItem)'s. 
 
-A grid can be either static or dynamic. 
+A grid can be either **static** or **dynamic**. 
 
 Static grids list all possible [**&lt;ITEM/>**](Grid-Item)'s as children of the **&lt;GRID/>**. 
 
