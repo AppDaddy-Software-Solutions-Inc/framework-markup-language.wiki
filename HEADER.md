@@ -2,7 +2,7 @@
 
 The &lt;HEADER/> widget is used to display fixed content at the top of the &lt;FML/>(./FML) page. There can be only one &lt;HEADER/> per page. Page &lt;HEADER/>'s are fixed to the top of the page and do not scroll.
 
-If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, consider using the [&lt;INCLUDE/>](./Include) widget to avoid duplicate code. This allows you to write the code once and use it in other templates.
+If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using the [&lt;INCLUDE/>](./Include) widget to avoid duplicate code. This allows you to write the code once and use it in other templates.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
