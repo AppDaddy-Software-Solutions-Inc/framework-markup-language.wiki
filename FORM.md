@@ -10,7 +10,7 @@ If no static &lt;BODY/> tag is defined in the [data source](./DataSource), the f
 
 Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This involves checking to make sure all **mandatory** fields that are **visible** have a value and none of its field's are **alarming**. &lt;FORM/>'s with missing or incorrect values <u>cannot be submitted</u>.
 
-A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child forms are first submitted automatically by the parent. If a child form fails **submit()** for validation reasons, the submission is automatically halted.
+A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child forms are submitted first. If a child form fails **submit()** for validation reasons, the submission stops.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
