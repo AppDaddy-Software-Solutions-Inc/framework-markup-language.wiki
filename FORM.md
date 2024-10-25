@@ -13,7 +13,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| post            | string | null    | The **id** of the [`data source`](./datasource) that is used to post the serialized form on **submit()** | |
+| postbroker (post)            | string | null    | A comma `;` seperated list of [`data source`](./datasource) **id**'s used when *submitting** to serialized form | |
 | status          | string | incomplete | values are **incomplete** and **complete**. Typically this is modified by the system when the form is successfully submitted. | |
 | mandatory       | bool   | false  | The default for [form field](./FormField)'s which do not define their own **mandatory** property. | |
 | autosave        | bool   | false  | When set, any change to a field results in the form being automatically written to storage. This is normally used for **offline** execution or for partially completed forms that are to be compelted at a later date. | |
