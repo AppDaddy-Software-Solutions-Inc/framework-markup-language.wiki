@@ -1,6 +1,6 @@
 ## **&lt;GESTURE/>** : [**ViewableWidget**](./ViewableWidget)
 
-The &lt;GESTURE/> widget creates a interactable wrapper around any widget(s). Mouse and touch gestures trigger the corresponding event. For simplay **onclick** events, consider using widgets such as [&lt;BUTTON/>](./Button) or [&lt;LINK/>](./Link). 
+The &lt;GESTURE/> widget creates a interactive gesture wrapper one or more child widgets. Mouse and touch gestures trigger the corresponding event. For simplay **onclick** events, consider using widgets such as [&lt;BUTTON/>](./Button) or [&lt;LINK/>](./Link). 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
