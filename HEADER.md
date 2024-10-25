@@ -38,11 +38,11 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
     </HEADER>
 
     <SCROLLER>
-        <BOX center="true" color="#E4E4E4" height="1000">
-            <TEXT style="h6"> Section 1 </TEXT>
+        <BOX center="true" color="#E4E4E4" height="500">
+            <TEXT style="h6" color="black"> Section 1 </TEXT>
         </BOX>
-        <BOX center="true" color="#EFEFEF" height="1000">
-            <TEXT style="h6"> Section 2 </TEXT>
+        <BOX center="true" color="#EFEFEF" height="500">
+            <TEXT style="h6" color="black"> Section 2 </TEXT>
         </BOX>
     </SCROLLER>
 </FML>
