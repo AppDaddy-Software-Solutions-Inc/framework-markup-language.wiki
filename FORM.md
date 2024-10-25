@@ -16,7 +16,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 | post            | string | null    | The **id** of the [`data source`](./datasource) that is used to post the serialized form on **submit()** | |
 | status          | string | incomplete | values are **incomplete** and **complete**. Typically this is modified by the system when the form is successfully submitted. | |
 | mandatory       | bool   | false  | The default for [form field](./FormField)'s which do not define their own **mandatory** property. | |
-| autosave        | bool   | false  | If set, when a field is changed by the user, the form is serialized and written to disk. This is typically used for **offline** posting or partially completed forms that are to be complted at a later date. | |
+| autosave        | bool   | false  | When set, any change to a field results in the form being automatically written to storage. This is normally used for **offline** execution or for partially completed forms that are to be compelted at a later date. | |
 | geocode         | bool   | false  | If set, [gps](./GPS)'s data is collected automatically when filling out the form. When a field is changed, the **latitude**, **longitude** and **altitude** is tagged along with the **user** which changed the field and the **time** the field was modified.| |
 | showexception   | bool   | true  | If the system alert will pop on an exception.| |
 | warnonexit      | bool   | true  | If the form is dirty, a warning dialog is automatically displayed prompting the user to continue or cancel.| |
