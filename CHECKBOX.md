@@ -28,12 +28,12 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ###### Example #1 : static checkbox with 4 options with checkbox value set to a,c using the value property
 
 ```xml
-    <CHECKBOX id="checkboxinput" size="65" value="a,c">
-        <OPTION value="a" label="A"/>
-        <OPTION value="b" label="B"/>
-        <OPTION value="c" label="C"/>
-        <OPTION value="d" label="D"/>
-    </CHECKBOX>
+<CHECKBOX id="checkboxinput" size="65" value="a,c" layout="row">
+  <OPTION value="a" label="A" />
+  <OPTION value="b" label="B" />
+  <OPTION value="c" label="C" />
+  <OPTION value="d" label="D" />
+</CHECKBOX>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example1.xml)
@@ -41,14 +41,14 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ###### Example #2 : static checkbox with 4 options with the checkbox value set to a,c using elements
 
 ```xml
-    <CHECKBOX id="checkboxinput" size="65">
-        <value>a</value> 
-	<value>c</value> 
-        <OPTION value="a" label="A"/>
-        <OPTION value="b" label="B"/>
-        <OPTION value="c" label="C"/>
-        <OPTION value="d" label="D"/>
-    </CHECKBOX>
+<CHECKBOX id="checkboxinput" size="65">
+  <value>a</value> 
+  <value>c</value> 
+  <OPTION value="a" label="A"/>
+  <OPTION value="b" label="B"/>
+  <OPTION value="c" label="C"/>
+  <OPTION value="d" label="D"/>
+</CHECKBOX>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example2.xml)
@@ -56,12 +56,12 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 ###### Example #3 : static checkbox with 4 options with checkbox value set to a,c using the option's selected property
 
 ```xml
-    <CHECKBOX id="checkboxinput" size="65">
-        <OPTION value="a" label="A" selected="true"/>
-        <OPTION value="b" label="B"/>
-        <OPTION value="c" label="C" selected="true"/>
-        <OPTION value="d" label="D"/>
-    </CHECKBOX>
+<CHECKBOX id="checkboxinput" size="65">
+  <OPTION value="a" label="A" selected="true"/>
+  <OPTION value="b" label="B"/>
+  <OPTION value="c" label="C" selected="true"/>
+  <OPTION value="d" label="D"/>
+</CHECKBOX>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/checkbox-example3.xml)
