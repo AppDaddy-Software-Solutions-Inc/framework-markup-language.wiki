@@ -1,14 +1,14 @@
 ## **&lt;GRID/>** : [**&lt;BOX/>**](./Box)
 
-The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [**&lt;ITEM/>**](./GridItem)'s. 
+The **&lt;GRID/>** widget is an adaptive layout widget made up of one or more grid [&lt;ITEM/>](./GridItem)'s. 
 
 A grid can be either **static** or **dynamic**. 
 
-Static grids list all possible [**&lt;ITEM/>**](Grid-Item)'s as children of the **&lt;GRID/>**. 
+Static grids define all their child [&lt;ITEM/>](Grid-Item)'s. 
 
-Dynamic grids are created by defining a single prototype [**&lt;ITEM/>**](Grid-Item) and using the **data** attribute to tie it to a [**data source**](./DataSource).
+Dynamic grids are created by defining a single prototype [&lt;ITEM/>](Grid-Item) and using the **data** attribute to tie it to a valid [**data source**](./DataSource). An [&lt;ITEM/>](Grid-Item) is automatically created for each row in the [**data source**](./DataSource) using the prototype. 
 
-The `height` (for vertically scrolling grids) or `width` (for horizontally scrolling grids) is required on the `ITEM` and must be smaller than the minimum screen size
+The **height** (for vertically scrolling grids) and **width** (for horizontally scrolling grids) <u>is required</u> on the [&lt;ITEM/>](Grid-Item) and must be smaller than the minimum screen size.
 
 
 ## Attributes
