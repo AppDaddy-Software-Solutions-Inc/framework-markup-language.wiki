@@ -7,8 +7,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| layout          | string | stack   | The color of the header background. |
-| color           | color  |         | The color of the header background. |
+| layout          | string | stack   | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
 | height          | int    | 100     | The height of the header  |
 
 ## Examples
