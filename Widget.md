@@ -16,8 +16,8 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| set(v) | Sets the widget's **value** attribute to **v**  |
-| *attribute*.set(v) | Sets the specified **attribute** of the widget to **v** (ex. *color.set('red')*) |
+| set(*value*) | Sets the widget's **value** attribute to *value*  |
+| *attribute*.set(*v*) | Sets the specified *attribute* of the widget to *value* (ex. *color.set('red')*) |
 | addchild(markup, index) | Parses the passed FML markup, renders the FML widget(s) and adds them to the child widget list starting at the index specified. If index is omitted, the children are added to the end of the child list. |
 | removechild(index) | Removes the widget from the child widget list at the specified index. Index 0 is the first child. If index is omitted, the last child is removed. |
 | removechildren() | Clears the all children  |
