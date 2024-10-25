@@ -1,6 +1,6 @@
 ## **&lt;FORM/>** : [**&lt;BOX/>**](./BOX)
 
-The &lt;FORM/> widget its used to group [form field](/./FormField)'s together, serialize their values and **post** the result to an end point when the &lt;FORM/> is **submitted**.
+The &lt;FORM/> widget its used to group [FormField](./FormField)'s together, serialize their values and **post** the result to an end point when the &lt;FORM/> is **submitted**.
 
 &lt;FORM/> adds additional behaviors to `FormField` children as well as automatically building a [`<POST/>`](./Post) `body`, and filling the fields based on returned data from Datasources using the `FormField`'s `id`s and `value`s. Using the autobuilding to post a FORM also allows for additional metadata to be included as attributes on the posting body.
 
