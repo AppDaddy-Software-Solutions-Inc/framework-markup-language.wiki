@@ -8,7 +8,7 @@ The structure of the posting body can be set <u>manually</u> by defining a stati
 
 If no static &lt;BODY/> tag is defined, the form automatically formats the body when **submit()** is called. Any [field](./FormField)'s that have been modified by the user are serialized. Any [field](./FormField)'s that are hidden (**visible=false**) are ignored unless the fields **post** property is **true**.
 
-Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This involves checking to  all **mandatory** fields that are **visible** have a value and none of its field's are **alarming**. &lt;FORM/>'s with missing or incorrect values cannot be submitted.
+Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This involves checking to make sure all **mandatory** fields that are **visible** have a value and none of its field's are **alarming**. &lt;FORM/>'s with missing or incorrect values cannot be submitted.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
