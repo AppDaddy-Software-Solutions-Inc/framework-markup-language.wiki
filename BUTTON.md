@@ -18,13 +18,13 @@ The **&lt;BUTTON>** or **&lt;BTN>** widget provides a stylized way for a user to
 | onclick  | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the button is clicked. If not supplied the buttons **enabled** property is automatically set to **false** | 
 
 
-#### Button Types
+### Button Types
 
-###### Text 
+#### Text 
 
 ![text](https://fml.dev/images/docs/buttontext.png)
 
-###[Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
+[Text](#text-button) buttons are the least intrusive button with very simple styling. You can provide a label attribute, a 
 **&lt;TEXT/>** child or directly insert text as a child. 
 
 ###### Elevated
