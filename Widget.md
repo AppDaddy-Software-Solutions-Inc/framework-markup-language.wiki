@@ -21,9 +21,9 @@ The attributes of a widget are bindables that return a value based on the {id.pr
 | addChild(*markup, index*) | Parses the passed FML *markup*, renders the FML widget(s) and adds them to the child widget list starting at the *index* specified. If *index* is omitted, the children are added to the end of the child list. |
 | removeChild(*index*) | Removes the widget from the child widget list at the specified *index*. Index 0 is the first child. If *index* is omitted, the last child is removed. |
 | removeChildren() | Clears the all children  |
-| replaceChild(*markup, index*) | Parses the passed FML *markup*, renders the FML widget(s) and replaces the widget in the child widget list at the *index* specified with the newly created widget(s). If *index* is omitted, its assumes the last widget in the child list.   |
+| replaceChild(*markup, index*) | Parses the passed FML *markup*, renders the FML widget(s) and replaces the widget in the child widget list at the *index* specified with the newly created widget(s). If *index* is omitted, it assumes the last widget in the child list.   |
 | replaceChildren(*markup*) | Parses the passed FML *markup*, renders the FML widget(s) and replaces all children in the widget child list with the newly created children.  |
-| removeWidget(*index*) | Removes the sibling of this widget at the specified *index*. If index is omitted, its assumes the last widget in the sibling list.  |
+| removeWidget(*index*) | Removes the sibling of this widget at the specified *index*. If index is omitted, it assumes the last widget in the sibling list.  |
 | replaceWidget(*markup*) | Parses the passed FML *markup*, renders the FML widget(s) and adds it to the widgets child list  |
 
 
