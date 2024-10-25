@@ -7,7 +7,7 @@ A complete list of possible icons and their respective **id**'s (names) can be v
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| value           | string  |        | The name of the icon as shown [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml).| ✔|
+| value | icon          | string  |        | The name of the icon as shown [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml).| ✔|
 | size            | int/%   | 32     | The size of the icon |
 
 ## Examples
