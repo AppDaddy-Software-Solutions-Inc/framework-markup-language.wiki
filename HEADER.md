@@ -15,35 +15,47 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ###### Example #1 : a simple header with an scrolling body
 
+```
+<HEADER height="133" color="red" layout="row">    
+  <BUTTON onclick="" value="Home"  type="outlined"/>
+  <BUTTON onclick="" value="Camera" color="white"/>
+  <BUTTON onclick="" value="Form" color="white"/>
+  <BUTTON onclick="" value="Profile" color="white"/>
+</HEADER>
+```
+
+###### Example #2 : a header with an scrolling body and [**&lt;FOOTER/>**](./Footer) from [*Example #1](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
+
 ![Example](https://fml.dev/images/docs/header.gif)
 
 ```xml
-<FML>
-    <HEADER height="150" color="#272727">
-        <BOX center="true">
-            <TEXT style="h4" color="white">
-                Header Title
-            </TEXT>
-        </BOX>
-        <POSITIONED bottom="0" left="2">
-            <BUTTON onclick="back()" size="20">
-                <ICON icon="arrow_back" color="white" size="20"/>
-            </BUTTON>
-        </POSITIONED>
-        <POSITIONED bottom="5" left="40">
-            <BREADCRUMB height="20" color="white" />
-        </POSITIONED>
-    </HEADER>
+<!-- The Page Header -->
+<HEADER height="150" color="#272727">
+	<BOX center="true">
+		<TEXT style="h4" color="white">Header Title</TEXT>
+	</BOX>
+	<POSITIONED bottom="0" left="2">
+		<BUTTON onclick="back()" size="20">
+			<ICON icon="arrow_back" color="white" size="20"/>
+		</BUTTON>
+	</POSITIONED>
+	<POSITIONED bottom="5" left="40">
+		<BREADCRUMB height="20" color="white" />
+	</POSITIONED>
+</HEADER>
 
-    <SCROLLER>
-        <BOX center="true" color="#E4E4E4" height="500">
-            <TEXT style="h6" color="black"> Section 1 </TEXT>
-        </BOX>
-        <BOX center="true" color="#EFEFEF" height="500">
-            <TEXT style="h6" color="black"> Section 2 </TEXT>
-        </BOX>
-    </SCROLLER>
-</FML>
+<!-- The Page Body -->
+<SCROLLER>
+	<BOX center="true" color="#E4E4E4" height="500">
+		<TEXT style="h6" color="black"> Section 1 </TEXT>
+	</BOX>
+	<BOX center="true" color="#EFEFEF" height="500">
+		<TEXT style="h6" color="black"> Section 2 </TEXT>
+	</BOX>
+</SCROLLER>
+
+<!-- The Page Footer -->
+<INCLUDE url="https://pad.fml.dev/templates/examples/footer-example1.xml"/>
 ``` 
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/header-example1.xml)
