@@ -48,7 +48,7 @@ A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child 
 
 ## Examples
 
-###### Example #1 : simple form ties to a [&lt;POST/>](Post) with a defined &lt;BODY/>
+###### Example #1 : simple form tied to a single [&lt;POST/>](Post) post broker with a static posting &lt;BODY/>
 
 ![img](https://pad.fml.dev/templates/examples/form-example1.png)
 
