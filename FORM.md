@@ -48,52 +48,50 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 
 
 ```xml
-   <FML>
-   
-	<POST id="post" url="resources/formdata.xml"/>
-	<GET id="data" url="resources/formdata.xml"/>
-
-	<FORM id="form" halign="start" mandatory="true" data="data" post="post" geocode="true">
-
-			<INPUT id="input1">
-				<ALARM error="={this}=='b'" errortext="This field is b"/>
-			</INPUT>
-
-			<DATEPICKER id="date2">
-				<ALARM error="={this}=='5/29/2023'" errortext="This date is unacceptable"/>
-			</DATEPICKER>
-
-			<SELECT id="select2">
-
-				<ALARM id="almno" error="={this}=='no'" errortext="This field is no"/>
-				<ALARM id="almyes" error="={this}=='yes'" errortext="This field is yes"/>
-				<OPTION value="yes"/>
-				<OPTION value="no"/>
-				<OPTION value="clear"/>
-			</SELECT>
-
-			<TYPEAHEAD id="typeahead2">
-				<ALARM error="={this}=='yes'" errortext="This field is yes"/>
-				<ALARM error="={this}=='no'" errortext="This field is no"/>
-				<OPTION value="yes"/>
-				<OPTION value="no"/>
-				<OPTION value="clear"/>
-			</TYPEAHEAD>
-			
-			<RADIO id="r1">
-				<ALARM error="={this}=='no'" errortext="This field is no"/>
-				<OPTION value="yes"/>
-				<OPTION value="no"/>
-			</RADIO>
-			
-			<CHECK id="c1">
-				<ALARM error="={this:0}=='no'" errortext="no was selected first"/>
-				<OPTION value="yes"/>
-				<OPTION value="no"/>
-			</CHECK>
-
-			<BTN label="Complete" onclick="form.complete()"/>
-	</FORM>
+<FML>
+	<FILEPICKER id="fp1" allow=".jpg,.png"/>
+	<POST id="ds1" url="https://fml.dev/api/demo/user/image" onsuccess="alert('success','{ds1.statusmessage}')" onfail="alert('error','{ds1.statusmessage}')">
+		<BODY>
+			<![CDATA[<User><email>{email}</email><picture>{fp1.data.file}</picture></User>]]>
+		</BODY>
+	</POST>
+	<!-- formats the file size with commas -->
+	<VARIABLE id="formattedsize" value="=number({fp1.data.size},false,false,false)"/>
+	<SCROLLER>
+		<BOX center="true">
+			<TEXT label="URL"/>
+			<BOX expand="false" width="400" border="all" pad="10" radius="5">
+				<TEXT label="{ds1.url}"/>
+			</BOX>
+			<PAD top="10"/>
+			<TEXT label="POSTING BODY"/>
+			<TEXT label="(picture url will be converted to a data uri when posted)" size="10" color="gray"/>
+			<BOX expand="false" width="400" border="all" pad="10" radius="5">
+				<TEXT label="{ds1.body}"/>
+			</BOX>
+			<PAD top="10"/>
+			<TEXT label="USER"/>
+			<BOX expand="false" width="400" border="all" pad="10" radius="5" bordercolor="{mycolor}" layout="stack" center="true">
+				<COL>
+					<INPUT id="email" width="200" hint="email"/>
+					<PAD top="10"/>
+					<TEXT size="12" label="upload image"/>
+					<BOX expand="false" width="200" border="all" pad="10" radius="5">
+						<IMAGE url="{fp1.data.file}"/>
+					</BOX>
+					<TEXT size="10" label="**file name** : {fp1.data.name}"/>
+					<TEXT size="10" label="**file size** : {formattedsize} bytes"/>
+					<PAD top="5"/>
+					<LINK onclick="fp1.start()">
+						<ICON icon="add_a_photo"/>
+					</LINK>
+				</COL>
+				<BUSY visible="{ds1.busy}" size="50"/>
+			</BOX>
+			<PAD top="5"/>
+			<BUTTON onclick="ds1.start()" label="POST!" type="elevated" enabled="=!{ds1.busy}"/>
+		</BOX>
+	</SCROLLER>
 </FML>
 ```
 ###### (*fig. a*)
