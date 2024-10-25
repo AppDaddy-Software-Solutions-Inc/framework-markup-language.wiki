@@ -10,7 +10,7 @@ The **&lt;FML/>** widget, or commonly referred to as the **"template"** or **"fr
 | version | string  |   | The template version number | |
 | linkable | boolean  |  | Allows user to navigate directly to the page via its url otherwise the home page is displayed. Used to override the **SINGLE_PAGE_APPLICATION** setting in the [config](./Config) file. | |
 | rights | int  |   | If the **right**'s property is defined, the current user must be **connected** and have **rights** equal to or greater than this value in order to view the page. If not connected, the **LOGIN_PAGE** defined in the [config](./Config) file is launched. See [authentication](./Authentication) for details. | |
-| orientation | string (landscape, portrait, all) |  "all" | The permitted device orientation. Applies to mobile devices only | |
+| orientation | string | all | The allowable page orientation(s). Applies to mobile devices only. Valid values are **landscape**, **portrait** or **all** | |
 
 ## Properties
 | Name            | Type   | Description |
