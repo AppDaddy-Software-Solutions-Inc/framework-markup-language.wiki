@@ -25,7 +25,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| dirty  | bool   | false   | The property gets marked automatically when a form [field](./FormField) is manually edited (**touched**). This can be set manually and observed by using the **{id.dirty}** [bindable](./DataBinding).  | . |
+| dirty  | bool   | false   | The property gets marked automatically when a form [field](./FormField) is manually edited (**touched**). This can be set manually however it is discouraged. | |
 
 ## Events
 | Name            | Description |
