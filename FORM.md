@@ -13,13 +13,13 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| id  | string   | null   | The Id of the form used for databinding.  | . |
-| post | string | null | The [`DATASOURCE`](./datasource) that is used to save the data when the form is completed.| |
-| type | string  | 'false'  | The type of form being used.| |
-| mandatory | bool  | false  | If this form will pop an alert if not filled.| |
-| geocode | bool  | false  | Submits a users gps location on each field with the form if enabled.| |
-| showexception | bool  | true  | If the system alert will pop on an exception.| |
-| warnonexit | bool  | true  | If the form is dirty, a warning dialog is automatically displayed prompting the user to continue or cancel.| |
+| post            | string | null    | The **id** of the [`data source`](./datasource) that is used to post the serialized form on **submit()** | |
+| status          | string | incomplete | values are **incomplete** and **complete**. Typically this is done automatically when the form us successfully committed. | |
+| mandatory       | bool   | false  | The default for [form field](./FormField)'s which do not define their own **mandatory** property. | |
+| autosave        | bool   | false  | If set, when a field is changed by the user, the form is serialized and written to disk. This is typically used for **offline** posting or partially completed forms that are to be complted at a later date. | |
+| geocode         | bool   | false  | If set, [gps](./GPS)'s data is collected automatically when filling out the form. When a field is changed, the **latitude**, **longitude** and **altitude** is tagged along with the **user** which changed the field and the **time** the field was modified.| |
+| showexception   | bool   | true  | If the system alert will pop on an exception.| |
+| warnonexit      | bool   | true  | If the form is dirty, a warning dialog is automatically displayed prompting the user to continue or cancel.| |
 
 
 ## Properties
