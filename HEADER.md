@@ -17,7 +17,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 ![img](https://pad.fml.dev/templates/examples/header-example1.png?x=1)
 
 ```xml
-  <HEADER height="133" color="red" layout="row">    
+  <HEADER height="35" color="red" layout="row">    
     <BUTTON id="b1" onclick="b1.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Home"    type="text" width="150"/>
     <BUTTON id="b2" onclick="b2.type.set('outlined'); b1.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Camera"  type="text" width="150"/>
     <BUTTON id="b3" onclick="b3.type.set('outlined'); b2.type.set('text'); b1.type.set('text'); b4.type.set('text')" label="Form"    type="text" width="150"/>
