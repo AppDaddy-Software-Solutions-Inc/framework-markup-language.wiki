@@ -2,7 +2,7 @@
 
 The &lt;ICON/> widget creates an icon from Flutter's icon [library](https://api.flutter.dev/flutter/material/Icons-class.html). 
 
-A complete list of possible icons and their names can be viewed [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml).
+A complete list of possible icons and their respective **id**'s (names) can be viewed [here](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml).
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
