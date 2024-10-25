@@ -15,7 +15,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ## Examples
 
-###### Example #1 : a header that expands and contracts with scroll
+###### Example #1 : a simple header with an scrolling body
 
 ![Example](https://fml.dev/images/docs/header.gif)
 
