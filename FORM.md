@@ -1,6 +1,6 @@
 ## **&lt;FORM/>** : [**&lt;BOX/>**](./BOX)
 
-The &lt;FORM/> widget its used to group one or more [form field](./FormField)'s together and **post** their serialized **value**'s to a [data source](./DataSource) when the &lt;FORM/> is submitted via a call to its **submit()** method.
+The &lt;FORM/> widget its used to group one or more form [field](./FormField)'s together and **post** their serialized **value**'s to a [data source](./DataSource) when the &lt;FORM/> is submitted via a call to its **submit()** method.
 
 When one of the forms [field](./FormField)'s are modified by the user, the form's **dirty** property is set to **true**. If the form is **dirty**, any attempt to exit the form before calling **save()** or **submit()** invokes the default dialog to **continue** or **quit**. This behavior can be defeated by setting the **warnonexit** property to **false**.
 
