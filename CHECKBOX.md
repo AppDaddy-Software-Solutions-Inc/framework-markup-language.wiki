@@ -27,6 +27,8 @@ Each checkbox [&lt;OPTION/>](./Option) contains a single **value**. The **value*
 
 ###### Example #1 : static checkbox with 4 options with checkbox value set to a,c using the value property
 
+![img](https://pad.fml.dev/templates/examples/checkbox-example1.png)
+
 ```xml
 <CHECKBOX id="checkboxinput" size="65" value="a,c" layout="row">
   <OPTION value="a" label="A" />
