@@ -104,6 +104,7 @@ A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child 
 
 ## Other Widgets You May Find Useful:
 - [Data Sources](./Datasource)
+- [Data Uri](https://en.wikipedia.org/wiki/Data_URI_scheme)
 - [&lt;POST/>](./Post)
 - [&lt;CHECKBOX/>](./Checkbox)
 - [&lt;DATEPICKER/>](./Datepicker)
