@@ -17,7 +17,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ![img](https://pad.fml.dev/templates/examples/header-example1.png)
 
-```
+```xml
 <HEADER height="133" color="red" layout="row">    
   <BUTTON onclick="" value="Home"  type="outlined"/>
   <BUTTON onclick="" value="Camera" color="white"/>
