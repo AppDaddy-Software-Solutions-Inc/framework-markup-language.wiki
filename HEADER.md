@@ -12,7 +12,7 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 
 ## Examples
 
-###### Example #1 : a simple header with an scrolling body
+###### Example #1 : a simple header 
 
 ![img](https://pad.fml.dev/templates/examples/header-example1.png?x=1)
 
