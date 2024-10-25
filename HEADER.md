@@ -30,7 +30,7 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ###### Example #2 : a header with an scrolling body and the [**&lt;FOOTER/>**](./Footer) from [*Example #1*](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/footer-example1.xml)
 
-![Example](https://fml.dev/images/docs/header.gif)
+![img](https://pad.fml.dev/templates/examples/header-example2.png)
 
 ```xml
 <FML title="HEADER (example2)" keywords="header">
