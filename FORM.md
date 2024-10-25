@@ -27,7 +27,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 |-----------------|--------|---------|-------------|:--------:|
 | dirty  | bool   | false   | The property gets marked automatically when a form [field](./FormField) is manually edited (**touched**). This can be set manually however it is discouraged. | |
 
-## [Events](./Events)'
+## [Events](./Events)
 | Name            | Description |
 |-----------------|-------------|
 | onsubmit | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute after the form is submitted | 
