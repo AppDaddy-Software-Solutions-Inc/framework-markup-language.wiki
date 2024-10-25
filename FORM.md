@@ -4,9 +4,9 @@ The &lt;FORM/> widget its used to group one or more form [field](./FormField)'s 
 
 When one of the forms [field](./FormField)'s are modified by the user, the form's **dirty** property is set to **true**. If the form is **dirty**, any attempt to exit the form before calling **save()** or **submit()** invokes the default dialog to **continue** or **quit**. This behavior can be defeated by setting the **warnonexit** property to **false**.
 
-The structure of the posting body can be set <u>manually</u> by defining a static &lt;BODY/> tag inside of the &lt;FORM/>. Typically the **body** is formatted in either [xml](https://en.wikipedia.org/wiki/XML) or [json](https://en.wikipedia.org/wiki/JSON).
+The structure of the posting body can be set <u>manually</u> by defining a static &lt;BODY/> tag inside of the associated [data source](./DataSource)(s). Typically the **body** is formatted in either [xml](https://en.wikipedia.org/wiki/XML) or [json](https://en.wikipedia.org/wiki/JSON).
 
-If no static &lt;BODY/> tag is defined, the form automatically formats the body when **submit()** is called. Any [field](./FormField)'s that have been modified by the user are serialized. Any [field](./FormField)'s that are hidden (**visible=false**) are ignored unless the fields **post** property is **true**.
+If no static &lt;BODY/> tag is defined in the [data source](./DataSource), the form automatically formats the body on its behalf when **submit()** is called. Any [field](./FormField)'s that have been modified by the user are serialized. Any [field](./FormField)'s that are hidden (**visible=false**) are ignored unless the fields **post** property is **true**. 
 
 Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This involves checking to make sure all **mandatory** fields that are **visible** have a value and none of its field's are **alarming**. &lt;FORM/>'s with missing or incorrect values <u>cannot be submitted</u>.
 
