@@ -30,16 +30,16 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| oncomplete | Executes an event string when the complete() event is successful.| 
-| onfail | Events to be executed if one or more POSTBROKERS tied to the form fail.| 
-| onvalidate| Events to be executed if one or more POSTBROKERS tied to the form fail.| 
-| oninvalid| Events to be executed if one or more POSTBROKERS tied to the form fail.| 
+| onsubmit | A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute after the form is submitted | 
+| onfail | A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute if the form submission fails | 
+| onvalidate | A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute if form validation succeeds | 
+| oninvalid| A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute if form validation fails | 
 
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
 | save()          | Saves the form to the permanent storage.  | |
-| submit()        | Completes the form and fires all associated **postbrokers** |
+| submit()        | Submits the form to each [`data source`](./datasource) defined n the **postbroker** property |
 | clear()         | Clears all form [field](./FormField) values | |
 | clean()         | Sets each form [field](./FormField)'s **dirty** property to **false** and sets the form's **dirty** property to **false**. This is differs from simply setting the forms **dirty** property to **false** in that form field's **dirty** property is not cleared. | 
 | validate()      | Validates the form be ensuring all **mandatory** fields are filled out and checks that all field &lt;ALARMS/>(./Alarm)'s are clear. |
