@@ -2,7 +2,7 @@
 
 The &lt;FORM/> widget its used to group one or more [form field](./FormField)'s together and **post** their serialized **value**'s to a [data source](./DataSource) when the &lt;FORM/> is submitted via a call to its **submit()** method.
 
-When a [form field](./FormField) is changed by the user, the form's **dirty** property is set to **true**. If the form is **dirty**, any attempt to exit the form before calling **save()** or **submit()** invokes the default dialog to **continue** or **quit**. This behavior can be defeated by setting the **warnonexit** property to **false**.
+When one of the forms [field](./FormField)'s are modified by the user, the form's **dirty** property is set to **true**. If the form is **dirty**, any attempt to exit the form before calling **save()** or **submit()** invokes the default dialog to **continue** or **quit**. This behavior can be defeated by setting the **warnonexit** property to **false**.
 
 The structure of the posting body can be set <u>manually</u> by defining a static &lt;BODY/> tag inside of the &lt;FORM/>. Typically the **body** is formatted in either [xml](https://en.wikipedia.org/wiki/XML) or [json](https://en.wikipedia.org/wiki/JSON).
 
