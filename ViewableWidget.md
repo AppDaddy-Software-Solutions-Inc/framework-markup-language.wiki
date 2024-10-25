@@ -8,7 +8,7 @@ This is an inherited class and cannot be created directly in markup.
 | visible         | bool   | true     | Widget is visible or hidden | |
 | color           | color  |         | The primary [**color**](Colors) of the widget. This can be a hex, rgb, or color name. For grandients, use a comma seperated list of up to 4 colors | 
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
-| datasource      | string        |   | The **id** of a valid [data source](./Datasource). When specified, the widget is treated as a **prototype** and for each row retuned in the data set, a corresponding widget is created using the this widget as its template.  |
+| datasource      | string        |   | The **id** of the [data source](./Datasource) tied to this widget. |
 | <h3>Sizing</h3>
 | width           | int / %    | | The width of the widget expressed in pixels or as a percentage of its parent. |
 | height          | int / %    | | The height of the widget expressed in pixels size or as a percentage of its parent. |
