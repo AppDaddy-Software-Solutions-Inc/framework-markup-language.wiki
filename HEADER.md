@@ -18,10 +18,10 @@ If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using
 
 ```xml
 <HEADER height="133" color="red" layout="row">    
-  <BUTTON onclick="" value="Home"  type="outlined"/>
-  <BUTTON onclick="" value="Camera" color="white"/>
-  <BUTTON onclick="" value="Form" color="white"/>
-  <BUTTON onclick="" value="Profile" color="white"/>
+  <BUTTON id="b1" onclick="b1.type.set('outlined')" label="Home"    type="text"/>
+  <BUTTON id="b2" onclick="b2.type.set('outlined')" label="Camera"  type="text"/>
+  <BUTTON id="b3" onclick="b3.type.set('outlined')" label="Form"    type="text"/>
+  <BUTTON id="b4" onclick="b4.type.set('outlined')" label="Profile" type="text"/>
 </HEADER>
 ```
 
