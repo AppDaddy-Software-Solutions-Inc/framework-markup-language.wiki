@@ -8,15 +8,15 @@ The &lt;GESTURE/> widget creates a interactable wrapper around a widget, allowin
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| enabled | bool  | 'true'  | Whether or not you can interact with the gesture. |
-| onclick | string  | null  | The event the gesture triggers on click/tap |
-| onrightclick | string  | null  | The event the gesture triggers on a right click |
-| onlongpress | string  | null  | The event the gesture triggers on a long press |
-| ondoubletap | string  | null  | The event the gesture triggers on a double click/tap |
-| onswipeleft | string  | null  | The event the gesture triggers when swiping left |
-| onswiperight | string  | null  | The event the gesture triggers when swiping right |
-| onswipeup | string  | null  | The event the gesture triggers when swiping up |
-| onswipedown | string  | null  | The event the gesture triggers when swiping down |
+| enabled | bool  | true  | Whether or not you can interact with the gesture. |
+| onclick | string  |   | The event the gesture triggers on click/tap |
+| onrightclick | string  |   | The event the gesture triggers on a right click |
+| onlongpress | string  |   | The event the gesture triggers on a long press |
+| ondoubletap | string  |   | The event the gesture triggers on a double click/tap |
+| onswipeleft | string  |   | The event the gesture triggers when swiping left |
+| onswiperight | string  |   | The event the gesture triggers when swiping right |
+| onswipeup | string  |   | The event the gesture triggers when swiping up |
+| onswipedown | string  |   | The event the gesture triggers when swiping down |
 
 ## Examples
 
