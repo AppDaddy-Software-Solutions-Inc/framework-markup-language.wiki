@@ -94,5 +94,6 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 
 ## Other Widgets You May Find Useful:
-- [&lt;BREADCRUMB/>](./Breadcrumb)
 - [&lt;FOOTER/>](./Footer)
+- [&lt;INCLUDE/>](./Include)
+- [&lt;BREADCRUMB/>](./Breadcrumb)
