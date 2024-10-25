@@ -15,6 +15,8 @@ If your &lt;HEADER/> is static, but is used on many &lt;FML/>(./FML) pages, cons
 
 ###### Example #1 : a simple header with an scrolling body
 
+![img](https://pad.fml.dev/templates/examples/header-example1.png)
+
 ```
 <HEADER height="133" color="red" layout="row">    
   <BUTTON onclick="" value="Home"  type="outlined"/>
