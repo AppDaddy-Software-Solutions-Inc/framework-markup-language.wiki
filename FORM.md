@@ -32,6 +32,8 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 |-----------------|-------------|
 | oncomplete | Executes an event string when the complete() event is successful.| 
 | onfail | Events to be executed if one or more POSTBROKERS tied to the form fail.| 
+| onvalidate| Events to be executed if one or more POSTBROKERS tied to the form fail.| 
+| oninvalid| Events to be executed if one or more POSTBROKERS tied to the form fail.| 
 
 ## Methods
 | Name            | Description |
