@@ -25,7 +25,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Properties
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| dirty  | bool   | false   | The field gets marked automatically when one of its [form field](./FormField)'s is *touched**. This can be set manually and observed by using the **{id.dirty}** [bindable](./DataBinding).  | . |
+| dirty  | bool   | false   | The property gets marked automatically when one of the form [field](./FormField)'s is **touched**. This can be set manually and observed by using the **{id.dirty}** [bindable](./DataBinding).  | . |
 
 ## Events
 | Name            | Description |
@@ -36,12 +36,11 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| save()          |Saves the form to the local hive for later processing. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.save() | |
-| complete()      |Completes the form and fires the post brokers to submit field data. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.complete()|
-| clear()      |   Clears all input fields in the form. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clear() | |
-| clean()      |   Marks all input fields as clean (dirty=false) and marks the form as dirty=false. This is differs from simply setting the forms `dirty` field to false in that form fields dirty fields are not cleared. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.clean() | 
-| validate()      | Validates the form. Stops the event stream if validation fails. Invoked in any [`EVENT`](./EVENT) string using &lt;id>.validate() | |
-
+| save()          | Saves the form to the permanent storage.  | |
+| submit()        | Completes the form and fires all associated **postbrokers** |
+| clear()         | Clears all form [field](./FormField) values | |
+| clean()         | Sets each form [field](./FormField)'s **dirty** property to **false** and sets the form's **dirty** property to **false**. This is differs from simply setting the forms **dirty** property to **false** in that form field's **dirty** property is not cleared. | 
+| validate()      | Validates the form be ensuring all **mandatory** fields are filled out and checks that all field &lt;ALARMS/>(./Alarm)'s are clear. |
 
 ## Examples
 
