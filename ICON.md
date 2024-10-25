@@ -7,8 +7,8 @@ A complete list of possible icons and their respective **id**'s (names) can be v
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| icon | string  | null  | The name of the [`ICON`] that will be displayed. |
-| size  | int/%  | 32 | The size of the widget/the sized percent of its closest sized parent. |
+| value           | string  |        | The name of the icon as listed [here](https://api.flutter.dev/flutter/material/Icons-class.html)|
+| size            | int/%   | 32     | The size of the icon |
 
 ## Examples
 
