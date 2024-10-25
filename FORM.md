@@ -15,7 +15,7 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 |-----------------|--------|---------|-------------|:--------:|
 | postbroker      | string |         | A comma `;` separated list of [`data source`](./datasource) **id**'s used for **submitting** the form ||
 | post            | bool   |         | The default override for [form field](./FormField)'s which do not define their own **post** property. If null this value is ignored.| |
-| status          | string | incomplete | values are **incomplete** and **complete**. Typically this is modified by the system when the form is successfully submitted. | |
+| status          | string | incomplete | Valid values are **incomplete** and **complete**. Typically this is modified by the system when the form is successfully submitted. | |
 | mandatory       | bool   | false  | The default for [form field](./FormField)'s which do not define their own **mandatory** property. | |
 | autosave        | bool   | false  | When set, any change to a field results in the form being automatically written to storage. This is normally used for **offline** execution or for partially completed forms that are to be compelted at a later date. | |
 | geocode         | bool   | false  | If set, [gps](./GPS)'s data is collected automatically when filling out the form. When a field is changed, the **latitude**, **longitude** and **altitude** is tagged along with the **user** which changed the field and the **time** the field was modified.| |
