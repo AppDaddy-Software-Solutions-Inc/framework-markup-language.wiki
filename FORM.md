@@ -56,7 +56,7 @@ A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child 
 <FML>
 	<FILEPICKER id="fp1" allow=".jpg,.png"/>
 	<POST id="ds1" url="https://fml.dev/api/demo/user/image" onsuccess="alert('success','{ds1.statusmessage}')" onfail="alert('error','{ds1.statusmessage}')">
-		<BODY>
+		<BODY type="xml">
 			<![CDATA[<User><email>{email}</email><picture>{fp1.data.file}</picture></User>]]>
 		</BODY>
 	</POST>
