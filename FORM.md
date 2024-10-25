@@ -30,10 +30,10 @@ Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This inv
 ## Events
 | Name            | Description |
 |-----------------|-------------|
-| onsubmit | A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute after the form is submitted | 
-| onfail | A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute if the form submission fails | 
-| onvalidate | A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute if form validation succeeds | 
-| oninvalid| A list of `;` separated [event](./Events)'s to [evaluate](./Eval)'s and execute if form validation fails | 
+| onsubmit | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute after the form is submitted | 
+| onfail | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute if the form submission fails | 
+| onvalidate | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute if form validation succeeds | 
+| oninvalid| A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute if form validation fails | 
 
 ## Methods
 | Name            | Description |
