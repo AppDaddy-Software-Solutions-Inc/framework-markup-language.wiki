@@ -42,7 +42,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 
 ###### Example #1 : a simple static grid
 
-![img](https://pad.fml.dev/templates/examples/grid-example1.png?x=1)
+![img](https://pad.fml.dev/templates/examples/grid-example1.png?x=2)
 
 ```xml
 <FML>
