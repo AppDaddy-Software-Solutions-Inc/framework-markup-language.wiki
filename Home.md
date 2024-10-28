@@ -25,6 +25,5 @@ Here you can find detailed documentation and examples showing how to use **FML**
 </tr>
 </table>
 
-<br><br>
 <a target="_blank" href="https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US"><img src="https://fml.dev/images/playstorewht.svg" height="50"/></a> &nbsp;&nbsp;
 <a target="_blank" href="https://apps.apple.com/ca/app/flutter-markup-language/id1629916140"><img src="https://fml.dev/images/appstorewht.svg" height="50"/></a>
