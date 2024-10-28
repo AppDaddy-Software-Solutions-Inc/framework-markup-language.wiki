@@ -1,6 +1,6 @@
 ## **&lt;LIST/>** : [**&lt;BOX/>**](./Box)
 
-The &lt;LIST/> widget is used to display a set of of one or more [&lt;ITEM/>](./ListItem)'s. &lt;LIST/>'s are typically used to display dynamic data (data retrieved from an associated [data source](./Datasource)). 
+The &lt;LIST/> widget is used to display a set of of one or more list [&lt;ITEM/>](./ListItem)'s. &lt;LIST/>'s are typically used to display dynamic data (data retrieved from an associated [data source](./Datasource)). 
 
 List's are best for displaying large data sets. List [&lt;ITEM/>](./ListItem)'s are created as they scroll into view (lazy loaded). 
 
