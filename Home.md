@@ -16,10 +16,10 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 <table>
 <tr>
-<td>
-[<img src="https://fml.dev/images/appointment.png" height="50"/>](https://scheduler.zoom.us/fml)
+<td valign="middle">
+<a target="_blank" href="https://scheduler.zoom.us/fml"><img src="https://fml.dev/images/appointment.png" height="50" height="50"/></a>
 </td>
-<td>
+<td valign="middle">
 <a target="_blank" href="https://www.youtube.com/@frameworkmarkuplanguage"><img src="https://fml.dev/images/youtube-subscribe.svg" height="75"/></a>
 </td>
 </tr>
