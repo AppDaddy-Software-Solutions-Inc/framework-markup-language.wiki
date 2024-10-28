@@ -40,24 +40,62 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 
 ## Examples
 
-###### Example #1 : a data driven grid 
+###### Example #1 : a simple static grid
 
 ![img](https://pad.fml.dev/templates/examples/grid-example1.png?x=1)
 
 ```xml
-  <HEADER height="35" color="red" layout="row">    
-    <BUTTON id="b1" onclick="b1.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Home"    type="text" width="150"/>
-    <BUTTON id="b2" onclick="b2.type.set('outlined'); b1.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Camera"  type="text" width="150"/>
-    <BUTTON id="b3" onclick="b3.type.set('outlined'); b2.type.set('text'); b1.type.set('text'); b4.type.set('text')" label="Form"    type="text" width="150"/>
-    <BUTTON id="b4" onclick="b4.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b1.type.set('text')" label="Profile" type="text" width="150"/>
-  </HEADER>
+<FML>
+    <GRID>
+        <ITEM id="itm"  width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="A" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="B" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="C" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="D" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="E" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="F" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="G" />
+            </BOX>
+        </ITEM>
+        <ITEM id="itm" width="200" height="200">
+            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="={itm.selected} ? 'green' : 'white'">
+                <TEXT size="48" label="H" />
+            </BOX>
+        </ITEM>
+    </GRID>
+</FML>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example1.xml)
 
-###### Example #2 : a data driven grid 
+###### Example #2 : a dynamic grid tied to a [data source](./DataSource)
 
-![img](https://pad.fml.dev/templates/examples/grid-example1.png?x=1)
+![img](https://pad.fml.dev/templates/examples/grid-example2.png?x=1)
 
 ```xml
   <HEADER height="35" color="red" layout="row">    
