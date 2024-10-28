@@ -10,8 +10,6 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 |-----------------|--------|---------|-------------|:--------:|
 | layout          | string  | column| Fixed. Cannot be changed.
 | enabled         | bool    | true  | Whether or not you can click the link. |
-| hint            | string  |   | hint text indicating what the link will do |
-| url             | string  |   | The url the link activates on click/tap |
 | onclick         | string  |   | The event the link activates on click/tap |
 | onlongpress     | string  |   | The event the link activates on a long press |
 | ondoubletap     | string  |   | The event the link activates on a double click/tap |
