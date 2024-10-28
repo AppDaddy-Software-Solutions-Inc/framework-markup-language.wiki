@@ -15,6 +15,9 @@ Images size themselves to their default size unless a **width** and/or **height*
 ## Examples
 
 #### Image with text 
+
+![img](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.png)
+
 ```xml
 <FML>
     <BOX layout="stack" width="256" height="256">
@@ -27,8 +30,6 @@ Images size themselves to their default size unless a **width** and/or **height*
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
-
-![Image w/ Text](https://fml.dev/images/docs/image.png)
 
 #### Image Fit
 Graphic result of different `fit` attribute values 
