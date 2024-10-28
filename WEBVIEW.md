@@ -9,7 +9,7 @@ The &lt;WEBVIEW/> or &lt;IFRAME/> (legacy) widget is used to display web content
 | url | string  | null  | The url of the web page |
 
 ```xml
-<FML  title="WEBVIEW (example1)" linkable="true" center="true" layout="column" keywords="browser iframe web">
+<FML center="true" layout="column">
 	
 	<BOX expand="false" bordercolor="red" radius="10" margin="10">
 		<WEBVIEW url="https://fml.dev" width="500" height="300"/>
