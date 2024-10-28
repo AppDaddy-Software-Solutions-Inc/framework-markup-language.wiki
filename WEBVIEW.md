@@ -8,6 +8,10 @@ The &lt;WEBVIEW/> or &lt;IFRAME/> (legacy) widget is used to display web content
 |-----------------|--------|---------|-------------|:--------:|
 | url | string  | null  | The url of the web page |
 
+## Examples
+
+###### Example #1 : a simple webview showing 2 inline frames
+
 ```xml
 <FML center="true" layout="column">
 	
