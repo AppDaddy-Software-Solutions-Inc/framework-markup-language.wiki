@@ -16,6 +16,7 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 | onclick         | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on **click**. Fires after the **url** (if provided) is lauched  |
 | onlongpress     | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on a **long press** |
 | ondoubletap     | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on **double click** |
+
 ## Examples
 
 ```xml
