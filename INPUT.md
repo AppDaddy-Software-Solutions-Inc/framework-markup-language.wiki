@@ -25,9 +25,9 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | <h3>Borders</h3> 
 | border | string | all | <list><li>**all**</li><li>**none**</li><li>**underline**</li><li>**bottom**</li></list> | |
-| bordercolor | string | | The border [**color**](Colors). Can be a single value or set of 4 comma separated values for each input state "enabled, disabled, focus, error" | |
-| borderwidth | 1 | Theme | The border width | |
-| radius | int | 2 | The radius of the border. | |
+| bordercolor | string | | The [**color**](Colors) of the border | |
+| borderwidth | 1 | Theme | The width of the border | |
+| radius | int | 2 | The corder radius of the border. Applices only when **border="all"**| |
 | <h3>Display</h3> 
 | hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
