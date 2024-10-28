@@ -9,7 +9,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 |-----------------|--------|---------|-------------|:--------:|
 | url             | string  |         | The url the image will be retrieved from. |
 | opacity         | int     |         | The opacity of the image. |
-| fit             | string  | cover   | The fit of the image. Valid values are: <list><li> **"cover"** : image covers the screen without distortion</li> <li>**"height"** : image fits to height and crops width</li> <li>**"width"**: image fits to width and crops height</li> <li>**"fill""**</li>, <li>'contain'</li>, <li>'scale' </li></list> |
+| fit             | string  | cover   | The fit of the image within the abvailable or defines space. <br><br>Valid values are: <list><li> **"cover"** : image covers the screen without distortion</li> <li>**"height"** : image fits to height and crops width</li> <li>**"width"**: image fits to width and crops height</li> <li>**"fill""**</li>, <li>'contain'</li>, <li>'scale' </li></list> |
 | interactive     | bool    | false   | Allows for pinch/pan gestures on mobile and drag/scroll on web & desktop |
 
 ## Examples
