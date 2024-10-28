@@ -32,7 +32,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 
 #### Image Fit
 
-![img](https://pad.fml.dev/#/templates/image-example2.png)
+![img](https://pad.fml.dev/templates/examples/image-example2.png)
 
 ```xml
 <FML layout="column">
@@ -91,7 +91,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 
 #### Image Rotation
 
-![img](https://pad.fml.dev/#/templates/image-example3.png)
+![img](https://pad.fml.dev/templates/examples/image-example3.png)
 
 ```xml
 <FML title="IMAGE (example3)" linkable="true" center="true">
