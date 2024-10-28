@@ -1,6 +1,6 @@
 ## **&lt;FOOTER/>** : [**&lt;BOX/>**](./Box)
 
-The &lt;FOOTER/> widget is used to display fixed content at the bottom of an &lt;FML/>(./FML) page. There can be only one &lt;FOOTER/> per page. Page &lt;FOOTER/>'s are fixed to the bottom of the page and do not scroll.
+The &lt;FOOTER/> widget is used to display fixed content at the bottom of an [&lt;FML/>](./FML) page. There can be only one &lt;FOOTER/> per page. Page &lt;FOOTER/>'s are fixed to the bottom of the page and do not scroll.
 
 If your &lt;FOOTER/> is used in several [&lt;FML/>](./FML) pages, consider using the [&lt;INCLUDE/>](./Include) widget to avoid duplicate code. This allows you to write the code once and use it in other templates.
 
