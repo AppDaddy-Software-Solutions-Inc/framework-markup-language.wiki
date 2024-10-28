@@ -14,7 +14,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 
 ## Examples
 
-###### Example #1 : a simple image sized to 256 x 256 (default fit=cover). Original is 1200 x 800.
+###### Example #1 : a simple image sized to 256 x 256 (default fit=cover).
 
 ![img](https://pad.fml.dev/templates/examples/image-example1.png)
 
@@ -30,7 +30,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
 
-###### Example #2 : showing different fits for the same image
+###### Example #2 : showing different fits for the same image (Original is 1200 x 800)
 
 ![img](https://pad.fml.dev/templates/examples/image-example2.png)
 
