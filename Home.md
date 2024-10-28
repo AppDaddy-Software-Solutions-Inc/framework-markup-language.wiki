@@ -14,6 +14,16 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 * Let's meet! Schedule a one-on-one **[_meeting_](https://scheduler.zoom.us/fml)** with us today! We could love to hear about your FML journey and future endeavors.
 
+table{
+    border-collapse: collapse;
+}
+.noborders > td{
+       border-color: transparent;
+    border-bottom-style: hidden;
+    border-right-style: hidden;
+    border-left-style: hidden;
+}
+
 <table>
 <tr>
 <td valign="top">
