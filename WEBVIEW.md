@@ -12,7 +12,7 @@ The &lt;WEBVIEW/> or &lt;IFRAME/> (legacy) widget is used to display web content
 
 ###### Example #1 : a simple webview showing 2 inline frames
 
-![Drawer](https://fml.dev/images/docs/drawers.gif)
+![img](https://pad.fml.dev/templates/examples/webview-example1.png)
 
 ```xml
 <FML center="true" layout="column">
