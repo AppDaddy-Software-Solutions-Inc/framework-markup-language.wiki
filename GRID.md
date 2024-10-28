@@ -116,3 +116,5 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 
 ### Other Widgets You May Find Useful
 - [&lt;ITEM/>](./GridItem)
+- [&lt;LIST/>](./List)
+- [&lt;TABLE/>](./Table)
