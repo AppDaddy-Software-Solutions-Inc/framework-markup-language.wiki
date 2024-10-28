@@ -26,12 +26,12 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | <h3>Borders</h3> 
 | border | string | all | <list><li>**all**</li><li>**none**</li><li>**underline**</li><li>**bottom**</li></list> | |
 | bordercolor | string | | The [color](Colors) of the border | |
-| borderwidth | 1 | Theme | The width in pixels of the border | |
+| borderwidth | 1 | | The width in pixels of the border | |
 | radius | int | 2 | The corner radius of the border. Applies only for **border="all"**| |
 | <h3>Display</h3> 
 | hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
-| icon | string | n/a | The prefix [icon](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml) to display | |
+| icon | string |  | The prefix [icon](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml) to display | |
 | halign | string | start | The text alignment within the input. <list><li>**start**</li><li>**end**</li><li>**center**</li></list> | |
 | padding | int | 2 | The padding around the characters in the field. | |
 | color | string |  | The default text [color](Colors) | |
