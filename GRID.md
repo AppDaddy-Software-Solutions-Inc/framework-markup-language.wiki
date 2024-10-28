@@ -98,12 +98,18 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 ![img](https://pad.fml.dev/templates/examples/grid-example2.png?x=1)
 
 ```xml
-  <HEADER height="35" color="red" layout="row">    
-    <BUTTON id="b1" onclick="b1.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Home"    type="text" width="150"/>
-    <BUTTON id="b2" onclick="b2.type.set('outlined'); b1.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Camera"  type="text" width="150"/>
-    <BUTTON id="b3" onclick="b3.type.set('outlined'); b2.type.set('text'); b1.type.set('text'); b4.type.set('text')" label="Form"    type="text" width="150"/>
-    <BUTTON id="b4" onclick="b4.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b1.type.set('text')" label="Profile" type="text" width="150"/>
-  </HEADER>
+<FML>
+  <TESTDATA id="USER"/>
+  <BOX color="{THEME.surface},{THEME.surfacevariant}">
+    <GRID data="USER" direction="vertical">
+      <ITEM width="250" height="90" layout="col" center="true" elevation="0.1" radius="3" color="={this.selected} ? 'lightgreen' : {THEME.oninversesurface}" pad="10" margin="5" opacity="0.8">
+            <TEXT size="12" label="{data.first} {data.last}" color="{THEME.onsurface}" />
+            <TEXT size="12" label=" Age {data.age}" color="{THEME.onsurface}" />
+            <TEXT size="12" label="Email: {data.email}" color="lightblue" />            
+      </ITEM>
+    </GRID>
+  </BOX>
+</FML>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example2.xml)
