@@ -1,5 +1,10 @@
-## ITEM : [BOX](./Box)
-The list `<ITEM/>` widget is used to define each item in the list or a prototype for lists tied to `data`. Each `ITEM` has a unique [`SCOPE`](./Databinding-Basics) allowing fields within an item the ability to reference (bind) to other widgets within the same row using the widgets id.
+## &lt;ITEM/> : [&lt;BOX/>](./Box)
+The &lt;ITEM/> widget is used to define items in a &lt;LIST/>(./List) or as a prototype &lt;ITEM/> for dynamic lists that are tied to a [data source](./DataSource). 
+
+Each &lt;ITEM/> created in the list has its own unique [scope](./Databinding-Basics). This allows widgets within the each &lt;ITEM/> to have similar **id**'s to widgets defined in other &lt;ITEM/>'s.
+
+Every &lt;ITEM/> in a &lt;LIST/>(./List) is a &lt;FORM/>(./Form) by default.
+
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
