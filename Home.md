@@ -14,7 +14,7 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 * Let's meet! Schedule a one-on-one **[_meeting_](https://scheduler.zoom.us/fml)** with us today! We could love to hear about your FML journey and future endeavors.
 
-<a target="_blank" href="https://scheduler.zoom.us/fml"><img src="https://fml.dev/images/appointment-75.png"/></a> <a target="_blank" href="https://www.youtube.com/@frameworkmarkuplanguage"><img src="https://fml.dev/images/youtube-subscribe.svg" height="75"/></a>
+<a target="_blank" href="https://scheduler.zoom.us/fml"><img src="https://fml.dev/images/appointment-75.png?v=1"/></a> <a target="_blank" href="https://www.youtube.com/@frameworkmarkuplanguage"><img src="https://fml.dev/images/youtube-subscribe.svg" height="75"/></a>
 
 <a target="_blank" href="https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US"><img src="https://fml.dev/images/playstorewht.svg" height="50"/></a> &nbsp;&nbsp;
 <a target="_blank" href="https://apps.apple.com/ca/app/flutter-markup-language/id1629916140"><img src="https://fml.dev/images/appstorewht.svg" height="50"/></a>
