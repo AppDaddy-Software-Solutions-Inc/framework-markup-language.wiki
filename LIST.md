@@ -139,4 +139,5 @@ When a &lt;LIST/> is tied to a **datasource**, the first child &lt;ITEM/> is use
 ### Other Widgets You May Find Useful
 - [&lt;ITEM/>](./ListItem)  
 - [&lt;GRID/>](./Grid)
-- [Datasources](./Datasources)
+- [&lt;TABLE/>](./Table)
+- [Data Source](./Datasource)
