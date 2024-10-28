@@ -57,12 +57,12 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 
 ###### Example #1 - 3 inputs using the various attributes and showing the error state. 
 ```xml
-<FML>
-    <BOX center="true">
-        <INPUT id="mobile" mask="### ### ####" allow="0-9" width="70%" maxwidth="300" radius="99" value="" hint="Mobile Number no area code" keyboardtype="number" />
-        <INPUT id="mobiletype" type="phone" width="70%" maxwidth="300" radius="99" hint="Mobile Number autodetect"/>
-        <INPUT id="Password" type="password" width="70%" maxwidth="300" radius="99" hint="Password type"/>
-    </BOX>
+<FML center="true" layout="column">
+
+  <INPUT id="mobile" mask="### ### ####" allow="0-9" keyboardtype="number" width="70%" maxwidth="300" radius="2" value="" hint="Mobile Number, 10 digits, no country code" margin="10"/>
+  <INPUT id="mobiletype" type="phone" width="70%" maxwidth="300" radius="99" hint="Mobile Number autodetect country" margin="10" />
+  <INPUT id="Password"   type="password" width="70%" maxwidth="300" radius="99" hint="Password" margin="10"/>
+
 </FML>
 ``` 
 ![INPUT Example](https://fml.dev/images/docs/INPUT-figa.png)
