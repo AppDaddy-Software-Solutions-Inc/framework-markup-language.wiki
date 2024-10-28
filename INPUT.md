@@ -24,7 +24,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | maxlines | int | | The maximum number of lines to display  | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | <h3>Borders</h3> 
-| border | string | null | "outline", "none", null | |
+| border | string | all | <list><li>**all**</li><li>**none**</li><li>**underline**</li><li>**bottom**</li></list> | |
 | bordercolor | string | Theme | The border color. Can be a single value or set of 4 comma serarated values for each inpout state "enabled, disabled, focus, error" | |
 | borderwidth | 1 | Theme | The border width | |
 | radius | int | 2 | The radius of the border. | |
