@@ -1,17 +1,17 @@
 ## **&lt;LIST/>** : [**&lt;BOX/>**](./Box)
 
-The **&lt;LIST/>** widget is used to display a set of of one or more [**&lt;ITEM/>**](./ListItem)'s. **&lt;LIST/>**'s are typically used to display dynamic data (data retrieved from an associated **[data source](./Datasource)**). 
+The &lt;LIST/> widget is used to display a set of of one or more [&lt;ITEM/>](./ListItem)'s. &lt;LIST/>'s are typically used to display dynamic data (data retrieved from an associated [data source](./Datasource)). 
 
-List's are best for displaying large data sets. List [**&lt;ITEM/>**](./ListItem)'s are created as they scroll into view (lazy loaded). 
+List's are best for displaying large data sets. List [&lt;ITEM/>](./ListItem)'s are created as they scroll into view (lazy loaded). 
 
-When a **&lt;LIST/>** is tied to a **datasource**, the first child **&lt;ITEM/>** is used as a **"prototype"**. For each row returned in the **datasource**, a corresponding **&lt;ITEM/>** is created from that prototype and its **data** assigned from the row that created it.
+When a &lt;LIST/> is tied to a **datasource**, the first child &lt;ITEM/> is used as a **"prototype"**. For each row returned in the **datasource**, a corresponding &lt;ITEM/> is created from that prototype and its **data** assigned from the row that created it.
 
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| datasource    | string | | The **id** of a valid [data source](./Datasource). Used for **dynamic** [**&lt;ITEM/>**](./ListItem) creation. | |
+| datasource    | string | | The **id** of a valid [data source](./Datasource). Used for **dynamic** [&lt;ITEM/>](./ListItem) creation. | |
 | collapsed | bool | false| If set to true creates a collapsed list | |
-| selectable | bool | false| If set to true,  [**&lt;ITEM/>**](./ListItem)'s in the list can be **"selected"** and referenced using the "selected" property of the list. | |
+| selectable | bool | false| If set to true,  [&lt;ITEM/>](./ListItem)'s in the list can be **"selected"** and referenced using the "selected" property of the list. | |
 | reverse | bool | false| if the list scrolls and builds from bottom up | |
 | direction | string | vertical | The orientation of the list's items, either "vertical" or "horizontal" | |
 
