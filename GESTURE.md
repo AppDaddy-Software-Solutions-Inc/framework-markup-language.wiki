@@ -17,6 +17,8 @@ The &lt;GESTURE/> widget creates a interactive gesture wrapper one or more child
 
 ## Examples
 
+###### Example #1 : a simple gesture
+
 ```xml
 <FML>
     <CENTER>
