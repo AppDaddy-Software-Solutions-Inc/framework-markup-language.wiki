@@ -12,7 +12,7 @@ When a &lt;LIST/> is tied to a **datasource**, the first child &lt;ITEM/> is use
 | datasource    | string | | The **id** of a valid [data source](./Datasource). Used for **dynamic** [&lt;ITEM/>](./ListItem) creation. | |
 | collapsed | bool | false| If set to true creates a collapsed list | |
 | selectable | bool | false| If set to true,  [&lt;ITEM/>](./ListItem)'s in the list can be **"selected"** and referenced using the **"selected"** property  | |
-| reverse | bool | false| if the list scrolls and builds from bottom up | |
+| reverse | bool | false| If the list scrolls and builds from bottom up | |
 | direction | string | vertical | The orientation of the list's items, either "vertical" or "horizontal" | |
 
 ## Properties
