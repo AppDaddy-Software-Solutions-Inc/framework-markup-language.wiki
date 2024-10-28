@@ -27,6 +27,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
+| export()   | Exports the grids data to a .csv formatted file |
 | select(*index*)   | Selects the item at the specified *index* |
 | deselect(*index*)   | Deselects the item at the specified *index* |
 | clear() | deselects any/all selected items |
