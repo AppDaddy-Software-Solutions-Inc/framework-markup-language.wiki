@@ -1,6 +1,6 @@
 ## Overview
 
-The [`TOOLTIP`](./Tooltip) wraps its parent widget and creates a mouseover area around it. The `TOOLTIP` can contain other widgets and is displayed based on the `openMethod` property specified.
+The &lt;TOOLTIP/> wraps its parent widget and creates a mouseover area around it. The &lt;TOOLTIP/> can contain other widgets and is displayed based on the `openMethod` property specified.
 
 #### Table of Contents
 
