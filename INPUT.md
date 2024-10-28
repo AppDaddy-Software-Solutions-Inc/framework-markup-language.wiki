@@ -34,7 +34,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | icon | string | n/a | The prefix [icon](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml) to display | |
 | halign | string | start | The text alignment within the input. <list><li>**start**</li><li>**end**</li><li>**center**</li></list> | |
 | padding | int | 2 | The padding around the characters in the field. | |
-| textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
+| color | string |  | The default text The [color](Colors) | |
 | case | string | mixed | The case of the typed text. <list><li>**upper**</li><li>**lower**</li><li>**mixed**</li></list>| |
 
 ## Properties
