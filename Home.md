@@ -16,7 +16,7 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 <table>
 <tr>
-<td valign="middle">
+<td valign="top">
 <a target="_blank" href="https://scheduler.zoom.us/fml"><img src="https://fml.dev/images/appointment.png" height="50" height="50"/></a>
 </td>
 <td valign="middle">
