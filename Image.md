@@ -31,48 +31,39 @@ Images size themselves to their default size unless a **width** and/or **height*
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
 
-#### Image Fit
-Graphic result of different `fit` attribute values 
-![Image Fit](https://fml.dev/images/docs/image-fit.png)
-
 #### Image Rotation
+
+![img](https://fml.dev/images/docs/image-rotate.gif)
+
 ```xml
-<FML title="IMAGE (example2)" linkable="true">
-
-    <SCROLLER>
-        <BOX center="true">
-            <BOX height="300" width="300" radius="30">
-                <VAR id="angle" value="=round({angleslider}, 2)" />
-                <STACK height="300" width="300">
-                    <IMAGE url="https://pad.fml.dev/images/gauge.png?v=1234" />
-                    <POSITION bottom="80" left="100">
-                        <BOX height="40" width="100" color="#000000" />
-                    </POSITION>
-                    <POSITION bottom="0">
-                        <BOX height="80" width="300" color="#AF1D1D1D,#000000" start="top" end="bottom"/>
-                    </POSITION>
-                    <IMAGE url="https://pad.fml.dev/images/needle.png" rotation="{angle}"/>
-                    <POSITION bottom="0">
-                        <SLIDER id="angleslider" color="orange" minimum="-120" maximum="120" divisions="60" range="false" value="0" width="300" />
-                    </POSITION>
-                    <POSITION bottom="58" left="90">
-                        <TEXT value="{angle} degrees" color="white" size="24" bold="true" />
-                    </POSITION>
-                    <POSITION bottom="40" left="40">
-                        <TEXT value="Slide to rotate the needle image" color="white" shadowcolor="black" elevation="3" size="16" />
-                    </POSITION>
-                </STACK>
-            </BOX>
-        </BOX>
-    </SCROLLER>
-
-
+<FML title="IMAGE (example3)" linkable="true" center="true">
+	
+	<VAR id="angle" value="=round({angleslider}, 2)"/>
+	
+	<STACK height="300" width="300" radius="30" bordercolor="yellow" borderwidth="3">
+		<IMAGE url="https://pad.fml.dev/images/gauge.png"/>
+		<POSITION bottom="80" left="100">
+			<BOX height="40" width="100" color="#000000"/>
+		</POSITION>
+		<POSITION bottom="0">
+			<BOX height="80" width="300" color="#AF1D1D1D,#000000" start="top" end="bottom"/>
+		</POSITION>
+		<IMAGE url="https://pad.fml.dev/images/needle.png" rotation="{angle}"/>
+		<POSITION bottom="0">
+			<SLIDER id="angleslider" color="orange" minimum="-120" maximum="120" divisions="60" range="false" value="0" width="300"/>
+		</POSITION>
+		<POSITION bottom="58" left="90">
+			<TEXT value="{angle} degrees" color="white" size="24" bold="true"/>
+		</POSITION>
+		<POSITION bottom="40" left="40">
+			<TEXT value="Slide to rotate the needle image" color="white" shadowcolor="black" elevation="3" size="16"/>
+		</POSITION>
+	</STACK>
+	
 </FML>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example2.xml&amp;title=Image&nbsp;Example2)
-
-![Image Rotation](https://fml.dev/images/docs/image-rotate.gif)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example3.xml)
 
 ## Other Widgets You May Find Useful:
 - [`BOX`](./Box)
