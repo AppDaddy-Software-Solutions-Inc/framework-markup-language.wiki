@@ -1,13 +1,13 @@
 ## **&lt;HEADER/>** : [**&lt;BOX/>**](./Box)
 
-The &lt;HEADER/> widget is used to display fixed content at the top of the &lt;FML/>(./FML) page. There can be only one &lt;HEADER/> per page. Page &lt;HEADER/>'s are fixed to the top of the page and do not scroll.
+The &lt;HEADER/> widget is used to display fixed content at the top of the [&lt;FML/>](./FML) page. There can be only one &lt;HEADER/> per page. Page &lt;HEADER/>'s are fixed to the top of the page and do not scroll.
 
 If your &lt;HEADER/> is used in several [&lt;FML/>](./FML) pages, consider using the [&lt;INCLUDE/>](./Include) widget to avoid duplicate code. This allows you to write the code once and use it in other templates.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| layout          | string | stack   | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
+| layout          | string | stack   | Default layout inside the box, Valid entries are **"row"**, **"column"**, or **"stack"** |
 | height          | int    | 100     | The height of the header  |
 
 ## Examples
