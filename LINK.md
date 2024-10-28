@@ -10,18 +10,14 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 |-----------------|--------|---------|-------------|:--------:|
 | layout          | string  | column| Fixed. Cannot be changed.
 | enabled         | bool    | true  | Whether or not you can click the link. |
-| onclick         | string  |   | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on click |
-| onlongpress     | string  |   | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on a long press |
-| ondoubletap     | string  |   | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on double click |
 
 ## [Events](./Events)
 
 | Name            | Description |
 |-----------------|-------------|
-| onclick         | The event the link activates on click/tap |
-| onlongpress     | The event the link activates on a long press |
-| ondoubletap     | The event the link activates on a double click/tap |
-
+| onclick         | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on click |
+| onlongpress     | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on a long press |
+| ondoubletap     | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute on double click |
 ## Examples
 
 ```xml
