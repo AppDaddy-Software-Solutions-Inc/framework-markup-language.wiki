@@ -101,7 +101,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 <FML>
   <TESTDATA id="USER"/>
   <BOX color="{THEME.surface},{THEME.surfacevariant}">
-    <GRID data="USER" direction="vertical">
+    <GRID datasource="USER" direction="vertical">
       <ITEM width="250" height="90" layout="col" center="true" elevation="0.1" radius="3" color="={this.selected} ? 'lightgreen' : {THEME.oninversesurface}" pad="10" margin="5" opacity="0.8">
             <TEXT size="12" label="{data.first} {data.last}" color="{THEME.onsurface}" />
             <TEXT size="12" label=" Age {data.age}" color="{THEME.onsurface}" />
