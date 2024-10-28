@@ -27,7 +27,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | border | string | all | <list><li>**all**</li><li>**none**</li><li>**underline**</li><li>**bottom**</li></list> | |
 | bordercolor | string | | The [**color**](Colors) of the border | |
 | borderwidth | 1 | Theme | The width in pixels of the border | |
-| radius | int | 2 | The corder radius of the border. Applices only when **border="all"**| |
+| radius | int | 2 | The corner radius of the border. Applies only for **border="all"**| |
 | <h3>Display</h3> 
 | hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
