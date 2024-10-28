@@ -7,7 +7,7 @@ If your &lt;FOOTER/> is used in several [&lt;FML/>](./FML) pages, consider using
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| layout          | string | stack   | Default layout inside the box, Valid entries are **row**, **column**, or **stack**  |
+| layout          | string | stack   | Default layout inside the box, Valid entries are **"row"**, **"column"**, or **"stack"**  |
 | height          | int    | 50      | The height of the footer |
 
 ## Examples
