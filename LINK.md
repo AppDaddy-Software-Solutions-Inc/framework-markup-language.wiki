@@ -19,6 +19,10 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 
 ## Examples
 
+###### Example #1 : A simple example showing 3 links.
+
+![img](https://pad.fml.dev/templates/examples/link-example1.png)
+
 ```xml
 <FML title="LINK (example1)" linkable="true" layout="row" halign="around">
 	<LINK url="mailto:info@fml.dev" onclick="alert('Clicked')" ondoubletap="alert('Double Clicked')" onlongpress="alert('Long Press')">>
