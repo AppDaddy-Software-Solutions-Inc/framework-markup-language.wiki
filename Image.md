@@ -16,7 +16,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 
 #### Image with text 
 
-![img](https://pad.fml.dev/#/templates/examples/image-example1.png)
+![img](https://pad.fml.dev/templates/examples/image-example1.png)
 
 ```xml
 <FML>
