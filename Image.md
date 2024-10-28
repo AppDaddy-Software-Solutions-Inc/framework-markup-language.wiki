@@ -1,20 +1,17 @@
 ## **&lt;IMAGE/>** : [ViewableWidget](./ViewableWidget)
 
-The [`IMAGE`](./Image) widget displays an image from a `url`.
+The &lt;IMAGE/> widget displays an image from a **url**.
 
-
-#### Restrictions:
-- If an `IMAGE`'s `fit` is set to height or width it will override the opposing value when trying to set its size.
--`IMAGE` will size to its actual size by default, it will not expand to its parent but it will shrink to fit rather than overflow.
-- The `IMAGE` once loaded will remain in memory until the application reloads.
+Images size themselves to their default size unless a **width** and/or **height** is specified. If **width** and/or **height** is defined, the layout of the image ius based on the **fit* value.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| url | string  | null  | The url the image will be retrieved from. |
-| opacity | int | null | The opacity of the image. |
-| fit | string  | cover   | The fit of the image. <b>'cover', 'height', 'width', 'fill', 'contain', 'scale' </b>|
-| interactive | bool | false | Allows for pinch/pan gestures on mobile and drag/scroll on web & desktop |
+| url             | string  |         | The url the image will be retrieved from. |
+| opacity         | int     |         | The opacity of the image. |
+| fit             | string  | cover   | The fit of the image. Valid values are: 
+                                         - **"cover"**, **"height"**, **"width"**, **"fill""**, 'contain', 'scale' </b>|
+| interactive     | bool    | false   | Allows for pinch/pan gestures on mobile and drag/scroll on web & desktop |
 
 ## Examples
 
