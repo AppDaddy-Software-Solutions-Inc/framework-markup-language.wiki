@@ -1,6 +1,6 @@
 ## **&lt;LINK/>** : [**ViewableWidget**](./ViewableWidget)
 
-The &lt;LINK/> widget creates a clickable wrapper around one or more widgets. 
+The &lt;LINK/> widget creates a clickable wrapper around one or more child widgets. 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
