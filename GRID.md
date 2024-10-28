@@ -22,7 +22,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| selected        |        |         | The data element of the selected grid. This can be used in binding using the `{selected.xxx}` syntax where `xxx` is the name of the field in the corresponding record |
+| selected        |        |         | The data element of the selected grid. This can be used in binding using the **{selected.*property}** syntax where *property is the name of the field in the corresponding record |
 
 ## Methods
 | Name            | Description |
@@ -36,7 +36,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 | move(*indexFrom, indexTo*)      | Moves the item at position *indexFrom* to position *indexTo*. The associated item in the [data source](./Datasource) is also moved |
 | forEach(*eventString*)      | Executes the event string defined in *eventString* for each item in the grid. |
 | scroll(*pixels*)      | Scrolls the list +/- pixels specified in the direction of the primary axis |
-| scrollTo(*id, value*)      | Scrolls the list to the item with the specified *id* and *value* (if supplied). Can be 'top', 'bottom', 'start' or 'end'. <br> **Note**: Not available with variable size item lists, horizontal lists where the [`<ITEM/>`](./ListItem) width is set to **width="auto"** or vertical lists where the [`<ITEM/>`](./ListItem) height is set to **height="auto"**  |
+| scrollTo(*id, value*)      | Scrolls the list to the item with the specified *id* and *value* (if supplied). Can be 'top', 'bottom', 'start' or 'end'. <br> **Note**: Not available with variable size item lists, horizontal lists where the item width is set to **width="auto"** or vertical lists where the item height is set to **height="auto"**  |
 
 ## Examples
 
