@@ -18,7 +18,7 @@ When a &lt;LIST/> is tied to a **datasource**, the first child &lt;ITEM/> is use
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| selected        |        |         | The data element of the selected list. This cam be used in binding using the `{selected.xxx}` syntax where `xxx` is the name of the field in the corresponding record |
+| selected        |        |         | The data element of the selected [&lt;ITEM/>](./ListItem). This can be used in [data binding](./DataBinding) using {**selected**.*property*} where *property* is the name of the field in the corresponding record |
 
 ## Methods
 | Name            | Description |
