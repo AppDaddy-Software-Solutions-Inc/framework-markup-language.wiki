@@ -19,28 +19,28 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 ## Examples
 
 ```xml
-<FML layout="row" halign="around">
-		<LINK url="mailto:info@fml.dev" onclick="alert('Clicked')" ondoubletap="alert('Double Clicked')" onlongpress="alert('Long Press')">>
-			<COL halign="center" valign="center">
-				<ICON icon="email_outlined" size="30"/>
-				<BOX height="20" width="0"/>
-				<TXT value="info@fml.dev" />
-			</COL>
-		</LINK>
-		<LINK url="tel:16133406481">
-			<COL halign="center" valign="center">
-				<ICON icon="local_phone_outlined" size="30"/>
-				<BOX height="20" width="0"/>
-				<TXT value="+1.613.340.6481" />
-			</COL>
-		</LINK>
-		<LINK onclick="open('https://discord.gg/NEXAXmNXTZ')">
-			<COL halign="center" valign="center">
-				<ICON icon="discord"  height="30" />
-				<BOX height="20" width="0"/>
-				<TXT value="FML Discord"/>
-			</COL>
-		</LINK>
+<FML title="LINK (example1)" linkable="true" layout="row" halign="around">
+	<LINK url="mailto:info@fml.dev" onclick="alert('Clicked')" ondoubletap="alert('Double Clicked')" onlongpress="alert('Long Press')">>
+		<COL halign="center" valign="center">
+			<ICON icon="email_outlined" size="30"/>
+			<BOX height="20" width="0"/>
+			<TXT value="info@fml.dev" />
+		</COL>
+	</LINK>
+	<LINK url="tel:16133406481">
+		<COL halign="center" valign="center">
+			<ICON icon="local_phone_outlined" size="30"/>
+			<BOX height="20" width="0"/>
+			<TXT value="+1.613.340.6481" />
+		</COL>
+	</LINK>
+	<LINK onclick="open('https://discord.gg/NEXAXmNXTZ')">
+		<COL halign="center" valign="center">
+			<ICON icon="discord"  height="30" />
+			<BOX height="20" width="0"/>
+			<TXT value="FML Discord"/>
+		</COL>
+	</LINK>
 </FML>
 ```
 ![Links](https://fml.dev/images/docs/link.png)
