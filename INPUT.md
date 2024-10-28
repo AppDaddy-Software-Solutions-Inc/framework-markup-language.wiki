@@ -25,7 +25,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | <h3>Borders</h3> 
 | border | string | all | <list><li>**all**</li><li>**none**</li><li>**underline**</li><li>**bottom**</li></list> | |
-| bordercolor | string | | The [**color**](Colors) of the border | |
+| bordercolor | string | | The [color](Colors) of the border | |
 | borderwidth | 1 | Theme | The width in pixels of the border | |
 | radius | int | 2 | The corner radius of the border. Applies only for **border="all"**| |
 | <h3>Display</h3> 
