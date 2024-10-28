@@ -14,7 +14,7 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 * Let's meet! Schedule a one-on-one **[_meeting_](https://scheduler.zoom.us/fml)** with us today! We could love to hear about your FML journey and future endeavors.
 
-<table border="none">
+<table>
 <tr>
 <td valign="top">
 <a target="_blank" href="https://scheduler.zoom.us/fml"><img src="https://fml.dev/images/appointment.png" height="50" height="50"/></a>
@@ -24,7 +24,6 @@ Here you can find detailed documentation and examples showing how to use **FML**
 </td>
 </tr>
 </table>
-
 
 <br><br>
 <a target="_blank" href="https://play.google.com/store/apps/details?id=co.appdaddy.fml&hl=en_CA&gl=US"><img src="https://fml.dev/images/playstorewht.svg" height="50"/></a> &nbsp;&nbsp;
