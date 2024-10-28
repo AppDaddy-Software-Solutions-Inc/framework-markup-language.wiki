@@ -1,6 +1,6 @@
 ## **&lt;INPUT/>** : [FormField](./FormField)
 
-The &lt;INPUT/> widget creates an editable text field to take in, edit, update, validate and mask user data. The &lt;INPUT/> widget can be used on its own or with a [&lt;FORM/>](./Form). 
+The &lt;INPUT/> widget creates an editable text field to take in, edit, update, validate and mask user data. The &lt;INPUT/> widget can be used on its own or as a [field](./FormField) within a [&lt;FORM/>](./Form). 
 
 #### Restrictions:
 
