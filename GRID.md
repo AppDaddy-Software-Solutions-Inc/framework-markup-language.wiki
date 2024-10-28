@@ -1,4 +1,4 @@
-## **&lt;GRID/>** : [**&lt;BOX/>**](./Box)
+## &lt;GRID/> : [&lt;BOX/>](./Box)
 
 The &lt;GRID/> widget is an adaptive layout widget made up of one or more grid [&lt;ITEM/>](./GridItem)'s. 
 
