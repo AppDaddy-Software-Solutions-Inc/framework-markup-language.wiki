@@ -124,8 +124,8 @@ Images size themselves to their default size unless a **width** and/or **height*
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example3.xml)
 
 ## Other Widgets You May Find Useful:
-- [`BOX`](./Box)
-- [`LINK`](./Link)
-- [`STACK`](./Stack)
-- [`TEXT`](./Text)
+- [&lt;BOX/>](./Box)
+- [&lt;LINK/>](./Link)
+- [&lt;STACK/>](./Stack)
+- [&lt;TEXT/>](./Text)
 
