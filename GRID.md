@@ -6,7 +6,7 @@ A grid can be either **static** or **dynamic**.
 
 Static grids define all their child [&lt;ITEM/>](GridItem)'s. 
 
-Dynamic grids are created by defining a single prototype [&lt;ITEM/>](Grid-Item) and using the **data** attribute to tie it to a valid [**data source**](./DataSource). An [&lt;ITEM/>](GridItem) is automatically created for each row in the [**data source**](./DataSource) using the prototype. 
+Dynamic grids are created by defining a single prototype [&lt;ITEM/>](Grid-Item) and using the **data** attribute to tie it to a valid [data source](./DataSource). An [&lt;ITEM/>](GridItem) is automatically created for each row in the [data source](./DataSource) using the prototype. 
 
 The **height** (for vertically scrolling grids) and **width** (for horizontally scrolling grids) <u>is required</u> on the [&lt;ITEM/>](GridItem) and must be smaller than the minimum screen size.
 
