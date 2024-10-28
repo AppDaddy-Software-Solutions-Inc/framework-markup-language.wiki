@@ -22,7 +22,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
-| selected        |        |         | The data element of the selected grid. This can be used in binding using the **{selected.*property}** syntax where *property is the name of the field in the corresponding record |
+| selected        |        |         | The data element of the selected grid. This can be used in binding using the **{selected**.***property*** **}** syntax where *property is the name of the field in the corresponding record |
 
 ## Methods
 | Name            | Description |
