@@ -23,6 +23,7 @@ The &lt;ICON/> widget creates a simple icon from the [list](https://pad.fml.dev/
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example1.xml)
 
 ## Other Widgets You May Find Useful:
+- [Available Icons](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml)
 - [&lt;BUTTON/>](./Button)
 - [&lt;TOOLTIP/>](./Tooltip)
 
