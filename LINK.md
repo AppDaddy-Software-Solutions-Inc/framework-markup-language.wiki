@@ -8,6 +8,7 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 ## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
+| layout          | string | column  | Fixed. Cannot be changed.
 | enabled | bool  | 'true'  | Whether or not you can click the link. |
 | hint | string  | null  | hint text indicating what the link will do |
 | url | string  | null  | The url the link activates on click/tap |
