@@ -89,7 +89,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example2.xml)
 
-###### Example #3 : rotating and image
+###### Example #3 : simlle example of image rotation
 
 ![img](https://pad.fml.dev/templates/examples/image-example3.png)
 
