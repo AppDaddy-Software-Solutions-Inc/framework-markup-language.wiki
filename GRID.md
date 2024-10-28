@@ -115,4 +115,4 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example2.xml)
 
 ### Other Widgets You May Find Useful
-- [**&lt;ITEM/>**](./GridItem)
+- [&lt;ITEM/>](./GridItem)
