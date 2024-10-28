@@ -14,8 +14,9 @@ Here you can find detailed documentation and examples showing how to use **FML**
 
 * Let's meet! Schedule a one-on-one **[_meeting_](https://scheduler.zoom.us/fml)** with us today! We could love to hear about your FML journey and future endeavors.
 
-**[<img src="https://fml.dev/images/appointment.png" height="50"/>](https://scheduler.zoom.us/fml)**
-**<a target="_blank" href="https://www.youtube.com/@frameworkmarkuplanguage"><img src="https://fml.dev/images/youtube-subscribe.svg" height="75"/></a>
+[<img src="https://fml.dev/images/appointment.png" height="50"/>](https://scheduler.zoom.us/fml)
+
+<a target="_blank" href="https://www.youtube.com/@frameworkmarkuplanguage"><img src="https://fml.dev/images/youtube-subscribe.svg" height="75"/></a>
 
 
 <br><br>
