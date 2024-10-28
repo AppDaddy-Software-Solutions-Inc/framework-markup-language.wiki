@@ -8,7 +8,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | <h3>Behavior</h3> 
-| type  | string |  | Shorthand for a mix of masking and validation. Can be 'email', 'phone', 'currency', 'cvc', 'credit', 'bool', 'numeric', 'int' | | 
+| type  | string |  | Shorthand for a mix of masking and validation: <br><list><li>**email**</li><li>**phone**</li><li>**currency**</li><li>**cvc**</li> <li>**credit**</li><li>**bool**</li><li>**numeric**</li><li>**int**</li></list> | | 
 | allow | string |  | A regex expression which defines allowable input characters | |
 | deny  | string |  | A regex expression which defines restricted input characters | |
 | mask  | string |  | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
