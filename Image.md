@@ -30,7 +30,7 @@ Images size themselves to their default size unless a **width** and/or **height*
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
 
-###### Example #2 : fits an image (Original is 1200 x 800) into a 250px x 100px box
+###### Example #2 : fitting an image (Original is 1200 x 800) into a 250px x 100px box
 
 ![img](https://pad.fml.dev/templates/examples/image-example2.png)
 
