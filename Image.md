@@ -28,12 +28,70 @@ Images size themselves to their default size unless a **width** and/or **height*
     </BOX>
 </FML>
 ```
-
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example1.xml)
+
+#### Image Fit
+
+![img](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example2.png)
+
+```xml
+<FML layout="column">
+	
+	<COL expand="false" center="true" margin="10">
+		<TEXT value="{img0.fit}"/>
+		<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+			<IMAGE id="img0" width="250" height="100" url="images/american_gothic.jpg" fit="none"/>
+		</BOX>
+	</COL>
+	
+	<ROW>
+		<COL expand="false" center="true" margin="10">
+			<TEXT value="{img1.fit}"/>
+			<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+				<IMAGE id="img1" width="250" height="100" url="images/american_gothic.jpg" fit="cover"/>
+			</BOX>
+		</COL>
+		<COL expand="false" center="true" margin="10">
+			<TEXT value="{img2.fit}"/>
+			<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+				<IMAGE id="img2" width="250" height="100" url="images/american_gothic.jpg" fit="contain"/>
+			</BOX>
+		</COL>
+		<COL expand="false" center="true" margin="10">
+			<TEXT value="{img3.fit}"/>
+			<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+				<IMAGE id="img3" width="250" height="100" url="images/american_gothic.jpg" fit="fill"/>
+			</BOX>
+		</COL>
+	</ROW>
+	
+	<ROW>
+		<COL expand="false" center="true" margin="10">
+			<TEXT value="{img4.fit}"/>
+			<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+				<IMAGE id="img4" width="250" height="100" url="images/american_gothic.jpg" fit="width"/>
+			</BOX>
+		</COL>
+		<COL expand="false" center="true" margin="10">
+			<TEXT value="{img5.fit}"/>
+			<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+				<IMAGE id="img5" width="250" height="100" url="images/american_gothic.jpg" fit="height"/>
+			</BOX>
+		</COL>
+		<COL expand="false" center="true" margin="10">
+			<TEXT value="{img6.fit}"/>
+			<BOX  layout="stack" expand="false"  bordercolor="red"  radius="10" center="true">
+				<IMAGE id="img6" width="250" height="100" url="images/american_gothic.jpg" fit="scale"/>
+			</BOX>
+		</COL>
+	</ROW>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example2.xml)
 
 #### Image Rotation
 
-![img](https://fml.dev/images/docs/image-rotate.gif)
+![img](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/image-example3.png)
 
 ```xml
 <FML title="IMAGE (example3)" linkable="true" center="true">
