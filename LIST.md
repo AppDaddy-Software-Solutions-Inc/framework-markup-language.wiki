@@ -2,7 +2,7 @@
 
 The &lt;LIST/> widget is used to display a set of of one or more list [&lt;ITEM/>](./ListItem)'s. &lt;LIST/>'s are typically used to display dynamic data (data retrieved from an associated [data source](./Datasource)). 
 
-List's are best for displaying large data sets. List [&lt;ITEM/>](./ListItem)'s are created as they scroll into view (lazy loaded). 
+List's are best for displaying large data sets. List [&lt;ITEM/>](./ListItem)'s lasy loaded, that is, item's are created as they scroll into view and disposed of when they scroll out of view. 
 
 When a &lt;LIST/> is tied to a **datasource**, the first child &lt;ITEM/> is used as a **"prototype"**. For each row returned in the **datasource**, a corresponding &lt;ITEM/> is created from that prototype and its **data** assigned from the row that created it.
 
