@@ -5,7 +5,7 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 #### Restrictions:
 - You may only choose one of the following attributes within a `<LINK>` widget: `url` / `onclick` / `ondoubletap` / `onlongpress` 
 
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | layout          | string  | column| Fixed. Cannot be changed.
