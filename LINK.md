@@ -14,6 +14,14 @@ The &kt;LINK/> widget creates a clickable wrapper around a widget.
 | onlongpress     | string  |   | The event the link activates on a long press |
 | ondoubletap     | string  |   | The event the link activates on a double click/tap |
 
+## [Events](./Events)
+
+| Name            | Description |
+|-----------------|-------------|
+| onclick         | The event the link activates on click/tap |
+| onlongpress     | The event the link activates on a long press |
+| ondoubletap     | The event the link activates on a double click/tap |
+
 ## Examples
 
 ```xml
