@@ -31,7 +31,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | <h3>Display</h3> 
 | hint | string |  | The hint text to display when empty | |
 | obscure | bool | false | Obscure the input visual (ex: passwords) | |
-| icon | string | n/a | Icon to prefix the input with | |
+| icon | string | n/a | The prefix [icon](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/icon-example2.xml) to display | |
 | halign | string | start | alignment of input  (start/end/center) | |
 | padding | int | 2 | The padding around the characters in the field. | |
 | textcolor | List, colors | Theme | Input font color  ="enabled, disabled, hint, error" | |
