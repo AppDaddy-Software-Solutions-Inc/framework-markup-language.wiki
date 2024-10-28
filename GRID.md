@@ -40,59 +40,35 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 
 ## Examples
 
-###### (*fig. a*)
-[Datasource Driven Grid](#img-a)
+###### Example #1 : a data driven grid 
+
+![img](https://pad.fml.dev/templates/examples/grid-example1.png?x=1)
+
 ```xml
-<GRID data="DB1" scrollshadows="true">
-	<ITEM width="200">
-		<COLUMN>
-			<ROW halign="spacebetween"><BOX><TEXT style="caption" label="{k}"/></BOX><ICON size="22" color="red" icon="flag" /></ROW>
-			<ROW halign="center"><TEXT label="{v}"/></ROW>
-		</COLUMN>
-	</ITEM>
-</GRID>
+  <HEADER height="35" color="red" layout="row">    
+    <BUTTON id="b1" onclick="b1.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Home"    type="text" width="150"/>
+    <BUTTON id="b2" onclick="b2.type.set('outlined'); b1.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Camera"  type="text" width="150"/>
+    <BUTTON id="b3" onclick="b3.type.set('outlined'); b2.type.set('text'); b1.type.set('text'); b4.type.set('text')" label="Form"    type="text" width="150"/>
+    <BUTTON id="b4" onclick="b4.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b1.type.set('text')" label="Profile" type="text" width="150"/>
+  </HEADER>
 ```
-
-###### (*fig. b*) 
-[Varying Screen Size Example](#img-c)
-```xml
-<FML>
-    <GRID>
-        <ITEM width="200" height="200">
-            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
-                <TEXT size="48" label="A" />
-            </BOX>
-        </ITEM>
-        <ITEM width="200" height="200">
-            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
-                <TEXT size="48" label="B" />
-            </BOX>
-        </ITEM>
-        <ITEM width="200" height="200">
-            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
-                <TEXT size="48" label="C" />
-            </BOX>
-        </ITEM>
-        <ITEM width="200" height="200">
-            <BOX width="192" height="192" center="true" elevation="3" radius="6" color="white">
-                <TEXT size="48" label="D" />
-            </BOX>
-        </ITEM>
-    </GRID>
-</FML>
-```
-
-###### (*img. a*)
-![GRID w/ Datasource](https://fml.dev/images/docs/GRID-FIGA.png)
-
-###### (*img. b*)
-![GRID w/ Datasource](https://fml.dev/images/docs/GRID-FIGB.png)
-
-###### (*img. c*)
-![GRID w/ Datasource](https://fml.dev/images/docs/GRID-FIGC.png)
-
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example1.xml)
+
+###### Example #2 : a data driven grid 
+
+![img](https://pad.fml.dev/templates/examples/grid-example1.png?x=1)
+
+```xml
+  <HEADER height="35" color="red" layout="row">    
+    <BUTTON id="b1" onclick="b1.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Home"    type="text" width="150"/>
+    <BUTTON id="b2" onclick="b2.type.set('outlined'); b1.type.set('text'); b3.type.set('text'); b4.type.set('text')" label="Camera"  type="text" width="150"/>
+    <BUTTON id="b3" onclick="b3.type.set('outlined'); b2.type.set('text'); b1.type.set('text'); b4.type.set('text')" label="Form"    type="text" width="150"/>
+    <BUTTON id="b4" onclick="b4.type.set('outlined'); b2.type.set('text'); b3.type.set('text'); b1.type.set('text')" label="Profile" type="text" width="150"/>
+  </HEADER>
+```
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/grid-example2.xml)
 
 ### Other Widgets You May Find Useful
 - [**&lt;ITEM/>**](./GridItem)
