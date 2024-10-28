@@ -8,7 +8,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | <h3>Behavior</h3> 
-| type  | string |  | Shorthand for a mix of masking and validation: <br><list><li>**email** : valid email address</li><li>**phone** : valid phone number in format +# (###) ### ####</li><li>**currency** : current in th format $$$.$$</li><li>**credit** : credit card number</li><li>**cvc** : credit card 3 digit pin in format ###</li><li>**bool** : restricted to 0 and 1</li><li>**numeric** : valid number ###.##</li><li>**int** : **numeric** : valid integer ###</li><li>**expiry**  : Valid expiry date in format MM/YY</li></list> | | 
+| type  | string |  | Shorthand for a mix of masking and validation: <br><list><li>**email** : valid email address</li><li>**phone** : valid phone number in format +# (###) ### ####</li><li>**currency** : curreny formatted as $$$.$$</li><li>**credit** : credit card number</li><li>**cvc** : credit card 3 digit pin in format ###</li><li>**bool** : restricted to 0 and 1</li><li>**numeric** : valid number ###.##</li><li>**int** : **numeric** : valid integer ###</li><li>**expiry**  : Valid expiry date in format MM/YY</li></list> | | 
 | allow | string |  | A regex expression which defines allowable input characters | |
 | deny  | string |  | A regex expression which defines restricted input characters | |
 | mask  | string |  | The masking used for formatting typed characters. Uses [Flutter Multi Formatter](https://pub.dev/packages/flutter_multi_formatter) for masking. | |
