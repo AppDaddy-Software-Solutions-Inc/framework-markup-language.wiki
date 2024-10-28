@@ -56,6 +56,9 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 ## Examples
 
 ###### Example #1 - 3 inputs using the various attributes and showing the error state. 
+
+![img](https://fml.dev/templates/examples/input-example1.png)
+
 ```xml
 <FML center="true" layout="column">
 
@@ -64,8 +67,7 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
   <INPUT id="Password"   type="password" width="70%" maxwidth="300" radius="99" hint="Password" margin="10"/>
 
 </FML>
-``` 
-![INPUT Example](https://fml.dev/images/docs/INPUT-figa.png)
+```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/input-example1.xml)
 
