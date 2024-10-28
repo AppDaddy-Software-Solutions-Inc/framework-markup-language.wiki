@@ -20,7 +20,8 @@ The &lt;INPUT/> widget creates an editable text field to take in, edit, update, 
 | length | int |  | The max length in characters allowed. | |
 | width | int | 200 | width of the input field. Expands to fill its parent unless the parent had an infinite width in which case the input is limited to 200 pixels. | |
 | size | int | 16 | Input font size | |
-| lines | int | 1 | Number of lines the input can run  | |
+| lines | int | 1 | The minimum number of lines to display. Applies only when **expand** is true.  | |
+| maxlines | int | 1 | The maximum number of lines to display. Applies only when **expand** is true.  | |
 | dense | bool | false | Set true for a more compact version of the input for small areas | |
 | <h3>Borders</h3> 
 | border | string | null | "outline", "none", null | |
