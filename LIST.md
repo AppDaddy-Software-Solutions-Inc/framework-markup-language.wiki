@@ -26,12 +26,12 @@ When a &lt;LIST/> is tied to a **datasource**, the first child &lt;ITEM/> is use
 | select(*index*)   | Selects the item at the specified *index* |
 | deselect(*index*)   | Deselects the item at the specified *index* |
 | clear() | deselects any/all selected items |
-| insert(*data, index*) | Inserts a new item at the specified *index*. If *index* is not specified, the item is inserted in the first position. New items are created as a copy of the first item using the supplied `data`. The `data` parameter can be either json or xml and is automatically added to the [data source](./Datasource). |
+| insert(*data, index*) | Inserts a new item at the specified *index*. If *index* is not specified, the item is inserted in the first position. New items are created as a copy of the first item (the prototype) using the supplied *data*. The *data* value must be a valid json or xml string. This *data* is automatically added to the [data source](./Datasource). |
 | delete(*index*)       | Deletes the item at the specified *index*, fires the **ondelete** event handler of the item (if specified) and removes the corresponding item from the [data source](./Datasource). |
 | move(*indexFrom, indexTo*)      | Moves the item at position *indexFrom* to position *indexTo*. The associated item in the [data source](./Datasource) is also moved |
-| forEach(*eventString*)      | Executes the event string defined in *eventString* for each item in the grid. |
+| forEach(*eventString*)      | Executes the event string defined in *eventString* for each item in the list. |
 | scroll(*pixels*)      | Scrolls the list +/- pixels specified in the direction of the primary axis |
-| scrollTo(*id, value*)      | Scrolls the list to the item with the specified *id* and *value* (if supplied). Value can be **"top"**, **"bottom"**, **"start"** or **"end"**. <br> **Note**: Not available with variable size item lists, horizontal lists where the [&lt;ITEM/>](./ListItem) width is set to **width="auto"** or vertical lists where the [&lt;ITEM/>](./ListItem) height is set to **height="auto"**  |
+| scrollTo(*id, position*)      | Scrolls to the item with the specified *id*. The *position* parameter is optional and can be be either **top**, **bottom**, **start** or **end**. <br> **Note**: This method does not function if the list contains variable size items in the direction of scrolling   |
 
 ## Examples
 
