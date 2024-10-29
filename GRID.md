@@ -31,7 +31,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 | select(*index*)   | Selects the item at the specified *index* |
 | deselect(*index*)   | Deselects the item at the specified *index* |
 | clear() | deselects any/all selected items |
-| insert(*data, index*) | Inserts a new item at the specified *index*. If *index* is not specified, the item is inserted in the first position. New items are created as a copy of the first item (the prototype) using the supplied *data*. The *data* value must be a valid json or xml string. This *data* is automatically added to the [data source](./Datasource). |
+| insert(*data, index*) | Inserts a new item at the specified *index*. If *index* is not specified, the item is inserted in the first position. New items are created as a copy of the first item (the prototype) using the supplied *data*. The *data* value must be a valid [json](https://en.wikipedia.org/wiki/JSON) or [xml](https://en.wikipedia.org/wiki/XML) string. This *data* is automatically added to the [data source](./Datasource). |
 | delete(*index*)       | Deletes the item at the specified *index*, fires the **ondelete** event handler of the item (if specified) and removes the corresponding item from the [data source](./Datasource). |
 | move(*indexFrom, indexTo*)      | Moves the item at position *indexFrom* to position *indexTo*. The associated item in the [data source](./Datasource) is also moved |
 | forEach(*eventString*)      | Executes the event string defined in *eventString* for each item in the grid. |
