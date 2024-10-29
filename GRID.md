@@ -35,7 +35,7 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 | move(*indexFrom, indexTo*)      | Moves the item at position *indexFrom* to position *indexTo*. The associated item in the [data source](./Datasource) is also moved |
 | forEach(*eventString*)      | Executes the event string defined in *eventString* for each item in the grid. |
 | scroll(*pixels*)      | Scrolls the list +/- pixels specified in the direction of the primary axis |
-| scrollTo(*id, position*)      | Scrolls to the item with the specified *id*. The *position* parameter is optional and can be be either **top**, **bottom**, **start** or **end**. <br> **Note**: This method does not function if the list contains variable size items in the direction of scrolling   |
+| scrollTo(*id, position*)      | Scrolls to the item with the specified *id*. The *position* parameter is optional and can be be either **top**, **bottom**, **start** or **end**. <br> **Note**: This method does not function if the grid contains variable size items in the direction of scrolling   |
 
 ## Examples
 
