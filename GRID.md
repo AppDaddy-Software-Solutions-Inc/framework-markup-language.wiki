@@ -17,7 +17,6 @@ The **height** (for vertically scrolling grids) and **width** (for horizontally 
 | direction     | string | vertical | Direction of grid list. Values are **"vertical"** or **"horizontal"** | |
 | datasource    | string |  | The **id** of a valid [data source](./Datasource). Used for **dynamic** grid creation. | |
 | scrollshadows | bool   | false | Show/Hide scroll shadows | |
-| allowdrag     | bool | false | Refresh on drag down | |
 
 ## Properties
 | Name            | Values | Default | Description |
