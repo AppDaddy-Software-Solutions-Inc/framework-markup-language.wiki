@@ -12,8 +12,8 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | layout          | string | column  | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
 | datasource      | string        |   | The **id** of a valid [data source](./Datasource). When specified, the box is treated as a **prototype** and for each row in the datasource, a corresponding box is created using the this as its template. Each box created has its own [&lt;SCOPE/>].  |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, a **&lt;BOX/>** expands both horizontally and vertically to fill the available space. If either of the available vertical or horizontal space is infinite, typically when wrapped in a [**&lt;SCROLLER/>**](./Scroller), the **&lt;BOX/>** will shrink rather than expand in that axis. |
-| gradientstart   | string |         | Starting position of the linear gradient fill. See `color` |
-| gradientend     | string |         | Ending position of the linear gradient fill. See `color` |
+| gradientstart   | string |         | Starting position of the linear gradient [**color**](Colors) fill. |
+| gradientend     | string |         | Ending position of the linear gradient [**color**](Colors) fill. |
 | blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The [**color**](Colors) of the box border, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
