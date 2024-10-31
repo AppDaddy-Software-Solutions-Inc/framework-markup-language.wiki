@@ -14,6 +14,8 @@ The &lt;GESTURE/> widget creates a interactive gesture wrapper one or more child
 | onswiperight | string  |   | The event the gesture triggers when swiping right |
 | onswipeup | string  |   | The event the gesture triggers when swiping up |
 | onswipedown | string  |   | The event the gesture triggers when swiping down |
+| onmouseover | string  |   | Trigers the event on mouse over |
+| onmouseout | string  |   | Trigers the event on mouse out |
 
 ## Examples
 
