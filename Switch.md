@@ -11,8 +11,8 @@ The **&lt;SWITCH/>** is a really simple animated switch button that holds a true
 |---------|---------|---------|-------------|:---:|
 | value | bool | false | defaults to false if not set in template, true shows an on switch, false shows an off switch | |
 | color           |        |          | The [color](Colors) of the switch when **"false"**. Can be specified as a comma separated list (**color**, **color2**, **color3**) | 
-| color2          | color  |          | The [color](Colors) of the switch when **"true"**. See **color** above. | 
-| color3          | color  |          | The [color](Colors) of the switch track. See **color** above. | 
+| color2          | color  |          | The [color](Colors) of the switch when **"true"**.  | 
+| color3          | color  |          | The [color](Colors) of the switch track. | 
 
 ## Example
 ```dart
