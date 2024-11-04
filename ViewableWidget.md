@@ -6,7 +6,10 @@ This is an inherited class and cannot be created directly in markup.
 | Name            | Type   | Default  | Description | Req      |
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
-| color           | color  |         | The primary [color](Colors) of the widget. If specified as a comma separated list, sets **color**, **color2**, **color3** and **color4** | 
+| color           | color  |          | The primary [color](Colors) of the widget. If specified as a comma separated list (shortcut), sets **color**, **color2**, **color3** and **color4** | 
+| color2          | color  |          | The 2nd [color](Colors) of the widget. Only used by specific widgets. See **color** above. | 
+| color3          | color  |          | The 3rd [color](Colors) of the widget. Only used by specific widgets. See **color** above. | 
+| color4          | color  |          | The 4th [color](Colors) of the widget. Only used by specific widgets. See **color** above. | 
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
 | datasource      | string        |   | The **id** of the [data source](./Datasource) tied to this widget. |
 | <h3>Sizing</h3>
