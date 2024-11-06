@@ -24,9 +24,8 @@ This is an inherited class and cannot be created directly in markup.
 | flexfit         | string     | tight| Valid values are: <br>**loose**: child can be at most as large as the available space, but is allowed to be smaller <br>**tight**: child is forced to fill the available space. <br><br>Children with flex factors are alid out from first to last until all reamiing space has been allocated |
 | <h3>Padding & Alignment</h3>
 | center          | bool   | false   | Centers the children. Same as setting valign="center", halign="center" |
-| valign          | string |  | The widgets children vertical alignment. 
-<li>left</li><li>right</li><li>center</li><li>around</li><li>between</li><li>evenly</li> |
-| halign          | string |  | <li>left</li><li>right</li><li>center</li><li>around</li><li>between</li><li>evenly</li> |
+| valign          | string |         | The widgets children vertical alignment. <li>top</li><li>bottom</li><li>center</li><li>around</li><li>between</li><li>evenly</li> |
+| halign          | string |  | The widgets children horizontal alignment. <li>left</li><li>right</li><li>center</li><li>around</li><li>between</li><li>evenly</li> |
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | <h3>Drag and Drop</h3>
