@@ -9,7 +9,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout          | string | column  | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
+| layout          | string | column  | Default layout of box children. <li>**row**</li><li>**column**</li><li>**col**</li><li>**stack**</li><li>**vertical**</li><li>**horizontal**</li>|
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, &lt;BOX/> expands both horizontally and vertically to fill the available space. <br><br>If either of the available vertical or horizontal space is infinite, typically when wrapped in a [&lt;SCROLLER/>](./Scroller), the &lt;BOX/> will *shrink* rather than expand in that axis. |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 | <h3>Color</h3>
