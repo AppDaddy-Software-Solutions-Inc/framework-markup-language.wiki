@@ -27,7 +27,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 
 | borderlabel      | string |         | Simple inline border label|
 | borderlabelcolor | [**color**](Colors) |         | The [**color**](Colors) of the box border label |
-| borderlabelfont  |        |         |  The font used for the border text. Available [font](https://fonts.google.com/) names are case sensitive. |
+| borderlabelfont  |        |         | The font used for the border text. Available [font](https://fonts.google.com/) names are case sensitive. |
 | borderlabelsize  | double |         | The font size of the box border label |
 | <h3>Appearance</h3>
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
