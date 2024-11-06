@@ -19,9 +19,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | color2          | color  |          | The 2nd [color](Colors) of the gradient | 
 | color3          | color  |          | The 3rd [color](Colors) of the gradient | 
 | color4          | color  |          | The 4th [color](Colors) of the gradient | 
-| gradientstart   | string |   top    | Start position of the gradient. <br><br>Values can be:
-- *top*
-- *topleft*
+| gradientstart   | string |   top    | Start position of the gradient. <br><br>Values can be - top - topleft
 - *topright*
 *bottom*
 *bottomleft*
