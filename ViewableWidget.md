@@ -20,7 +20,7 @@ This is an inherited class and cannot be created directly in markup.
 | maxheight       | int / %    | Infinity | The maximum height of the widget |
 | minwidth        | int / %    | 0 | The minimum width of the widget |
 | minheight       | int / %    | 0 | The minimum height of the widget |
-| flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
+| flex            | double     |   | If specfied, this widget is laid out after all of its other fixed width or fixed height siblings are rendered and is allowed to fill a space proportional to the flex factor. <br><br>For example, a flex=2 would be allocated twice the remaining space as a sibling with flex=1 |
 | flexfit         | string     | tight| <li>**loose** : child can be at most as large as the available space, but is allowed to be smaller</li><li>**tight**: child is forced to fill the available space. <br><br>Children with flex factors are laid out from first to last until all remaining space has been allocated</li> |
 | <h3>Padding & Alignment</h3>
 | center          | bool   | false   | Centers the children. When **true**, its the same as setting valign="center", halign="center" |
