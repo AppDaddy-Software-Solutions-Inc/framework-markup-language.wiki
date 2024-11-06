@@ -25,9 +25,9 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | borderwidth     | double | 1       | The width of the widgets borders |
 | radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | borderlabel      | string |         | Simple inline border label|
-| borderlabelcolor | [**color**](Colors) |         | The [**color**](Colors) of the box border label |
-| borderlabelfont  |        |         | The font used for the border text. Available [font](https://fonts.google.com/) names are case sensitive. |
-| borderlabelsize  | double |         | The font size of the box border label |
+| borderlabelcolor | [**color**](Colors) |         | The **borderlabel** [**color**](Colors) |
+| borderlabelfont  |        |         | The **borderlabel** font. Available [font](https://fonts.google.com/) names are case sensitive. |
+| borderlabelsize  | double |         | The **borderlabel** font size. |
 | <h3>Appearance</h3>
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
 | shadowcolor     | string |         | The [**color**](Colors) of the widgets shadow, takes hex, RGB, and color name |
