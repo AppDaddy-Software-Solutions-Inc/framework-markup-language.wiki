@@ -11,8 +11,6 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | column  | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, &lt;BOX/> expands both horizontally and vertically to fill the available space. <br><br>If either of the available vertical or horizontal space is infinite, typically when wrapped in a [&lt;SCROLLER/>](./Scroller), the &lt;BOX/> will *shrink* rather than expand in that axis. |
-| <h3>Alignment</h3>
-| center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 | <h3>Color</h3>
 | color           | color  | transparent         | The primary [color](Colors) of the box background. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) for gradients. | 
