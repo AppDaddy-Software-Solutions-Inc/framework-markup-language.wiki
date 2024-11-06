@@ -33,6 +33,8 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | shadowx         | string |         | The shadow x offset |
 | shadowy         | string |         | The shadow y offset |
 | blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
+| <h3>Dynamic</h3>
+| datasource    | string | | The **id** of a valid [data source](./Datasource). Used for **dynamic** &lt;BOX/> creation. <br><br>For each row in the [data source](./Datasource), a lt;BOX/> is created using this box as a *prototype*. | |
 
 ## Examples
 
