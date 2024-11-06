@@ -32,7 +32,7 @@ For restrictions workaround see [(*Character Restrictions*)](#character-restrict
 | label/value | string |  | The text string, which can also be put directly inside the element | |
 | theme | string | default | The theme of the text, default / primary / accent | |
 | style | string | bodytext2 | The style of the text, see [(*Theming and Styling*)](#style-and-theme-examples) for options | |
-| font | string | Roboto | The font used for the text. Most [Google Fonts](https://fonts.google.com/) can be used (case sensitive) | ✅ |
+| font | string | Roboto | The font used for the text. See available [fonts](https://fonts.google.com/). Font names are case sensitive. | ✅ |
 | size | int | follows theme.style | font size | ✅ |
 | color | Color | follows theme.style | font color | ✅ |
 | halign | string | left | Specifies the horizontal body alignment of the text: left right center justify | ✅ |
