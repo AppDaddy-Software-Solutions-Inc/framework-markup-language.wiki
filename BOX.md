@@ -10,7 +10,6 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | column  | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
-each row in the datasource, a corresponding box is created using the this as its template. Each box created has its own [&lt;SCOPE/>].  |
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, &lt;BOX/> expands both horizontally and vertically to fill the available space. <br><br>If either of the available vertical or horizontal space is infinite, typically when wrapped in a [&lt;SCROLLER/>](./Scroller), the &lt;BOX/> will *shrink* rather than expand in that axis. |
 | <h3>Alignment</h3>
 | center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
