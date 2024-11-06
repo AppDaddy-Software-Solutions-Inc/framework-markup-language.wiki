@@ -19,13 +19,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | color2          | color  |          | The 2nd [color](Colors) of the gradient | 
 | color3          | color  |          | The 3rd [color](Colors) of the gradient | 
 | color4          | color  |          | The 4th [color](Colors) of the gradient | 
-| gradientstart   | string |   top    | Start position of the gradient. <br><br>Values can be - top - topleft
-- *topright*
-*bottom*
-*bottomleft*
-*bottomright*
-*left*
-*right*
+| gradientstart   | string |   top    | Start position of the gradient. <br><br>Values can be <li>top</li><li>topleft</li> |
 | gradientend     | string |   bottom | End position of the gradient. |
 | <h3>Borders</h3>
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
