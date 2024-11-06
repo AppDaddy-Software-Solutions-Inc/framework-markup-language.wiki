@@ -23,7 +23,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The [**color**](Colors) of the box border, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
 | borderwidth     | double | 1       | The width of the widgets borders |
-| radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
+| borderradius    | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
 | borderlabel      | string |         | Simple inline border label|
 | borderlabelcolor | [**color**](Colors) |         | The **borderlabel** [**color**](Colors) |
 | borderlabelfont  |        |         | The **borderlabel** font. See available [fonts](https://fonts.google.com/). Font names are case sensitive. |
