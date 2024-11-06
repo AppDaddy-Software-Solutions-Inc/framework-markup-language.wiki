@@ -21,7 +21,6 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | color4          | color  |          | The 4th [color](Colors) of the baoc gradient | 
 | gradientstart   | string |         | Starting position of the linear gradient [**color**](Colors) fill. |
 | gradientend     | string |         | Ending position of the linear gradient [**color**](Colors) fill. |
-| blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
 | <h3>Borders</h3>
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The [**color**](Colors) of the box border, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
@@ -33,6 +32,7 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | shadowcolor     | string |         | The [**color**](Colors) of the widgets shadow, takes hex, RGB, and color name |
 | shadowx         | string |         | The shadow x offset |
 | shadowy         | string |         | The shadow y offset |
+| blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
 
 ## Examples
 
