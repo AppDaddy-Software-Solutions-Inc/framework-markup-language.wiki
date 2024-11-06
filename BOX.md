@@ -15,12 +15,20 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 | <h3>Color</h3>
-| color           | color  | transparent         | The primary [color](Colors) of the box background. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) for gardients. | 
-| color2          | color  |          | The 2nd [color](Colors) of the box gradient | 
-| color3          | color  |          | The 3rd [color](Colors) of the box gradient | 
-| color4          | color  |          | The 4th [color](Colors) of the baoc gradient | 
-| gradientstart   | string |         | Starting position of the linear gradient [**color**](Colors) fill. |
-| gradientend     | string |         | Ending position of the linear gradient [**color**](Colors) fill. |
+| color           | color  | transparent         | The primary [color](Colors) of the box background. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) for gradients. | 
+| color2          | color  |          | The 2nd [color](Colors) of the gradient | 
+| color3          | color  |          | The 3rd [color](Colors) of the gradient | 
+| color4          | color  |          | The 4th [color](Colors) of the gradient | 
+| gradientstart   | string |   top    | Start position of the gradient. <br><br>Values can be:
+- *top*
+- *topleft*
+- *topright*
+*bottom*
+*bottomleft*
+*bottomright*
+*left*
+*right*
+| gradientend     | string |   bottom | End position of the gradient. |
 | <h3>Borders</h3>
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The [**color**](Colors) of the box border, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
