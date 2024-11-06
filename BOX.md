@@ -10,22 +10,30 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 | layout          | string | column  | Default layout inside the box, Valid entries are **row**, **column**, or **stack** |
-| datasource      | string        |   | The **id** of a valid [data source](./Datasource). When specified, the box is treated as a **prototype** and for each row in the datasource, a corresponding box is created using the this as its template. Each box created has its own [&lt;SCOPE/>].  |
-| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, a **&lt;BOX/>** expands both horizontally and vertically to fill the available space. If either of the available vertical or horizontal space is infinite, typically when wrapped in a [**&lt;SCROLLER/>**](./Scroller), the **&lt;BOX/>** will shrink rather than expand in that axis. |
+each row in the datasource, a corresponding box is created using the this as its template. Each box created has its own [&lt;SCOPE/>].  |
+| expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, &lt;BOX/> expands both horizontally and vertically to fill the available space. <br><br>If either of the available vertical or horizontal space is infinite, typically when wrapped in a [&lt;SCROLLER/>](./Scroller), the &lt;BOX/> will *shrink* rather than expand in that axis. |
+| <h3>Alignment</h3>
+| center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
+| wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
+| <h3>Color</h3>
+| color           | color  | transparent         | The primary [color](Colors) of the box background. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) for gardients. | 
+| color2          | color  |          | The 2nd [color](Colors) of the box gradient | 
+| color3          | color  |          | The 3rd [color](Colors) of the box gradient | 
+| color4          | color  |          | The 4th [color](Colors) of the baoc gradient | 
 | gradientstart   | string |         | Starting position of the linear gradient [**color**](Colors) fill. |
 | gradientend     | string |         | Ending position of the linear gradient [**color**](Colors) fill. |
 | blur            | double |         | Blurs the contents of the box. Typical blur value is 5.0 but can be smaller or larger. |
+| <h3>Borders</h3>
 | border          | string | none    | Specifies borders on the box. Values include "none", "all", "top", "bottom", "left", "right" "vertical", and "horizontal". If any of the border attributes are specified and border is undefined, it is automaticcaly defaulted to `all`  |
 | bordercolor     | string |         | The [**color**](Colors) of the box border, takes hex, RGB, and color names. Can be a single value or a comma seperated list |
 | borderlabel     | string |         | Simple inline border label|
 | borderwidth     | double | 1       | The width of the widgets borders |
 | radius          | double |         | The radius of the border corners, set to greater of width/height to create a full circle. Can be a single value or a comma seperated list of up to 4 values (Top Right, Bottom Right, Bottom Left, Top Left) |
+| <h3>Appearance</h3>
 | elevation       | string |         | Default layout inside the box. Valid options include row, column and stack |
 | shadowcolor     | string |         | The [**color**](Colors) of the widgets shadow, takes hex, RGB, and color name |
 | shadowx         | string |         | The shadow x offset |
 | shadowy         | string |         | The shadow y offset |
-| center          | bool   | false   | Centers the children inside the box. Same as setting valign="center", halign="center" |
-| wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 
 ## Examples
 
