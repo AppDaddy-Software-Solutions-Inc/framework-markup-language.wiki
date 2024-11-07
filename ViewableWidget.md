@@ -33,7 +33,7 @@ This is an inherited class and cannot be created directly in markup.
 | droppable         | bool   | false     | Widget can be a drop target, allowing draggable widgets to be dropped onto this widget. Refer to the `ondrop` event below | |
 | candrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
 | resizeable      | bool    | false  | Creates a widget with a resize handle, that when dragged, changes the widgets width and height.  |
-| tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip. See [&lt;TOOLTIP/>](./Tooltip)|
+| tip, tooltip        | string    |   | A convenience method used to specify a simple tooltip as text. For more complex tips, use a [&lt;TOOLTIP/>](./Tooltip)|
 | <h3>Transforms</h3>
 | opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
 | rotate          | double | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
