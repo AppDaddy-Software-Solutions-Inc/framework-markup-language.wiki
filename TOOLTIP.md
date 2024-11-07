@@ -26,7 +26,7 @@ The &lt;TOOLTIP/> can be used inside any [viewable](./ViewableWidget) widget. Th
 
 ## Examples
 
-###### Example #1 : a simple tooltip to display when over an [&lt;ICON/>](./Icon).   
+###### Example #1 : a simple [&lt;ICON/>](./Icon) tooltip.   
 ```xml
 <ICON icon="mood" color="yellow">
   <TOOLTIP id="tip" pad="15" position="leftend" distance="20">	
