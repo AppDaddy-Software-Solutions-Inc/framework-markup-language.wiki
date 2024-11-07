@@ -5,7 +5,6 @@ The **&lt;FML/>** widget, or commonly referred to as the **"template"** or **"fr
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| layout | string  | stack | Valid entries are <b>"row","column", or "stack"</b> |  |
 | title | string  |   | In **web**, the **title** is used to set the browsers tab bar header| |
 | version | string  |   | The template version number | |
 | linkable | boolean  |  | Allows user to navigate directly to the page via its url otherwise the home page is displayed. Used to override the **SINGLE_PAGE_APPLICATION** setting in the [config](./Config) file. | |
