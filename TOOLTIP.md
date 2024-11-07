@@ -1,31 +1,8 @@
 ## Overview
 
-The &lt;TOOLTIP/> wraps its parent widget and creates a mouseover area around it. The &lt;TOOLTIP/> can contain other widgets and is displayed based on the `openMethod` property specified.
+The &lt;TOOLTIP/> can be used inside any [viewable](./ViewableWidget) widget. The &lt;TOOLTIP/> can contain other widgets and is displayed based on the **gesture** attribute specified.<br><br>The tooltip widget is typically used to display information about the widget itself. It can be triggered by mouse **hover**, **tap**, **longpress** or manually using the **Open()** and **Close()** methods.
 
-#### Table of Contents
-
-- [Overview](#overview)
-		- [Table of Contents](#table-of-contents)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Attributes :: BaseWidget (inherited attributes)](#attributes--basewidget-inherited-attributes)
-- [Methods](#methods)
-- [Tooltip Position](#tooltip-position)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-
-## Usage
-- To display information about an element. Can be trigger by hover (default on mouse attached devices, on tap, on longpress (default on mobile) or manually using Open() and close() methods.
-
-#### Ideals:
-- When additinal information is required
-- Tooltip is not as commonly used on mobile devices.
-
-#### Restrictions:
-- `TOOLTIP` has been revised to V2 which allows for widget content. Tooltip V1 is still supported and used when the tooltip has a "label" attribute.
-
-## Attributes :: [BaseWidget](./BaseWidget) (inherited attributes)
+## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
 | color           | string  | null    | The color of the tooltip background        |
@@ -35,8 +12,8 @@ The &lt;TOOLTIP/> wraps its parent widget and creates a mouseover area around it
 | position        | string  | rightCenter | The preferred position of the tooltip. See `Tooltip Position` below |
 | modal           | boolean | false   | If the tooltip should display as a modal window with a background mask |
 | timeout         | int     | 0       | The timeout in milliseconds before the modal automatically closes |
-| distance        | int     | 8      | The distance the tooltip is from the target |
-| gesture | string  | hover | The preferred method of opening/closing the tooltip. <li>**hover**</li><li>**tap**</li><li>**longpress**</li><li>**manual**</li>|
+| distance        | int     | 8       | The distance the tooltip is from the target |
+| gesture         | string  | hover   | The preferred method of opening/closing the tooltip. <li>**hover**</li><li>**tap**</li><li>**longpress**</li><li>**manual**</li>|
 
 ## Methods
 | Name            | Type   | Description |
