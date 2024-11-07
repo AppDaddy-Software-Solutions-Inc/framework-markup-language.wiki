@@ -60,6 +60,8 @@ This is an inherited class and cannot be created directly in markup.
 | ondrop       | When a draggable widget is dropped onto a droppable widget, the drggable's onDrop event string is fired. This happens after the onDropped event. Bindings {drop.} refer to the data element of the dragged widget | 
 
 ### Other Links You May Find Useful:
+- [&lt;TOOLTIP/>](./Tooltip)
+- [&lt;BOX/>](./Box)
 - [Layout Basics](./Layout-Basics)
 - [DataSource](./DataSource)
 - [Events](./Event)
