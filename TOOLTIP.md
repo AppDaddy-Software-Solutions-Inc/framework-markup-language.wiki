@@ -9,7 +9,7 @@ The &lt;TOOLTIP/> (or &lt;TIP/>) widget can be a direct child of any [viewable](
 | arrow           | boolean | true    | If the tooltip bubble should include the callout arrow |
 | padding/pad    | int     | 10      | The padding between the tooltip background edges and the content |
 | radius          | int     | 8       | The background corner rounding radius |
-| position        | string  | rightCenter | The preferred position of the tooltip. See *Tooltip Positioning* below. <li>**leftStart**</li><li>**leftCenter**</li><li>**leftEnd**</li><li>**topStart**</li><li>**topCenter**</li><li>**topEnd**</li><li>**bottomStart**</li><li>**bottomCenter**</li><li>**bottomEnd**</li><li>**rightStart**</li><li>**rightCenter**</li><li>**rightEnd**</li> |
+| position        | string  | rightCenter | The preferred position of the tooltip.<li>**leftStart**</li><li>**leftCenter**</li><li>**leftEnd**</li><li>**topStart**</li><li>**topCenter**</li><li>**topEnd**</li><li>**bottomStart**</li><li>**bottomCenter**</li><li>**bottomEnd**</li><li>**rightStart**</li><li>**rightCenter**</li><li>**rightEnd**</li><br><br>Refer to *Tooltip Positioning* below. |
 | modal           | boolean | false   | If the tooltip should display as modal |
 | timeout         | int     |         | The timeout in milliseconds before the tooltip automatically closes |
 | distance        | int     | 8       | The distance, in pixels, the tooltip callout is positioned from the target widget |
