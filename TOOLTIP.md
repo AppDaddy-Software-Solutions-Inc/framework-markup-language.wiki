@@ -26,8 +26,7 @@ The &lt;TOOLTIP/> can be used inside any [viewable](./ViewableWidget) widget. Th
 
 ## Examples
 
-###### (*fig. a*)
-A [`TOOLTIP`] within an [`ICON`].   
+###### Example #1 : a simple tooltip within an &lt;ICON/>(./Icon).   
 ```xml
 <FML>
 	<CENTER>
