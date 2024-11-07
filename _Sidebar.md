@@ -59,6 +59,7 @@
 - **[&lt;TIMER/&gt;](./Timer)**
 - **[&lt;TRIGGER/&gt;](./Trigger)**
 - **[&lt;EDITOR/>](./Editor)**
+- **[&lt;TOOLTIP/>](./Tooltip)**
 - **[&lt;PACKAGE/&gt;](./Plugin)** _**(new!)**_
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Variable Widgets
