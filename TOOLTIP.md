@@ -26,24 +26,16 @@ The &lt;TOOLTIP/> can be used inside any [viewable](./ViewableWidget) widget. Th
 
 ## Examples
 
-###### Example #1 : a simple tooltip within an &lt;ICON/>(./Icon).   
+###### Example #1 : a simple tooltip to display when over an [&lt;ICON/>](./Icon).   
 ```xml
-<FML>
-	<CENTER>
-		<COLUMN expand="false">
-			<ICON icon="mood" color="yellow">
-				<TIP id="tip" pad="15" position="leftend" distance="20">	
-					<COLUMN expand="false">
-						<ICON icon="close" color="yellow"/>
-						<TEXT value="hello world" size="18"/>
-					</COLUMN>
-				</TIP>
-			</ICON>
-			<BUTTON onclick="tip.open()"><TEXT value="OPEN"/></BUTTON>
-			<BUTTON onclick="tip.close()"><TEXT value="CLOSE"/></BUTTON>
-		</COLUMN>
-	</CENTER>
-</FML>
+<ICON icon="mood" color="yellow">
+  <TOOLTIP id="tip" pad="15" position="leftend" distance="20">	
+       <COLUMN expand="false">
+	   <ICON icon="close" color="yellow"/>
+	   <TEXT value="hello world" size="18"/>
+	</COLUMN>
+  </TOOLTIP>
+</ICON>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/tooltip-example1.xml)
