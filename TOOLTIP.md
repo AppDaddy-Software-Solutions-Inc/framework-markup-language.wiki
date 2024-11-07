@@ -5,7 +5,7 @@ The &lt;TOOLTIP/> can be used inside any [viewable](./ViewableWidget) widget. Th
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|:--------:|
-| color           | string  | null    | The color of the tooltip background        |
+| color           | string  |     | The color of the tooltip background        |
 | arrow           | boolean | true    | If the tooltip bubble should include the callout arrow |
 | padding/pad    | int     | 10      | The padding between the tooltip background edges and the content |
 | radius          | int     | 8       | The background corner rounding radius |
