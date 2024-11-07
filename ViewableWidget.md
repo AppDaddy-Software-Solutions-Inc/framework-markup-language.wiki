@@ -7,7 +7,8 @@ This is an inherited class and cannot be created directly in markup.
 |-----------------|--------|----------|-------------|----------|
 | visible         | bool   | true     | Widget is visible or hidden | |
 | enabled         | bool   | true     | Widget is enabled or disabled by default | |
-| datasource      | string        |   | The **id** of the [data source](./Datasource) tied to this widget. |
+| datasource      | string |          | The **id** of the [data source](./Datasource) tied to this widget. |
+| tooltip         | string |          | A convenience method used to show simple text in a tooltip callout. For more complex layouts, use a [&lt;TOOLTIP/>](./Tooltip)|
 | <h3>Color</h3>
 | color           | color  |          | The primary [color](Colors) of the widget. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) | 
 | color2          | color  |          | The 2nd [color](Colors) of the widget. Only used by specific widgets. See **color** above. | 
@@ -33,7 +34,6 @@ This is an inherited class and cannot be created directly in markup.
 | droppable         | bool   | false     | Widget can be a drop target, allowing draggable widgets to be dropped onto this widget. Refer to the `ondrop` event below | |
 | candrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
 | resizeable      | bool    | false  | Creates a widget with a resize handle, that when dragged, changes the widgets width and height.  |
-| tip, tooltip        | string    |   | A convenience method used to show simple tex in a tooltip callout. For more complex layouts, use a [&lt;TOOLTIP/>](./Tooltip)|
 | <h3>Transforms</h3>
 | opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
 | rotate          | double | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
