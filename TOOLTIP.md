@@ -1,4 +1,4 @@
-## Overview
+## **&lt;TOOLTIP/>** : [**ViewableWidget**](./ViewableWidget)
 
 The &lt;TOOLTIP/> can be used inside any [viewable](./ViewableWidget) widget. The &lt;TOOLTIP/> can contain other widgets and is displayed based on the **gesture** attribute specified.<br><br>The tooltip widget is typically used to display information about the widget itself. It can be triggered by mouse **hover**, **tap**, **longpress** or manually using the **Open()** and **Close()** methods.
 
