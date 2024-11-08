@@ -5,8 +5,6 @@ The `MENU` widget displays a responsive full screen tiled menu.
 ## Attributes
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
-| title           | string |     |
-| data            | string |     |
 | color           | Color  |     |
 
 ### Item Attributes
