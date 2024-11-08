@@ -9,7 +9,9 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 |-----------------|--------|:---:|
 | color           | Color  |     |
 
-### Examples
+## Examples
+
+###### Example #1 : a simple menu with 3 static [&lt;ITEM/>](./MenuItem)'s
 
 ![Menu w/ Hardcoded Items](https://fml.dev/images/docs/menu.png)
 
