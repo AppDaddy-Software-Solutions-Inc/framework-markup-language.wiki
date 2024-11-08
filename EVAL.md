@@ -16,13 +16,13 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | ??    | Null Aware | `left ?? right` returns right if left is null. |
 | \|\|  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
 | &&    | Logical AND | Returns true if both operands are true, returns false otherwise. |
-| `\|`    | Binary OR | Preforms bitwise OR on two operands. |
-| `^`     | Binary XOR | Preforms bitwise XOR on two operands. |
-| `&`     | Binary AND | Compares each bit of the first operand to the corresponding bit of the second operand. If both bits are 1, the corresponding result bit is set to 1. Otherwise, the corresponding result bit is set to 0. |
-| `==`    | Equal To | Returns true if left equals right. |
-| `!=`    | Not Equal To  |  Returns true if left does not equal right. |
-| `<=`    | Less Than or Equal To |  Returns true if left is less than or equal to right. |
-| `>=`    | Greater Than or Equal To | Returns true if left is greater than or equal to right. |
+| \|    | Binary OR | Preforms bitwise OR on two operands. |
+| ^     | Binary XOR | Preforms bitwise XOR on two operands. |
+| &     | Binary AND | Compares each bit of the first operand to the corresponding bit of the second operand. If both bits are 1, the corresponding result bit is set to 1. Otherwise, the corresponding result bit is set to 0. |
+| ==    | Equal To | Returns true if left equals right. |
+| !=    | Not Equal To  |  Returns true if left does not equal right. |
+| <=    | Less Than or Equal To |  Returns true if left is less than or equal to right. |
+| >=    | Greater Than or Equal To | Returns true if left is greater than or equal to right. |
 | `<`     | Less Than |  Returns true if left is less than right. |
 | `>`     | Greater Than | Returns true if left is greater than right. |
 | `<<`    | Left Shift |  Shifts a binary representation to b bits to left and inserting 0 from right. |
