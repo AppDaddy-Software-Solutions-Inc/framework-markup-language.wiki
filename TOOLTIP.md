@@ -18,8 +18,8 @@ The &lt;TOOLTIP/> (or &lt;TIP/>) widget can be a direct child of any [viewable](
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| open()          | Opens the tooltip. Invoked in using &lt;id>.open() | |
-| close()         | Closes the tooltip. Invoked in using &lt;id>.close() | |
+| open()          | Opens the tooltip.  |
+| close()         | Closes the tooltip.  |
 
 ## Tooltip Positioning
 ![Tooltip](https://fml.dev/images/docs/tooltip_placement.png)
