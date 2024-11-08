@@ -25,7 +25,6 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
    <ITEM url="https://google.com">
       <IMAGE url="images/google.png"/>
    </ITEM>
-
 </MENU> 
 ```
 
