@@ -1,4 +1,4 @@
-## ITEM : [ViewableWidget](./ViewableWidget)
+## &lt;ITEM/> : [ViewableWidget](./ViewableWidget)
 
 The menu &ltITEM/> widget is used to define each item in a [&ltMENU/>](./Menu).
 
@@ -8,11 +8,10 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 
 &ltITEM/>'s can be created with or without child widgets. Whne no children are defined, a default &ltITEM/> body is constructed using the defined **attributes**.
 
-
-
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
+| <h3>Only applies for items with no defined children</h3> |
 | title    | string  |         | The item's title. Only applies when no children are defined | |
 | subtitle | string  |         | The item's sub-title. Only applies when no children are defined | |
 | icon     | string  |         | The item's display icon. Only applies when no children are defined | |
