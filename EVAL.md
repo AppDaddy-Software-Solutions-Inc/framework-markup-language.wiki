@@ -23,15 +23,15 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | !=    | Not Equal To  |  Returns true if left does not equal right. |
 | <=    | Less Than or Equal To |  Returns true if left is less than or equal to right. |
 | >=    | Greater Than or Equal To | Returns true if left is greater than or equal to right. |
-| `<`     | Less Than |  Returns true if left is less than right. |
-| `>`     | Greater Than | Returns true if left is greater than right. |
-| `<<`    | Left Shift |  Shifts a binary representation to b bits to left and inserting 0 from right. |
-| `>>`    | Right Shift | Shifts a binary representation to b bits to left and inserting 0 from left. |
-| `+`     | addition |  Adds to operands. |
-| `-`     | subtraction | Subtracts to operands. |
-| `*`     | multiplication  | Multiplies to operands. |
-| `/`     | division | Divides two operands. |
-| `%`     | Modulus  | Gives the remainder of two operands. |
+| <     | Less Than |  Returns true if left is less than right. |
+| >     | Greater Than | Returns true if left is greater than right. |
+| <<    | Left Shift |  Shifts a binary representation to b bits to left and inserting 0 from right. |
+| >>    | Right Shift | Shifts a binary representation to b bits to left and inserting 0 from left. |
+| +     | addition |  Adds to operands. |
+| -     | subtraction | Subtracts to operands. |
+| *     | multiplication  | Multiplies to operands. |
+| /     | division | Divides two operands. |
+| %     | Modulus  | Gives the remainder of two operands. |
 
 ## Functions
 | Name            | Type   | Description | 
