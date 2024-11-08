@@ -7,7 +7,7 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 ## Attributes
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
-| color           | Color  |     |
+| color           | [color](Colors)|     |
 
 ## Examples
 
