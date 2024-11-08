@@ -12,6 +12,10 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 ## Operators
 | Name    | Type   | Description | 
 |-----------------|--------|-------------|
+| +     | addition |  Adds to operands. |
+| -     | subtraction | Subtracts to operands. |
+| *     | multiplication  | Multiplies to operands. |
+| /     | division | Divides two operands. |
 | !     | Logical Negotiation |  Returns the reversed meaning of operand. |
 | ??    | Null Aware | `left ?? right` returns right if left is null. |
 | \|\|  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
@@ -27,10 +31,6 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | >     | Greater Than | Returns true if left is greater than right. |
 | <<    | Left Shift |  Shifts a binary representation to b bits to left and inserting 0 from right. |
 | >>    | Right Shift | Shifts a binary representation to b bits to left and inserting 0 from left. |
-| +     | addition |  Adds to operands. |
-| -     | subtraction | Subtracts to operands. |
-| *     | multiplication  | Multiplies to operands. |
-| /     | division | Divides two operands. |
 | %     | Modulus  | Gives the remainder of two operands. |
 
 ## Functions
