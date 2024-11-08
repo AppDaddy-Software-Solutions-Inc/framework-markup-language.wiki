@@ -22,17 +22,18 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 | url             | string |       | If provided, the url is opened (launched) when the item is selected. If a **onclick** event is defined, **url** is ignored.|
 
 ## Attributes 
-| width    | int     | 260<br>160 (mobile) | The width of the item expressed in pixels. The width of the first item is used to determine the number of items per row. For variable width items, consider using a [&lt;GRID/>](./Grid) |
-| height   | int     | 260<br>160 (mobile) | The height of the item expressed in pixels. For variable height items, consider using a [&lt;GRID/>](./Grid) |
+| width    | int     | 260/160 (mobile) | The width of the item expressed in pixels. The width of the first item is used to determine the number of items per row. For variable width items, consider using a [&lt;GRID/>](./Grid) |
+| height   | int     | 260/160 (mobile) | The height of the item expressed in pixels. For variable height items, consider using a [&lt;GRID/>](./Grid) |
 
 ## Properties
 | Name            | Values | Default | Description |
 |-----------------|--------|---------|-------------|
 | selected        | bool   | false   | If menu item is currently selected (active) |
 
-## Events
+## [Events](./Events)
 | Name            | Description |
 |-----------------|-------------|
+| onclick  | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the button is clicked. If not supplied the buttons **enabled** property is automatically set to **false** | 
 
 
 ### Other Documentation You May Find Useful
