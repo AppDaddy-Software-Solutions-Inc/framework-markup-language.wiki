@@ -19,7 +19,7 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 | icon     | string  |         | The item icon | |
 | iconcolor | string  |         | The item icon color | |
 | iconsize | string  |         | The item icon size | |
-| url             | string |       | If provided, the url is opened (launched) when the item is selected. If a **onclick** event is defined, **url** is ignored.|
+| url             | string |       | If provided, the url is opened (launched) when the item is selected. If an **onclick** event is defined, **url** is ignored.|
 
 ## Attributes 
 | Name    | Type    | Default | Description | Req |
@@ -35,8 +35,7 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 ## [Events](./Events)
 | Name            | Description |
 |-----------------|-------------|
-| onclick  | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the button is clicked. If not supplied the buttons **enabled** property is automatically set to **false** | 
-
+| onclick  | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the button is clicked. If defined, **url** is ignored. | 
 
 ### Other Documentation You May Find Useful
 - [&lt;MENU/>](./Menu)
