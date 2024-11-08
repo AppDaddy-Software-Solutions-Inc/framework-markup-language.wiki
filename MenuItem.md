@@ -6,7 +6,7 @@ When a [&ltMENU/>](./Menu) is tied to [data source](./DataSource), the first ite
 
 Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databinding-Basics). This allows fields within the item to reference (bind) to other widgets within the item by id.
 
-&ltITEM/>'s can be created with or without child widgets. Whne no children are defined, a default &ltITEM/> body is constructed using the defined **attributes**.
+&lt;ITEM/>'s can be created with or without child widgets. Whne no children are defined, a default &ltITEM/> body is constructed using the defined **attributes**.
 
 ## Attributes 
 (*Only when no child widgets are defined for the item*)
