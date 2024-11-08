@@ -1,12 +1,12 @@
 ## &lt;ITEM/> : [ViewableWidget](./ViewableWidget)
 
-The menu &ltITEM/> widget is used to define each item in a [&ltMENU/>](./Menu).
+The menu &lt;ITEM/> widget is used to define each item in a [&lt;MENU/>](./Menu).
 
-When a [&ltMENU/>](./Menu) is tied to [data source](./DataSource), the first item &ltITEM/> is treated as ***prototype***.
+When a [&lt;MENU/>](./Menu) is tied to [data source](./DataSource), the first item &lt;ITEM/> is treated as ***prototype***.
 
-Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databinding-Basics). This allows fields within the item to reference (bind) to other widgets within the item by id.
+Each &lt;ITEM/> in the [&lt;MENU/>](./Menu) has its own unique [scope](./Databinding-Basics). This allows fields within the item to reference (bind) to other widgets within the item by id.
 
-&lt;ITEM/>'s can be created with or without child widgets. Whne no children are defined, a default &ltITEM/> body is constructed using the defined **attributes**.
+&lt;ITEM/>'s can be created with or without child widgets. When no children are specified, the &lt;ITEM/> body is automatically created using the defined **attributes** below.
 
 ## Attributes 
 (*Only when no child widgets are defined for the item*)
