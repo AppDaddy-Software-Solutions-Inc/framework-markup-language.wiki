@@ -25,6 +25,17 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/menu-example1.xml)
 
+###### Example #2 : a dynamic menu tied to a  [data source/>](./DataSource)
+
+![Menu w/ Hardcoded Items](https://fml.dev/images/docs/menu.png)
+
+```xml
+<TESTDATA id="db1" rows="50"/>
+<MENU color="red">
+   <ITEM title="View" subtitle="{db1.data.first}{db1.data.last}" icon="person" url="http://xxx.com?person={db1.data.first}{db1.data.last}"/>
+</MENU> 
+```
+
 ### Other Documentation You May Find Useful
 - [`<ITEM/>`](./MenuItem)
 - [`<LINK/>`](./Link)
