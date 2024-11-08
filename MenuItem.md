@@ -24,7 +24,7 @@ Each &lt;ITEM/> in the [&lt;MENU/>](./Menu) has its own unique [scope](./Databin
 ## Attributes 
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| width    | int     | 260/160 (mobile) | The width of the item expressed in pixels. The width of the first item is used to determine the number of items per row. For variable width items, consider using a [&lt;GRID/>](./Grid) |
+| width    | int     | 260<br>160 (mobile) | The width of the item expressed in pixels. The width of the first item is used to determine the number of items per row. For variable width items, consider using a [&lt;GRID/>](./Grid) |
 | height   | int     | 260/160 (mobile) | The height of the item expressed in pixels. For variable height items, consider using a [&lt;GRID/>](./Grid) |
 
 ## Properties
