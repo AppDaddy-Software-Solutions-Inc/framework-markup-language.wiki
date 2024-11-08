@@ -13,7 +13,7 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 
 ###### Example #1 : a simple menu with 3 static [&lt;ITEM/>](./MenuItem)'s
 
-![img](https://pad.fml.dev/examples/menu-example1.png)
+![img](https://pad.fml.dev/templates/examples/menu-example1.png)
 
 ```xml
 <MENU color="transparent">
@@ -27,7 +27,7 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 
 ###### Example #2 : a dynamic menu tied to a [data source](./DataSource) and a prototype [&lt;ITEM/>](./MenuItem)
 
-![img](https://pad.fml.dev/examples/menu-example2.png)
+![img](https://pad.fml.dev/templates/examples/menu-example2.png)
 
 ```xml
 <TESTDATA id="db1" rows="50"/>
