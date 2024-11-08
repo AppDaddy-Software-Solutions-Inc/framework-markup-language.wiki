@@ -41,7 +41,7 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
   <ITEM color="white, #00FF0055" onclick="profile.open();" title="{data.first} {data.last}" subtitle="Click to View" icon="person" iconcolor="={this.selected} ? 'green' : '{THEME.primary}'"/>
 </MENU> 
   
-<MODAL id="profile" width="250" height="250" draggable="true" title="{m1.selected.first}">
+<MODAL id="profile" width="250" height="250" draggable="true" title="{m1.selected.first}' Profile" bordercolor="red">
     <ICON value="person" size="100" color="green"/> 
     <TEXT value="First Name: **{m1.selected.first}**"/>    
     <TEXT value="Last Name: **{m1.selected.last}**"/>    
