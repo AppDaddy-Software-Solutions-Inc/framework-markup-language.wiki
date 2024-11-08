@@ -16,7 +16,7 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 ```xml
 <FML>
     <!-- Image Background -->
-    <!-- <IMAGE url="/resources/images/menu-bg.png" height="100%"/> -->
+    <IMAGE url="/resources/images/menu-bg.png" height="100%"/> -->
     <MENU color="transparent">
         <ITEM title="Edit" subtitle="Menu" icon="build" url="main.xml"/>
         <ITEM title="Settings" subtitle="Menu" icon="settings" url="main.xml"/>
