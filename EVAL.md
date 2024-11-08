@@ -10,7 +10,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 - Null will fail to evaluate, and in the case of a Ternary statement, default to the false case. In the case of an eval that is not ternary, the attribute will be null. This will lead to the attribute containing the eval defaulting to its null case. To handle this, we can use the null aware operator `??`.
 
 ## Operators
-| Name (escaped char)         | Type   | Description | 
+| Name    | Type   | Description | 
 |-----------------|--------|-------------|
 | `!`     | Logical Negotiation |  Returns the reversed meaning of operand. |
 | `??`    | Null Aware | `left ?? right` returns right if left is null. |
