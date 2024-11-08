@@ -1,22 +1,13 @@
-## **&lt;MENU/>** : [**&lt;BOX/>**](./Box)
+## &lt;MENU/> : [&lt;BOX/>](./Box)
 
-The `MENU` widget displays a responsive full screen tiled menu. 
+The &lt;MENU/> widget is used for naviagtion between pages. Menu's are made up of one more menu [&lt;ITEM/>](./MenuItem)'s. Menus can be static or dyanmic. Dynamic menu's define a single ***prototype*** [&lt;ITEM/>](./MenuItem) and a [data source](./DataSource). 
+
+Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Basics). This allows widgets within the each &lt;ITEM/> to have similar **id**'s to widgets defined in other &lt;ITEM/>'s.
 
 ## Attributes
 | Name            | Type   | Req |
 |-----------------|--------|:---:|
 | color           | Color  |     |
-
-### Item Attributes
-
-| Name            | Type   | Req |
-|-----------------|--------|:---:|
-| url             | URL    | ✔️ |
-| title           | string |     |
-| subtitle        | string |     |
-| icon            | icon   |     |
-
-
 
 ### Examples
 
@@ -36,11 +27,7 @@ The `MENU` widget displays a responsive full screen tiled menu.
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/menu-example1.xml)
 
-### Other Widgets You May Find Useful
-- [Datasources](./Datasources)
-- [`COLUMN`](./COLUMN)  
-- [`ROW`](./Row)
-- [`LIST`](./List)  
-- [`LINK`](./Link)  
-- [`BUTTON`](./Button)  
+### Other Documentation You May Find Useful
+- [`<ITEM/>`](./MenuItem)
+- [`<LINK/>`](./Link)
 
