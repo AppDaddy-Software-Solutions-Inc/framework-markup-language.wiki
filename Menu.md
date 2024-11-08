@@ -5,9 +5,9 @@ The &lt;MENU/> widget is used for naviagtion between pages. Menu's are made up o
 Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Basics). This allows widgets within the each &lt;ITEM/> to have similar **id**'s to widgets defined in other &lt;ITEM/>'s.
 
 ## Attributes
-| Name            | Type   | Req |
-|-----------------|--------|:---:|
-| color           | [color](Colors)|     |
+| Name            | Type            | Default | Description | Req      |
+|-----------------|-----------------|---------|-------------|----------|
+| color           | [color](Colors) |         | The color of the menu background
 
 ## Examples
 
