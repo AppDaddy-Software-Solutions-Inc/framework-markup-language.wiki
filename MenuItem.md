@@ -13,7 +13,6 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 ## Attributes
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-|
 | title    | string  |         | The item's title. Only applies when no children are defined | |
 | subtitle | string  |         | The item's sub-title. Only applies when no children are defined | |
 | icon     | string  |         | The item's display icon. Only applies when no children are defined | |
