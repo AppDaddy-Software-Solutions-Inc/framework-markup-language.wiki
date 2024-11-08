@@ -19,6 +19,7 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 | icon     | string  |         | The item icon | |
 | iconcolor | string  |         | The item icon color | |
 | iconsize | string  |         | The item icon size | |
+| url             | string |       | If provided, the url is opened (launched) when the item is selected. If a **onclick** event is defined, **url** is ignored.|
 
 ## Attributes 
 | width    | int     | 260<br>160 (mobile) | The width of the item expressed in pixels. The width of the first item is used to determine the number of items per row. For variable width items, consider using a [&lt;GRID/>](./Grid) |
