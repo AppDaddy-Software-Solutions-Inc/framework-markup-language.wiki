@@ -12,10 +12,10 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 ## Operators
 | Name    | Type   | Description | 
 |-----------------|--------|-------------|
-| `!`     | Logical Negotiation |  Returns the reversed meaning of operand. |
-| `??`    | Null Aware | `left ?? right` returns right if left is null. |
-| `\|\|`  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
-| `&&`    | Logical AND | Returns true if both operands are true, returns false otherwise. |
+| !     | Logical Negotiation |  Returns the reversed meaning of operand. |
+| ??    | Null Aware | `left ?? right` returns right if left is null. |
+| \|\|  | Logical OR | Returns true if either or both operands are true, returns false otherwise.  |
+| &&    | Logical AND | Returns true if both operands are true, returns false otherwise. |
 | `\|`    | Binary OR | Preforms bitwise OR on two operands. |
 | `^`     | Binary XOR | Preforms bitwise XOR on two operands. |
 | `&`     | Binary AND | Compares each bit of the first operand to the corresponding bit of the second operand. If both bits are 1, the corresponding result bit is set to 1. Otherwise, the corresponding result bit is set to 0. |
