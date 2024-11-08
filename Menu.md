@@ -16,10 +16,16 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 ![img](https://pad.fml.dev/templates/examples/menu-example1.png)
 
 ```xml
-<MENU color="transparent">
-   <ITEM title="Edit"     subtitle="Menu" icon="build" url="assets/templates/examples/menu-example1.xml"/>
+<MENU>
+   <! default item layouts -->
+   <ITEM title="Fml"      subtitle="Menu" icon="appdaddy" url="https://fml.dev"/>
    <ITEM title="Settings" subtitle="Menu" icon="settings" url="assets/templates/examples/menu-example1.xml"/>
-   <ITEM title="Google"   subtitle="Link" icon="insert_link" url="https://google.com"/>
+
+   <! custom item layout -->
+   <ITEM url="https://google.com">
+      <IMAGE url="images/google.png"/>
+   </ITEM>
+
 </MENU> 
 ```
 
