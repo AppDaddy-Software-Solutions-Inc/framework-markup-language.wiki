@@ -31,9 +31,16 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 
 ```xml
 <TESTDATA id="db1" rows="50"/>
-<MENU color="red" data="db1">
-  <ITEM title="{data.first} {data.last}" subtitle="Click to View" icon="person" url="http://fml.dev?person={data.first}{data.last}"/>
+
+<MENU id="m1" data="db1"> 
+  <ITEM color="white, #00FF0055" onclick="profile.open();" title="{data.first} {data.last}" subtitle="Click to View" icon="person" iconcolor="={this.selected} ? 'green' : '{THEME.primary}'"/>
 </MENU> 
+  
+<MODAL id="profile" width="250" height="250" draggable="true" title="{m1.selected.first}">
+    <ICON value="person" size="100" color="green"/> 
+    <TEXT value="First Name: **{m1.selected.first}**"/>    
+    <TEXT value="Last Name: **{m1.selected.last}**"/>    
+</MODAL> 
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/menu-example2.xml)
