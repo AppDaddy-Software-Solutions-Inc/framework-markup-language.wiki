@@ -13,10 +13,10 @@ By default, the &lt;BOX/> widget expands in both the vertical and horizontal dir
 | expand          | bool   | true | If the widget expands to fill its parent, or shrinks to fit its children. By default, &lt;BOX/> expands both horizontally and vertically to fill the available space. <br><br>If either of the available vertical or horizontal space is infinite, typically when wrapped in a [&lt;SCROLLER/>](./Scroller), the &lt;BOX/> will *shrink* rather than expand in that axis. |
 | wrap            | bool   | false   | If wrap="true", children are allowed to wrap (take additional lines) when the primary axis is smaller than that required |
 | <h3>Color</h3>
-| color           | [color](Colors)| transparent         | The primary [color](Colors) of the box background. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) for gradients. | 
-| color2          | [color](Colors)|          | The 2nd [color](Colors) of the gradient | 
-| color3          | [color](Colors)|          | The 3rd [color](Colors) of the gradient | 
-| color4          | [color](Colors)|          | The 4th [color](Colors) of the gradient | 
+| color           | [color](Colors)| transparent         | The primary color of the box background. Can be specified as a comma separated list (**color**, **color2**, **color3** and **color4**) for gradients. | 
+| color2          | [color](Colors)|          | The 2nd color of the gradient | 
+| color3          | [color](Colors)|          | The 3rd color of the gradient | 
+| color4          | [color](Colors)|          | The 4th color of the gradient | 
 | gradientstart   | string |   top    | Start position of the gradient. <li>top</li><li>topleft</li><li>topright</li><li>bottom</li><li>bottomleft</li><li>bottomright</li><li>left</li><li>right</li> |
 | gradientend     | string |   bottom | End position of the gradient. <li>top</li><li>topleft</li><li>topright</li><li>bottom</li><li>bottomleft</li><li>bottomright</li><li>left</li><li>right</li> |
 | <h3>Borders</h3>
