@@ -32,7 +32,7 @@ Each &lt;ITEM/> created in the menu has its own unique [scope](./Databinding-Bas
 ```xml
 <TESTDATA id="db1" rows="50"/>
 <MENU color="red" data="db1">
-  <ITEM title="{db1.data.first} {db1.data.last}" subtitle="Click to View" icon="person" url="http://xxx.com?person={db1.data.first}{db1.data.last}"/>
+  <ITEM title="{data.first} {data.last}" subtitle="Click to View" icon="person" url="http://fml.dev?person={data.first}{data.last}"/>
 </MENU> 
 ```
 
