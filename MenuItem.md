@@ -9,13 +9,18 @@ Each &ltITEM/> in the [&ltMENU/>](./Menu) has its own unique [scope](./Databindi
 &ltITEM/>'s can be created with or without child widgets. Whne no children are defined, a default &ltITEM/> body is constructed using the defined **attributes**.
 
 ## Attributes 
-(*Only applies when no children are defined*)
+(*Only when no child widgets are defined for the item*)
 | Name    | Type    | Default | Description | Req |
 |---------|---------|---------|-------------|:---:|
-| title    | string  |         | The item's title (*Only applies when no children are defined*) | |
-| subtitle | string  |         | The item's sub-title (*Only applies when no children are defined*) | |
-| icon     | string  |         | The item's display icon. (*Only applies when no children are defined*) | |
-| iconcolor | string  |         | The item's display icon color. (*Only applies when no children are defined*) | |
+| title    | string  |         | The item title | |
+| subtitle | string  |         | The item sub-title | |
+| fontcolor | string  |         | The item title and subtitle font color | |
+| fontsize | string  |         | The item title and subtitle font size. Subtitle is 4 pixels less. | |
+| icon     | string  |         | The item icon | |
+| iconcolor | string  |         | The item icon color | |
+| iconsize | string  |         | The item icon size | |
+
+## Attributes 
 | width    | int     | 260<br>160 (mobile) | The width of the item expressed in pixels. The width of the first item is used to determine the number of items per row. For variable width items, consider using a [&lt;GRID/>](./Grid) |
 | height   | int     | 260<br>160 (mobile) | The height of the item expressed in pixels. For variable height items, consider using a [&lt;GRID/>](./Grid) |
 
