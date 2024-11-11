@@ -12,7 +12,6 @@
 - **[&lt;HEADER/&gt;](./Header)**
 - **[&lt;LIST/&gt;](./List)**
 - **[&lt;MAP/&gt;](./Map)**
-- **[&lt;MENU/&gt;](./Menu)**
 - **[&lt;MODAL/&gt;](./Modal)**
 - **[&lt;PAGER/&gt;](./Pager)**
 - **[&lt;ROW/&gt;](./Row)**
@@ -48,6 +47,7 @@
 - **[&lt;ALARM/&gt;](./Alarm)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation Widgets
+- **[&lt;MENU/&gt;](./Menu)**
 - **[&lt;BREADCRUMB/&gt;](./Breadcrumb)**
 - **[&lt;GESTURE/&gt;](./Gesture)**
 - **[&lt;LINK/&gt;](./Link)**
