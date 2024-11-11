@@ -47,17 +47,17 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | nvl(value, defaultvalue) | any | If value is null replace value with defaultvalue. |
 | isNumeric(value)  | any  |  Returns true if the value is numeric. |
 | <h3>Math</h3> |
-| abs(*dynamic* value)    | int     | Converts **value** to **numeric** and returns its absolute value |
-| ceil(value:dynamic)   | int     | Converts **value** to **numeric** and returns the largest integer greater than or equal to the value. |
-| cos(value:dynamic)    | double  | Converts **value** to **numeric** and returns its cosine |
-| floor(value:dynamic)  | int     |  Converts **value** to **numeric** and =returns the largest integer less than or equal to the value. |
-| pi                    | double  | The value pi. |
-| round(value: dynamic, precision: int, bool)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| mod(value, divisor)    | double, int, int  | Returns the modulus of the value. |
+| abs(*dynamic* value)    | int     | Converts **value** to *numeric* and returns its absolute value |
+| ceil(*dynamic* value)   | int     | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
+| cos(*dynamic* value)    | double  | Converts **value** to *numeric* and returns its cosine |
+| floor(*dynamic* value)  | int     | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
+| pi                      | double  | The value pi. |
+| round(*dynamic* value, *int* precision, *dynamic* pad)  | double | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| mod(*dynamic* value, *int* divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
 | <h3>String</h3>
-| join(value, [string1..string9])  | String  | Join/Concatenate up to 10 strings together. |
-| length(value) | int | Measure the length of the value string. |
-| split(value, character, index)  | string, string, int | Returns the index of the string after splitting by character pattern. |
+| join(*dynamic* value, [string1..string9])  | String | Converts **value** to *string* and appends *string1* through *string9* |
+| length(*dynamic* value) | int | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a *string* returns the length of the string, otherwise returns length of **value** converted to *string*  |
+| split(*dynamic* value, *string* character, *int* index)  | string | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
 | replace(value, pattern, replacewith) | String | Replace all pattern matched value within a string value with a replace value |
