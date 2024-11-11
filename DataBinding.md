@@ -6,7 +6,8 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 where
 
-- **scope** (Optional) is the **id** of the widgets [scope](./Scope) being bound.  
+- **scope** (Optional) is the **id** of [scope](./Scope) where the widget can be found. If not supplied, it walks up the scope tree to find the widget in question. This is only used when the wiget being boiund is outside of the requesting scope.
+      
 - **id** (Required) is the **id** of widget being bound. In cases where the widget is referencing its own properties, you can use the ***this*** qualifier rather than its **id**. To refer to a widgets immediate parent, use ist **id** or the ***parent** qualifier in place of **id**.
 - **attribute** (Optional) is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
 - **property1.property2 ...** (Optional) is used to reference values in a widget **attribute**'s ***json** body.
