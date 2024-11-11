@@ -165,7 +165,7 @@ $${\color{blue}string}$$ date,
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <i><b>date</b></i> to <b>DateTime</b>, add <i><b>amount</b></i> expressed in plain language time values (ie: `500ms`, `1 year`, `3 weeks`), and returns its <i><b>date</b></i> as a string.
+Converts <i><b>date</b></i> to <b>DateTime</b>, add <i><b>amount</b></i> expressed in plain language time values (ie: 500ms, 1 year, 3 weeks), and returns the result as a date string.
 </td>
 </tr>
 
