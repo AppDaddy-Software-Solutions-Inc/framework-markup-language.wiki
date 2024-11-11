@@ -391,6 +391,20 @@ Encodes <i><b>value</b></i> from UTF8 to BASE64
 
 <tr>
 <td>
+encrypt
+(
+$${\color{blue}string}$$ value,
+$${\color{blue}string}$$ key
+)
+→ $${\color{blue}string}$$
+</td>
+<td>
+Encrypts <i><b>value</b></i> using the supplied cyptopgraphy <i><b>key</b></i>
+</td>
+</tr>
+
+<tr>
+<td>
 endsWith
 (
 $${\color{blue}dynamic}$$ value, 
