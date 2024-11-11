@@ -77,7 +77,7 @@ $${\color{blue}string}$$ pattern
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if **value** ends with the **pattern** specified.
+Returns true if <i><b>value</b></i> ends with the **pattern** specified.
 </td>
 </tr>
 
@@ -91,7 +91,7 @@ $${\color{blue}dynamic}$$ valueFalse
 → $${\color{blue}dynamic}$$
 </td></td>
 <td>
-Returns **valueTrue** if **value** is true, otherwise **valueFalse**
+Returns **valueTrue** if <i><b>value</b></i> is true, otherwise **valueFalse**
 </td>
 </tr>
 
@@ -114,7 +114,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if **value** is null. 
+Returns true if <i><b>value</b></i> is null. 
 </td>
 </tr>
 
@@ -126,7 +126,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if **value** is null, an empty string or a string of white space.
+Returns true if <i><b>value</b></i> is null, an empty string or a string of white space.
 </td>
 </tr>
 
@@ -134,12 +134,12 @@ Returns true if **value** is null, an empty string or a string of white space.
 <td>
 <b>nvl</b>(
 $${\color{blue}dynamic}$$ value, 
-$${\color{blue}dynamic}$$ defaultvalue
+$${\color{blue}dynamic}$$ default
 )
 → $${\color{blue}dynamic}$$
 </td>
 <td>
-If value is null replace value with defaultvalue. 
+If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>. 
 </td>
 </tr>
 
@@ -151,7 +151,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if the value is numeric. 
+Returns true if <i><b>value</b></i> is numeric. 
 </td>
 </tr>
 
@@ -164,9 +164,22 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts **value** to *numeric* and returns its absolute value 
+Converts <i><b>value</b></i> to <b>numeric</b> and returns its absolute value 
 </td>
 </tr>
+
+<tr>
+<td>
+acos(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}double}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <b>numeric<b> and returns its arc cosine 
+</td>
+</tr>
+
 
 <tr>
 <td>
@@ -176,7 +189,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <b>value</b> to <b>numeric</b> and returns the largest integer greater than or equal to the value. 
+Converts  <i><b>value</b></i> to <b>numeric</b> and returns the largest integer greater than or equal to the value. 
 </td>
 </tr>
 
@@ -188,7 +201,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}double}$$
 </td>
 <td>
-Converts **value** to *numeric* and returns its cosine 
+Converts <i><b>value</b></i> to *numeric* and returns its cosine 
 </td>
 </tr>
 
@@ -200,7 +213,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts **value** to *numeric* and returns the largest integer less than or equal to the value. 
+Converts * <i><b>value</b></i> to *numeric* and returns the largest integer less than or equal to the value. 
 </td>
 </tr>
 
@@ -224,7 +237,7 @@ $${\color{blue}bool}$$ pad
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
+Converts <i><b>value</b></i> to *numeric* and returns  <i><b>value</b></i> rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
 </tr>
 
@@ -237,7 +250,7 @@ $${\color{blue}int}$$ divisor
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* 
+Converts  <i><b>value</b></i> to *numeric* and returns the remainder of the value divided by the *divisor* 
 </td>
 </tr>
 
@@ -257,7 +270,7 @@ $${\color{blue}dynamic}$$ value9)
 → $${\color{blue}string}$$
 </td>
 <td>
-Converts **value** to *string* and appends *value1* through *value9* converted to *string* 
+Converts  <i><b>value</b></i> to *string* and appends *value1* through *value9* converted to *string* 
 </td>
 </tr>
 
@@ -269,7 +282,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  
+Measures the length of <i><b>value</b></i>.  If value is a  <i><b>list</b></i> returns the length of the list, otherwise returns length of <i><b>value</b></i> converted to <b>string</b>  
 </td>
 </tr>
 
@@ -282,7 +295,7 @@ $${\color{blue}int}$$ index
 )
 → $${\color{blue}string}$$</td>
 <td>
-Converts **value** to *string* and returns the index of the string after splitting by character pattern. 
+Converts <i><b>value</b></i> to *string* and returns the index of the string after splitting by character pattern. 
 </td>
 </tr>
 
@@ -444,78 +457,6 @@ Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and r
 </tr>
 
 </table>
-
-    'abs': _abs,
-    'acos': acos,
-    'addtime': _addTime,
-    'asin': asin,
-    'atan': atan,
-    'bit': _bit,
-    'bytes': _bytes,
-    'case': _case,
-    'ceil': _ceil,
-    'contains': _contains,
-    'cos': cos,
-    'decode': _decode,
-    'decrypt': _decrypt,
-    'distance': _distance,
-    'elementat': _elementAt,
-    'encode': _encode,
-    'encrypt': _encrypt,
-    'endswith': _endsWith,
-    'floor': _floor,
-    'hash': _hash,
-    'indexof': _indexOf,
-    'if': _if,
-    'isafter': _isAfter,
-    'isbefore': _isBefore,
-    'isbool': _isBool,
-    'isboolean': _isBool,
-    'isphone': _isValidPhone,
-    'iscard': _isValidCreditCard,
-    'ispassword': _isValidPassword,
-    'isemail': _isValidEmail,
-    'isexpirydate': _isValidExpiryDate,
-    'isnull': _isNull,
-    'isnullorempty': _isNullOrEmpty,
-    'isnum': _isNumeric,
-    'isnumeric': _isNumeric,
-    'join': _join,
-    'length': _length,
-    'lpad': _lpad,
-    'rpad': _rpad,
-    'mod': _mod,
-    'noe': _isNullOrEmpty,
-    'number': _number,
-    'nvl': _nvl,
-    'pi': () => pi,
-    'regex': _regex,
-    'replace': _replace,
-    'round': _round,
-    'sin': sin,
-    'split': _split,
-    'startswith': _startsWith,
-    'substring': _substring,
-    'subtracttime': _subtractTime,
-    'tan': tan,
-    'timebetween': _timeBetween,
-    'tobool': _toBool,
-    'toboolean': _toBool,
-    'todate': _toDate,
-    'toepoch': _toEpoch,
-    'tohex': _toHex,
-    'toint': _toInt,
-    'tojson': _toJson,
-    'tolower': _toLower,
-    'tonum': _toNum,
-    'tonumber': _toNum,
-    'todouble': _toDouble,
-    'tostr': _toString,
-    'tostring': _toString,
-    'toupper': _toUpper,
-    'toxml': _toXml,
-    'truncate': _truncate,
-
 
 ## Examples
 
