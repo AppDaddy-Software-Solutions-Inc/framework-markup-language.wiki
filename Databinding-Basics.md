@@ -18,17 +18,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The connection DATABINDING creates to combine any bindable widget attributes to data is what allows real-time dynamic user interfaces to be possible from templates. Ex: Bind to a GET populating a TABLE, which has a binding on the selected row property to display more information in a FORM.
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Examples](#examples)
-        - [(*fig. b*)](#fig-b)
-        - [(*fig. b*)](#fig-b-1)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
 ## Usage
 Databinding is used to miniplate the UI and associated data.
 
