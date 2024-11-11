@@ -97,6 +97,29 @@ If <i><b>value</b></i> is <b>true</b> return <i><b>value2</b></i>, otherwise <i>
 
 <tr>
 <td>
+<b>isBool</b>(
+$${\color{blue}dynamic}$$ value
+)
+→ $${\color{blue}bool}$$</td>
+<td>
+If <i><b>value</b></i> is a <b>boolean</b> (true, false, 'true', 'false', '1', '0', 'yes', 'no') return <b>true</b>, otherwise <b>false</b>.
+</td>
+</tr>
+
+<tr>
+<td>
+<b>isNumeric</b>(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}bool}$$
+</td>
+<td>
+If <i><b>value</b></i> is <b>numeric</b> return <b>true</b>, otherwise <b>false</b>. 
+</td>
+</tr>
+
+<tr>
+<td>
 <b>isNull</b>(
 $${\color{blue}dynamic}$$ value
 ) 
@@ -129,29 +152,6 @@ $${\color{blue}dynamic}$$ default
 </td>
 <td>
 If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>. 
-</td>
-</tr>
-
-<tr>
-<td>
-<b>isBool</b>(
-$${\color{blue}dynamic}$$ value
-)
-→ $${\color{blue}bool}$$</td>
-<td>
-If <i><b>value</b></i> is a <b>boolean</b> (true, false, 'true', 'false', '1', '0', 'yes', 'no') return <b>true</b>, otherwise <b>false</b>.
-</td>
-</tr>
-
-<tr>
-<td>
-<b>isNumeric</b>(
-$${\color{blue}dynamic}$$ value
-) 
-→ $${\color{blue}bool}$$
-</td>
-<td>
-If <i><b>value</b></i> is <b>numeric</b> return <b>true</b>, otherwise <b>false</b>. 
 </td>
 </tr>
 
