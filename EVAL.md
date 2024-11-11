@@ -200,6 +200,32 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its arc cosine
 </td>
 </tr>
 
+<tr>
+<td>
+asin
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}double}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its arc sine
+</td>
+</tr>
+
+<tr>
+<td>
+atan
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}double}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its arc tangent 
+</td>
+</tr>
+
 
 <tr>
 <td>
