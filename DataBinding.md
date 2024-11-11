@@ -1,6 +1,19 @@
-Databinding is one the key elements Framework Markup Langauge. It is used in many instances, from getting and setting data, to changing the appearance and funtion of most of the FML widgets.
+Databinding is perhaps the key element in <b>Framework Markup Langauge</b> and one that sets it apart from many of its compiled counterparts. It is used in several instances, from getting and setting data, to changing the appearance and funtion of display widgets.
 
-Databinding uses a combination of bindable ATTRIBUTES/Properties, with the most important attribute being 'id', returned data, and bindings denoted using `{}`. The format of calling any widget in FML is `{widget.property}`. If a widget has an id attribute of `id="obj1"` one can bind to this widget by id: `{obj1}`, by default this binding returns obj1's value attribute (this is the same as using `{obj1.value}`). If an attribute or property exists on that widget, call it using the `.property` suffix. Some WIDGETS can have hidden properties that return a set value, such as FORMID.dirty returning 'true' or 'false' based on the dirty flag.
+Databinding syntax is defined using **{}** along with the <b>id<b> and <b>attribute</b> of the widget being bound. This is commonly referred to in FML as ***Dot Notation***.
+
+**Dot Notation** follows a simple syntax grammar:
+
+**{scope.id.attribute:offset}**
+
+where
+
+- **scope** is the **id** of the vaiables [scope](./Scope) and is optional  
+- **id** is the **id** of widget being bound. In cases where the widget is referencing its own properties, you can use the ***this*** qualifier rather than its **id**. To refer to a widgets immediate parent, use ist **id** or the ***parent** qualifier in place of **id**.
+- **attribute** is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
+- **offset** is used only when the **attribute** being bound is a ***list**. In these instances, **offset** represents the position in the list. If not supplied it default to 0. 
+
+The format of calling any widget in FML is `{widget.property}`. If a widget has an id attribute of `id="obj1"` one can bind to this widget by id: `{obj1}`, by default this binding returns obj1's value attribute (this is the same as using `{obj1.value}`). If an attribute or property exists on that widget, call it using the `.property` suffix. Some WIDGETS can have hidden properties that return a set value, such as FORMID.dirty returning 'true' or 'false' based on the dirty flag.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A widget can also bind to itself within its own attributes using the `{this}` keyword. A widget does not need to be given an ID to use the `this` keyword, as one is assigned dynamically if not supplied. This allows a user to create a widget that refers to itself with less room for error and more repeatability. A user can also refer to a widgets self using its own id.
 
