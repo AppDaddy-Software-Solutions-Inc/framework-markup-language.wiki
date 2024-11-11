@@ -41,7 +41,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 
 <tr>
 <td>
-<b>case</b>(
+case(
 $${\color{blue}dynamic}$$ value, 
 [
 $${\color{blue}dynamic}$$ case1, $${\color{blue}dynamic}$$ return1, 
@@ -58,9 +58,11 @@ Attempts to match the binding value to a case value and returns a value from tha
 
 <tr>
 <td>
-<b>contains</b>(
+contains
+(
 $${\color{blue}dynamic}$$ value, 
-$${\color{blue}string}$$  pattern)
+$${\color{blue}string}$$  pattern
+)
 → $${\color{blue}bool}$$
 </td>
 <td>
@@ -70,7 +72,8 @@ If <i><b>value</b></i> contains the <i><b>pattern</b></i> return <b>true</b>, ot
 
 <tr>
 <td>
-<b>endsWith</b>(
+endsWith
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern
 )
@@ -83,7 +86,8 @@ If <i><b>value</b></i> ends with the <i><b>pattern</b></i> return <b>true</b>, o
 
 <tr>
 <td>
-<b>if</b>(
+if
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}dynamic}$$ value2, 
 $${\color{blue}dynamic}$$ value3
@@ -97,7 +101,8 @@ If <i><b>value</b></i> is <b>true</b> return <i><b>value2</b></i>, otherwise <i>
 
 <tr>
 <td>
-<b>isBool</b>(
+isBool
+(
 $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}bool}$$</td>
@@ -108,7 +113,8 @@ If <i><b>value</b></i> is a <b>boolean</b> (true, false, 'true', 'false', '1', '
 
 <tr>
 <td>
-<b>isNumeric</b>(
+isNumeric
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
@@ -120,7 +126,8 @@ If <i><b>value</b></i> is <b>numeric</b> return <b>true</b>, otherwise <b>false<
 
 <tr>
 <td>
-<b>isNull</b>(
+isNull
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
@@ -132,7 +139,8 @@ Returns true if <i><b>value</b></i> is null.
 
 <tr>
 <td>
-<b>noe</b>(
+noe
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
@@ -144,7 +152,8 @@ Returns true if <i><b>value</b></i> is null, an empty string or a string of whit
 
 <tr>
 <td>
-<b>nvl</b>(
+nvl
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}dynamic}$$ default
 )
@@ -158,7 +167,8 @@ If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>.
 <tr><td colspan="2"><h3>Date and Time</h3></td></tr>
 
 <td>
-<b>addTime</b>(
+addTime
+(
 $${\color{blue}string}$$ amount,
 $${\color{blue}string}$$ date,
 )
@@ -173,7 +183,8 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 <tr><td colspan="2"><h3>Math</h3></td></tr>
 
 <td>
-<b>abs</b>(
+abs
+(
 $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}int}$$
@@ -185,7 +196,8 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its absolute value
 
 <tr>
 <td>
-acos(
+acos
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}double}$$
@@ -198,7 +210,8 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its arc cosine
 
 <tr>
 <td>
-ceil(
+ceil
+(
 $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}int}$$
@@ -210,7 +223,8 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns the largest integer g
 
 <tr>
 <td>
-cos(
+cos
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}double}$$
@@ -222,7 +236,8 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its cosine
 
 <tr>
 <td>
-floor(
+floor
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}int}$$
