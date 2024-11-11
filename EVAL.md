@@ -146,8 +146,11 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 toDate
 (
 $${\color{blue}dynamic}$$ value, 
-$${\color{blue}string}$$ inputFormat = '', 
-$${\color{blue}string}$$ outputFormat) 
+[
+$${\color{blue}string}$$ inputFormat, 
+$${\color{blue}string}$$ outputFormat
+]
+) 
 → $${\color{blue}string}$$ </td>
 <td>
 Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <i><b>inputFormat</b></i> and returns the result using the specified <i><b>outputFormat</b></i>. Example: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59'. 
