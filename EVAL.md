@@ -624,7 +624,7 @@ $${\color{blue}int}$$ list
 → $${\color{blue}int}$$ 
 </td>
 <td>
-Returns the <i><b>index</b></i> in the <i><b>list</b></i> of the sepcified <i><b>object</b></i>. Null if not in the list.
+Returns the <i><b>index</b></i> in the <i><b>list</b></i> of the specified <i><b>object</b></i>. Null if not in the list.
 </td>
 </tr>
 
