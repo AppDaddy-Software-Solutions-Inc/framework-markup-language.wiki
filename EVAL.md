@@ -464,7 +464,7 @@ $${\color{blue}string}$$ key
 → $${\color{blue}bool}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to <i>string</i> and returns the hashed value using the supplied hash <i><b>key</b></i>. If <i><b>key</b></i> is not supplied, the hask key from [config.xml](/(Config) is used.
+Converts <i><b>value</b></i> to <i>string</i> and returns the hashed value using the supplied hash <i><b>key</b></i>. If <i><b>key</b></i> is not supplied, the hask key from <a href="./Config.html>config.xml</a> is used.
 </td>
 </tr>
 
