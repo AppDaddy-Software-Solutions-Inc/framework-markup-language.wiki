@@ -473,6 +473,19 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its tangent
 </td>
 </tr>
 
+<tr>
+<td>
+toInt
+(
+$${\color{blue}dynamic}$$ value
+)
+→ $${\color{blue} int}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to an <i>integer</i>
+</td>
+</tr>
+
 
 <tr>
 <td>
