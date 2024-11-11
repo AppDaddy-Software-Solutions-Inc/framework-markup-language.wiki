@@ -134,7 +134,6 @@
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Getting Started
 - [Quick Start](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
-- [Databinding Basics](./Databinding-Basics)
 - [Layout Basics](./Layout-Basics)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
