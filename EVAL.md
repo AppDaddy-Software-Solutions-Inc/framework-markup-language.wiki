@@ -88,6 +88,45 @@ If <i><b>value</b></i> is <b>null</b> return <b>true</b>, otherwise <b>false</b>
 
 <tr>
 <td>
+isPhone
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}bool}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to a <i>string</i> and returns <b>true</b> if <i><b>value</b></i> is formatted in a valid phone number format, otherwise <b>false</b>
+</td>
+</tr>
+
+<tr>
+<td>
+isCard
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}bool}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to a <i>string</i> and returns <b>true</b> if <i><b>value</b></i> is formatted in a valid credit card format, otherwise <b>false</b>
+</td>
+</tr>
+
+<tr>
+<td>
+isEmail
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}bool}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to a <i>string</i> and returns <b>true</b> if <i><b>value</b></i> is formatted in a valid email address format, otherwise <b>false</b>
+</td>
+</tr>
+
+<tr>
+<td>
 noe
 (
 $${\color{blue}dynamic}$$ value
