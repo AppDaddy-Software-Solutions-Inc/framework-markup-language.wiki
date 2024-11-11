@@ -579,6 +579,25 @@ Outputs double numbers as formatted strings, such as adding the dollar ($) in fr
 </td>
 </tr>
 
+<tr><td colspan="2"><h3>Geo-Spacial</h3></td></tr>
+
+<tr>
+<td>
+distance
+(
+$${\color{blue}string}$$ latitude1, 
+$${\color{blue}string}$$ longitude1, 
+$${\color{blue}string}$$ latitude2, 
+$${\color{blue}string}$$ longitude2, 
+)  
+→ $${\color{blue}meters}$$ 
+</td>
+<td>
+Calculates the disance in between point(<i><b>latitude1</b></i>,<i><b>longitude1</b></i>) and point(<i><b>latitude2</b></i>,<i><b>longitude2</b></i>)
+</td>
+</tr>
+
+
 <tr><td colspan="2"><h3>Other</h3></td></tr>
 
 <tr>
