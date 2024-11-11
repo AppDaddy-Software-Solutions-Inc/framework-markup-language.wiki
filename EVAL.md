@@ -331,6 +331,7 @@ Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and r
 </td>
 </tr>
 
+</table>
 
     'abs': _abs,
     'acos': acos,
