@@ -47,7 +47,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | nvl(value, defaultvalue) | any | If value is null replace value with defaultvalue. |
 | isNumeric(value)  | any  |  Returns true if the value is numeric. |
 | <h3>Math</h3> |
-| abs($$\blue$$ value)    | int     | Converts **value** to *numeric* and returns its absolute value |
+| abs($$\{blue}blue$$ value)    | int     | Converts **value** to *numeric* and returns its absolute value |
 | ceil(*dynamic* value)   | int     | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
 | cos(*dynamic* value)    | double  | Converts **value** to *numeric* and returns its cosine |
 | floor(*dynamic* value)  | int     | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
