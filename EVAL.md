@@ -34,9 +34,15 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | %     | Modulus  | Gives the remainder of two operands. |
 
 ## Functions
-| Name             | Description | 
-|------------------|-------------|
-| <h3>Logical</h3> |
+<table>
+<th>
+<td>Name</td><td>Description</td>
+</th>
+<tr>
+<td><h3>Logical</h3></td>
+<td/>
+</tr>
+</table>
 | case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | Attempts to match the binding value to a case value and returns a value from that case |
 | contains(value, string pattern)    | Returns true if the value contains the string pattern. |
 | endsWith(value, string pattern)    | Returns true if the value ends with the string pattern. |
@@ -55,7 +61,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 | mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
 | <h3>String</h3>
-| join($${\color{blue}dynamic}$$ value, $${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9) | Converts **value** to *string* and appends *value1* through *value9* converted to *string* |
+| join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)] → $${\color{blue}string}$$ | Converts **value** to *string* and appends *value1* through *value9* converted to *string* |
 | length($${\color{blue}dynamic}$$ value) → $${\color{blue}int}$$ | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  |
 | split($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ character, $${\color{blue}int}$$ index)  | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
 | startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) → $${\color{blue}bool}$$ | Returns true if the value starts with the string pattern. |
