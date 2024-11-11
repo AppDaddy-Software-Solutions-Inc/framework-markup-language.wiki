@@ -36,8 +36,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 ## Functions
 | Name            | Return Type   | Description | 
 |-----------------|---------------|-------------|
-| <h3>Logical</h3>
-
+| <h3>Logical</h3> |
 | case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | string  |  Attempts to match the binding value to a case value and returns a value from that case |
 | contains(value, string pattern)    | string, String   | Returns true if the value contains the string pattern. |
 | endsWith(value, string pattern)    | string, String   | Returns true if the value ends with the string pattern. |
@@ -46,11 +45,8 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | isNull(value)  | any | Returns true if the value is null. |
 | noe(val)    | string  | Null or Empty. true if the value is null or empty. |
 | nvl(value, defaultvalue) | any | If value is null replace value with defaultvalue. |
-
 | isNumeric(value)  | any  |  Returns true if the value is numeric. |
-
-| <h3>Math</h3>
-
+| <h3>Math</h3> |
 | abs(value:dynamic)    | int     | Converts **value** to **numeric** and returns its absolute value |
 | ceil(value:dynamic)   | int     | Converts **value** to **numeric** and returns the largest integer greater than or equal to the value. |
 | cos(value:dynamic)    | double  | Converts **value** to **numeric** and returns its cosine |
@@ -58,7 +54,6 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | pi                    | double  | The value pi. |
 | round(value: dynamic, precision: int, bool)  | double, int, bool | Rounds the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 | mod(value, divisor)    | double, int, int  | Returns the modulus of the value. |
-
 | <h3>String</h3>
 | join(value, [string1..string9])  | String  | Join/Concatenate up to 10 strings together. |
 | length(value) | int | Measure the length of the value string. |
@@ -66,19 +61,15 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
 | replace(value, pattern, replacewith) | String | Replace all pattern matched value within a string value with a replace value |
-
 | <h3>Conversion & Formatting</h3>
 | number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
 | toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
 | toDate(value, input format, output format) | date(string/int) | Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' | 
 | toLower(value)  | string  | Converts the value to lowercase. |
-
 | toNumber(value) / tonum(value) | Num | Change a string value to a number |
 | toString(value) / tostr(value) | String | Change a value to a string |
 | toUpper(value)  | string |   Converts the value to uppercase. |
-
 | truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-
 | `<pkg>.<method>(p1, p2, ... pn)`  | dynamic | Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result.
 
 
