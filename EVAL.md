@@ -731,6 +731,25 @@ Converts <i><b>value</b></i> to <i>string</i> and returns the trimmed substring 
 
 <tr>
 <td>
+toHex
+(
+$${\color{blue}dynamic}$$ value,
+[
+$${\color{blue}bool}$$ add0xprefix := false
+]
+) 
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>int</i> and then to its base16 hexidecimal equivalent. If <i><b>add0xprefix</b></i> is <b>true</b> the result is prefixed with '0x'. The result is returned as a <b>string</b>
+</td>
+</tr>
+
+
+dynamic value, [bool add0xprefix = false]
+
+<tr>
+<td>
 toLower
 (
 $${\color{blue}dynamic}$$ value
