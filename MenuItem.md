@@ -35,7 +35,7 @@ Each &lt;ITEM/> in the [&lt;MENU/>](./Menu) has its own unique [scope](./Databin
 ## [Events](./Events)
 | Name            | Description |
 |-----------------|-------------|
-| onclick  | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the button is clicked. If defined, **url** is ignored. | 
+| onclick  | A list of `;` separated [event](./Events)'s to [evaluate](./Eval) and execute when the item is clicked. If defined, **url** is ignored. | 
 
 ### Other Documentation You May Find Useful
 - [&lt;MENU/>](./Menu)
