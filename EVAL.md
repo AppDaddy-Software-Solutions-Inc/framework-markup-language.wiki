@@ -340,6 +340,21 @@ If value is a  <i><b>list</b></i> returns the numerber of entries in the list, o
 
 <tr>
 <td>
+replace
+(
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}string}$$ pattern, 
+$${\color{blue}string}$$ replacewith
+) 
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Replace all pattern matched value within a string value with a replace value 
+</td>
+</tr>
+
+<tr>
+<td>
 split(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ character, 
@@ -382,16 +397,27 @@ Trims the string to the specified index. Includes the start index excludes the s
 
 <tr>
 <td>
-replace
+toUpper
 (
-$${\color{blue}dynamic}$$ value, 
-$${\color{blue}string}$$ pattern, 
-$${\color{blue}string}$$ replacewith
-) 
+$${\color{blue}dynamic}$$ value
+)  
 → $${\color{blue}string}$$ 
 </td>
 <td>
-Replace all pattern matched value within a string value with a replace value 
+Converts the value to uppercase. 
+</td>
+</tr>
+
+<tr>
+<td>
+toLower
+(
+value
+)  
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts the value to lowercase. 
 </td>
 </tr>
 
@@ -441,19 +467,6 @@ Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm
 
 <tr>
 <td>
-toLower
-(
-value
-)  
-→ $${\color{blue}string}$$ 
-</td>
-<td>
-Converts the value to lowercase. 
-</td>
-</tr>
-
-<tr>
-<td>
 toNum
 (
 $${\color{blue}dynamic}$$ value
@@ -475,19 +488,6 @@ $${\color{blue}dynamic}$$ value
 </td>
 <td>
 Change a value to a string 
-
-<tr>
-<td>
-toUpper
-(
-$${\color{blue}dynamic}$$ value
-)  
-→ $${\color{blue}string}$$ 
-</td>
-<td>
-Converts the value to uppercase. 
-</td>
-</tr>
 
 <tr><td colspan="2"><h3>Other</h3></td></tr>
 
