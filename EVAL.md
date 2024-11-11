@@ -41,7 +41,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 
 <tr>
 <td>
-case(
+**case**(
 binding value, 
 [
 case1, return1, 
@@ -58,7 +58,7 @@ Attempts to match the binding value to a case value and returns a value from tha
 
 <tr>
 <td>
-contains(
+**contains**(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$  pattern)
 → $${\color{blue}boolean}$$
@@ -70,7 +70,7 @@ Returns true if the value contains the string pattern.
 
 <tr>
 <td>
-endsWith(
+**endsWith**(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern
 )
@@ -108,7 +108,9 @@ Returns true if the value is true/false.
 
 <tr>
 <td>
-isNull(value) 
+isNull(
+$${\color{blue}dynamic}$$ value
+) 
 → $${\color{blue}bool}$$
 </td>
 <td>
