@@ -2,7 +2,7 @@ Databinding is perhaps the key element in <b>Framework Markup Langauge</b> and o
 
 Databinding syntax is defined using **{}** along with the <b>id<b> and <b>attribute</b> of the widget being bound. This is commonly referred to in FML as ***Dot Notation***.
 
-**Dot Notation** follows a simple syntax grammar → **{scope.id.attribute** ***.property1..property2 ... .propertyn*** **:offset}**
+**Dot Notation** follows a simple syntax grammar → **{scope.id.attribute** *.property1..property2 ... .propertyN* **:offset}**
 
 where
 
