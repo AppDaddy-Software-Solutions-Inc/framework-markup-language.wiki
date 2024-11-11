@@ -574,7 +574,9 @@ lpad
 (
 $${\color{blue}dynamic}$$ value,
 $${\color{blue}int}$$ length,
+[
 $${\color{blue}int}$$ character := " "
+]
 )
 → $${\color{blue}int}$$
 </td>
@@ -604,7 +606,9 @@ rpad
 (
 $${\color{blue}dynamic}$$ value,
 $${\color{blue}int}$$ length,
-$${\color{blue}int}$$ charcter
+[
+$${\color{blue}int}$$ character := " "
+]
 )
 → $${\color{blue}int}$$
 </td>
