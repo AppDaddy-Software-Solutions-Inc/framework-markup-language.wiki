@@ -61,7 +61,7 @@ Attempts to match the binding value to a case value and returns a value from tha
 <b>contains</b>(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$  pattern)
-→ $${\color{blue}boolean}$$
+→ $${\color{blue}bool}$$
 </td>
 <td>
 Returns true if the value contains the string pattern. 
@@ -74,7 +74,7 @@ Returns true if the value contains the string pattern.
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern
 )
-→ $${\color{blue}boolean}$$
+→ $${\color{blue}bool}$$
 </td>
 <td>
 Returns true if the value ends with the string pattern.
