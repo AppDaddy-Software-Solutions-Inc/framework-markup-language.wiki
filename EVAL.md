@@ -579,6 +579,22 @@ Outputs double numbers as formatted strings, such as adding the dollar ($) in fr
 </td>
 </tr>
 
+<tr><td colspan="2"><h3>List</h3></td></tr>
+
+<tr>
+<td>
+elementAt
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}int}$$ index
+)  
+→ $${\color{blue}dynamic}$$ 
+</td>
+<td>
+Returns the element in the <i><b>list</b></i> at the specified at <i><b>index</b></i>
+</td>
+</tr>
+
 <tr><td colspan="2"><h3>GeoSpacial</h3></td></tr>
 
 <tr>
