@@ -198,6 +198,22 @@ Converts <i><b>date1</b></i> and <i><b>date2</b></i> to <i>DateTime</i> and retu
 
 <tr>
 <td>
+subtractTime
+(
+$${\color{blue}string}$$ amount,
+$${\color{blue}string}$$ date,
+)
+→ $${\color{blue}int}$$
+</td>
+<td>
+Converts <i><b>date</b></i> to a <i>DateTime</i>, subtracts the <i><b>amount</b></i> expressed in plain language time values (ie: 500ms, 1 year, 3 weeks), and returns the date result as a <i>string</i>.
+</td>
+</tr>
+
+
+
+<tr>
+<td>
 toDate
 (
 $${\color{blue}dynamic}$$ value, 
