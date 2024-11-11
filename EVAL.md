@@ -179,7 +179,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to a numeric and returns its absolute value 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its absolute value 
 </td>
 </tr>
 
@@ -191,7 +191,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}double}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to a numeric and returns its arc cosine 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its arc cosine 
 </td>
 </tr>
 
@@ -204,7 +204,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts  <i><b>value</b></i> to <b>numeric</b> and returns the largest integer greater than or equal to the value. 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns the largest integer greater than or equal to the value. 
 </td>
 </tr>
 
@@ -216,7 +216,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}double}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to a numeric and returns its cosine 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its cosine 
 </td>
 </tr>
 
@@ -228,7 +228,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts * <i><b>value</b></i> to *numeric* and returns the largest integer less than or equal to the value. 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns the largest integer less than or equal to the value. 
 </td>
 </tr>
 
@@ -252,7 +252,7 @@ $${\color{blue}bool}$$ pad
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to a numeric and returns  <i><b>value</b></i> rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns  <i><b>value</b></i> rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
 </tr>
 
@@ -265,7 +265,7 @@ $${\color{blue}int}$$ divisor
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to a numeric and returns the remainder of the value divided by the *divisor* 
+Converts <i><b>value</b></i> to <i>numeric</i> and returns the remainder of the value divided by the *divisor* 
 </td>
 </tr>
 
@@ -285,7 +285,7 @@ $${\color{blue}dynamic}$$ value9)
 → $${\color{blue}string}$$
 </td>
 <td>
-Converts  <i><b>value</b></i> to *string* and appends *value1* through *value9* converted to *string* 
+Converts <i><b>value</b></i> to <i>string</i> and appends *value1* through *value9* converted to *string* 
 </td>
 </tr>
 
@@ -297,7 +297,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Measures the length of <i><b>value</b></i>.  If value is a  <i><b>list</b></i> returns the length of the list, otherwise returns length of <i><b>value</b></i> converted to <b>string</b>  
+If value is a  <i><b>list</b></i> returns the numerber of entries in the list, otherwise converts <i><b>value</b></i> to <i>string</i> and returns its length  
 </td>
 </tr>
 
