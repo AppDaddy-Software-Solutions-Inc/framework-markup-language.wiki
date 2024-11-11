@@ -2,14 +2,14 @@ Databinding is perhaps the key element in <b>Framework Markup Langauge</b> and o
 
 Databinding syntax is defined using **{}** along with the <b>id<b> and <b>attribute</b> of the widget being bound. This is commonly referred to in FML as ***Dot Notation***.
 
-**Dot Notation** follows a simple syntax grammar → **{scope.id.attribute:offset}**
+**Dot Notation** follows a simple syntax grammar → **{scope.id.attribute** ***.property1..property2 ... .propertyn*** **:offset}**
 
 where
 
-- **scope** is the **id** of the vaiables [scope](./Scope) and is optional  
-- **id** is the **id** of widget being bound. In cases where the widget is referencing its own properties, you can use the ***this*** qualifier rather than its **id**. To refer to a widgets immediate parent, use ist **id** or the ***parent** qualifier in place of **id**.
-- **attribute** is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
-- **offset** is used only when the **attribute** being bound is a ***list**. In these instances, **offset** represents the position in the list. If not supplied it default to 0. 
+- **scope** (Optinal) is the **id** of the widgets [scope](./Scope) being bound.  
+- **id** (Required) is the **id** of widget being bound. In cases where the widget is referencing its own properties, you can use the ***this*** qualifier rather than its **id**. To refer to a widgets immediate parent, use ist **id** or the ***parent** qualifier in place of **id**.
+- **attribute** (Optional) is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
+- **offset** (Optinal) is used only when the **attribute** being bound is a ***list**. In these instances, **offset** represents the position in the list. If not supplied it default to 0. 
 
 The format of calling any widget in FML is `{widget.property}`. If a widget has an id attribute of `id="obj1"` one can bind to this widget by id: `{obj1}`, by default this binding returns obj1's value attribute (this is the same as using `{obj1.value}`). If an attribute or property exists on that widget, call it using the `.property` suffix. Some WIDGETS can have hidden properties that return a set value, such as FORMID.dirty returning 'true' or 'false' based on the dirty flag.
 
