@@ -34,7 +34,7 @@ The properties are defined below. All properties are defined a XML elements and 
 |                 |       | 
 |MIRROR   |   | The default api end point, which when called by the FML client service, returns a complete list of all assets used by the application including templates and images. The listing must include both the assets url as well as its last modified date. The mirror service is used for caching templates and images for offline use and/or to improve app performance. This only applies on mobile and is only used when <b>REFRESH</b> is true.
 |                 |       | 
-|HASHKEY |   | The default hash key for encryption when using the <b>encrypt(value)</b> function.
+|HASHKEY |   | The default hash key for encryption when using the [encrypt](./Eval#functions) function.
 |                 |       | 
 |FIREBASE_API_KEY |   | The firebase api key when using firebase social media login
 |FIREBASE_AUTH_DOMAIN |   | The firebase authenticating domain name when using firebase social media login
