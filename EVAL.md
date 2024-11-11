@@ -58,7 +58,7 @@ Attempts to match the binding value to a case value and returns a value from tha
 
 <tr>
 <td>
-**contains**(
+<b>contains</b>(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$  pattern)
 → $${\color{blue}boolean}$$
@@ -70,7 +70,7 @@ Returns true if the value contains the string pattern.
 
 <tr>
 <td>
-**endsWith**(
+<b>endsWith</b>(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern
 )
@@ -83,7 +83,7 @@ Returns true if the value ends with the string pattern.
 
 <tr>
 <td>
-if(
+<b>if</b>(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}dynamic}$$ valueTrue, 
 $${\color{blue}dynamic}$$ valueFalse
@@ -97,7 +97,7 @@ Returns value ? valueTrue : valueFalse
 
 <tr>
 <td>
-isBool(
+<b>isBool</b>(
 $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}bool}$$</td>
@@ -108,7 +108,7 @@ Returns true if the value is true/false.
 
 <tr>
 <td>
-isNull(
+<b>isNull</b>(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
@@ -120,7 +120,7 @@ Returns true if the value is null.
 
 <tr>
 <td>
-noe(
+<b>noe</b>(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
@@ -132,7 +132,7 @@ Null or Empty. true if the value is null or empty.
 
 <tr>
 <td>
-nvl(
+<b>nvl</b>(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}dynamic}$$ defaultvalue
 )
@@ -145,7 +145,7 @@ If value is null replace value with defaultvalue.
 
 <tr>
 <td>
-isNumeric(
+<b>isNumeric</b>(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
@@ -158,7 +158,7 @@ Returns true if the value is numeric.
 <tr><td colspan="2"><h3>Math</h3></td></tr>
 
 <td>
-abs(
+<b>abs</b>(
 $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}int}$$
