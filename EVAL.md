@@ -41,7 +41,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 
 <tr>
 <td>
-**case**(
+<h4>case</h4>(
 binding value, 
 [
 case1, return1, 
