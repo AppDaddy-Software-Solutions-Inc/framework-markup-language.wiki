@@ -614,6 +614,21 @@ Returns the element in the <i><b>list</b></i> at the specified at <i><b>index</b
 </td>
 </tr>
 
+<tr>
+<td>
+indexOf
+(
+$${\color{blue}list}$$ object, 
+$${\color{blue}int}$$ list
+)  
+→ $${\color{blue}int}$$ 
+</td>
+<td>
+Returns the <i><b>index</b></i> in the <i><b>list</b></i> of the sepcified <i><b>object</b></i>. Null if not in the list.
+</td>
+</tr>
+
+
 <tr><td colspan="2"><h3>GeoSpacial</h3></td></tr>
 
 <tr>
