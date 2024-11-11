@@ -261,7 +261,8 @@ The value pi.
 
 <tr>
 <td>
-round(
+round
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}int}$$ precision, 
 $${\color{blue}bool}$$ pad
@@ -275,7 +276,8 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns  <i><b>value</b></i> 
 
 <tr>
 <td>
-mod(
+mod
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}int}$$ divisor
 ) 
@@ -290,7 +292,8 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns the remainder of the 
 
 <tr>
 <td>
-join(
+join
+(
 $${\color{blue}dynamic}$$ value, 
 [
 $${\color{blue}dynamic}$$ value1, 
@@ -308,7 +311,8 @@ Converts <i><b>value</b></i> to <i>string</i> and appends *value1* through *valu
 
 <tr>
 <td>
-length(
+length
+(
 $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}int}$$
@@ -333,7 +337,8 @@ Converts <i><b>value</b></i> to *string* and returns the index of the string aft
 
 <tr>
 <td>
-startsWith(
+startsWith
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern
 ) 
@@ -346,7 +351,8 @@ Returns true if the value starts with the string pattern.
 
 <tr>
 <td>
-substring(
+substring
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}int}$$ fromIndex, 
 $${\color{blue}dynamic}$$ toIndex
@@ -360,7 +366,8 @@ Trims the string to the specified index. Includes the start index excludes the s
 
 <tr>
 <td>
-replace(
+replace
+(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern, 
 $${\color{blue}string}$$ replacewith
@@ -376,7 +383,8 @@ Replace all pattern matched value within a string value with a replace value
 
 <tr>
 <td>
-number(
+number
+(
 value, 
 currency, 
 compact, 
@@ -391,7 +399,8 @@ Outputs double numbers as formatted strings, such as adding the dollar ($) in fr
 
 <tr>
 <td>
-toBool(
+toBool
+(
 value
 )
 → $${\color{blue}bool}$$ 
@@ -403,7 +412,8 @@ Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`.
 
 <tr>
 <td>
-toDate(
+toDate
+(
 value, 
 inputFormat, 
 outputformat) 
@@ -415,7 +425,8 @@ Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm
 
 <tr>
 <td>
-toLower(
+toLower
+(
 value
 )  
 → $${\color{blue}string}$$ 
@@ -427,8 +438,9 @@ Converts the value to lowercase.
 
 <tr>
 <td>
-toNum(
-value
+toNum
+(
+$${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}numeric}$$ 
 </td>
@@ -439,8 +451,9 @@ Change a string value to a number
 
 <tr>
 <td>
-toStr(
-value
+toStr
+(
+$${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}string}$$ 
 </td>
@@ -449,8 +462,9 @@ Change a value to a string
 
 <tr>
 <td>
-toUpper(
-value
+toUpper
+(
+$${\color{blue}dynamic}$$ value
 )  
 → $${\color{blue}string}$$ 
 </td>
@@ -461,10 +475,12 @@ Converts the value to uppercase.
 
 <tr>
 <td>
-truncate(
-value, 
+truncate
+(
+$${\color{blue}dynamic}$$ value, 
 precision, 
-pad) 
+pad
+) 
 → $${\color{blue}double}$$ 
 </td>
 <td>
@@ -476,12 +492,16 @@ Truncates the value to the nearest digit before(-) or after (+) the decimal, and
 
 <tr>
 <td>
-<pkg>.<method>(
-p1, 
-p2, 
+$${\color{blue}pkg.method}$$ 
+(
+[
+$${\color{blue}dynamic}$$ parameter1, 
+$${\color{blue}dynamic}$$ parameter2, 
 ...
 , 
-pn)  
+$${\color{blue}dynamic}$$ parameterN, 
+]
+)  
 </td>
 <td>
 Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result. 
