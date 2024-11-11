@@ -179,7 +179,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to <b>numeric</b> and returns its absolute value 
+Converts <i><b>value</b></i> to a numeric and returns its absolute value 
 </td>
 </tr>
 
@@ -191,7 +191,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}double}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to <b>numeric<b> and returns its arc cosine 
+Converts <i><b>value</b></i> to a numeric and returns its arc cosine 
 </td>
 </tr>
 
@@ -216,7 +216,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}double}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to *numeric* and returns its cosine 
+Converts <i><b>value</b></i> to a numeric and returns its cosine 
 </td>
 </tr>
 
@@ -252,7 +252,7 @@ $${\color{blue}bool}$$ pad
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to *numeric* and returns  <i><b>value</b></i> rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
+Converts <i><b>value</b></i> to a numeric and returns  <i><b>value</b></i> rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
 </tr>
 
@@ -265,7 +265,7 @@ $${\color{blue}int}$$ divisor
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts  <i><b>value</b></i> to *numeric* and returns the remainder of the value divided by the *divisor* 
+Converts <i><b>value</b></i> to a numeric and returns the remainder of the value divided by the *divisor* 
 </td>
 </tr>
 
