@@ -155,7 +155,7 @@ If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>.
 </td>
 </tr>
 
-<tr><td colspan="2"><h3>Date and Time Functions</h3></td></tr>
+<tr><td colspan="2"><h3>Date and Time</h3></td></tr>
 
 <td>
 <b>addTime</b>(
