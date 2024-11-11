@@ -55,7 +55,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  | double | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 | mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
 | <h3>String</h3>
-| join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$s1..$${\color{blue}dynamic}$$ s9])  | String | Converts **value** to *string* and appends *string1* through *string9* |
+| join($${\color{blue}dynamic}$$ value, $${\color{blue}dynamic $$s1..$${\color{blue}dynamic}$$ s9)  | String | Converts **value** to *string* and appends *s1* through *s9* converted to *string* |
 | length($${\color{blue}dynamic}$$ value) | int | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  |
 | split(*dynamic* value, *string* character, *int* index)  | string | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
