@@ -295,6 +295,27 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns the remainder of the 
 
 <tr>
 <td>
+number
+(
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}bool}$$ currency, 
+$${\color{blue}bool}$$compact, 
+[
+$${\color{blue}bool}$$semicompact
+]
+)  
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>numeric</i>. 
+<br>If <i><b>currency</b></i> is <b>true</b> it will add a dollar sign and keep 2 digits after the decimal.
+<br>If <i><b>compact</b></i> is <b>true</b> it will suffux a number with a letter for example: k for thousand or M for million, creating a shortened number representation
+<br>If <i><b>semicompact</b></i> is <b>true</b> it will write the full word as the suffix, example: 1000 = 1 thousand  
+</td>
+</tr>
+
+<tr>
+<td>
 pi
 → $${\color{blue}double}$$
 </td>
@@ -558,24 +579,6 @@ $${\color{blue}dynamic}$$ value
 </td>
 <td>
 Converts <i><b>value</b></i> to <i>string</i> and returns the string with all characters converted to upper case.
-</td>
-</tr>
-
-<tr><td colspan="2"><h3>Conversion & Formatting</h3></td></tr>
-
-<tr>
-<td>
-number
-(
-value, 
-currency, 
-compact, 
-semicompact
-)  
-→ $${\color{blue}double}$$ 
-</td>
-<td>
-Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  
 </td>
 </tr>
 
