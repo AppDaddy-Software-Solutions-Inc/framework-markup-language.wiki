@@ -190,7 +190,7 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its absolute value
 <tr>
 <td>
 acos
-2(
+(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}double}$$
