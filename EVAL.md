@@ -288,7 +288,7 @@ $${\color{blue}string}$$  pattern
 → $${\color{blue}bool}$$
 </td>
 <td>
-If <i><b>value</b></i> contains the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
+Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the result contains the <i><b>pattern</b></i>, otherwise <b>false</b>.
 </td>
 </tr>
 
@@ -302,7 +302,7 @@ $${\color{blue}string}$$ pattern
 → $${\color{blue}bool}$$
 </td>
 <td>
-If <i><b>value</b></i> ends with the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
+Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the result ends with the <i><b>pattern</b></i>, otherwise <b>false</b>.
 </td>
 </tr>
 
@@ -321,7 +321,7 @@ $${\color{blue}dynamic}$$ value9)
 → $${\color{blue}string}$$
 </td>
 <td>
-Converts <i><b>value</b></i> to <i>string</i> and appends *value1* through *value9* converted to *string* 
+Converts <i><b>value</b></i> to <i>string</i> and appends <i>value1</i> through <i>value9</i>
 </td>
 </tr>
 
@@ -334,7 +334,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-If value is a  <i><b>list</b></i> returns the numerber of entries in the list, otherwise converts <i><b>value</b></i> to <i>string</i> and returns its length  
+If value is a <i><b>list</b></i> returns the number of entries in the list, otherwise converts <i><b>value</b></i> to <i>string</i> and returns its length  
 </td>
 </tr>
 
@@ -344,12 +344,12 @@ replace
 (
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ pattern, 
-$${\color{blue}string}$$ replacewith
+$${\color{blue}string}$$ value2
 ) 
 → $${\color{blue}string}$$ 
 </td>
 <td>
-Replace all pattern matched value within a string value with a replace value 
+Converts <i><b>value</b></i> to <i>string</i> and returns the result with all matching <i>pattern</i>'s replaced with <i><b>value2</b></i>
 </td>
 </tr>
 
@@ -358,11 +358,13 @@ Replace all pattern matched value within a string value with a replace value
 split(
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}string}$$ character, 
+[
 $${\color{blue}int}$$ index
+]
 )
-→ $${\color{blue}string}$$</td>
+→ $${\color{blue}dynamic}$$</td>
 <td>
-Converts <i><b>value</b></i> to *string* and returns the index of the string after splitting by character pattern. 
+Converts <i><b>value</b></i> to <i>string</i>, splits the result using the specified <i><b>character</b></i>. If <i><b>index</b></i> is not null, returns the value at the specified position in the resulting list, otherwise returns the list.
 </td>
 </tr>
 
@@ -376,7 +378,7 @@ $${\color{blue}string}$$ pattern
 → $${\color{blue}bool}$$ 
 </td>
 <td>
-Returns true if the value starts with the string pattern. 
+Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the result starts with the <i><b>pattern</b></i>, otherwise <b>false</b>.
 </td>
 </tr>
 
