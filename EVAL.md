@@ -115,6 +115,7 @@ If <i><b>value</b></i> is <b>null</b> return <b>default</b>, otherwise <b>value<
 
 <tr><td colspan="2"><h3>DateTime</h3></td></tr>
 
+<tr>
 <td>
 addTime
 (
@@ -128,6 +129,7 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 </td>
 </tr>
 
+<tr>
 <td>
 isBefore
 (
@@ -141,6 +143,7 @@ Converts <i><b>date1</b></i> and <i><b>date2</b></i> to <i>DateTime</i> and retu
 </td>
 </tr>
 
+<tr>
 <td>
 isAfter
 (
