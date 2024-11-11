@@ -75,18 +75,6 @@ If <i><b>value</b></i> is <b>true</b> return <i><b>value2</b></i>, otherwise <i>
 
 <tr>
 <td>
-isBool
-(
-$${\color{blue}dynamic}$$ value
-)
-→ $${\color{blue}bool}$$</td>
-<td>
-If <i><b>value</b></i> is a <b>boolean</b> (true, false, 'true', 'false', '1', '0', 'yes', 'no') return <b>true</b>, otherwise <b>false</b>.
-</td>
-</tr>
-
-<tr>
-<td>
 isNumeric
 (
 $${\color{blue}dynamic}$$ value
@@ -171,7 +159,7 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its absolute value
 <tr>
 <td>
 acos
-(
+2(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}double}$$
@@ -438,19 +426,6 @@ semicompact
 </td>
 <td>
 Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  
-</td>
-</tr>
-
-<tr>
-<td>
-toBool
-(
-value
-)
-→ $${\color{blue}bool}$$ 
-</td>
-<td>
-Converts <i><b>value</b></i> to <i>boolean</i>.  String values "true", "yes" and "1" return <b>true</b>, "false", "no" and "0" return <b>false</b>, othersie null.
 </td>
 </tr>
 
