@@ -570,6 +570,21 @@ If value is a <i><b>list</b></i> returns the number of entries in the list, othe
 
 <tr>
 <td>
+lpad
+(
+$${\color{blue}dynamic}$$ value,
+$${\color{blue}int}$$ length,
+$${\color{blue}int}$$ character := " "
+)
+→ $${\color{blue}int}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i> and left pads it to the specified <i><b>length</b></i> using the specified <i><b>character</b>.
+</td>
+</tr>
+
+<tr>
+<td>
 replace
 (
 $${\color{blue}dynamic}$$ value, 
@@ -582,6 +597,22 @@ $${\color{blue}string}$$ value2
 Converts <i><b>value</b></i> to <i>string</i> and returns the result with all matching <i>pattern</i>'s replaced with <i><b>value2</b></i>
 </td>
 </tr>
+
+<tr>
+<td>
+rpad
+(
+$${\color{blue}dynamic}$$ value,
+$${\color{blue}int}$$ length,
+$${\color{blue}int}$$ charcter
+)
+→ $${\color{blue}int}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i> and right pads it to the specified <i><b>length</b></i> using the specified <i><b>character</b>.
+</td>
+</tr>
+
 
 <tr>
 <td>
