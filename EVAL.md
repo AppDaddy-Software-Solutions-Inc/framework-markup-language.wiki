@@ -240,6 +240,18 @@ Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <a href="htt
 </td>
 </tr>
 
+<tr>
+<td>
+toEpoch
+(
+$${\color{blue}dynamic}$$ value 
+) 
+→ $${\color{blue}int}$$ </td>
+<td>
+Converts <i><b>value</b></i> to <i>DateTime</i> and returns the number of <b>miliseconds<b> since 1970-01-01T00:00:00Z (UTC). Commonly referred to as <i>Unix</i> time.
+</td>
+</tr>
+
 
 <tr><td colspan="2"><h3>Boolean</h3></td></tr>
 
