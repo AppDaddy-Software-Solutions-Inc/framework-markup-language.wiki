@@ -363,6 +363,7 @@ Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the res
 </td>
 </tr>
 
+<tr>
 <td>
 decode
 (
@@ -375,6 +376,7 @@ Decodes <i><b>value</b></i> from BASE64 to UTF8
 </td>
 </tr>
 
+<tr>
 <td>
 encode
 (
