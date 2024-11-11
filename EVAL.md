@@ -579,7 +579,7 @@ Outputs double numbers as formatted strings, such as adding the dollar ($) in fr
 </td>
 </tr>
 
-<tr><td colspan="2"><h3>Geo-Spacial</h3></td></tr>
+<tr><td colspan="2"><h3>GeoSpacial</h3></td></tr>
 
 <tr>
 <td>
