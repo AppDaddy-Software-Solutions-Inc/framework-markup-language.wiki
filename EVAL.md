@@ -60,34 +60,6 @@ Attempts to match the binding value to a case value and returns a value from tha
 
 <tr>
 <td>
-contains
-(
-$${\color{blue}dynamic}$$ value, 
-$${\color{blue}string}$$  pattern
-)
-→ $${\color{blue}bool}$$
-</td>
-<td>
-If <i><b>value</b></i> contains the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
-</td>
-</tr>
-
-<tr>
-<td>
-endsWith
-(
-$${\color{blue}dynamic}$$ value, 
-$${\color{blue}string}$$ pattern
-)
-→ $${\color{blue}bool}$$
-</td>
-<td>
-If <i><b>value</b></i> ends with the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
-</td>
-</tr>
-
-<tr>
-<td>
 if
 (
 $${\color{blue}dynamic}$$ value, 
@@ -289,6 +261,34 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns the remainder of the 
 </tr>
 
 <tr><td colspan="2"><h3>String</h3></td></tr>
+
+<tr>
+<td>
+contains
+(
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}string}$$  pattern
+)
+→ $${\color{blue}bool}$$
+</td>
+<td>
+If <i><b>value</b></i> contains the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
+</td>
+</tr>
+
+<tr>
+<td>
+endsWith
+(
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}string}$$ pattern
+)
+→ $${\color{blue}bool}$$
+</td>
+<td>
+If <i><b>value</b></i> ends with the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
+</td>
+</tr>
 
 <tr>
 <td>
