@@ -144,6 +144,7 @@
 - [Data Sources](./DataSource)
 - [Scope](./Scope)
 - [Events](./Event)
+- [Functions](./Eval#functions)
 - [Evaluations](./Eval)
 - [Themes](./Theme)
 
