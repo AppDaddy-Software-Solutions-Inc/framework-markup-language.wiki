@@ -773,6 +773,19 @@ Converts <i><b>value</b></i> to <i>int</i> and then to its base16 hexidecimal eq
 
 <tr>
 <td>
+toJson
+(
+$${\color{blue}dynamic}$$ value
+)  
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i> and parses the result as json. If valid, the formatted result is returned, otherwise null.
+</td>
+</tr>
+
+<tr>
+<td>
 toLower
 (
 $${\color{blue}dynamic}$$ value
@@ -809,6 +822,20 @@ $${\color{blue}dynamic}$$ value
 Converts <i><b>value</b></i> to <i>string</i> and returns the string with all characters converted to upper case.
 </td>
 </tr>
+
+<tr>
+<td>
+toXml
+(
+$${\color{blue}dynamic}$$ value
+)  
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i> and parses the result as xml. If valid, the formatted result is returned, otherwise null.
+</td>
+</tr>
+
 
 <tr><td colspan="2"><h3>List</h3></td></tr>
 
