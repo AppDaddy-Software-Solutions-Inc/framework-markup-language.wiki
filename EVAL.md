@@ -38,45 +38,298 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 <th>
 <td>Name</td><td>Description</td>
 </th>
+
 <tr>
 <td><h3>Logical</h3></td>
 <td/>
 </tr>
-</table>
-| case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | Attempts to match the binding value to a case value and returns a value from that case |
-| contains(value, string pattern)    | Returns true if the value contains the string pattern. |
-| endsWith(value, string pattern)    | Returns true if the value ends with the string pattern. |
-| if(value, valueTrue, valueFalse)   | Returns value ? valueTrue : valueFalse |
-| isBool/isboolean(value)            | Returns true if the value is true/false. |
-| isNull(value)                      | Returns true if the value is null. |
-| noe(val)                           | Null or Empty. true if the value is null or empty. |
-| nvl(value, defaultvalue)           | If value is null replace value with defaultvalue. |
-| isNumeric(value)                   | Returns true if the value is numeric. |
-| <h3>Math</h3> |
-| abs($${\color{blue}dynamic}$$ value)    | Converts **value** to *numeric* and returns its absolute value |
-| ceil($${\color{blue}dynamic}$$ value)   | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
-| cos($${\color{blue}dynamic}$$ value)    | Converts **value** to *numeric* and returns its cosine |
-| floor($${\color{blue}dynamic}$$ value)  | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
-| pi                                      | The value pi. |
-| round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
-| <h3>String</h3>
-| join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)] → $${\color{blue}string}$$ | Converts **value** to *string* and appends *value1* through *value9* converted to *string* |
-| length($${\color{blue}dynamic}$$ value) → $${\color{blue}int}$$ | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  |
-| split($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ character, $${\color{blue}int}$$ index)  | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
-| startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) → $${\color{blue}bool}$$ | Returns true if the value starts with the string pattern. |
-| substring($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ fromIndex, $${\color{blue}dynamic}$$ toIndex) → $${\color{blue}string}$$ | Trims the string to the specified index. Includes the start index excludes the stop index. |
-| replace($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern, $${\color{blue}string}$$ replacewith) | Replace all pattern matched value within a string value with a replace value |
-| <h3>Conversion & Formatting</h3>
-| number(value, currency, compact, semicompact) | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
-| toBoolean(value)  | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
-| toDate(value, input format, output format) | Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' | 
-| toLower(value)  | Converts the value to lowercase. |
-| toNumber(value) / tonum(value) | Change a string value to a number |
-| toString(value) / tostr(value) | Change a value to a string |
-| toUpper(value)  | Converts the value to uppercase. |
-| truncate(value, precision, pad) | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| <pkg>.<method>(p1, p2, ... pn)  | Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result. |
+
+<tr>
+<td>
+case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)
+</td>
+<td>
+Attempts to match the binding value to a case value and returns a value from that case
+</td>
+</tr>
+
+<tr>
+<td>
+contains(value, string pattern)
+<td/>
+<td>
+Returns true if the value contains the string pattern. 
+</td>
+</tr>
+
+<tr>
+<td>
+endsWith(value, string pattern)
+<td/>
+<td>
+Returns true if the value ends with the string pattern.
+</td>
+</tr>
+
+<tr>
+<td>
+if(value, valueTrue, valueFalse)
+<td/>
+<td>
+Returns value ? valueTrue : valueFalse 
+</td>
+</tr>
+
+<tr>
+<td>
+isBool/isboolean(value)
+<td/>
+<td>
+Returns true if the value is true/false. 
+</td>
+</tr>
+
+<tr>
+<td>
+isNull(value) 
+<td/>
+<td>
+Returns true if the value is null. 
+</td>
+</tr>
+
+<tr>
+<td>
+noe(val) 
+<td/>
+<td>
+Null or Empty. true if the value is null or empty. 
+</td>
+</tr>
+
+<tr>
+<td>
+nvl(value, defaultvalue)
+<td/>
+<td>
+If value is null replace value with defaultvalue. 
+</td>
+</tr>
+
+<tr>
+<td>
+isNumeric(value) 
+<td/>
+<td>
+Returns true if the value is numeric. 
+</td>
+</tr>
+
+<tr>
+<td>
+<h3>Math</h3> 
+<tr>
+<td>
+abs($${\color{blue}dynamic}$$ value)
+<td/>
+<td>
+Converts **value** to *numeric* and returns its absolute value 
+</td>
+</tr>
+
+<tr>
+<td>
+ceil($${\color{blue}dynamic}$$ value)
+<td/>
+<td>
+Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. 
+</td>
+</tr>
+
+<tr>
+<td>
+cos($${\color{blue}dynamic}$$ value) 
+<td/>
+<td>
+Converts **value** to *numeric* and returns its cosine 
+</td>
+</tr>
+
+<tr>
+<td>
+floor($${\color{blue}dynamic}$$ value) 
+<td/>
+<td>
+Converts **value** to *numeric* and returns the largest integer less than or equal to the value. 
+</td>
+</tr>
+
+<tr>
+<td>
+pi
+<td/>
+<td>
+The value pi. 
+</td>
+</tr>
+
+<tr>
+<td>
+round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  
+<td/>
+<td>
+Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
+</td>
+</tr>
+
+<tr>
+<td>
+mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) 
+<td/>
+<td>
+Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* 
+</td>
+</tr>
+
+<tr>
+<td>
+<h3>String</h3>
+</td>
+</tr>
+
+<tr>
+<td>
+join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)] → $${\color{blue}string}$$ 
+<td/>
+<td>
+Converts **value** to *string* and appends *value1* through *value9* converted to *string* 
+</td>
+</tr>
+
+<tr>
+<td>
+length($${\color{blue}dynamic}$$ value) → $${\color{blue}int}$$ 
+<td/>
+<td>
+Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  
+</td>
+</tr>
+
+<tr>
+<td>
+split($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ character, $${\color{blue}int}$$ index)
+<td/>
+<td>
+Converts **value** to *string* and returns the index of the string after splitting by character pattern. 
+</td>
+</tr>
+
+<tr>
+<td>
+startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) → $${\color{blue}bool}$$ 
+<td/>
+<td>
+Returns true if the value starts with the string pattern. 
+</td>
+</tr>
+
+<tr>
+<td>
+substring($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ fromIndex, $${\color{blue}dynamic}$$ toIndex) → $${\color{blue}string}$$ 
+<td/>
+<td>
+Trims the string to the specified index. Includes the start index excludes the stop index. 
+</td>
+</tr>
+
+<tr>
+<td>
+replace($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern, $${\color{blue}string}$$ replacewith) 
+<td/>
+<td>
+Replace all pattern matched value within a string value with a replace value 
+</td>
+</tr>
+
+<tr>
+<td>
+<h3>Conversion & Formatting</h3>
+| number(value, currency, compact, semicompact)  
+<td/>
+<td>
+Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  
+</td>
+</tr>
+
+<tr>
+<td>
+toBoolean(value)
+<td/>
+<td>
+Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. 
+</td>
+</tr>
+
+<tr>
+<td>
+toDate(value, input format, output format) 
+<td/>
+<td>
+Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' 
+</td>
+</tr>
+
+<tr>
+<td>
+toLower(value)  
+<td/>
+<td>
+Converts the value to lowercase. 
+</td>
+</tr>
+
+<tr>
+<td>
+toNumber(value) / tonum(value) 
+<td/>
+<td>
+Change a string value to a number 
+</td>
+</tr>
+
+<tr>
+<td>
+toString(value) / tostr(value) 
+<td/>
+<td>
+Change a value to a string 
+
+<tr>
+<td>
+toUpper(value)  
+<td/>
+<td>
+Converts the value to uppercase. 
+</td>
+</tr>
+
+<tr>
+<td>
+truncate(value, precision, pad) 
+<td/>
+<td>
+Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
+</td>
+</tr>
+
+<tr>
+<td>
+<pkg>.<method>(p1, p2, ... pn)  
+<td/>
+<td>
+Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result. 
+</td>
+</tr>
 
 
     'abs': _abs,
