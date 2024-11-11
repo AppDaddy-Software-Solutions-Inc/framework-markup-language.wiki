@@ -299,18 +299,18 @@ number
 (
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}bool}$$ currency, 
-$${\color{blue}bool}$$compact, 
+$${\color{blue}bool}$$ compact, 
 [
-$${\color{blue}bool}$$semicompact
+$${\color{blue}bool}$$ semicompact
 ]
 )  
 → $${\color{blue}string}$$ 
 </td>
 <td>
 Converts <i><b>value</b></i> to <i>numeric</i>. 
-<br>If <i><b>currency</b></i> is <b>true</b> it will add a dollar sign and keep 2 digits after the decimal.
-<br>If <i><b>compact</b></i> is <b>true</b> it will suffux a number with a letter for example: k for thousand or M for million, creating a shortened number representation
-<br>If <i><b>semicompact</b></i> is <b>true</b> it will write the full word as the suffix, example: 1000 = 1 thousand  
+<li>If <i><b>currency</b></i> is <b>true</b> it will add a dollar sign and keep 2 digits after the decimal</li>
+<li>If <i><b>compact</b></i> is <b>true</b> it will suffux a number with a letter for example: k for thousand or M for million, creating a shortened</li> number representation
+<li>If <i><b>semicompact</b></i> is <b>true</b> it will write the full word as the suffix, example: 1000 = 1 thousand</li>  
 </td>
 </tr>
 
