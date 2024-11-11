@@ -34,43 +34,43 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | %     | Modulus  | Gives the remainder of two operands. |
 
 ## Functions
-| Name            | Return Type   | Description | 
-|-----------------|---------------|-------------|
+| Name             | Description | 
+|------------------|-------------|
 | <h3>Logical</h3> |
-| case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | string  |  Attempts to match the binding value to a case value and returns a value from that case |
-| contains(value, string pattern)    | string, String   | Returns true if the value contains the string pattern. |
-| endsWith(value, string pattern)    | string, String   | Returns true if the value ends with the string pattern. |
-| if(value, valueTrue, valueFalse)  | any | Returns value ? valueTrue : valueFalse |
-| isBool/isboolean(value)  | any | Returns true if the value is true/false. |
-| isNull(value)  | any | Returns true if the value is null. |
-| noe(val)    | string  | Null or Empty. true if the value is null or empty. |
-| nvl(value, defaultvalue) | any | If value is null replace value with defaultvalue. |
-| isNumeric(value)  | any  |  Returns true if the value is numeric. |
+| case(binding value, case1, return1, case2, return2, case3, return3, case4, return4, case5, return5, case6, return6, case7, return7, case8, return8, case9, return9, case10, return10)    | Attempts to match the binding value to a case value and returns a value from that case |
+| contains(value, string pattern)    | Returns true if the value contains the string pattern. |
+| endsWith(value, string pattern)    | Returns true if the value ends with the string pattern. |
+| if(value, valueTrue, valueFalse)   | Returns value ? valueTrue : valueFalse |
+| isBool/isboolean(value)            | Returns true if the value is true/false. |
+| isNull(value)                      | Returns true if the value is null. |
+| noe(val)                           | Null or Empty. true if the value is null or empty. |
+| nvl(value, defaultvalue)           | If value is null replace value with defaultvalue. |
+| isNumeric(value)                   | Returns true if the value is numeric. |
 | <h3>Math</h3> |
-| abs($${\color{blue}dynamic}$$ value)    | int     | Converts **value** to *numeric* and returns its absolute value |
-| ceil($${\color{blue}dynamic}$$ value)   | int     | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
-| cos($${\color{blue}dynamic}$$ value)    | double  | Converts **value** to *numeric* and returns its cosine |
-| floor($${\color{blue}dynamic}$$ value)  | int     | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
-| pi                      | double  | The value pi. |
-| round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  | double | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| abs($${\color{blue}dynamic}$$ value)    | Converts **value** to *numeric* and returns its absolute value |
+| ceil($${\color{blue}dynamic}$$ value)   | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
+| cos($${\color{blue}dynamic}$$ value)    | Converts **value** to *numeric* and returns its cosine |
+| floor($${\color{blue}dynamic}$$ value)  | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
+| pi                                      | The value pi. |
+| round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
 | mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
 | <h3>String</h3>
-| join($${\color{blue}dynamic}$$ value, $${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)  | String | Converts **value** to *string* and appends *value1* through *value9* converted to *string* |
-| length($${\color{blue}dynamic}$$ value) → $${\color{blue}dynamic}$$ int | int | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  |
-| split($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ character, $${\color{blue}int}$$ index)  | string | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
-| startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern)    | string, String   | Returns true if the value starts with the string pattern. |
-| substring($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ fromIndex, $${\color{blue}dynamic}$$ toIndex)  | string | Trims the string to the specified index. Includes the start index excludes the stop index. |
-| replace($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern, $${\color{blue}string}$$ replacewith) | string | Replace all pattern matched value within a string value with a replace value |
+| join($${\color{blue}dynamic}$$ value, $${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9) | Converts **value** to *string* and appends *value1* through *value9* converted to *string* |
+| length($${\color{blue}dynamic}$$ value) → $${\color{blue}dynamic}$$ int | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  |
+| split($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ character, $${\color{blue}int}$$ index)  | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
+| startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) | Returns true if the value starts with the string pattern. |
+| substring($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ fromIndex, $${\color{blue}dynamic}$$ toIndex)  | Trims the string to the specified index. Includes the start index excludes the stop index. |
+| replace($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern, $${\color{blue}string}$$ replacewith) | Replace all pattern matched value within a string value with a replace value |
 | <h3>Conversion & Formatting</h3>
-| number(value, currency, compact, semicompact)  | double, bool, bool, optional bool | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
-| toBoolean(value)  | string | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
-| toDate(value, input format, output format) | date(string/int) | Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' | 
-| toLower(value)  | string  | Converts the value to lowercase. |
-| toNumber(value) / tonum(value) | Num | Change a string value to a number |
-| toString(value) / tostr(value) | String | Change a value to a string |
-| toUpper(value)  | string |   Converts the value to uppercase. |
-| truncate(value, precision, pad)      | double, int, bool | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| `<pkg>.<method>(p1, p2, ... pn)`  | dynamic | Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result.
+| number(value, currency, compact, semicompact) | Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  |
+| toBoolean(value)  | Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. |
+| toDate(value, input format, output format) | Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' | 
+| toLower(value)  | Converts the value to lowercase. |
+| toNumber(value) / tonum(value) | Change a string value to a number |
+| toString(value) / tostr(value) | Change a value to a string |
+| toUpper(value)  | Converts the value to uppercase. |
+| truncate(value, precision, pad) | Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| <pkg>.<method>(p1, p2, ... pn)  | Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result. |
 
 
     'abs': _abs,
