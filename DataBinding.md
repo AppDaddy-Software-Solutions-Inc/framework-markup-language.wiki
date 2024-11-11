@@ -1,4 +1,4 @@
-Databinding is perhaps the key element in <b>Framework Markup Langauge</b> and one that sets it apart from many of its compiled counterparts. It is used in several instances, from getting and setting data, to changing the appearance and funtion of display widgets.
+Databinding is perhaps the cornerstone of <b>Framework Markup Langauge</b> and one that sets it apart from many of its compiled counterparts. It is used in several instances, from getting and setting data, to changing the appearance and funtion of display widgets.
 
 Databinding syntax is defined using **{}** along with the <b>id<b> and <b>attribute</b> of the widget being bound. This is commonly referred to in FML as ***Dot Notation***.
 
