@@ -34,6 +34,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | %     | Modulus  | Gives the remainder of two operands. |
 
 ## Functions
+
 <table>
 <th>
 <td>Name</td><td>Description</td>
@@ -190,7 +191,8 @@ Converts **value** to *numeric* and returns the remainder of the value divided b
 
 <tr>
 <td>
-join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)] → $${\color{blue}string}$$ 
+join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)] 
+&nbsp;→ $${\color{blue}string}$$
 </td>
 <td>
 Converts **value** to *string* and appends *value1* through *value9* converted to *string* 
@@ -199,7 +201,8 @@ Converts **value** to *string* and appends *value1* through *value9* converted t
 
 <tr>
 <td>
-length($${\color{blue}dynamic}$$ value) → $${\color{blue}int}$$ 
+length($${\color{blue}dynamic}$$ value)
+ → $${\color{blue}int}$$
 </td>
 <td>
 Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  
