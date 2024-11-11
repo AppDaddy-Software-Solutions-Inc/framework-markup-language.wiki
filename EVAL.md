@@ -75,19 +75,6 @@ If <i><b>value</b></i> is <b>true</b> return <i><b>value2</b></i>, otherwise <i>
 
 <tr>
 <td>
-isNumeric
-(
-$${\color{blue}dynamic}$$ value
-) 
-→ $${\color{blue}bool}$$
-</td>
-<td>
-If <i><b>value</b></i> is <b>numeric</b> return <b>true</b>, otherwise <b>false</b>. 
-</td>
-</tr>
-
-<tr>
-<td>
 isNull
 (
 $${\color{blue}dynamic}$$ value
@@ -250,6 +237,19 @@ $${\color{blue}dynamic}$$ value
 </td>
 <td>
 Converts <i><b>value</b></i> to <i>numeric</i> and returns the largest integer less than or equal to the value. 
+</td>
+</tr>
+
+<tr>
+<td>
+isNumeric
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}bool}$$
+</td>
+<td>
+If <i><b>value</b></i> is <b>numeric</b> return <b>true</b>, otherwise <b>false</b>. 
 </td>
 </tr>
 
