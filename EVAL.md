@@ -85,13 +85,13 @@ Returns true if <i><b>value</b></i> ends with the **pattern** specified.
 <td>
 <b>if</b>(
 $${\color{blue}dynamic}$$ value, 
-$${\color{blue}dynamic}$$ valueTrue, 
-$${\color{blue}dynamic}$$ valueFalse
+$${\color{blue}dynamic}$$ value2, 
+$${\color{blue}dynamic}$$ value3
 )
 → $${\color{blue}dynamic}$$
 </td></td>
 <td>
-Returns **valueTrue** if <i><b>value</b></i> is true, otherwise **valueFalse**
+If <i><b>value</b></i> is <b>true</b> return <i><b>value2</b></i>, otherwise <i><b>value3</b></i>
 </td>
 </tr>
 
