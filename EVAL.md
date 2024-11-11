@@ -450,7 +450,7 @@ value
 → $${\color{blue}bool}$$ 
 </td>
 <td>
-Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. 
+Converts <i><b>value</b></i> to <i>boolean</i>.  String values "true", "yes" and "1" return <b>true</b>, "false", "no" and "0" return <b>false</b>, othersie null.
 </td>
 </tr>
 
@@ -463,7 +463,7 @@ $${\color{blue}string}$$ inputFormat = '',
 $${\color{blue}string}$$ outputFormat) 
 → $${\color{blue}string}$$ </td>
 <td>
-Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' 
+Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <i><b>inputFormat</b></i> and returns the result using the specified <i><b>outputFormat</b></i>. Example: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59'. 
 </td>
 </tr>
 
@@ -476,7 +476,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}numeric}$$ 
 </td>
 <td>
-Change a string value to a number 
+Converts <i><b>value</b></i> to <i>numeric</i>
 </td>
 </tr>
 
@@ -489,7 +489,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}string}$$ 
 </td>
 <td>
-Change a value to a string 
+Converts <i><b>value</b></i> to <i>string</i>
 
 <tr><td colspan="2"><h3>Other</h3></td></tr>
 
