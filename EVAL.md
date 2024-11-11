@@ -95,7 +95,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if <i><b>value</b></i> is null. 
+If value is <b>null</b> return <b>true</b>, otherwise <b>false</b>
 </td>
 </tr>
 
@@ -108,7 +108,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if <i><b>value</b></i> is null, an empty string or a string of white space.
+If value is <b>null</b> or whitespace return <b>true</b>, otherwise <b>false</b>
 </td>
 </tr>
 
