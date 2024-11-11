@@ -388,12 +388,12 @@ substring
 (
 $${\color{blue}dynamic}$$ value, 
 $${\color{blue}int}$$ fromIndex, 
-$${\color{blue}dynamic}$$ toIndex
+$${\color{blue}int}$$ toIndex
 ) 
 → $${\color{blue}string}$$ 
 </td>
 <td>
-Trims the string to the specified index. Includes the start index excludes the stop index. 
+Converts <i><b>value</b></i> to <i>string</i> and returns the trimmed substring from index <i><b>fromIndex</b></i> to <i><b>toIndex</b></i>. If <i><b>toIndex</b></i> is not suppied, it is assumed to be to the end of the the string.   
 </td>
 </tr>
 
