@@ -141,6 +141,33 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 </td>
 </tr>
 
+<tr><td colspan="2"><h3>Boolean</h3></td></tr>
+
+<tr>
+<td>
+isBool
+(
+$${\color{blue}dynamic}$$ value
+)
+→ $${\color{blue}bool}$$</td>
+<td>
+If <i><b>value</b></i> is a <b>boolean</b> (true, false, 'true', 'false', '1', '0', 'yes', 'no') return <b>true</b>, otherwise <b>false</b>.
+</td>
+</tr>
+
+<tr>
+<td>
+toBool
+(
+value
+)
+→ $${\color{blue}bool}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>boolean</i>.  String values "true", "yes" and "1" return <b>true</b>, "false", "no" and "0" return <b>false</b>, othersie null.
+</td>
+</tr>
+
 
 <tr><td colspan="2"><h3>Numeric</h3></td></tr>
 
