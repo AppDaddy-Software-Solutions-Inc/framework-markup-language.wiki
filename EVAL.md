@@ -454,6 +454,25 @@ Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the res
 
 <tr>
 <td>
+hash
+(
+$${\color{blue}dynamic}$$ value, 
+[
+$${\color{blue}string}$$ key
+]
+)
+→ $${\color{blue}bool}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i> and returns the hashed value using the supplied hash <i><b>key</b></i>. If <i><b>key</b></i> is not supplied, the hask key from [config.xml](/(Config) is used.
+</td>
+</tr>
+
+
+_hash(dynamic s, [dynamic key])
+
+<tr>
+<td>
 join
 (
 $${\color{blue}dynamic}$$ value, 
