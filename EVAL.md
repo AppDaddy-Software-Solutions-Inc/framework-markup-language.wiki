@@ -141,6 +141,20 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 </td>
 </tr>
 
+<tr>
+<td>
+toDate
+(
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}string}$$ inputFormat = '', 
+$${\color{blue}string}$$ outputFormat) 
+→ $${\color{blue}string}$$ </td>
+<td>
+Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <i><b>inputFormat</b></i> and returns the result using the specified <i><b>outputFormat</b></i>. Example: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59'. 
+</td>
+</tr>
+
+
 <tr><td colspan="2"><h3>Boolean</h3></td></tr>
 
 <tr>
@@ -479,19 +493,6 @@ semicompact
 </td>
 <td>
 Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  
-</td>
-</tr>
-
-<tr>
-<td>
-toDate
-(
-$${\color{blue}dynamic}$$ value, 
-$${\color{blue}string}$$ inputFormat = '', 
-$${\color{blue}string}$$ outputFormat) 
-→ $${\color{blue}string}$$ </td>
-<td>
-Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <i><b>inputFormat</b></i> and returns the result using the specified <i><b>outputFormat</b></i>. Example: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59'. 
 </td>
 </tr>
 
