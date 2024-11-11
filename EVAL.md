@@ -363,6 +363,30 @@ Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the res
 </td>
 </tr>
 
+<td>
+decode
+(
+$${\color{blue}string}$$ value
+)
+→ $${\color{blue}string}$$
+</td>
+<td>
+Decodes <i><b>value</b></i> from BASE64 to UTF8
+</td>
+</tr>
+
+<td>
+encode
+(
+$${\color{blue}string}$$ value
+)
+→ $${\color{blue}string}$$
+</td>
+<td>
+Encodes <i><b>value</b></i> from UTF8 to BASE64
+</td>
+</tr>
+
 <tr>
 <td>
 endsWith
