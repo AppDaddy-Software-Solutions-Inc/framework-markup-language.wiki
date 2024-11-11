@@ -176,7 +176,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}int}$$
 </td>
 <td>
-Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. 
+Converts <b>value</b> to <b>numeric</b> and returns the largest integer greater than or equal to the value. 
 </td>
 </tr>
 
