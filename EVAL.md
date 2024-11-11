@@ -427,6 +427,19 @@ Converts <i><b>value</b></i> to <i>string</i> and returns the string with all ch
 
 <tr>
 <td>
+toStr
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i>
+</td>
+</tr>
+
+<tr>
+<td>
 toUpper
 (
 $${\color{blue}dynamic}$$ value
@@ -481,17 +494,6 @@ $${\color{blue}dynamic}$$ value
 Converts <i><b>value</b></i> to <i>numeric</i>
 </td>
 </tr>
-
-<tr>
-<td>
-toStr
-(
-$${\color{blue}dynamic}$$ value
-) 
-→ $${\color{blue}string}$$ 
-</td>
-<td>
-Converts <i><b>value</b></i> to <i>string</i>
 
 <tr><td colspan="2"><h3>Other</h3></td></tr>
 
