@@ -236,7 +236,7 @@ $${\color{blue}string}$$ outputFormat
 ) 
 → $${\color{blue}string}$$ </td>
 <td>
-Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <a href="https://api.flutter.dev/flutter/intl/DateFormat-class.html?gad_source=1&gclid=Cj0KCQiA88a5BhDPARIsAFj595gsWl6iGLAEwuUeYV4Gp104OLinjASa1hc4NqtQsVNETf9deCIINXIaAvgaEALw_wcB&gclsrc=aw.ds">inputFormat</a> and returns the result using the specified <a href="https://api.flutter.dev/flutter/intl/DateFormat-class.html?gad_source=1&gclid=Cj0KCQiA88a5BhDPARIsAFj595gsWl6iGLAEwuUeYV4Gp104OLinjASa1hc4NqtQsVNETf9deCIINXIaAvgaEALw_wcB&gclsrc=aw.ds">outputFormat</a>. Example: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59'. 
+Converts <i><b>value</b></i> to <i>DateTime</i> using the specified <a href="https://api.flutter.dev/flutter/intl/DateFormat-class.html?gad_source=1&gclid=Cj0KCQiA88a5BhDPARIsAFj595gsWl6iGLAEwuUeYV4Gp104OLinjASa1hc4NqtQsVNETf9deCIINXIaAvgaEALw_wcB&gclsrc=aw.ds">inputFormat</a> and returns the result using the specified <a href="https://api.flutter.dev/flutter/intl/DateFormat-class.html?gad_source=1&gclid=Cj0KCQiA88a5BhDPARIsAFj595gsWl6iGLAEwuUeYV4Gp104OLinjASa1hc4NqtQsVNETf9deCIINXIaAvgaEALw_wcB&gclsrc=aw.ds">outputFormat</a>
 </td>
 </tr>
 
