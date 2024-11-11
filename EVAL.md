@@ -133,8 +133,8 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 <td>
 isBefore
 (
-$${\color{blue}string}$$ date1,
-$${\color{blue}string}$$ date2,
+$${\color{blue}dynamic}$$ date1,
+$${\color{blue}dynamic}$$ date2,
 )
 → $${\color{blue}int}$$
 </td>
@@ -147,8 +147,8 @@ Converts <i><b>date1</b></i> and <i><b>date2</b></i> to <i>DateTime</i> and retu
 <td>
 isAfter
 (
-$${\color{blue}string}$$ date1,
-$${\color{blue}string}$$ date2,
+$${\color{blue}dynamic}$$ date1,
+$${\color{blue}dynamic}$$ date2,
 )
 → $${\color{blue}int}$$
 </td>
