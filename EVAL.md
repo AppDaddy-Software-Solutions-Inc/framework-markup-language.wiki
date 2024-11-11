@@ -452,7 +452,7 @@ Converts <i><b>value</b></i> to <i>string</i> and returns <b>true</b> if the res
 </td>
 </tr>
 
-<tr>
+<tr id="hash">
 <td>
 hash
 (
