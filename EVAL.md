@@ -131,7 +131,9 @@ Returns true if the value is numeric.
 <tr><td colspan="2"><h3>Math</h3></td></tr>
 
 <td>
-abs($${\color{blue}dynamic}$$ value)
+abs(
+$${\color{blue}dynamic}$$ value
+)
 → $${\color{blue}int}$$
 </td>
 <td>
