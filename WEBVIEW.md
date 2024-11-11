@@ -28,7 +28,7 @@ The &lt;WEBVIEW/> or &lt;IFRAME/> (legacy) widget is used to display web content
 </FML>
 ```
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/webview-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/webview-example1.xml?v=1)
 
 ## Other Widgets You May Find Useful:
 
