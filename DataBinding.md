@@ -10,7 +10,7 @@ where
 - **id** (Required) is the **id** of widget being bound. In cases where the widget is referencing its own properties, you can use the ***this*** qualifier rather than its **id**. To refer to a widgets immediate parent, use ist **id** or the ***parent** qualifier in place of **id**.
 - **attribute** (Optional) is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
 - **property1.property2 ...** (Optional) is used to reference values in a widget **attribute**'s ***json** body.
-- **offset** (Optinal) is used only when the **attribute** being bound is a ***list**. In these instances, **offset** represents the position in the list. If not supplied it default to 0. 
+- **offset** (Optional) is used only when the **attribute** being bound is a ***list**. In these instances, **offset** represents the position in the list. If not supplied it default to 0. 
 
 The format of calling any widget in FML is `{widget.property}`. If a widget has an id attribute of `id="obj1"` one can bind to this widget by id: `{obj1}`, by default this binding returns obj1's value attribute (this is the same as using `{obj1.value}`). If an attribute or property exists on that widget, call it using the `.property` suffix. Some WIDGETS can have hidden properties that return a set value, such as FORMID.dirty returning 'true' or 'false' based on the dirty flag.
 
