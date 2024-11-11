@@ -475,6 +475,19 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns its tangent
 
 <tr>
 <td>
+toDouble
+(
+$${\color{blue}dynamic}$$ value
+)
+→ $${\color{blue} int}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to a <i>double</i>
+</td>
+</tr>
+
+<tr>
+<td>
 toInt
 (
 $${\color{blue}dynamic}$$ value
@@ -757,9 +770,6 @@ $${\color{blue}bool}$$ add0xprefix := false
 Converts <i><b>value</b></i> to <i>int</i> and then to its base16 hexidecimal equivalent. If <i><b>add0xprefix</b></i> is <b>true</b> the result is prefixed with '0x'. The result is returned as a <b>string</b>
 </td>
 </tr>
-
-
-dynamic value, [bool add0xprefix = false]
 
 <tr>
 <td>
