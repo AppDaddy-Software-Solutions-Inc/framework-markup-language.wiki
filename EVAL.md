@@ -223,6 +223,20 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns the largest integer l
 
 <tr>
 <td>
+mod
+(
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}int}$$ divisor
+) 
+→ $${\color{blue}int}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>numeric</i> and returns the remainder of the value divided by the *divisor* 
+</td>
+</tr>
+
+<tr>
+<td>
 pi
 → $${\color{blue}double}$$
 </td>
@@ -248,17 +262,19 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns  <i><b>value</b></i> 
 
 <tr>
 <td>
-mod
+truncate
 (
 $${\color{blue}dynamic}$$ value, 
-$${\color{blue}int}$$ divisor
+precision, 
+pad
 ) 
-→ $${\color{blue}int}$$
+→ $${\color{blue}double}$$ 
 </td>
 <td>
-Converts <i><b>value</b></i> to <i>numeric</i> and returns the remainder of the value divided by the *divisor* 
+Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
 </tr>
+
 
 <tr><td colspan="2"><h3>String</h3></td></tr>
 
@@ -470,21 +486,6 @@ $${\color{blue}dynamic}$$ value
 </td>
 <td>
 Converts the value to uppercase. 
-</td>
-</tr>
-
-<tr>
-<td>
-truncate
-(
-$${\color{blue}dynamic}$$ value, 
-precision, 
-pad
-) 
-→ $${\color{blue}double}$$ 
-</td>
-<td>
-Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
 </tr>
 
