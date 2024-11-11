@@ -77,7 +77,7 @@ $${\color{blue}string}$$ pattern
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if the value ends with the string pattern.
+Returns true if **value** ends with the **pattern** specified.
 </td>
 </tr>
 
@@ -91,7 +91,7 @@ $${\color{blue}dynamic}$$ valueFalse
 → $${\color{blue}dynamic}$$
 </td></td>
 <td>
-Returns value ? valueTrue : valueFalse 
+Returns **valueTrue** if **value** is true, otherwise **valueFalse**
 </td>
 </tr>
 
@@ -102,7 +102,7 @@ $${\color{blue}dynamic}$$ value
 )
 → $${\color{blue}bool}$$</td>
 <td>
-Returns true if the value is true/false. 
+Returns true if *value* is a **boolean** value. 
 </td>
 </tr>
 
@@ -114,7 +114,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if the value is null. 
+Returns true if **value** is null. 
 </td>
 </tr>
 
@@ -126,7 +126,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-Null or Empty. true if the value is null or empty. 
+Returns true if **value** is null, an empty string or a string of white space.
 </td>
 </tr>
 
