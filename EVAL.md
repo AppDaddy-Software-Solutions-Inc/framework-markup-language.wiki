@@ -36,9 +36,6 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 ## Functions
 
 <table>
-<th>
-<td>Name</td><td>Description</td>
-</th>
 
 <tr><td colspan="2"><h3>Logical</h3></td></tr>
 
