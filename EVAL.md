@@ -42,12 +42,12 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 <tr>
 <td>
 <b>case</b>(
-binding value, 
+$${\color{blue}dynamic}$$ value, 
 [
-case1, return1, 
-case2, return2, 
+$${\color{blue}dynamic}$$ case1, $${\color{blue}dynamic}$$ return1, 
+$${\color{blue}dynamic}$$ case2, $${\color{blue}dynamic}$$ return2, 
 ... ,
-case10, return10
+$${\color{blue}dynamic}$$ case10, $${\color{blue}dynamic}$$ return10
 ])
 → $${\color{blue}dynamic}$$
 </td>
