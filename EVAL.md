@@ -95,7 +95,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-If value is <b>null</b> return <b>true</b>, otherwise <b>false</b>
+If <i><b>value</b></i> is <b>null</b> return <b>true</b>, otherwise <b>false</b>
 </td>
 </tr>
 
@@ -108,7 +108,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}bool}$$
 </td>
 <td>
-If value is <b>null</b> or whitespace return <b>true</b>, otherwise <b>false</b>
+If <i><b>value</b></i> is <b>null</b> or whitespace return <b>true</b>, otherwise <b>false</b>
 </td>
 </tr>
 
@@ -122,7 +122,7 @@ $${\color{blue}dynamic}$$ default
 → $${\color{blue}dynamic}$$
 </td>
 <td>
-If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>. 
+If <i><b>value</b></i> is <b>null</b> return <b>default</b>, otherwise <b>value</b> 
 </td>
 </tr>
 
