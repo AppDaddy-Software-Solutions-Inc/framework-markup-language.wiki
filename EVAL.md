@@ -378,6 +378,20 @@ Decodes <i><b>value</b></i> from BASE64 to UTF8
 
 <tr>
 <td>
+decrypt
+(
+$${\color{blue}string}$$ value,
+$${\color{blue}string}$$ key
+)
+→ $${\color{blue}string}$$
+</td>
+<td>
+Decrypts <i><b>value</b></i> using the supplied cyptopgraphy <i><b>key</b></i>
+</td>
+</tr>
+
+<tr>
+<td>
 encode
 (
 $${\color{blue}string}$$ value
