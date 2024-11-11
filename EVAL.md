@@ -399,6 +399,19 @@ Converts <i><b>value</b></i> to <i>string</i> and returns the trimmed substring 
 
 <tr>
 <td>
+toLower
+(
+$${\color{blue}dynamic}$$ value
+)  
+→ $${\color{blue}string}$$ 
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>string</i> and returns the string with all characters converted to lower case.
+</td>
+</tr>
+
+<tr>
+<td>
 toUpper
 (
 $${\color{blue}dynamic}$$ value
@@ -406,20 +419,7 @@ $${\color{blue}dynamic}$$ value
 → $${\color{blue}string}$$ 
 </td>
 <td>
-Converts the value to uppercase. 
-</td>
-</tr>
-
-<tr>
-<td>
-toLower
-(
-value
-)  
-→ $${\color{blue}string}$$ 
-</td>
-<td>
-Converts the value to lowercase. 
+Converts <i><b>value</b></i> to <i>string</i> and returns the string with all characters converted to upper case.
 </td>
 </tr>
 
