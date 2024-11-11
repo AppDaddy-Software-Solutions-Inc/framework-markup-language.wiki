@@ -48,15 +48,15 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 | isNumeric(value)  | any  |  Returns true if the value is numeric. |
 | <h3>Math</h3> |
 | abs($${\color{blue}dynamic}$$ value)    | int     | Converts **value** to *numeric* and returns its absolute value |
-| ceil(*dynamic* value)   | int     | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
-| cos(*dynamic* value)    | double  | Converts **value** to *numeric* and returns its cosine |
-| floor(*dynamic* value)  | int     | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
+| ceil($${\color{blue}dynamic}$$ value)   | int     | Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. |
+| cos($${\color{blue}dynamic}$$ value)    | double  | Converts **value** to *numeric* and returns its cosine |
+| floor($${\color{blue}dynamic}$$ value)  | int     | Converts **value** to *numeric* and returns the largest integer less than or equal to the value. |
 | pi                      | double  | The value pi. |
-| round(*dynamic* value, *int* precision, *dynamic* pad)  | double | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
-| mod(*dynamic* value, *int* divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
+| round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  | double | Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. |
+| mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) | double | Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* |
 | <h3>String</h3>
-| join(*dynamic* value, [string1..string9])  | String | Converts **value** to *string* and appends *string1* through *string9* |
-| length(*dynamic* value) | int | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a *string* returns the length of the string, otherwise returns length of **value** converted to *string*  |
+| join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$s1..$${\color{blue}dynamic}$$ s9])  | String | Converts **value** to *string* and appends *string1* through *string9* |
+| length($${\color{blue}dynamic}$$ value) | int | Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  |
 | split(*dynamic* value, *string* character, *int* index)  | string | Converts **value** to *string* and returns the index of the string after splitting by character pattern. |
 | startsWith(value, string pattern)    | string, String   | Returns true if the value starts with the string pattern. |
 | substring(value, start index, stop index)  | string, int, int | Trims the string to the specified index. Includes the start index excludes the stop index. |
