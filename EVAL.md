@@ -220,7 +220,8 @@ Converts **value** to *string* and returns the index of the string after splitti
 
 <tr>
 <td>
-startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) → $${\color{blue}bool}$$ 
+startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) 
+→ $${\color{blue}bool}$$ 
 </td>
 <td>
 Returns true if the value starts with the string pattern. 
