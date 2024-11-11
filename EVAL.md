@@ -39,10 +39,7 @@ The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `
 <td>Name</td><td>Description</td>
 </th>
 
-<tr>
-<td><h3>Logical</h3></td>
-<td/>
-</tr>
+<tr><td colspan="2"><h3>Logical</h3></td></tr>
 
 <tr>
 <td>
@@ -56,7 +53,7 @@ Attempts to match the binding value to a case value and returns a value from tha
 <tr>
 <td>
 contains(value, string pattern)
-<td/>
+</td>
 <td>
 Returns true if the value contains the string pattern. 
 </td>
@@ -65,7 +62,7 @@ Returns true if the value contains the string pattern.
 <tr>
 <td>
 endsWith(value, string pattern)
-<td/>
+</td>
 <td>
 Returns true if the value ends with the string pattern.
 </td>
@@ -74,7 +71,7 @@ Returns true if the value ends with the string pattern.
 <tr>
 <td>
 if(value, valueTrue, valueFalse)
-<td/>
+</td>
 <td>
 Returns value ? valueTrue : valueFalse 
 </td>
@@ -83,7 +80,7 @@ Returns value ? valueTrue : valueFalse
 <tr>
 <td>
 isBool/isboolean(value)
-<td/>
+</td>
 <td>
 Returns true if the value is true/false. 
 </td>
@@ -92,7 +89,7 @@ Returns true if the value is true/false.
 <tr>
 <td>
 isNull(value) 
-<td/>
+</td>
 <td>
 Returns true if the value is null. 
 </td>
@@ -101,7 +98,7 @@ Returns true if the value is null.
 <tr>
 <td>
 noe(val) 
-<td/>
+</td>
 <td>
 Null or Empty. true if the value is null or empty. 
 </td>
@@ -110,7 +107,7 @@ Null or Empty. true if the value is null or empty.
 <tr>
 <td>
 nvl(value, defaultvalue)
-<td/>
+</td>
 <td>
 If value is null replace value with defaultvalue. 
 </td>
@@ -119,19 +116,17 @@ If value is null replace value with defaultvalue.
 <tr>
 <td>
 isNumeric(value) 
-<td/>
+</td>
 <td>
 Returns true if the value is numeric. 
 </td>
 </tr>
 
-<tr>
-<td>
-<h3>Math</h3> 
-<tr>
+<tr><td colspan="2"><h3>Math</h3></td></tr>
+
 <td>
 abs($${\color{blue}dynamic}$$ value)
-<td/>
+</td>
 <td>
 Converts **value** to *numeric* and returns its absolute value 
 </td>
@@ -140,7 +135,7 @@ Converts **value** to *numeric* and returns its absolute value
 <tr>
 <td>
 ceil($${\color{blue}dynamic}$$ value)
-<td/>
+</td>
 <td>
 Converts **value** to *numeric* and returns the largest integer greater than or equal to the value. 
 </td>
@@ -149,7 +144,7 @@ Converts **value** to *numeric* and returns the largest integer greater than or 
 <tr>
 <td>
 cos($${\color{blue}dynamic}$$ value) 
-<td/>
+</td>
 <td>
 Converts **value** to *numeric* and returns its cosine 
 </td>
@@ -158,7 +153,7 @@ Converts **value** to *numeric* and returns its cosine
 <tr>
 <td>
 floor($${\color{blue}dynamic}$$ value) 
-<td/>
+</td>
 <td>
 Converts **value** to *numeric* and returns the largest integer less than or equal to the value. 
 </td>
@@ -167,7 +162,7 @@ Converts **value** to *numeric* and returns the largest integer less than or equ
 <tr>
 <td>
 pi
-<td/>
+</td>
 <td>
 The value pi. 
 </td>
@@ -176,7 +171,7 @@ The value pi.
 <tr>
 <td>
 round($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ precision, $${\color{blue}bool}$$ pad)  
-<td/>
+</td>
 <td>
 Converts **value** to *numeric* and returns value rounded to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
@@ -185,22 +180,18 @@ Converts **value** to *numeric* and returns value rounded to the nearest digit b
 <tr>
 <td>
 mod($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ divisor) 
-<td/>
+</td>
 <td>
 Converts **value** to *numeric* and returns the remainder of the value divided by the *divisor* 
 </td>
 </tr>
 
-<tr>
-<td>
-<h3>String</h3>
-</td>
-</tr>
+<tr><td colspan="2"><h3>String</h3></td></tr>
 
 <tr>
 <td>
 join($${\color{blue}dynamic}$$ value, [$${\color{blue}dynamic}$$ value1, $${\color{blue}dynamic}$$ value2, ... , $${\color{blue}dynamic}$$ value9)] → $${\color{blue}string}$$ 
-<td/>
+</td>
 <td>
 Converts **value** to *string* and appends *value1* through *value9* converted to *string* 
 </td>
@@ -209,7 +200,7 @@ Converts **value** to *string* and appends *value1* through *value9* converted t
 <tr>
 <td>
 length($${\color{blue}dynamic}$$ value) → $${\color{blue}int}$$ 
-<td/>
+</td>
 <td>
 Measures the length of the passed value.  If value is a *list* it returns the length of the list. If value is a $${\color{blue}dynamic}$$ returns the length of the string, otherwise returns length of **value** converted to *string*  
 </td>
@@ -218,7 +209,7 @@ Measures the length of the passed value.  If value is a *list* it returns the le
 <tr>
 <td>
 split($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ character, $${\color{blue}int}$$ index)
-<td/>
+</td>
 <td>
 Converts **value** to *string* and returns the index of the string after splitting by character pattern. 
 </td>
@@ -227,7 +218,7 @@ Converts **value** to *string* and returns the index of the string after splitti
 <tr>
 <td>
 startsWith($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern) → $${\color{blue}bool}$$ 
-<td/>
+</td>
 <td>
 Returns true if the value starts with the string pattern. 
 </td>
@@ -236,7 +227,7 @@ Returns true if the value starts with the string pattern.
 <tr>
 <td>
 substring($${\color{blue}dynamic}$$ value, $${\color{blue}int}$$ fromIndex, $${\color{blue}dynamic}$$ toIndex) → $${\color{blue}string}$$ 
-<td/>
+</td>
 <td>
 Trims the string to the specified index. Includes the start index excludes the stop index. 
 </td>
@@ -245,17 +236,19 @@ Trims the string to the specified index. Includes the start index excludes the s
 <tr>
 <td>
 replace($${\color{blue}dynamic}$$ value, $${\color{blue}string}$$ pattern, $${\color{blue}string}$$ replacewith) 
-<td/>
+</td>
 <td>
 Replace all pattern matched value within a string value with a replace value 
 </td>
 </tr>
 
+<tr><td colspan="2"><h3>Conversion & Formatting</h3></td></tr>
+
+
 <tr>
 <td>
-<h3>Conversion & Formatting</h3>
-| number(value, currency, compact, semicompact)  
-<td/>
+number(value, currency, compact, semicompact)  
+</td>
 <td>
 Outputs double numbers as formatted strings, such as adding the dollar ($) in front for currency, adding commas between the thousandths or compacting 1000000 down to 1M or semi compacting it to 1 million.  
 </td>
@@ -264,7 +257,7 @@ Outputs double numbers as formatted strings, such as adding the dollar ($) in fr
 <tr>
 <td>
 toBoolean(value)
-<td/>
+</td>
 <td>
 Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`. 
 </td>
@@ -273,7 +266,7 @@ Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`.
 <tr>
 <td>
 toDate(value, input format, output format) 
-<td/>
+</td>
 <td>
 Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' 
 </td>
@@ -282,7 +275,7 @@ Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm
 <tr>
 <td>
 toLower(value)  
-<td/>
+</td>
 <td>
 Converts the value to lowercase. 
 </td>
@@ -291,7 +284,7 @@ Converts the value to lowercase.
 <tr>
 <td>
 toNumber(value) / tonum(value) 
-<td/>
+</td>
 <td>
 Change a string value to a number 
 </td>
@@ -300,14 +293,14 @@ Change a string value to a number
 <tr>
 <td>
 toString(value) / tostr(value) 
-<td/>
+</td>
 <td>
 Change a value to a string 
 
 <tr>
 <td>
 toUpper(value)  
-<td/>
+</td>
 <td>
 Converts the value to uppercase. 
 </td>
@@ -316,16 +309,18 @@ Converts the value to uppercase.
 <tr>
 <td>
 truncate(value, precision, pad) 
-<td/>
+</td>
 <td>
 Truncates the value to the nearest digit before(-) or after (+) the decimal, and adds padding of trailing 0's. 
 </td>
 </tr>
 
+<tr><td colspan="2"><h3>Other</h3></td></tr>
+
 <tr>
 <td>
 <pkg>.<method>(p1, p2, ... pn)  
-<td/>
+</td>
 <td>
 Calls the plugin method `<method>` in [`<PACKAGE id="<pkg>"/>`](./Package) and returns the dynamic result. 
 </td>
