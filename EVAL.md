@@ -414,9 +414,9 @@ Can take `no`, `yes`, `0`, `1` and convert it to `false` or `true`.
 <td>
 toDate
 (
-value, 
-inputFormat, 
-outputformat) 
+$${\color{blue}dynamic}$$ value, 
+$${\color{blue}string}$$ inputFormat = '', 
+$${\color{blue}string}$$ outputFormat) 
 → $${\color{blue}string}$$ </td>
 <td>
 Converts a datetime format ie: toDate('2023-1-1T16:20:59.001', 'YYYY-MM-dd HH:mm:ss', 'YYYY-MM-dd HH:mm:ss') returns '2023/01/01 16:20:59' 
