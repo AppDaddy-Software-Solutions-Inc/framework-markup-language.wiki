@@ -64,7 +64,7 @@ $${\color{blue}string}$$  pattern)
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if the value contains the string pattern. 
+If <i><b>value</b></i> contains the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
 </td>
 </tr>
 
@@ -77,7 +77,7 @@ $${\color{blue}string}$$ pattern
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if <i><b>value</b></i> ends with the **pattern** specified.
+If <i><b>value</b></i> ends with the <i><b>pattern</b></i> return <b>true</b>, otherwise <b>false</b>.
 </td>
 </tr>
 
@@ -92,17 +92,6 @@ $${\color{blue}dynamic}$$ value3
 </td></td>
 <td>
 If <i><b>value</b></i> is <b>true</b> return <i><b>value2</b></i>, otherwise <i><b>value3</b></i>
-</td>
-</tr>
-
-<tr>
-<td>
-<b>isBool</b>(
-$${\color{blue}dynamic}$$ value
-)
-→ $${\color{blue}bool}$$</td>
-<td>
-Returns true if *value* is a **boolean** value. 
 </td>
 </tr>
 
@@ -145,13 +134,24 @@ If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>.
 
 <tr>
 <td>
+<b>isBool</b>(
+$${\color{blue}dynamic}$$ value
+)
+→ $${\color{blue}bool}$$</td>
+<td>
+If <i><b>value</b></i> is a <b>boolean</b> (true, false, 'true', 'false', '1', '0', 'yes', 'no') return <b>true</b>, otherwise <b>false</b>.
+</td>
+</tr>
+
+<tr>
+<td>
 <b>isNumeric</b>(
 $${\color{blue}dynamic}$$ value
 ) 
 → $${\color{blue}bool}$$
 </td>
 <td>
-Returns true if <i><b>value</b></i> is numeric. 
+If <i><b>value</b></i> is <b>numeric</b> return <b>true</b>, otherwise <b>false</b>. 
 </td>
 </tr>
 
