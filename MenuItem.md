@@ -2,7 +2,7 @@
 
 The menu &lt;ITEM/> widget is used to define each item in a [&lt;MENU/>](./Menu).
 
-When a [&lt;MENU/>](./Menu) is tied to [data source](./DataSource), the first item &lt;ITEM/> is treated as ***prototype***.
+When a [&lt;MENU/>](./Menu) is tied to [data source](./DataSource), the first &lt;ITEM/> is treated as ***prototype***.
 
 Each &lt;ITEM/> in the [&lt;MENU/>](./Menu) has its own unique [scope](./Databinding-Basics). This allows fields within the item to reference (bind) to other widgets within the item by id.
 
