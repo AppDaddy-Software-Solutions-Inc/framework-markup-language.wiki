@@ -6,139 +6,47 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 where
 
-- **scope** (Optional) is the **id** of [scope](./Scope) where the widget can be found. If not supplied, it walks up the scope tree to find the widget in question. This is only used when the wiget being boiund is outside of the requesting scope.
+- **scope** (Optional) is the **id** of [scope](./Scope) where the widget can be found. If not supplied, it walks up the scope tree to find the widget in question. This is only used when the widget being bound is outside of the requesting scope or whene the scope is [GLOBAL](./#GlobalScope).
       
 - **id** (Required) is the **id** of widget being bound. In cases where the widget is referencing its own properties, you can use the ***this*** qualifier rather than its **id**. To refer to a widgets immediate parent, use ist **id** or the ***parent** qualifier in place of **id**.
+
 - **attribute** (Optional) is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
 - **property1.property2 ...** (Optional) is used to reference values in a widget **attribute**'s ***json** body.
+
 - **offset** (Optional) is used only when the **attribute** being bound is a ***list***. In these instances, **offset** represents the position in the list. If not supplied it defaults to 0, the first element. 
 
-The format of calling any widget in FML is `{widget.property}`. If a widget has an id attribute of `id="obj1"` one can bind to this widget by id: `{obj1}`, by default this binding returns obj1's value attribute (this is the same as using `{obj1.value}`). If an attribute or property exists on that widget, call it using the `.property` suffix. Some WIDGETS can have hidden properties that return a set value, such as FORMID.dirty returning 'true' or 'false' based on the dirty flag.
+Binding to **data** in a [data source](./DataSource) uses dot notation to traverse down the JSON tree starting at the defined ***root*** attribute. All data widgets must specify ***id.data*** to reference its data. This can be as simple as ***{id.data***. *property* ***}*** if the *property* is at the ***root***. If, for example, the *property* is 3 levels down from the root in the **json** node tree, the binding might look like ***{id.data.nodeName.nodeName.property}***. We can use this dot notation to traverse nested data structures and retrieve the needed information, or simply narrow down the structure by specifying the ***root*** attribute of the bound [data source](./DataSource).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A widget can also bind to itself within its own attributes using the `{this}` keyword. A widget does not need to be given an ID to use the `this` keyword, as one is assigned dynamically if not supplied. This allows a user to create a widget that refers to itself with less room for error and more repeatability. A user can also refer to a widgets self using its own id.
+Unless *scope** is defined, data bindings are restricted to the scope tree in which they are defined. Bindings look up and down the scope tree for the widget with the specified **id**. Widget **id**'s are unique within their defined scope.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding to `DATA` base widgets can be done via XML or JSON return structure, and accessed using dot notation to traverse down the tree starting at the specified `root`. All data widgets must specify `id.data.` before referencing a data node. This allows for the user to immediately differentiate the source of a binding, as well as eliminate overlap between widget properties and data element names. 
+## GLOBAL SCOPE
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Referencing data can be as simple as {id.data.element} if the required data is at the specified `root` of your datatable. If an element is 3 levels deep in a tree from the root, the data can be bound to using {id.data.node.node.node}, with `node` being the element name of each xml node. We can use this dot notation to traverse nested data structures and retrieve the needed information, or simply narrow down the structure by specifying the `root` on the `DATA` widget, which can also be dot notation.
+## SYSTEM
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databindings can only be made within a scope, they will look up and down the widget tree for the nearest ancestor to bind to within their local FRAMEWORK. If they do not find something to bind to they will listen as long as they are alive for the ancestor with the correct id to exist. To bind to another scope such as the SYSTEM, APP, GLOBAL, or CONFIG levels, you must prefix the binding with one of the Global Binding Prefixes or scoped widget ids. This is in the form of {SCOPE.id.attribute}.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding has a few restrictions on top of the scope. One of which is that ids must be unique within their defined scope in order to bind properly. This includes instantiated id's passed in using the `url` and `open()` event, as well as global widgets set up using the GLOBAL.xml file. The second main restriction of databinding is that it can only listen for changes to attributes that are bindable. Almost all attributes are bindable, unless otherwise specified.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding mixed with a GET and an iterable WIDGET can also populate a widget, or reproduce multiple prototype WIDGETS from a set of data such as TABLE or LIST.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The connection DATABINDING creates to combine any bindable widget attributes to data is what allows real-time dynamic user interfaces to be possible from templates. Ex: Bind to a GET populating a TABLE, which has a binding on the selected row property to display more information in a FORM.
-
-## Usage
-Databinding is used to miniplate the UI and associated data.
-
-#### Ideals:
-- To manipulate data in conjunction with EVENTS.
-- To populate a widget or multiple widgets.
-
-#### Restrictions:
-- Databinding to objects can only be found within their defined scopes.
-- Object ids within a scope must be unique.
-- Only bindable attributes will update state when bound to or modified (most attributes are bindable).
-
-## Examples
-
-```xml
-
-<TEXT id="text1" value="Success"/>
-<TEXT value="{text1}"/>
-```
-###### (*fig. b*)
-
-Two TEXT widgets reflecting their values.
-
-```xml
-<FML>
-    <BOX id="card1" width="600" height="300" elevation="10" padding="50" color="blue">
-       <BUTTON onclick="card1.color.set('green')">
-    </BOX>
-</FML>
-```
-###### (*fig. b*)
-
-Using a SET EVENT to manipulate the color of a card.
-
-## Other Widgets You May Find Useful:
-- [DataSource](./DataSource)
-
-
-[`Global Bindings`](./Global-Bindings) are system wide bindables that are returned in any widgets scope. [`SYSTEM.`] [`USER.`] [`STASH`] [`GLOBAL`] and [`CLOCK.`] are used to access these bindings. 
-
-#### Table of Contents <!-- omit in toc -->
-
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [SYSTEM Types](#system-types)
-- [CLOCK Types](#clock-types)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-To access variables defined by the software.
-
-#### Ideals:
-- `SYSTEM.binding` returns the system variables.
-- `CLOCK.binding` returns a created clock variable, outside of the system time.
-- `USER.binding` returns the user record variables, which are mapped from the API's returned document.
-- `TEMPLATE.attribute` returns the outer [`TEMPLATE`](./Template) `<FML>` tags' attributes without the need to use the ID's.
-
-#### Restrictions:
-- `USER.` are custom mapped vars and can contain whatever the developer has specified. 
-- `GLOBAL.` are custom mapped widgets in the global.xml file in the root and can contain whatever the developer has specified. 
-- `STASH.` are custom mapped key value pairs set using the stash() event, and can contain whatever the developer has specified. 
-- `CLOCK.` only ticks if it is being listened for by a binding or other widget.
-
-## SYSTEM Types
 | Name            | Type   | Description | 
 |-----------------|--------|:-------------:|
-| platform | string | Will return mobile, web or desktop. | 
-| version | int  | Will return the version number. |
-| uuid  | string | Will return a unique uuid. |
-| connected | bool | Will return true/false if connected to a network. |
-| year  | int | Will return the year. |
-| month | int  | Will return the month as an integer. |
-| day | int | Will return the day. |
-| hour | int | Will return the hour. |
-| minute | int | Will return the minute. |
-| second | int   | Will return the second. |
-| epoch| int   | Will return the current epoch |
+| platform        | string | Will return mobile, web or desktop. | 
+| version         | int    | Will return the version number. |
+| uuid            | string | Will return a unique uuid. |
+| connected       | bool   | Will return true/false if connected to a network. |
+| year            | int    | Will return the year. |
+| month           | int    | Will return the month as an integer. |
+| day             | int    | Will return the day. |
+| hour            | int    | Will return the hour. |
+| minute          | int    | Will return the minute. |
+| second          | int    | Will return the second. |
+| epoch           | int    | Will return the current epoch |
 
-## CLOCK Types (*untested)
+## CLOCK
 | Name            | Type   | Description |
 |-----------------|--------|:-------------:|
-| year  | int | Will return the number of years the clock has been ticking for. |
-| month | int  | Will return the number of months the clock has been ticking for. |
-| day | int | Will return the number of days the clock has been ticking for. |
-| hour | int | Will return the number of hours the clock has been ticking for. |
-| minute | int | Will return the number of minutes the clock has been ticking for. |
-| second | int   | Will return the number of seconds the clock has been ticking for. |
+| year            | int    | Will return the number of years the clock has been ticking for. |
+| month           | int    | Will return the number of months the clock has been ticking for. |
+| day             | int    | Will return the number of days the clock has been ticking for. |
+| hour            | int    | Will return the number of hours the clock has been ticking for. |
+| minute          | int    | Will return the number of minutes the clock has been ticking for. |
+| second          | int    | Will return the number of seconds the clock has been ticking for. |
 
-## Examples
-
-```xml
-
-<VAR id="test" value="{SYSTEM.platform}">
-
-```
-###### (*fig. a*)
-Will return the platform the software is running on.   
-
-## Other Widgets You May Find Useful:
-- [Location](./Location)
-- [Datasources](./Datasources)
-
-## Overview
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding in FML is the key component to its functional capabilities. Data can be bound to from any source, including [Global Bindings](./Global-Bindings), [Widget](./Widget) attributes, Datasource widgets from both hardware devices such as [`NFC`](./NFC), [Barcode reads and OCR Data](./Camera), HTTP sources such as a [`GET`](./GET) call and more. 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding is denoted using the `{}` syntax and the value replacement happens when a [Template](./Template) is first deseriealised before the widgets are rendered, and the value of the binding is manipulated or changed based on its listeners. The order of replacement is: First, passed in bindings using the URL of the template will be replaced. Second, bindings within the template and Global Bindings will be replaced, and finally based on their `success`, datasources will be replaced.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bound data registers listeners to its source, and therefore will always update the state of the binding and any widget that the binding belongs to in response to a change in value, all in real time. For a more broad overview of databinding, check out [Databinding Basics](./Databinding-Basics).
 
@@ -155,16 +63,15 @@ You can further implement this traversal by using the indexed syntax denoted wit
 ## Restricted id's
 | Name            | Description | Useage Example|
 |-----------------|-------------|:--------:|
-| data | The `data` id is used to denote a widgets `data` attribute. When in tables, the id of the datasource is not required and bindings will begin with {data.}. | {id.data.element} OR {data.element} | 
-| SYSTEM | SYSTEM refers to the Global Bindable elements in the SYSTEM level such as `screenwidth` | {SYSTEM.screenwidth} |
-| CLOCK | CLOCK refers to the Global Bindable elements related to a systems clock that begin to tick once bound to such as `minute`. | {CLOCK.minute} | 
-| USER | USER refers to the Global Bindable elements related to the current logged in user taken from the JWT such as `username`.  | {USER.username} | 
-| STASH| STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
-| TEMPLATE | TEMPLATE refers to the outer most FML tags and it's attributes. | {TEMPLATE.version} | 
-| this | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
-| GLOBAL | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. | {GLOBAL.id.attribute} |
+| data            | The `data` id is used to denote a widgets `data` attribute. When in tables, the id of the datasource is not required and bindings will begin with {data.}. | {id.data.element} OR {data.element} | 
+| SYSTEM          | SYSTEM refers to the Global Bindable elements in the SYSTEM level such as `screenwidth` | {SYSTEM.screenwidth} |
+| CLOCK           | CLOCK refers to the Global Bindable elements related to a systems clock that begin to tick once bound to such as `minute`. | {CLOCK.minute}    | 
+| USER            | USER refers to the Global Bindable elements related to the current logged in user taken from the JWT such as `username`.  | {USER.username}   | 
+| STASH           | STASH refers to the table housing simple stored values created by the user and the `stash()` event. | {STASH.savedname} | 
+| TEMPLATE        | TEMPLATE refers to the outer most FML tags and it's attributes. | {TEMPLATE.version} | 
+| this            | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
+| GLOBAL          | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. | {GLOBAL.id.attribute} |
 | \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** | {_passedid.value} or {_passedbroker.data.element} |
-
 
 ## Eval and Event Syntax
 
@@ -211,8 +118,3 @@ Datasources can be accessed and manipulated globally if declared withing GLOBAL.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Because passed in bindings via a url are replaced before any other bindings, we can effectively nest bindings two levels deep **only if the second, deepest level is a passed in binding.** Please note that nesting bindings is an experimental feature and may not be deprecated without warning.
 
 **Though not enforced, it is best practice that passed bindings and datasources be named using the single underscore `_id` prefix as a best practice.**
-
-```xml
-```
-
-
