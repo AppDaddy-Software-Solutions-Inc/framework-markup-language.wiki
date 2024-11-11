@@ -138,7 +138,7 @@ If value is null replace  <i><b>value</b></i> with <i><b>default</b></i>.
 </td>
 </tr>
 
-<tr><td colspan="2"><h3>Date and Time</h3></td></tr>
+<tr><td colspan="2"><h3>DateTime</h3></td></tr>
 
 <td>
 addTime
@@ -154,7 +154,7 @@ Converts <i><b>date</b></i> to a <i>DateTime</i>, adds the <i><b>amount</b></i> 
 </tr>
 
 
-<tr><td colspan="2"><h3>Math</h3></td></tr>
+<tr><td colspan="2"><h3>Numeric</h3></td></tr>
 
 <td>
 abs
