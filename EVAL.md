@@ -409,6 +409,33 @@ Converts <i><b>value</b></i> to <i>numeric</i> and returns  <i><b>value</b></i> 
 
 <tr>
 <td>
+sin
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}double}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its sine 
+</td>
+</tr>
+
+<tr>
+<td>
+tan
+(
+$${\color{blue}dynamic}$$ value
+) 
+→ $${\color{blue}double}$$
+</td>
+<td>
+Converts <i><b>value</b></i> to <i>numeric</i> and returns its tangent
+</td>
+</tr>
+
+
+<tr>
+<td>
 toNum
 (
 $${\color{blue}dynamic}$$ value
