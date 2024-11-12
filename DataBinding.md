@@ -8,7 +8,7 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 where
 
-- **@** (<i>Optional</i>) indicates 2-way binding. When the widget target ***attribute*** being bound to changes, the source ***attribute*** is automatically changed and when the source ***attribute*** changes, the bound target ***attribute*** is automatically changed.  
+- <b>@</b> (<i>Optional</i>) indicates 2-way binding. When the widget target ***attribute*** being bound to changes, the source ***attribute*** is automatically changed and when the source ***attribute*** changes, the bound target ***attribute*** is automatically changed.  
 
 - **scope** (<i>Optional</i>) is the id of the target [scope](./Scope). If not supplied, FML walks up the scope tree to find the widget with the specified **id**. 
       
