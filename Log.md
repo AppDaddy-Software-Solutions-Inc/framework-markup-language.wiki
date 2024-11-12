@@ -32,5 +32,5 @@ A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/log-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [Databinding](./Databinding-Basics)
+- [Data Binding](./Databinding)
 - [`Events`](./Event)
