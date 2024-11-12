@@ -1,13 +1,6 @@
 ## &lt;LOG/> : [DataSource](./DataSource)
 
-The &lt;LOG/> widget is a purely functional widget that manages the system and session logs.
-
-## Usage
-- For reading, writing and exporting to the session log
-
-#### Ideals:
-
-#### Restrictions:
+The &lt;LOG/> widget manages the system and session logs.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -16,6 +9,12 @@ The &lt;LOG/> widget is a purely functional widget that manages the system and s
 | value  | int  | | The value of the variable, can be an eval that returns a value. |
 | onchange  | string | | A string of events that will execute AFTER the value has changed. |
 | global | bool | false | Sets if the var is accessible across all templates. |
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+| export(id)   | Opens the drawer by **id** if not already open |
+| close(id)  | Closes the drawer by **id** if not already closed |
 
 ## Examples
 
