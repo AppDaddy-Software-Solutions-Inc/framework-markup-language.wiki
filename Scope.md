@@ -19,11 +19,9 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 | domain          | string | Indicates status of the connection to the internet |
 | host            | string | Indicates status of the connection to the internet |
 | rootpath        | string | File path to the application. Null on web. |
-
 | version         | string | The Framework Markup Language version. |
 | platform        | string | The base platform (Android, IOS, Web) |
 | os              | string | The operating system name |
-
 | screenwidth     | int    | The width in pixels of the current display |
 | screenheight    | int    | The height in pixels of the current display |
 | mouse           | bool   | If a mouse is detected, **true** otehrwise **false**  |
