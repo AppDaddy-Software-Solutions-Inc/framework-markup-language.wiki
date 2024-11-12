@@ -28,6 +28,8 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 | mouse           | bool   | Indicates the presence of a pointer device such as a mouse |
 | uuid            | string | Generates a new guid when first bound |
 
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/bindables-example1.xml)
+
 ### APPLICATION
 
 ### USER
