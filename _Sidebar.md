@@ -5,12 +5,12 @@
 - [Events](./Events)
 - [Evaluations](./Evaluation)
 
-## ![logo](https://fml.dev/images/fml-logo-20x20x.png) Widgets
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Widgets
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Widget
+### Template
 - **[&lt;FML/&gt;](./Fml)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Layout Widgets
+### Layout
 - **[&lt;BOX/&gt;](./Box)**
 - **[&lt;CHART/&gt;](./Chart)**
 - **[&lt;COLUMN/&gt;](./Column)**
@@ -32,7 +32,7 @@
 - **[&lt;TREEVIEW/&gt;](./Treeview)**
 - **[&lt;WEBVIEW/&gt;](./WebView)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Display Widgets
+### Display
 - **[&lt;ICON/&gt;](./Icon)**
 - **[&lt;IMAGE/&gt;](./Image)**
 - **[&lt;TEXT/&gt;](./Text)**
@@ -40,7 +40,7 @@
 - **[&lt;CAMERA/&gt;](./Camera)**
 - **[&lt;VIDEO/&gt;](./Video)**  
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Form Field Widgets
+### Forms
 - **[&lt;BUTTON/&gt;](./Button)**
 - **[&lt;CHECKBOX/&gt;](./Checkbox)**
 - **[&lt;COLORPICKER/&gt;](./Colorpicker)**
@@ -56,14 +56,14 @@
 - **[&lt;TYPEAHEAD/&gt;](./Typeahead)**
 - **[&lt;ALARM/&gt;](./Alarm)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Navigation Widgets
+### Navigation 
 - **[&lt;MENU/&gt;](./Menu)**
 - **[&lt;BREADCRUMB/&gt;](./Breadcrumb)**
 - **[&lt;GESTURE/&gt;](./Gesture)**
 - **[&lt;LINK/&gt;](./Link)**
 - **[&lt;POPOVER/&gt;](./Popover)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Other Widgets
+### Utility
 - **[&lt;BUSY/&gt;](./Busy)**
 - **[&lt;INCLUDE/&gt;](./Include)**
 - **[&lt;TIMER/&gt;](./Timer)**
@@ -72,7 +72,7 @@
 - **[&lt;TOOLTIP/>](./Tooltip)**
 - **[&lt;PACKAGE/&gt;](./Plugin)** _**(new!)**_
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Variable Widgets
+### Variables
 - **[&lt;VARIABLE/&gt;](./Variable)**
 - **[&lt;CONSTANT/&gt;](./Constant)**
 - **[&lt;BLOB/&gt;](./Blob)**
@@ -80,8 +80,7 @@
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Source Widgets
-
+### Data Sources
 - **Static Data Sources**
   - **[&lt;DATA/&gt;](./Data)**
   - **[&lt;LOCAL/&gt;](./Local)**
