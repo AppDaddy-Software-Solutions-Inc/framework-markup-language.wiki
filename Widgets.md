@@ -58,13 +58,13 @@ or define its ***value*** as an ***element*** and wrap the contexts in [cdata](h
 
 Every widget in ***Framework Markup Language*** has an ***id***, either defined as an ***attribute*** in markup, or automatically assigned by the system.
 
-For example, lets assume we wanted to refer to the box by its id ***box1**. That would be defined in markup as:
+The ***id*** is case sensitive, must start with a letter, and contain only ***letters***, ***numbers*** or the ***underscore (_)*** character. This is important in order to avoid contention with [binding](./DataBinding) syntax. 
+
+For example, lets assume we wanted to refer to the box as ***box1***. That would be accomlished in markup as follows:
  
 ```xml
-<BOX id="box1">
-  <TEXT>
-    <value><![CDATA[hello & world]]></value>
-  </TEXT>
+<BOX id="box1" color="red">
+  <TEXT value="hello world"/>
 </BOX>
 ```
 
