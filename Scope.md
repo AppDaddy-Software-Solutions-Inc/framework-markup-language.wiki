@@ -1,17 +1,14 @@
+# Scope
 
-A widget's ***scope*** is analogous to a variable's scope in any standard programming language. If a variable by the same name, in this case by the same ***id***, is defined locally, that variable takes precedence over a variable by the same name defined at a higher level or globally.
+A widget's ***scope*** is analogous to a variable's scope in any standard programming language. If a variable by the same name, in this case by the same ***id***, is defined locally, that variable takes precedence over a variable by the same name defined at a higher level in the ***scope hierarchy***.
 
-Scope is an important concept whene used in [Databinding Basics](./Databinding-Basics).
+Scope is an important concept and is used extensively in [data binding](./Databinding). A widgets ***id*** must be unique within the scope in which it is defined. When a widget is referenced by its ***id**, the system only looks ***up*** the scope ***scope hierarchy*** to find it. The only exception to this rule is if the scope's id is used as part of the [binding](./Databinding) syntax.
 
-## Syntax and Style
+# Scope Heirarchy
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Databinding is denoted with `{id.attribute}`, or in the case of outer level bindings, `{SCOPE.id.attribute}`. The structure of the data will always begin with the `id` of the Widget, globally declared [`VAR`](./Var) `id`, `data` or `this` keyword, or [Global Binding Name](./Global-Bindings). Once bound, a binding will infer its own data type such as a string or int based on it's sources value, and can be checked and altered using events.
+The ***scope heirarchy*** is made up of both system and user defined scope as shown in the following diagram:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the binding is noted as simply `{id}`, the widgets `value` will always be the attribute bound to. If the binding contains the keyword `data` as the first or second term such as `{id.data.attribute}` or `{data.attribute}` (if within an internally scoped widget such as [`LIST`](./List)), the binding will always be referring to a [Datasource](./Datasource) or Data Widget's internal data. Data based widgets can be traversed throughout their tree structure by chaining elements together such as {id.data.element1.element2.element3}.
-
-You can further implement this traversal by using the indexed syntax denoted with `:` if you are accessing repeated elements. For instance, if my table consists of a COUNTRY element which is the root of my data, and within that country is multiple PROVINCE elements, I can display the second province within the country by binding to `{id.data.province:1}`. This also allows for further traversing if each country contains a city, such as `{id.data.province:1.country:4}`. The count will always start at 0 for the first element, and if not specified, the 0th element is what will be displayed.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Due to the presence of [Global Bindings](./Global-Bindings) and Datasource widgets, there is a small list of reserved terms that CANNOT be used as an id for a widget.
+## SYSTEM
 
 ## Restricted id's
 | Name            | Description | Useage Example|
@@ -26,48 +23,8 @@ You can further implement this traversal by using the indexed syntax denoted wit
 | GLOBAL          | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. | {GLOBAL.id.attribute} |
 | \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** | {_passedid.value} or {_passedbroker.data.element} |
 
-## Eval and Event Syntax
+## APPLICATION
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Events](./Event) and [Evals](./Eval) are the heart of the capacity for data and UI to be manipulated within `FML`. When bindings are within [Evals](./Eval), the string will be evaluated any time a binding is initialised or changes within the eval, unless it is in an event attribute such as `onclick`. If a binding is in an event or event attribute, the string will be evaluated only when the event is triggered, which will be dependent on the widgets attribute. A binding within an event or eval must never be surrounded by quotes  ~'{binding}'~, as every binding infers its own type. Whereas hardcoded strings _will_ be surrounded by single quotes such as `true ? 'red' : {colorbinding}`.
+## USER
 
-```xml
-
-```
-
-## Widget Attributes, the `data`, `parent`, `child` and `this` Keywords
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Binding to a widgets attribute is done through the `{id.attribute}` binding syntax. When a widget is created, if an `id` is not specified, it will generate its own unique random id. These widgets can be referred to by id or by using the keyword `this` in place of the id. Like `{id}`, `{this}` will replace the binding with the `value` of the widget unless preceded by an attribute. The `{parent}` and `{child}` keyword as of version 3.0.0 will do this as well, but the value will be that of the parent of the widget using the keyword. Using this and parent allows for widgets do change their `color`, `size`, `error`, etc without the error prone method of repeating individual id's, or parent id's throughout the widget tree. When a widget contains a data attribute, such as GET, INPUT, or DETECTOR, anything within this data packet is referred to using `{id.data.element}` and can be drilled down into if nested by appending `.elementname}` to the binding.
-
-```xml
-``` 
-
-## Global Binding and Declaration
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Global widgets can be created using the GLOBAL.xml config file, and referenced with the prefix `GLOBAL.`. Other global bindings can also exist from preset names, such as `SYSTEM` or `USER` as discussed in [Global Bindings](./Global-Bindings). 
-
-```xml
-``` 
-
-## Datasource Binding
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Datasources can be created and bound to using the `data` keyword. If you are binding from within widgets that do not take in a data source to create elements such as SELECT, TABLE and LIST, no id. is required infront of the data keyword as the id. will automatically be that of the datasource and its index for the created OPTION, ITEM or CELL. In the case of binding to a datasource outside of these widgets, the id of the source will be required in the form of `{id.data.element}`.
-
-As noted in the Syntax section, Data can be both traversed by appending `.element` and bound to positionally if it is a repeating element using the index notation `:` after the data or element call. These can be mixed and matched to effectively bind to any element within a data structure such as `{id.data:2.element:3.subelement}`, with the initial traversal starting at the `root` element as specified on the datasources attribute.
-
-Datasources can be accessed and manipulated globally if declared withing GLOBAL.xml.
-
-```xml
-```
-
-
-
-## Data and Scoped Widgets
-
-
-## Passing Bindings
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bindings and datasources can be passed effectively through urls in both an [INCLUDE](./Include) `url` and open('url') event. Parameters can be passed using the parameter syntax url?name=value, which can be chained together using `&` or `&amp;` depending if `CDATA` is used. It is important to note  Once passed, the bindings from the url will be .
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Data can be bound to the 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Because passed in bindings via a url are replaced before any other bindings, we can effectively nest bindings two levels deep **only if the second, deepest level is a passed in binding.** Please note that nesting bindings is an experimental feature and may not be deprecated without warning.
-
-**Though not enforced, it is best practice that passed bindings and datasources be named using the single underscore `_id` prefix as a best practice.**
+## STASH
