@@ -2,17 +2,17 @@
 
 Welcome to the **Framework Markup Language** wiki! 
 
-Here you can find detailed documentation and examples showing how to use **FML** to build your own cross platform applications. 
+Here you can find detailed documentation and examples showing how to use FML to build your own cross platform applications. 
 
-* Don't know where to start? Check out the **[_quick start guide_](./Quick-Start-Guide)**
+* Don't know where to start? Check out the [_quick start guide_](./Quick-Start-Guide)
 
-* View, create or modify live examples using **[_fmlpad_](https://pad.fml.dev/)** _(written entirely in FML)_
+* View, create or modify live examples using [_fmlpad_](https://pad.fml.dev/) _(written entirely in FML)_
 
-* Check out our **[_home_](https://fml.dev/)** page _(written entirely in FML)_
+* Check out our [_home_](https://fml.dev/) page _(written entirely in FML)_
 
-* Download the **[_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language)** extension
+* Download the [_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language) extension
 
-* Let's meet! Schedule a one-on-one **[_meeting_](https://scheduler.zoom.us/fml)** with us today! We could love to hear about your FML journey and future endeavors.
+* Let's meet! Schedule a one-on-one [_meeting_](https://scheduler.zoom.us/fml) with us today! We could love to hear about your FML journey and future endeavors.
 
 <a target="_blank" href="https://scheduler.zoom.us/fml"><img src="https://fml.dev/images/appointment-75.png?v=1"/></a> <a target="_blank" href="https://www.youtube.com/@frameworkmarkuplanguage"><img src="https://fml.dev/images/youtube-subscribe.svg" height="75"/></a>
 
