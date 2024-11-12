@@ -2,7 +2,7 @@ Widgets are the building block of ***Framework Markup Language***.
 
 Every page, or [template](./Fml), is composed of a hierarchy of widgets that collectively define the UI and make up the ***Widget Tree***. Everything in ***Framework Markup Language*** is a ***widget***, be it for display, connectivity, data retrieval or manipulation.
 
-Templates typically use the [&lt;FML/>](./Fml) widget as the primary parent widget and are coding using valid [xml](https://en.wikipedia.org/wiki/XML) syntax.
+Templates typically use the [&lt;FML/>](./Fml) widget as the primary parent widget and are written using [xml](https://en.wikipedia.org/wiki/XML) syntax.
 
 ### Widget Elements
 
