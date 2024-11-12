@@ -143,8 +143,8 @@
 - [Data Sources](./DataSource)
 - [Scope](./Scope)
 - [Events](./Event)
-- [Functions](./Evaluations#functions)
-- [Evaluations](./Evaluations)
+- [Functions](./Evaluation#functions)
+- [Evaluations](./Evaluation)
 - [Themes](./Theme)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Setup & Services
