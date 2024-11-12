@@ -33,4 +33,4 @@ A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based 
 
 ## Other Widgets You May Find Useful:
 - [Data Binding](./Databinding)
-- [`Events`](./Event)
+- [Events](./Event)
