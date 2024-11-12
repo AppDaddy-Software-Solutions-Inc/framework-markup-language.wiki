@@ -36,7 +36,7 @@ A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based 
 	  <TEXT size="14" label="Partial"/>
       </BUTTON>
       
-      <BUTTON type="outlined" onclick="log.export('{format2}',false)" center="true" width="100">
+      <BUTTON type="outlined" onclick="log.export('{format2}',true)" center="true" width="100">
           <ICON icon="download" size="24"/>
 	  <TEXT size="14" label="Full"/>
       </BUTTON>
