@@ -12,17 +12,21 @@ The ***scope heirarchy*** is made up of both system and user defined scope as sh
 
 System level scope values are referenced using **{SYSTEM**.*attribute*} binding syntax. Possible  *attribute*'s are as follows:
 
-| Attribute       | Description 
-|-----------------|-------------|
-| data            | The `data` id is used to denote a widgets `data` attribute. When in tables, the id of the datasource is not required and bindings will begin with {data.}. 
-| SYSTEM          | SYSTEM refers to the Global Bindable elements in the SYSTEM level such as `screenwidth`
-| CLOCK           | CLOCK refers to the Global Bindable elements related to a systems clock that begin to tick once bound to such as `minute`. 
-| USER            | USER refers to the Global Bindable elements related to the current logged in user taken from the JWT such as `username`.  
-| STASH           | STASH refers to the table housing simple stored values created by the user and the `stash()` event. 
-| TEMPLATE        | TEMPLATE refers to the outer most FML tags and it's attributes. | 
-| this            | this refers to a widgets own ID. It is the shorthand for allowing multiple widgets to refer to themselves. | {this.color} |
-| GLOBAL          | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. |
-| \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** |
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| connected       | bool   | Indicates status of the connection to the internet |
+| scheme          | string | Indicates status of the connection to the internet |
+| domain          | string | Indicates status of the connection to the internet |
+| host            | string | Indicates status of the connection to the internet |
+| rootpath        | string | File path to the application. Null on web. |
+
+| version         | string | The Framework Markup Language version. |
+| platform        | string | The base platform (Android, IOS, Web) |
+| os              | string | The operating system name |
+
+| screenwidth     | int    | The width in pixels of the current display |
+| screenheight    | int    | The height in pixels of the current display |
+| mouse           | bool   | If a mouse is detected, **true** otehrwise **false**  |
 
 ### APPLICATION
 
