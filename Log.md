@@ -1,6 +1,6 @@
-## LOG : [DataSource](./DataSource)
+## &lt;LOG/> : [DataSource](./DataSource)
 
-The `LOG` widget is a purely functional widget that manages the system and session logs.
+The &lt;LOG/> widget is a purely functional widget that manages the system and session logs.
 
 ## Usage
 - For reading, writing and exporting to the session log
