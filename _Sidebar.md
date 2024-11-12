@@ -19,7 +19,7 @@
 # ![logo](https://fml.dev/images/fml-logo-20x20x.png) Widgets
 
 ### Template
-- **[&lt;FML/&gt;](./Fml)**
+- [&lt;FML/&gt;](./Fml)
 
 ### Layout
 - **[&lt;BOX/&gt;](./Box)**
