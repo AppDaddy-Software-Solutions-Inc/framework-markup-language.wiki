@@ -42,15 +42,14 @@ $${\color{blue}dynamic}$$ page = 1
 ) 
 </td>
 <td>
-
-</td>
-</tr>
 Back pops pages off the navigation stack. 
 
 If <b><i>page</i></b> is an <i>integer</i> value, <b><i>back</i></b> will pop the specified number of pages or until the root page is encountered. 
 For example:
 <li>back()  - Pops the current page</li>
 <li>back(5) - Pops 5 pages off the navigation stack</li>
+</td>
+</tr>
 
 <tr>
 <td>
