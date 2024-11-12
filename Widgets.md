@@ -7,22 +7,26 @@ FML [template](./Fml)'s are coded using [xml](https://en.wikipedia.org/wiki/XML)
 Each widget ***element*** has an opening "<b>&lt;</b>" tag, a ***name*** and closing "<b>&gt;</b>" tag. The widget ***name*** is always **uppercase**.
 
 For example, the [&lt;BOX/>](./Box) widget, in its simplest case, would be defined in markup as
+
 ```xml
 <BOX/>
 ```
 
-If the widget has one or more inner children, the tag is repeated
-For example, lets assume [&lt;BOX/>](./Box) from the above example has a single [&lt;TEXT/>](./Text) widget as its child. That might look like:
+If the widget has one or more children, the tag's ***name*** is defined before and after its children.
+ 
+For example, lets assume [&lt;BOX/>](./Box) from the above example has a single [&lt;TEXT/>](./Text) widget as its child. That might look something like:
+
 ```xml
 <BOX>
   <TEXT value="hello world"/>
 </BOX>
 ```
-Notice that [&lt;TEXT/>](./Text) has a single ***attribute** defined called **value**. That take us to our next topic.
 
-### Widget Attributes (Properties)
+Notice that in this example, [&lt;TEXT/>](./Text) has a single ***attribute*** called ***value***. That take's us to our next topic, ***attributes***.
 
-Widget attributes are used to customize the widgets appearance, state, and interaction with other widgets. Attributes are always defined using **lowercase**. This avoids conflicts with ***elements** with similar names and makes the code more readable.
+### Widget Attributes
+
+Widget attributes are used to customize the widgets appearance, state, and interaction with other widgets. Attributes are always defined using **lowercase**. This avoids conflicts with ***elements*** with similar names and makes the code more readable.
 
 Attribute values are somewhat restrictive in that only one attribute by the same name can be defined for the element to which it applies. Attribute values are also restrictive in that special characters cannot be used unless the are escaped or encoded. One workaround is this rule is to define the ***attribute*** as an ***element*** and wrap its value using the [cdata](https://en.wikipedia.org/wiki/CDATA) contruct. This is especially useful for attributes that contain one or more special characters.
 
