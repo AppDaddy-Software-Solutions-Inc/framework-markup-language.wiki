@@ -6,9 +6,9 @@ Here you can find detailed documentation and examples showing how to use FML to 
 
 * Don't know where to start? Check out the [_quick start guide_](./Quick-Start-Guide)
 
-* View, create or modify live examples using [_fmlpad_](https://pad.fml.dev/) _(written entirely in FML)_
+* View, create or modify live examples using [_fmlpad_](https://pad.fml.dev/) 
 
-* Check out our [_home_](https://fml.dev/) page _(written entirely in FML)_
+* Check out our [_home_](https://fml.dev/) page
 
 * Download the [_vscode_](https://marketplace.visualstudio.com/items?itemName=appdaddy-software-solutions-inc.flutter-markup-language) extension
 
