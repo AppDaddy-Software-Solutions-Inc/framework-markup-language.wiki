@@ -8,6 +8,8 @@ The ***scope heirarchy*** is made up of both system and user defined scope as sh
 
 ### SYSTEM
 
+Sstem level scope values are typically referenced using **SYSTEM**.*attribute* 
+
 ## Restricted id's
 | Name            | Description | Useage Example|
 |-----------------|-------------|:--------:|
