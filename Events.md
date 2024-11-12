@@ -1,5 +1,3 @@
-## Overview
-
 Events are a string of one or <b>comma</b> ";" separated system or [widget](./Widgets) ***method***'s calls to be executed. Events can contain constants, [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
 
 All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events in the list are ignored and execution terminates immediately.
