@@ -1,12 +1,12 @@
 ## Overview
 
-Events are a string of one or <b>comma</b> ";" separated system and [widget](./Widgets) ***method***'s. Events can contain constants, [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
+Events are a string of one or <b>comma</b> ";" separated system or [widget](./Widgets) ***method***'s calls to be executed. Events can contain constants, [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
 
 All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events in the list are ignored and execution terminates immediately.
 
 Below is a list of non-widget specific methods. Refer to the individual widget's documetation for a list of ***method**'s su[ported for the specific widget.
 
-## Methods
+## System Methods
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
 | &lt;id>.attribute.set(value)  | dynamic  | Sets the value of a widgets attribute, if no attribute is given it sets the value attribute. | all |
