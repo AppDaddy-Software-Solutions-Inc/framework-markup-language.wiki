@@ -14,7 +14,7 @@ For example, the [&lt;BOX/>](./Box) widget, in its simplest case, would be defin
 
 If the widget has one or more children, the tag's ***name*** is defined before and after its children.
  
-For example, lets assume [&lt;BOX/>](./Box) from the above example has a single [&lt;TEXT/>](./Text) widget as its child. That might look something like:
+For example, lets assume we want to place [&lt;TEXT/>](./Text) in the [&lt;BOX/>](./Box) from the example above. That might look something like:
 
 ```xml
 <BOX>
@@ -22,7 +22,7 @@ For example, lets assume [&lt;BOX/>](./Box) from the above example has a single 
 </BOX>
 ```
 
-Notice that in this example, [&lt;TEXT/>](./Text) has a single ***attribute*** called ***value***. That take's us to our next topic, ***attributes***.
+Notice that in this example, [&lt;TEXT/>](./Text) has a single ***attribute*** called ***value***. That takes us to our next topic, widget ***attributes***.
 
 ### Widget Attributes
 
