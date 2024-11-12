@@ -5,6 +5,17 @@
 - [Events](./Events)
 - [Evaluations](./Evaluation)
 
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Getting Started
+- [Quick Start](./Quick-Start-Guide)
+- [Widget Structure](./Widget-Structure)
+- [Layout Basics](./Layout-Basics)
+- [Config](./Config)
+- [Navigation](./Navigation)
+- [Authentication](./Authentication)
+- [Server Configuration](./Backend-server-configuration)
+- [Offline Use](./Offline)
+- [Resource Guides](./Resources)
+
 # ![logo](https://fml.dev/images/fml-logo-20x20x.png) Widgets
 
 ### Template
@@ -140,16 +151,3 @@
 - [Postmaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Mirror Service](./Mirror)
-
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Getting Started
-- [Quick Start](./Quick-Start-Guide)
-- [Widget Structure](./Widget-Structure)
-- [Layout Basics](./Layout-Basics)
-
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Setup & Services
-- [Config.xml](./Config)
-- [Page Navigation](./Navigation)
-- [Authentication](./Authentication)
-- [Server Configuration](./Backend-server-configuration)
-- [Offline Use](./Offline)
-- [Resource Guides](./Resources)
