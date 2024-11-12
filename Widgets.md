@@ -5,19 +5,19 @@ FML [template](./Fml)'s are coded using [xml](https://en.wikipedia.org/wiki/XML)
 ### Widget Elements
 
 Each widget ***element*** has an opening <b> &lt; </b> tag, a ***name*** and closing <b>&gt;</b> tag. The widget ***name*** is always **uppercase**.
-For example, the [&lt;BOX](./Box) widget, in its simplest case, would be defined in markup as
+For example, the [&lt;BOX/>](./Box) widget, in its simplest case, would be defined in markup as
 ```xml
 <BOX/>
 ```
 
 If the widget has one or more inner children, the tag is repeated
-For example, lets assume [&lt;BOX](./Box) from the above example has a single [&lt;TEXT](./Text) widget as its child. That might look like:
+For example, lets assume [&lt;BOX/>](./Box) from the above example has a single [&lt;TEXT/>](./Text) widget as its child. That might look like:
 ```xml
 <BOX>
   <TEXT value="hello world"/>
 </BOX>
 ```
-Notice that [&lt;TEXT](./Text) has a single ***attribute** defined called **value**. That take us to our next topic.
+Notice that [&lt;TEXT/>](./Text) has a single ***attribute** defined called **value**. That take us to our next topic.
 
 ### Widget Attributes (Properties)
 
@@ -30,6 +30,16 @@ For example, from the example above, the [&lt;TEXT](./Text) widget's ***value** 
 <BOX>
   <TEXT>
      <value>hello world</value>
+  </TEXT>
+</BOX>
+```
+
+or define its ***value*** as an ***element*** and wrap the contexts in [cdata](https://en.wikipedia.org/wiki/CDATA) as follows:
+
+```xml
+<BOX>
+  <TEXT>
+    <value><![CDATA[hello & world]]></value>
   </TEXT>
 </BOX>
 ```
