@@ -70,7 +70,7 @@ For example, lets assume we wanted to refer to the box as ***box1***. That would
 
 Widget ***id***'s must be unique within their respective [scope](./Scope). If duplicate ***id***'s are detected, an error will be written to the console and to the [log](./Log) warning the developer.
 
-Widget ***id***'s are especially important when used for [data binding](./DataBinding). 
+Widget ***id***'s are used in [data binding](./DataBinding) for controlling the appearance and function of the widget.
 
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
