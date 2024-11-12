@@ -4,7 +4,7 @@ FML [template](./Fml)'s are coded using [xml](https://en.wikipedia.org/wiki/XML)
 
 ### Widget Elements
 
-Each widget ***element*** has an opening <b> &lt; </b> tag, a ***name*** and closing <b>&gt;</b> tag. The widget ***name*** is always **uppercase**.
+Each widget ***element*** has an opening "<b>&lt;</b>" tag, a ***name*** and closing "<b>&gt;</b>" tag. The widget ***name*** is always **uppercase**.
 For example, the [&lt;BOX/>](./Box) widget, in its simplest case, would be defined in markup as
 ```xml
 <BOX/>
