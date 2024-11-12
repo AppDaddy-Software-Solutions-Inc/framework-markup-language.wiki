@@ -6,7 +6,7 @@ All [events](./Events) have a return value of ***boolean**. When an ***event*** 
 
 Below is a list of non-widget specific methods. Refer to the individual widget's documetation for a list of ***method**'s su[ported for the specific widget.
 
-## Methods (Navigation)
+## Methods
 <table>
 
 <th>Name</th>
@@ -36,34 +36,13 @@ Downloads the template and reloads the current page
 
 <tr>
 <td>
-refresh
+wait
 (
-) 
-</td>
-<td>
-Downloads the template and reloads the current page
-</td>
-</tr>
-<tr>
-<td>
-clear
-(
+$${\color{blue}int}$$ seconds
 )
 </td>
 <td>
-Clears the log.
-</td>
-</tr>
-
-<tr>
-<td>
-write
-(
-$${\color{blue}string}$$ message
-)
-</td>
-<td>
-Writes the <b>message</b> to the log.
+Sleeps for the specified nu,ber of seconds before executing the next event in the chain.
 </td>
 </tr>
 
