@@ -60,7 +60,7 @@ Writes the <b>message</b> to the log.
 
 ## Examples
 
-###### Example #1
+###### Example #1 - Simple example demonstrating all 3 log methods
 
 ```xml
 <LOG id="log"/>
