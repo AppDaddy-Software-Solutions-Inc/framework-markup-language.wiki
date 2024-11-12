@@ -4,7 +4,7 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 ## Binding Syntax
 
-### {scope.id.attribute.node1.node2 ... node:offset}
+### {scope.id.attribute.node1.node2 ... nodeN:offset}
 
 where
 
