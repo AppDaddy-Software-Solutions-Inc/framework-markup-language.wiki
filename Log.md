@@ -22,11 +22,31 @@ The &lt;LOG/> widget is a purely functional widget that manages the system and s
 ###### Example #1
 A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based on that value. 
 ```xml
-<BUTTON onclick="LOG.export('html',false)">
-   <ICON icon="description" size="24" color="black" />
-   <PAD right="5"/>
-   <TEXT size="14" label="Export Session Log"/>
-</BUTTON>
+<LOG id="log"/>
+	
+<BOX border="all" bordercolor="red" borderradius="15" expand="false" width="350" pad="10" center="true">
+  <TEXT size="20" label="System Log"/>
+  <RADIO id="format2" layout="row" value="html">
+    <OPTION value="html"  label="HTML"/>
+    <OPTION value="csv" label="EXCEL"/>
+  </RADIO>
+  <ROW center="true">
+      <BUTTON type="outlined" onclick="log.export('{format2}',false)" pad="20">
+	  <ICON icon="download" size="24"/>
+	  <TEXT size="14" label="Partial"/>
+      </BUTTON>
+      
+      <BUTTON type="outlined" onclick="log.export('{format2}',false)" center="true" width="100">
+          <ICON icon="download" size="24"/>
+	  <TEXT size="14" label="Full"/>
+      </BUTTON>
+
+      <BUTTON type="outlined" onclick="log.clear()" center="true" width="100">
+          <ICON icon="delete" size="24"/>
+          <TEXT size="14" label="Clear"/>
+      </BUTTON>
+   </ROW>
+</BOX>
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/log-example1.xml)
