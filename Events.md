@@ -24,7 +24,7 @@ $${\color{blue}string}$$ message
 ) 
 </td>
 <td>
-Pops an alert dialog with the specified ***title*** and ***message*** displayed and the icon defined by ***type** as 
+Pops an alert dialog with the specified <b><i>title</b></i> and <b><i>message</b></i> displayed and the icon defined by <b><i>type</b></i> as 
 <li>error</li> 
 <li>success</li>
 <li>info</li>
