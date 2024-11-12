@@ -20,9 +20,6 @@ where
 
 - **offset** (<i>Optional</i>) is used only when the **attribute** being bound is a ***list***. In these instances, **offset** represents the position in the list. If not supplied it defaults to 0, the first element. 
 
-Binding to **data** in a [data source](./DataSource) uses dot notation to traverse down the JSON tree starting at the defined ***root*** attribute. All data widgets must specify ***id.data*** to reference this information. This can be as simple as ***{id.data***. *node* ***}*** if *node* is at the immediate ***root*** of the json tree. If, for example, *node* is 3 levels deep, the binding might look like ***{id.data.node.node.node}***. 
-
-Unless *scope** is defined, data bindings are restricted to the scope tree in which they are defined. Bindings look up the scope tree for the widget with the specified **id**. Widget **id**'s are unique within their defined scope.
 
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
