@@ -1,6 +1,6 @@
 Databinding is perhaps the cornerstone of <b>Framework Markup Langauge</b> and one that sets it apart from many of its compiled counterparts. It is used in many instances, from getting and setting data, to changing the appearance and funtion of display widgets.
 
-Bound data is always defined inside of curley braces **{}** along with the <b>id</b> of the wiget and the widget's <b>attribute</b> being bound. This is commonly referred to in FML as ***Dot Notation***.
+Bound data is always defined inside of curley braces **{}** along with the <b>id</b> of the wiget and the widget's <b>attribute</b> being bound. This is often referred to as ***dot notation***.
 
 **Dot Notation** follows a simple syntax grammar → **{scope.id.attribute** *.node1..node2 ... .nodeN* **:offset}**
 
