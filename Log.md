@@ -54,8 +54,6 @@ Writes the <b>message</b> to the log.
 </td>
 </tr>
 
-
-
 </table>
 
 ## Examples
