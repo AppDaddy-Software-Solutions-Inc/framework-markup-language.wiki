@@ -36,7 +36,7 @@
 - **[&lt;ICON/&gt;](./Icon)**
 - **[&lt;IMAGE/&gt;](./Image)**
 - **[&lt;TEXT/&gt;](./Text)**
-- **[&lt;THEME/&gt;](./Theme)
+- **[&lt;THEME/&gt;](./Theme)**
 - **[&lt;CAMERA/&gt;](./Camera)**
 - **[&lt;VIDEO/&gt;](./Video)**  
 
