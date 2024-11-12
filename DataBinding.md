@@ -12,7 +12,7 @@ where
       
 - **id** (Required) is the **id** of widget being bound. In cases where the widget is referencing its own attributes, for clarity, you can use the ***this*** qualifier in place of **id**. To refer to the id of the widget's parent, you can use the ***parent** qualifier in place of the parent's **id**.
 
-- **attribute** (Optional) is the **id** of widget's attribute being bound to. If **attribute** is omitted, it i=defualts to the **value** attribute.
+- **attribute** (Optional) is the **id** of widget's attribute being bound to. If **attribute** is omitted, it defualts to the **value** attribute, so specifying ***{id}** is equivalent to ***{id.value}**.
 
 - **node1.node2 ...** (Optional) is used to reference a widget's json **data** attribute to specify specific nodes within the json tree structure.
 
