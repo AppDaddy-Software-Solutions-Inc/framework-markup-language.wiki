@@ -10,7 +10,7 @@ The ***scope heirarchy*** is made up of both system and user defined scope as sh
 
 ### SYSTEM
 
-System level scope values are referenced using **{SYSTEM**.*attribute*} binding syntax where *attribute* is one of:
+System level scope values are referenced using **{SYSTEM**.*attribute*} binding syntax. Possible  *attribute*'s are as follows:
 
 | Attribute       | Description 
 |-----------------|-------------|
