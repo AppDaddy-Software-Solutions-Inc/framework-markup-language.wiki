@@ -30,7 +30,9 @@ Widget attributes are used to customize the widgets appearance, state, and inter
 
 Attributes are always defined using **lowercase**. This avoids conflicts with ***elements*** with similar names and makes the code more readable.
 
-Attribute values are somewhat restrictive in that only one attribute by the same name can be defined for the element to which it applies. Attribute values are also restrictive in that special characters cannot be used unless the are escaped or encoded. One workaround is this rule is to define the ***attribute*** as an ***element*** and wrap its value using the [cdata](https://en.wikipedia.org/wiki/CDATA) contruct. This is especially useful for attributes that contain one or more special characters.
+Attribute values are somewhat restrictive in that only one attribute by the same name can be defined for the element to which it applies. Attribute values are also restrictive in that special characters cannot be used unless they are [escaped or encoded](https://en.wikipedia.org/wiki/Escape_character). 
+
+One workaround is this rule is to define the ***attribute*** as an ***element*** and wrap its value using the [cdata](https://en.wikipedia.org/wiki/CDATA) contruct. This is especially useful for attributes that contain one or more special characters.
 
 For example, from the example above, the [&lt;TEXT](./Text) widget's ***value** could also be written defining ***value** as an ***element*** as follows:
 ```xml
