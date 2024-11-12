@@ -56,11 +56,16 @@ If <b><i>page</i></b> is non-numeric <i>string</i> value, <b><i>page</i></b> is 
 
 <tr>
 <td>
-build,
+build
 (
+$${\color{blue}string}$$ xml,
+[
+$${\color{blue}bool}$$ modal = false,
+$${\color{blue}string}$$ transition
 ) 
 </td>
 <td>
+Builds a new template from the supplied <b><i>xml</b></i>. If <b><i>modal</b></i>, the template is opened in a modal window in the same framework, otherwise in a new page pushed onto the naviagtion stack. The <b><i>transition</b></i> between pages can be
 </td>
 </tr>
 
