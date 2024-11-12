@@ -64,6 +64,6 @@ Widget ***id***'s are are especially important when used in [data binding](./Dat
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
 - [Data Binding](./DataBinding)
-- [Evaluations](./Evaluation)
+- [Evaluations](./Evaluations)
 - [Events](./Events)
 
