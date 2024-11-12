@@ -6,6 +6,8 @@ Scope is an important concept and is used extensively in [data binding](./Databi
 
 The ***scope heirarchy*** is made up of both system and user defined scope as shown in the following diagram:
 
+## System Scope Definitions
+
 ### SYSTEM
 
 Sstem level scope values are typically referenced using **{SYSTEM**.*attribute*} binding syntax. 
