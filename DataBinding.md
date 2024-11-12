@@ -27,6 +27,18 @@ where
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example1.xml)
 
+###### Example #2 : a simple binding to dynamically set and change the color of the screen
+```xml
+<FML title="DATABINDING - (example2)" linkable="true" layout="column" center="true" color="{radio1}">  
+  <RADIO id="radio1" layout="row" value="red">
+      <OPTION label="red"/>
+      <OPTION label="green"/>
+      <OPTION label="blue"/>
+   </RADIO>  
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example2.xml)
+
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
 - [Widget](./Widget)
