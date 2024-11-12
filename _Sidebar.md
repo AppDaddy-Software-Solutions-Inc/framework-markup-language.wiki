@@ -1,3 +1,10 @@
+### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
+- [Widgets](./Widgets)
+- [DataBinding](./DataBinding)
+- [Scope](./Scope)
+- [Events](./Events)
+- [Evaluations](./Evaluation)
+
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) The Template Widget
 - **[&lt;FML/&gt;](./Fml)**
 
@@ -27,6 +34,7 @@
 - **[&lt;ICON/&gt;](./Icon)**
 - **[&lt;IMAGE/&gt;](./Image)**
 - **[&lt;TEXT/&gt;](./Text)**
+- **[&lt;THEME/&gt;](./Theme)
 - **[&lt;CAMERA/&gt;](./Camera)**
 - **[&lt;VIDEO/&gt;](./Video)**  
 
@@ -135,17 +143,6 @@
 - [Quick Start](./Quick-Start-Guide)
 - [Widget Structure](./Widget-Structure)
 - [Layout Basics](./Layout-Basics)
-
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
-- [Widgets](./Widgets)
-- [Authentication](./Authentication) 
-- [Data Binding](./DataBinding)
-- [Data Sources](./DataSource)
-- [Scope](./Scope)
-- [Events](./Event)
-- [Functions](./Evaluation#functions)
-- [Evaluations](./Evaluation)
-- [Themes](./Theme)
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Setup & Services
 - [Config.xml](./Config)
