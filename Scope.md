@@ -12,8 +12,6 @@ The ***scope heirarchy*** is made up of both system and user defined scope as sh
 
 System level scope values are referenced using **{SYSTEM**.*attribute*} binding syntax. Values are assigned at the moment they are refererenced.
 
-Possible  *attribute*'s are as follows:
-
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
 | connected       | bool   | Indicates status of the connection to the internet |
