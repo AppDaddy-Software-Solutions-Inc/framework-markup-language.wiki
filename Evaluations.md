@@ -1,13 +1,10 @@
 ## Overview
 
-The  `eval` [`EVENT`](./Event) allows for evaluation of expressions within the `eval` statement and a return of data, or execution of other nested events. Eval is denoted by beginning an attribute string with `=`. `Eval` can use conditional operator statements within it, as well as simple checks to return true false and calculations. `Eval` has its own set of internal events that can be used to further assist operations. All event based attributes such as `onclick` are inherently Evals, so an = is not required.
+Evaluations are simply a string of one or <b>comma</b> ";" separated [events](./Events) or [widget](./Widgets) ***method** calls. Evaluations can contain widget [bindings](./DataBinding) as parameters.   
 
-#### Restrictions:
-- `eval` will autotype all data being passed through it via a binding. Non-bound Strings should be denoted with `''`
-- An event should only be returned to an attribute that accepts an event such as onclick.
-- A return type should match that of the expected attribute.
-- You cannot return multiple types from a single condition (ie. event and a string).
-- Null will fail to evaluate, and in the case of a Ternary statement, default to the false case. In the case of an eval that is not ternary, the attribute will be null. This will lead to the attribute containing the eval defaulting to its null case. To handle this, we can use the null aware operator `??`.
+Evaluations always start with the ***equals*** "=" when specfied as a widget [attribute](./Widgets). Widget [events](./Events) are always treated as ***evaluations** and can omit the ***equals*** prefix.
+
+All [events](./Events) or [widget](./Widgets) ***method** calls have a return value of ***boolean**. When an evaluation string contains more than one [event](./Events) or [method](./Widgets) call, each is evaluated in turn. If a evaluation returns ***false***, the evaluation terminates immediately and returns.
 
 ## Operators
 | Name    | Type   | Description | 
