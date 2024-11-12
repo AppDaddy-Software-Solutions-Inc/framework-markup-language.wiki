@@ -127,7 +127,7 @@ complete,
 
 <tr>
 <td>
-cont,
+continue
 (
 ) 
 </td>
