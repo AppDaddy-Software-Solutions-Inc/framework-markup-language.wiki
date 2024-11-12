@@ -58,6 +58,16 @@ or define its ***value*** as an ***element*** and wrap the contexts in [cdata](h
 
 Every widget in ***Framework Markup Language*** has an ***id***, either defined as an ***attribute*** in markup, or automatically assigned by the system.
 
+For example, lets assume we wanted to refer to the box by its id ***box1**. That would be defined in markup as:
+ 
+```xml
+<BOX id="box1">
+  <TEXT>
+    <value><![CDATA[hello & world]]></value>
+  </TEXT>
+</BOX>
+```
+
 Widget ***id***'s must be unique within their respective [scope](./Scope). If duplicate ***id***'s are detected, an error will be written to the console and to the [log](./Log) warning the developer.
 
 Widget ***id***'s are especially important when used for [data binding](./DataBinding). 
