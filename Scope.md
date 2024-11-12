@@ -1,10 +1,8 @@
-# Scope
-
 A widget's ***scope*** is analogous to a variable's scope in any standard programming language. If a variable by the same name, in this case by the same ***id***, is defined locally, that variable takes precedence over a variable by the same name defined at a higher level in the ***scope hierarchy***.
 
 Scope is an important concept and is used extensively in [data binding](./Databinding). A widgets ***id*** must be unique within the scope in which it is defined. When a widget is referenced by its ***id**, the system only looks ***up*** the scope ***scope hierarchy*** to find it. The only exception to this rule is if the scope's id is used as part of the [binding](./Databinding) syntax.
 
-# Scope Heirarchy
+## Scope Heirarchy
 
 The ***scope heirarchy*** is made up of both system and user defined scope as shown in the following diagram:
 
