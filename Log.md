@@ -20,8 +20,8 @@ The &lt;LOG/> widget manages the system and session logs.
 <td>
 export
 (
-$${\color{blue}string}$$ format := 'html',
-$${\color{blue}bool}$$ history := 'false'
+$${\color{blue}string}$$ format = 'html',
+$${\color{blue}bool}$$ history = false
 )
 </td>
 <td>
