@@ -33,6 +33,17 @@ Exports the log to the specified <b>format</b>. Formats include
 
 <tr>
 <td>
+clear
+(
+)
+</td>
+<td>
+Clears the log.
+</td>
+</tr>
+
+<tr>
+<td>
 write
 (
 $${\color{blue}string}$$ message
@@ -42,6 +53,8 @@ $${\color{blue}string}$$ message
 Writes the <b>message</b> to the log.
 </td>
 </tr>
+
+
 
 </table>
 
