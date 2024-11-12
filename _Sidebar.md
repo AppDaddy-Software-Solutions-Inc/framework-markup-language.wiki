@@ -1,6 +1,6 @@
 # ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
 - [Widgets](./Widgets)
-- [DataBinding](./DataBinding)
+- [Binding](./DataBinding)
 - [Scope](./Scope)
 - [Events](./Events)
 - [Evaluations](./Evaluation)
