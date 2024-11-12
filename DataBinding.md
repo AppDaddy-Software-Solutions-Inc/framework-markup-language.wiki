@@ -22,11 +22,8 @@ where
 
 ###### Example #1 : a simple binding to a single variable
 ```xml
-<FML title="DATABINDING - (example1)" linkable="true" keywords="export import" layout="column" center="true">  
-  <VAR id="v1" value="hello world"/>
-  <TEXT value="The value of v1 is **{v1}**"/>
-  <TEXT value="The value of v1.value  is  **{v1.value}**"/>
-</FML>
+<VAR id="v1" value="hello world"/>
+<TEXT value="The value of v1 is {v1} and v1.value is {v1.value}"/>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example1.xml)
 
