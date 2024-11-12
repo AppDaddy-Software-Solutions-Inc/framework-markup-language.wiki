@@ -6,21 +6,77 @@ All [events](./Events) have a return value of ***boolean**. When an ***event*** 
 
 Below is a list of non-widget specific methods. Refer to the individual widget's documetation for a list of ***method**'s su[ported for the specific widget.
 
-## System Methods
+## Methods (Navigation)
+<table>
+
+<th>Name</th>
+<th>Description</th>
+
+<tr>
+<td>
+back
+(
+) 
+</td>
+<td>
+Pops the current page off the navigation stack.
+</td>
+</tr>
+
+<tr>
+<td>
+refresh
+(
+) 
+</td>
+<td>
+Downloads the template and reloads the current page
+</td>
+</tr>
+
+<tr>
+<td>
+refresh
+(
+) 
+</td>
+<td>
+Downloads the template and reloads the current page
+</td>
+</tr>
+<tr>
+<td>
+clear
+(
+)
+</td>
+<td>
+Clears the log.
+</td>
+</tr>
+
+<tr>
+<td>
+write
+(
+$${\color{blue}string}$$ message
+)
+</td>
+<td>
+Writes the <b>message</b> to the log.
+</td>
+</tr>
+
+</table>
+
+
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
-| <h3>Color</h3>
-| &lt;id>.attribute.set(value)  | dynamic  | Sets the value of a widgets attribute, if no attribute is given it sets the value attribute. | all |
-| &lt;id>.save(complete)  | bool   | saves the form locally or to the api if possible. If no id is given, it will save the first form found walking up the widget tree.| 'id' |
-| &lt;id>.complete()  | string   | completes a form, table, list or grid.  If no id is given, it will complete() the first widget found walking up the widget tree. | n/a |
-| export('format', raw)  | string, bool   | exports table to a format, includes 'csv'. Whether or not to export as raw in a table.  | 'format' |
 | showlog('format', withHistory)  | string, bool  | exports the error log to a file of the given format as html (default) or csv. withHistory="true" returns all history otherwise just the session log is returned.| |
 | showtemplate()  | | exports the current template to a file | |
 | showdebug()  | | displays the debug option menu | |
 | clearlog()  | | clears the error log | |
 | stash(key, value) | string, dynamic | Writes the given `key=value` pair to the persistent cache `HIVE`. This value is bindable and can be retrieved by by the application using syntax binding, {STASH.<key>}
-| scroll('Direction', Pixels)  | string, Int   | Scrolls a given amount in the given direction 'up', 'down', 'left', 'right'. | all |
-| back()  | string   |  pops the current page off the navigation stack  | n/a |
 | refresh()  | string   | refreshes the current page, for data refresh use `id.start()` | n/a |
 | &lt;id&gt;.start(refresh)  | bool   | Querys a `DATA` type widget, if refresh is true it forces all values to be re-queried. | 'data ID' |
 | &lt;id&gt;.stop()  | string   | Stops the process of a `DATA` type widget (SOCKET/NFC/CAMERA) | 'id' |
