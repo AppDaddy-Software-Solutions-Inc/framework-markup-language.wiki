@@ -67,7 +67,9 @@ A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.
 </FML>
 ```
  
-
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
+- [Scope](./Scope)
+- [Data Binding](./DataBinding)
+- [Evaluations](./Evaluations)
+- [Widgets](./Widget)
 
