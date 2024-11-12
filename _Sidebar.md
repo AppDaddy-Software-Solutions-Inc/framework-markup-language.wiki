@@ -1,4 +1,4 @@
-# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Understanding FML - 5 Key Elements
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Important Concepts
 - [Widgets](./Widgets)
 - [Binding](./DataBinding)
 - [Scope](./Scope)
