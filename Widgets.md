@@ -56,11 +56,11 @@ or define its ***value*** as an ***element*** and wrap the contexts in [cdata](h
 
 ### Widget References
 
-Every widget in ***Framework Markup Language*** has an ***id***, either defined as an ***attribute** in markup, or automatically assigned at runtime by the parser.
+Every widget in ***Framework Markup Language*** has an ***id***, either defined as an ***attribute*** in markup, or automatically assigned by the system.
 
-Widget ***id***'s must be unique with their respective [scope](./Scope). If duplicate ***id***'s are detected, an error will be written to the console and to the [log](./Log) warning the developer.
+Widget ***id***'s must be unique within their respective [scope](./Scope). If duplicate ***id***'s are detected, an error will be written to the console and to the [log](./Log) warning the developer.
 
-Widget ***id***'s are especially important when used in [data binding](./DataBinding) syntax. 
+Widget ***id***'s are especially important when used for [data binding](./DataBinding). 
 
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
