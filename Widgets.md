@@ -34,12 +34,11 @@ Attribute values are somewhat restrictive in that only one attribute by the same
 
 One workaround is this rule is to define the ***attribute*** as an ***element*** and wrap its value using the [cdata](https://en.wikipedia.org/wiki/CDATA) contruct. This is especially useful for attributes that contain one or more special characters.
 
-For example, from the example above, the [&lt;TEXT](./Text) widget's ***value** could also be written defining ***value** as an ***element*** as follows:
+For example, if we wanted to display ***hello & world***, we could encode its as:
+ 
 ```xml
 <BOX>
-  <TEXT>
-     <value>hello world</value>
-  </TEXT>
+  <TEXT value="hello &amp; world"/>
 </BOX>
 ```
 
