@@ -29,7 +29,7 @@ where
 
 ###### Example #2 : a simple binding to dynamically set and change the color of the screen
 ```xml
-<FML title="DATABINDING - (example2)" linkable="true" layout="column" center="true" color="{radio1}">  
+<FML color="{radio1}">  
   <RADIO id="radio1" layout="row" value="red">
       <OPTION label="red"/>
       <OPTION label="green"/>
