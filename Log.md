@@ -72,14 +72,17 @@ Writes the <b>message</b> to the log.
   <OPTION value="csv" label="EXCEL"/>
 </RADIO>
 <ROW center="true" expand="false">
+
   <BUTTON type="outlined" onclick="log.export('{format2}',false)" pad="20" width="150">
 	<ICON icon="download" size="24"/>
 	<TEXT size="14" label="Session Log"/>
   </BUTTON>
+
   <BUTTON type="outlined" onclick="log.export('{format2}',true)" center="true" width="150">
 	<ICON icon="download" size="24"/>
 	<TEXT size="14" label="Full Log"/>
   </BUTTON>
+
   <BUTTON type="outlined" onclick="log.clear()" center="true" width="150">
 	<ICON icon="delete" size="24"/>
 	<TEXT size="14" label="Clear Log"/>
