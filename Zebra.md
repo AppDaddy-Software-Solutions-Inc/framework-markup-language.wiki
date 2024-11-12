@@ -2,7 +2,7 @@
 
 This datasource is used to connect with [`Zebra`](https://www.zebra.com/us/en/products/scanners.html?tactic_type=SEMG&tactic_detail=AV_Portfolio_Scanners_SIQ_NA_None&utm_source=google&utm_medium=paid_search&gad_source=1&gclid=Cj0KCQjwo8S3BhDeARIsAFRmkOOhbMPfUEOzZzEjbF_EkB9wNAoxYzqPMKZsJnotV6kddQdgIjI22ioaAvnOEALw_wcB&gclsrc=aw.ds) handheld scanners for reading barcodes or reading/writing RFID tags. 
 
-###<img src="https://fml.dev/images/youtube.svg" height="20"/>[Watch the Video](https://www.youtube.com/watch?v=kgpKHIbPx2M)
+### <img src="https://fml.dev/images/youtube.svg" height="20"/>[Watch the Video](https://www.youtube.com/watch?v=kgpKHIbPx2M)
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
