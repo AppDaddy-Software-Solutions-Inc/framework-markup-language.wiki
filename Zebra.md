@@ -7,7 +7,9 @@ This datasource is used to connect with [`Zebra`](https://www.zebra.com/us/en/pr
 <details>
     <summary>
         <img src="https://fml.dev/images/youtube.svg" height="32"/>
+  <span> • </span>
         <a href="https://www.youtube.com/watch?v=kgpKHIbPx2M">Watch on Youtube</a>          
+  <span> • </span>
     </summary>
     Example content
 </details>
