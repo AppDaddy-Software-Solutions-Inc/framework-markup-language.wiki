@@ -1,25 +1,12 @@
 ## Overview
 
-The [`EVENT`](./Event)s are positional arguments that can be chained together (using ;) and bound to data or widgets. [`EVENT`](./Event)s are used in trigger parameters such as onclick and oncomplete, as well as being called within `[Evaluation](./Eval)` statements. When an event acts on a widget, the event is called using id.event(parameters); if it manipulates a widget, id.attribute.event(parameters); if it acts on an attrubute directly (such as set), or simply event(parameters); if it acts within the framework as a whole.
+Events are simply a string of one or <b>comma</b> ";" separated ***events*** or [widget](./Widgets) ***method** calls. Events can contain both widget [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
 
-Events, like databinding, can interact with their own caller or it's parent (parent as of 2.0.0) using the this.event() caller, and parent.event() caller opposed to using the set ID's.
+All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events are ignored and execution terminates.
 
-Events automatically evaluate non string parameters, so an eval can be passed directly to an event if not wrapped in 'single quotes' such as id.visible.set(!{id.visible}).
+Event strings are defined as widget event **attributes**, typically this that start with the name <b>on</b><i>name</i> such as onclick and oncomplete. Events can also be called from an [evaluation](./Evaluations)` statement. 
 
-## Usage
-To manipulate custom behavior and data dynamically within the system.
-
-#### Ideals:
-- Chained to preform complex UI interactions.
-- Within an evaluation statement.
-- To bind and manipulate data.
-- To navigate through custom buttons.
-
-#### Restrictions:
-- Events need to be placed within a widgets attribute and will not fire as a standalone. 
-- Events are broadcast in order, but do not await their completion before moving to the next event. 
-
-## Event Types
+## Events
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
 | &lt;id>.attribute.set(value)  | dynamic  | Sets the value of a widgets attribute, if no attribute is given it sets the value attribute. | all |
