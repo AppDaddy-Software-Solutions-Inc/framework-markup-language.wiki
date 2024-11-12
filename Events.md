@@ -14,7 +14,7 @@ Below is a list of non-widget specific methods. Refer to the individual widget's
 
 <tr>
 <td>
-alert,
+alert
 (
 [
 $${\color{blue}string}$$ type = "none",
