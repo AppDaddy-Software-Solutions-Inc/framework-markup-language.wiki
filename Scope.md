@@ -24,7 +24,7 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 | os              | string | The operating system name |
 | screenwidth     | int    | The width in pixels of the current display |
 | screenheight    | int    | The height in pixels of the current display |
-| mouse           | bool   | If a mouse is detected, **true** otehrwise **false**  |
+| mouse           | bool   | Indicates the presence of a pointer device such as a mouse |
 
 ### APPLICATION
 
