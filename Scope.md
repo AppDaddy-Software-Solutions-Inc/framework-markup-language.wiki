@@ -1,5 +1,7 @@
 
-Bound data registers listeners to its source, and therefore will always update the state of the binding and any widget that the binding belongs to in response to a change in value, all in real time. For a more broad overview of databinding, check out [Databinding Basics](./Databinding-Basics).
+A widget's ***scope*** is analogous to a variable's scope in any standard programming language. If a variable by the same name, in this case by the same ***id***, is defined locally, that variable takes precedence over a variable by the same name defined at a higher level or globally.
+
+Scope is an important concept whene used in [Databinding Basics](./Databinding-Basics).
 
 ## Syntax and Style
 
