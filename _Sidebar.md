@@ -3,7 +3,7 @@
 - [Binding](./DataBinding)
 - [Scope](./Scope)
 - [Events](./Events)
-- [Evaluations](./Evaluation)
+- [Evaluations](./Evaluations)
 
 # ![logo](https://fml.dev/images/fml-logo-20x20x.png) Getting Started
 - [Quick Start](./Quick-Start-Guide)
