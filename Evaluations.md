@@ -949,5 +949,8 @@ An `eval` with a `substring()` returning the word 'There'.
 ```
 
 ## Other Widgets You May Find Useful:
-- [Datasources](./Datasources)
+- [Scope](./Scope)
+- [Data Binding](./DataBinding)
+- [Widgets](./Widget)
+- [Events](./Events)
 
