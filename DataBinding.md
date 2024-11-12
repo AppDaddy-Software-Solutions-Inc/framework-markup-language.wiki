@@ -2,7 +2,7 @@ Databinding is perhaps the cornerstone of <b>Framework Markup Langauge</b> and o
 
 Bound data is always defined inside of curley braces **{}** along with the <b>id</b> of the widget and the <b>attribute</b> that is being bound to. This is often referred to as ***dot notation***.
 
-## Dot Notation Syntax
+## Binding Syntax
 
 **{scope.id.attribute** *.node1..node2 ... .nodeN* **:offset}**
 
