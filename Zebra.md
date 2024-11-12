@@ -4,6 +4,17 @@ This datasource is used to connect with [`Zebra`](https://www.zebra.com/us/en/pr
 
 <img src="https://fml.dev/images/youtube.svg" height="32"/>[Watch the Video](https://www.youtube.com/watch?v=kgpKHIbPx2M)
 
+<details>
+    <summary>
+        <a href="https://whatever.com"><code>Library Name</code></a>
+        <span> • </span>
+        <strong><code>0/30</code></strong>
+        <span> • </span>
+        <img align="center" alt="Easy" src="https://img.shields.io/badge/Easy-32CD32">
+    </summary>
+    Example content
+</details>
+
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
