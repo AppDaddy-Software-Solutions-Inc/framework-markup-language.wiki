@@ -31,6 +31,18 @@ Exports the log to the specified <b>format</b>. Formats include
 </td>
 </tr>
 
+<tr>
+<td>
+write
+(
+$${\color{blue}string}$$ message
+)
+</td>
+<td>
+Writes the <b>message</b> to the log.
+</td>
+</tr>
+
 </table>
 
 ## Examples
