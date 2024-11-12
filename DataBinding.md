@@ -4,9 +4,11 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 ## Binding Syntax
 
-→ {<i>scope</id>.<b>id</b>.<i>attribute</i>.<i>node1.node2 ... </i>:<i>offset</i>}
+→ <b>{</b><i>@scope</id>.<b>id</b>.<i>attribute</i>.<i>node1.node2 ... </i>:<i>offset</i><b>}</b>
 
 where
+
+- **@** (<i>Optional</i>) indicates 2-way binding. 
 
 - **scope** (<i>Optional</i>) is the id of the target [scope](./Scope). If not supplied, FML walks up the scope tree to find the widget with the specified **id**. 
       
