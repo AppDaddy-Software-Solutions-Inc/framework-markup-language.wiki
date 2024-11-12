@@ -1,38 +1,20 @@
+Widgets are the building block of ***Framework Markup Language***. Every page, or [template](./Fml), is composed of a hierarchy of widgets that collectively define the UI and make up the ***Widget Tree***. 
 
-## Overview
+FML [template](./Fml)'s are coded using [xml](https://en.wikipedia.org/wiki/XML) syntax.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The [WIDGET] is the building block of the entire UI in `Flutter Markup Language`. Each [`TEMPLATE`](./Template) , which is a WIDGET in its own, is composed of a hierarchy of widgets called PARENT and CHILD/CHILDREN widgets that collectively define the UI and make up the Widget Tree. Most WIDGETS can take multiple children, although some can only take specialized or specific children. Further, some widgets such as HEADER can only have a specific parent in order to be displayed. 
+# Elements
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A WIDGET is composed of its opening an closing `<TAGS></TAGS>` that wrap its children, the attributes on each `<TAG attribute=""/>`, as well as in most cases, its parent WIDGET. ATTRIBUTES are used to further modify and control both a widgets initial appearance, state, and interactions with other widgets. An attribute can also be defined as `<ATTRIBUTE><ATTRIBUE/>` within the WIDGET as a child. Most attributes can be bound to and updated dynamically as they are bindables. Attributes are case insensitive.
+Each widget ***element*** has an opening **&lt;**" tag, a ***name*** and closing **/>**" tag that wrap its children. The widget ***name*** is always **uppercase**.
+
+For example, the [&lt;BOX](./Box) widget, in its simplest case, woudl be defined in markup as
+```xml
+<BOX/>
+```
+
+Widget's define ***attributes***. Attributes are used to customize the widgets appearance, state, and interaction with other widgets. An attribute can also be defined as `<ATTRIBUTE><ATTRIBUE/>` within the WIDGET as a child. Most attributes can be bound to and updated dynamically as they are bindables. Attributes are case insensitive.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To create a dynamic environment, Each widget is able to modify and update its state based on user interactions, [databinding]((./Databinding-Basics), and [EVENTS](./Event). These can be triggered based on user defined [EVENTS](./Events), or in some cases, hardcoded functionality of widgets such as opening the camera with a tap on the [`CAMERA`](./Camera) widget. Each widget inherits the attributes below from the base Widget class.
 
-#### Table of Contents
-
-- [Overview](#overview)
-    - [Table of Contents](#table-of-contents)
-- [Usage](#usage)
-    - [Ideals:](#ideals)
-    - [Restrictions:](#restrictions)
-- [Attributes](#attributes)
-- [Examples](#examples)
-        - [(*fig. a*)](#fig-a)
-        - [(*fig. a*)](#fig-a-1)
-        - [(*fig. b*)](#fig-b)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
-## Usage
-The WIDGET is used in conjunction with other widgets and its own attributes to build the UI.
-
-#### Ideals:
-- To define the UI of a project.
-- To add/modify layout and display elements of the UI.
-- To add/modify data and event based elements of the UI.
-
-#### Restrictions:
-- Some widgets cannot take multiple children.
-- Some widgets can only have specific parents/children in order to be displayed correctly.
-- Some attributes are not OBSERVABLES, and therefore cannot be updated dynamically.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
@@ -44,7 +26,6 @@ The WIDGET is used in conjunction with other widgets and its own attributes to b
 ## Examples
 
 ```xml
-
 <PARENT>
     <WIDGET attribute="">
        <CHILD>
