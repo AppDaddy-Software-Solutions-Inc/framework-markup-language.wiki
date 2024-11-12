@@ -20,6 +20,15 @@ where
 
 - **offset** (<i>Optional</i>) is used only when the **attribute** being bound is a ***list***. In these instances, **offset** represents the position in the list. If not supplied it defaults to 0, the first element. 
 
+###### Example #1 : a simple binding to a single variable
+```xml
+<FML title="DATABINDING - (example1)" linkable="true" keywords="export import" layout="column" center="true">  
+  <VAR id="v1" value="hello world"/>
+  <TEXT value="The value of v1 is **{v1}**"/>
+  <TEXT value="The value of v1.value  is  **{v1.value}**"/>
+</FML>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example1.xml)
 
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
