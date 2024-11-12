@@ -11,10 +11,22 @@ The &lt;LOG/> widget manages the system and session logs.
 | global | bool | false | Sets if the var is accessible across all templates. |
 
 ## Methods
-| Name            | Description |
-|-----------------|-------------|
-| export($${\color{blue}string}$$ format,$${\color{blue}bool}$$ history := false)   | Opens the drawer by **id** if not already open |
-| close(id)  | Closes the drawer by **id** if not already closed |
+<table>
+<th><td>Name</td><td>Description</td></th>
+<tr>
+<td>
+export
+(
+$${\color{blue}string}$$ format,
+$${\color{blue}bool}$$ history
+)
+</td>
+<td>
+Exports the log
+</td>
+</tr>
+
+</table>
 
 ## Examples
 
