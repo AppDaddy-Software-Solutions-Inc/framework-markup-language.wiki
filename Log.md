@@ -12,7 +12,10 @@ The &lt;LOG/> widget manages the system and session logs.
 
 ## Methods
 <table>
-<th><td>Name</td><td>Description</td></th>
+
+<th>Name</th>
+<th>Description</th>
+
 <tr>
 <td>
 export
