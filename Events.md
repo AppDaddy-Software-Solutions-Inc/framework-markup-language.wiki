@@ -1,10 +1,10 @@
 ## Overview
 
-Events are simply a string of one or <b>comma</b> ";" separated ***events*** or [widget](./Widgets) ***method** calls. Events can contain both widget [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
+Events are a string of one or <b>comma</b> ";" separated ***events*** or [widget](./Widgets) ***method** calls that can contain constants, [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
 
-All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events are ignored and execution terminates.
+All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events in the list are ignored and execution terminates immediately.
 
-Event strings are defined as widget event **attributes**, typically this that start with the name <b>on</b><i>name</i> such as onclick and oncomplete. Events can also be called from an [evaluation](./Evaluations)` statement. 
+Event strings are defined as widget event **attributes**, typically those named <b>on</b><i>xxxxx</i> such as onclick and oncomplete. 
 
 ## Events
 | Name            | Type   | Description | Req Parameters|
