@@ -65,7 +65,13 @@ $${\color{blue}string}$$ transition
 ) 
 </td>
 <td>
-Builds a new template from the supplied <b><i>xml</b></i>. If <b><i>modal</b></i>, the template is opened in a modal window in the same framework, otherwise in a new page pushed onto the naviagtion stack. The <b><i>transition</b></i> between pages can be
+Builds a new template from the supplied <b><i>xml</b></i>. 
+
+If <b><i>modal</b></i> is <b><i>true</b></i>, the template is opened in a modal window on the same page.
+
+If <b><i>modal</b></i> is <b><i>false</b></i>, the template is opened in a new page pushed onto the naviagtion stack. 
+
+The <b><i>transition</b></i> between pages can be
 </td>
 </tr>
 
