@@ -65,7 +65,7 @@ $${\color{blue}string}$$ transition
 ) 
 </td>
 <td>
-Builds a new template from the supplied <b><i>xml</b></i>. 
+Builds and parses a new template from the supplied <b><i>xml</b></i> string. 
 
 If <b><i>modal</b></i> is <b><i>true</b></i>, the template is opened in a modal window on the same page.
 
