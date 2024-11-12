@@ -13,7 +13,7 @@ The &lt;LOG/> widget manages the system and session logs.
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| export(id)   | Opens the drawer by **id** if not already open |
+| export($${\color{blue}string}$$ format,$${\color{blue}bool}$$ history := false)   | Opens the drawer by **id** if not already open |
 | close(id)  | Closes the drawer by **id** if not already closed |
 
 ## Examples
