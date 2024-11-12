@@ -20,32 +20,30 @@ The &lt;LOG/> widget is a purely functional widget that manages the system and s
 ## Examples
 
 ###### Example #1
-A `VAR` being set by a `FORM`s `oncomplete`, and `ICON` returning a color based on that value. 
+
 ```xml
 <LOG id="log"/>
-	
-<BOX border="all" bordercolor="red" borderradius="15" expand="false" width="350" pad="10" center="true">
-  <TEXT size="20" label="System Log"/>
-  <RADIO id="format2" layout="row" value="html">
-    <OPTION value="html"  label="HTML"/>
-    <OPTION value="csv" label="EXCEL"/>
-  </RADIO>
-  <ROW center="true">
-      <BUTTON type="outlined" onclick="log.export('{format2}',false)" pad="20">
-	  <ICON icon="download" size="24"/>
-	  <TEXT size="14" label="Partial"/>
-      </BUTTON>
-      
-      <BUTTON type="outlined" onclick="log.export('{format2}',true)" center="true" width="100">
-          <ICON icon="download" size="24"/>
-	  <TEXT size="14" label="Full"/>
-      </BUTTON>
 
-      <BUTTON type="outlined" onclick="log.clear()" center="true" width="100">
-          <ICON icon="delete" size="24"/>
-          <TEXT size="14" label="Clear"/>
-      </BUTTON>
-   </ROW>
+<BOX border="all" bordercolor="red" borderradius="15" expand="false" pad="10" center="true">
+<TEXT size="20" label="System Log"/>
+<RADIO id="format2" layout="row" value="html">
+  <OPTION value="html"  label="HTML"/>
+  <OPTION value="csv" label="EXCEL"/>
+</RADIO>
+<ROW center="true" expand="false">
+  <BUTTON type="outlined" onclick="log.export('{format2}',false)" pad="20" width="150">
+	<ICON icon="download" size="24"/>
+	<TEXT size="14" label="Session Log"/>
+  </BUTTON>
+  <BUTTON type="outlined" onclick="log.export('{format2}',true)" center="true" width="150">
+	<ICON icon="download" size="24"/>
+	<TEXT size="14" label="Full Log"/>
+  </BUTTON>
+  <BUTTON type="outlined" onclick="log.clear()" center="true" width="150">
+	<ICON icon="delete" size="24"/>
+	<TEXT size="14" label="Clear Log"/>
+  </BUTTON>
+</ROW>
 </BOX>
 ```
 
