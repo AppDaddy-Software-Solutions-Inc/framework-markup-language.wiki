@@ -8,7 +8,7 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 where
 
-- **scope** (Optional) is the id of the [scope](./Scope) where the widget was created. If not supplied, FML walks up the scope tree to find the widget with the specified **id**. 
+- **scope** (Optional) is the id of the target [scope](./Scope). If not supplied, FML walks up the scope tree to find the widget with the specified **id**. 
       
 - **id** (Required) is the **id** of widget being bound. In cases where the widget is referencing its own attributes, for clarity, you can use the ***this*** qualifier in place of **id**. To refer to the id of the widget's parent, you can use the ***parent** qualifier in place of the parent's **id**.
 
