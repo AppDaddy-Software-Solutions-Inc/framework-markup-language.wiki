@@ -24,8 +24,8 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 | GLOBAL          | A developer can declare a VAR, TRIGGER, or Datasource using GLOBAL.xml. |
 | \~any passed in id\~ | A developer can pass values to templates using the url of the template. Therefore care must be taken NOT to use these passed in id's anywhere within the subsequent template to avoid confusion. **It is recommended that passed in id's start with a single underscore.** |
 
-## APPLICATION
+### APPLICATION
 
-## USER
+### USER
 
-## STASH
+### STASH
