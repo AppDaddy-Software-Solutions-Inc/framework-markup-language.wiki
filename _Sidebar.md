@@ -80,33 +80,45 @@
 - **[&lt;DOUBLE/&gt;](./Double)**
 - **[&lt;BOOLEAN/&gt;](./Boolean)**
 
-### Data Sources
-- **Static Data Sources**
-  - **[&lt;DATA/&gt;](./Data)**
-  - **[&lt;LOCAL/&gt;](./Local)**
-  - **[&lt;LOG/&gt;](./Log)**
-  - **[&lt;STASH/&gt;](./Stash)**
-  - **[&lt;TESTDATA/&gt;](./TestData)**
+### Animation
+- **[&lt;ANIMATE/&gt;](./Animate)**
+- **[&lt;FADE/&gt;](./Fade-Animation)**
+- **[&lt;FLIP/&gt;](./Flip-Animation)**
+- **[&lt;ROTATE/&gt;](./Rotate-Animation)**
+- **[&lt;SCALE/&gt;](./Scale-Animation)**
+- **[&lt;SIZE/&gt;](./Size-Animation)**
+- **[&lt;SLIDE/&gt;](./Slide-Animation)**
+- **[&lt;TRANSFORM/&gt;](./Transform-Animation)**
+- **[&lt;TWEEN/&gt;](./Tween-Animation)**
 
-- **Http Data Sources**
-  - **[&lt;DELETE/&gt;](./Delete)**
-  - **[&lt;GET/&gt;](./Get)**
-  - **[&lt;PATCH/&gt;](./Patch)**
-  - **[&lt;POST/&gt;](./Post)**
-  - **[&lt;PUT/&gt;](./Put)**  
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Sources
 
-- **Tcp Data Sources**
-  - **[&lt;MQTT/&gt;](./MQTT)**
-  - **[&lt;SOCKET/&gt;](./Socket)**
-  - **[&lt;SSE/&gt;](./SSE)**
+### Static
+- **[&lt;DATA/&gt;](./Data)**
+- **[&lt;LOCAL/&gt;](./Local)**
+- **[&lt;LOG/&gt;](./Log)**
+- **[&lt;STASH/&gt;](./Stash)**
+- **[&lt;TESTDATA/&gt;](./TestData)**
 
-- **Hardware Data Sources**
-  - **[&lt;CAMERA/&gt;](./Camera)**
-  - **[&lt;FILEPICKER/&gt;](./Filepicker)**
-  - **[&lt;GPS/&gt;](./GPS)**
-  - **[&lt;NFC/&gt;](./NFC)**
-  - **[&lt;BEACON/&gt;](./Beacon)**
-  - **[&lt;ZEBRA/&gt;](./Zebra)**
+### Http
+- **[&lt;DELETE/&gt;](./Delete)**
+- **[&lt;GET/&gt;](./Get)**
+- **[&lt;PATCH/&gt;](./Patch)**
+- **[&lt;POST/&gt;](./Post)**
+- **[&lt;PUT/&gt;](./Put)**  
+
+### Tcp
+- **[&lt;MQTT/&gt;](./MQTT)**
+- **[&lt;SOCKET/&gt;](./Socket)**
+- **[&lt;SSE/&gt;](./SSE)**
+
+### Device
+- **[&lt;CAMERA/&gt;](./Camera)**
+- **[&lt;FILEPICKER/&gt;](./Filepicker)**
+- **[&lt;GPS/&gt;](./GPS)**
+- **[&lt;NFC/&gt;](./NFC)**
+- **[&lt;BEACON/&gt;](./Beacon)**
+- **[&lt;ZEBRA/&gt;](./Zebra)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Manipulation
 - **Data Transforms**
@@ -123,17 +135,6 @@
   - **[&lt;FLIP/&gt;](./Flip)**
   - **[&lt;GRAYSCALE/&gt;](./GrayScale)**
   - **[&lt;RESIZE/&gt;](./Resize)**
-
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Animation Widgets
-- **[&lt;ANIMATE/&gt;](./Animate)**
-- **[&lt;FADE/&gt;](./Fade-Animation)**
-- **[&lt;FLIP/&gt;](./Flip-Animation)**
-- **[&lt;ROTATE/&gt;](./Rotate-Animation)**
-- **[&lt;SCALE/&gt;](./Scale-Animation)**
-- **[&lt;SIZE/&gt;](./Size-Animation)**
-- **[&lt;SLIDE/&gt;](./Slide-Animation)**
-- **[&lt;TRANSFORM/&gt;](./Transform-Animation)**
-- **[&lt;TWEEN/&gt;](./Tween-Animation)**
 
 ### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Background Services
 - [Postmaster Service](./Postmaster)
