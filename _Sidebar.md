@@ -18,10 +18,8 @@
 
 # ![logo](https://fml.dev/images/fml-logo-20x20x.png) Widgets
 
-### Template
-- [&lt;FML/&gt;](./Fml)
-
 ### Layout
+- **[&lt;FML/&gt;](./Fml)**
 - [&lt;BOX/&gt;](./Box)
 - [&lt;CHART/&gt;](./Chart)
 - [&lt;COLUMN/&gt;](./Column)
