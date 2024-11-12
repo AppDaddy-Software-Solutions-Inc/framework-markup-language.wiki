@@ -6,17 +6,6 @@ Events, like databinding, can interact with their own caller or it's parent (par
 
 Events automatically evaluate non string parameters, so an eval can be passed directly to an event if not wrapped in 'single quotes' such as id.visible.set(!{id.visible}).
 
-#### Table of Contents <!-- omit in toc -->
-
-- [Overview](#overview)
-- [Usage](#usage)
-		- [Ideals:](#ideals)
-		- [Restrictions:](#restrictions)
-- [Event Types](#event-types)
-- [Examples](#examples)
-				- [(*fig. a*)](#fig-a)
-- [Other Widgets You May Find Useful:](#other-widgets-you-may-find-useful)
-
 ## Usage
 To manipulate custom behavior and data dynamically within the system.
 
