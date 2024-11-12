@@ -9,6 +9,7 @@ Below is a list of non-widget specific methods. Refer to the individual widget's
 ## System Methods
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
+| <h3>Color</h3>
 | &lt;id>.attribute.set(value)  | dynamic  | Sets the value of a widgets attribute, if no attribute is given it sets the value attribute. | all |
 | &lt;id>.save(complete)  | bool   | saves the form locally or to the api if possible. If no id is given, it will save the first form found walking up the widget tree.| 'id' |
 | &lt;id>.complete()  | string   | completes a form, table, list or grid.  If no id is given, it will complete() the first widget found walking up the widget tree. | n/a |
