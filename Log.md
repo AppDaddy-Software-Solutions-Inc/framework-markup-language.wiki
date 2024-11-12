@@ -25,7 +25,9 @@ $${\color{blue}bool}$$ history
 )
 </td>
 <td>
-Exports the log
+Exports the log to the specified <b>format</b>. Formats include 
+<li>html</li>
+<li>excel</li>
 </td>
 </tr>
 
