@@ -22,9 +22,11 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 | version         | string | The Framework Markup Language version. |
 | platform        | string | The base platform (Android, IOS, Web) |
 | os              | string | The operating system name |
+| osversion       | string | The operating system version |
 | screenwidth     | int    | The width in pixels of the current display |
 | screenheight    | int    | The height in pixels of the current display |
 | mouse           | bool   | Indicates the presence of a pointer device such as a mouse |
+| uuid            | string | Generates a new guid when first bound |
 
 ### APPLICATION
 
