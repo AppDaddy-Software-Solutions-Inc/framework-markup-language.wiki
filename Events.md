@@ -1,12 +1,12 @@
 ## Overview
 
-Events are a string of one or <b>comma</b> ";" separated ***events*** or [widget](./Widgets) ***method** calls that can contain constants, [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
+Events are a string of one or <b>comma</b> ";" separated system and [widget](./Widgets) ***method***'s. Events can contain constants, [bindings](./DataBinding) and [evaluations](./Evaluations) as parameters.   
 
 All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events in the list are ignored and execution terminates immediately.
 
-Event strings are defined as widget event **attributes**, typically those named <b>on</b><i>xxxxx</i> such as onclick and oncomplete. 
+Below is a list of non-widget specific methods. Refer to the individual widget's documetation for a list of ***method**'s su[ported for the specific widget.
 
-## Events
+## Methods
 | Name            | Type   | Description | Req Parameters|
 |-----------------|--------|-------------|:--------:|
 | &lt;id>.attribute.set(value)  | dynamic  | Sets the value of a widgets attribute, if no attribute is given it sets the value attribute. | all |
@@ -38,8 +38,6 @@ Event strings are defined as widget event **attributes**, typically those named 
 | &lt;id>.copy()  | bool  | Copies the value of the widget to clipboard. | all |
 | signInWithFirebase('provider','refresh')  | string, bool  | Launches a firebase login using the specified openID provider (facebook, microsoft, google). On success, the Json Web Token (Jwt) is copied to the SYSTEM.jwt bindable and placed in subsequent Authorization Headers on Http Calls. All claims in the jwt are bindable as USER.<claim>. Refresh (default=true) refreshes the current page on success. This requires firebase setup in order to work | all |
 | signInWithJwt('token','validateAge','validateSignature' 'refresh')  | string, bool, bool, bool  | Validates the Json Web Token (jwt) (if specified). The Json Web Token (Jwt) is then copied to the SYSTEM.jwt bindable and placed in subsequent Authorization Headers on Http Calls. All claims in the jwt are bindable as USER.<claim>. Refresh (default=true) refreshes the current page on success. | all |
-
-
 
 ## Examples
 
