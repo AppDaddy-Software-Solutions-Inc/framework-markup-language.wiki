@@ -39,6 +39,12 @@ where
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example2.xml)
 
+###### Example #3 : a simple binding to the SYSTEM [scope](./Scope) 
+```xml
+<TEXT value="Screen size is ({SYSTEM.screenwidth},{SYSTEM.screenheight}}"/>
+```
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example3.xml)
+
 
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
