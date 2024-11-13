@@ -40,7 +40,8 @@ USER level scope values are a mix of static values and dynamic values defined du
 |-----------------|--------|---------|-------------|
 | connected       | bool   | false   | Indicates is the user has successfully [authenticated](./Authentication). On ***logoff()*** the value is reset to its default. |
 | rights          | int    | 0       | Indicates the current rights level. This value is set after successfull [authenticated](./Authentication) and is taken from the ***rights*** value passed as part of the [jwt](https://jwt.io/introduction)'s public ***claims*** segment. On ***logoff()*** the value is reset to its default.  |
-
+| langauge        | string | english | Indicates the preferred langauge. This value is set after successfull [authenticated](./Authentication) and is taken from the ***language*** value passed as part of the [jwt](https://jwt.io/introduction)'s public ***claims*** segment. On ***logoff()*** the value is reset to its default.  |
+| jwt             | string   |    | Stores the [jwt](https://jwt.io/introduction) after successfull [authenticated](./Authentication). On ***logoff()*** the value is cleared. 
 
 
 ### STASH
