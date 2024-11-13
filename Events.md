@@ -2,7 +2,7 @@ Events are a list of one or more <b>comma</b> ";" separated system or [widget](.
 
 All [events](./Events) have a return value of ***boolean**. When an ***event*** fails, subsequent events in the list are ignored and execution terminates immediately.
 
-Below is a list of non-widget specific methods. Refer to the individual widget's documetation for a list of ***method**'s su[ported for the specific widget.
+Below is a list of non-widget specific methods. Refer to widget documentation for supported ***method***'s.
 
 ## Methods
 <table>
