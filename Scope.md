@@ -12,6 +12,8 @@ The ***scope hierarchy*** is made up of both ***static*** and ***dynamic** scope
 
 ***Dynamic*** scopes on the other hand are created based on the ***template** FML. The [&lt;FRAMEWORK/>](./Framework) widget, and multi-child widgets like [&lt;LIST/>](./List), [&lt;GRID/>](./Grid), [&lt;MENU/>](./Menu) and many others, by default, create a their children with there own ***scope***. A widgets scope can alos be created by specifying the scope ***attribute*** in the widget markup.
 
+## Static Scope
+
 ### SYSTEM
 
 SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [binding](./DataBinding) syntax. Values are assigned at the moment they are refererenced.
