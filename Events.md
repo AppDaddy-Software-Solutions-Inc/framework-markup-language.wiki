@@ -52,6 +52,7 @@ $${\color{blue}string}$$ xml,
 [
 $${\color{blue}bool}$$ modal = false,
 $${\color{blue}string}$$ transition
+]
 ) 
 </td>
 <td>
@@ -100,11 +101,27 @@ For example:
 
 <tr>
 <td>
-closeroute,
+continue
 (
+[
+$${\color{blue}string}$$ type = "none",
+$${\color{blue}string}$$ title,
+$${\color{blue}string}$$ message,
+$${\color{blue}string}$$ phrase1 = 'Yes',
+$${\color{blue}string}$$ phrase2 = 'No',
+]
 ) 
 </td>
 <td>
+Pops a dialog box with the specified <b><i>title</b></i> and <b><i>message</b></i> displayed and the icon defined by <b><i>type</b></i> as 
+<li>error</li> 
+<li>success</li>
+<li>info</li>
+<li>modal</li>
+<li>warning</li>
+<li>none</li>
+
+In addition, the dialog includes 2 buttons, <b><i>left</b></i> and <b><i>right</b></i>. The <b><i>left</b></i> button when clicked returns <b><i>true</b></i>, the <b><i>right</b></i> button returns <b><i>false</b></i>. If <b><i>false</b></i>, the method returns <b><i>false</b></i> and execution of subsequent methods terminates immediately. This is used quite often when confirming before submission of forms or when exiting a page. 
 </td>
 </tr>
 
