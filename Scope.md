@@ -34,7 +34,7 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 
 ### USER
 
-USER level scope values are a mix of static values and dynamic values defined during login using the public claims section of the [json web token (jwt)](https://jwt.io/introduction) returned after successful [authentication](./Authentication).
+USER level scope values are a mix of static values and dynamic values defined during login using the public claims section of the [json web token](https://jwt.io/introduction) or [jwt](https://jwt.io/introduction), returned after successful [authentication](./Authentication).
 
 | Name            | Type   | Default | Description |
 |-----------------|--------|---------|-------------|
