@@ -145,16 +145,14 @@ Copies the specified <b><i>text</b></i> to the clipboard. If <b><i>toast</b></i>
 <td>
 logon
 (
-$${\color{blue}string}$$ jwt,
+dynamic provider,
 [
-$${\color{blue}bool}$$ validateAge = false,
-$${\color{blue}bool}$$ validateSignature = false,
-$${\color{blue}bool}$$ refreshPage = false
+$${\color{blue}bool}$$ refreshPage = true
 ]
 ) 
 </td>
 <td>
-
+Negotiates a third party login using [Firebase](https://firebase.google.com/docs/auth) [Authentication](./Authentication). This requires firebase [setup](https://firebase.google.com/docs/auth) and setup of the in [config.xml](./Config) file.
 </td>
 </tr>
 
