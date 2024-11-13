@@ -140,43 +140,21 @@ Copies the specified <b><i>text</b></i> to the clipboard. If <b><i>toast</b></i>
 </td>
 </tr>
 
-<tr>
-<td>
-focusnode,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
 
 <tr>
 <td>
-home,
+logon
 (
+$${\color{blue}string}$$ jwt,
+[
+$${\color{blue}bool}$$ validateAge = false,
+$${\color{blue}bool}$$ validateSignature = false,
+$${\color{blue}bool}$$ refreshPage = false
+]
 ) 
 </td>
 <td>
-</td>
-</tr>
 
-<tr>
-<td>
-keypress,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-logon,
-(
-) 
-</td>
-<td>
 </td>
 </tr>
 
