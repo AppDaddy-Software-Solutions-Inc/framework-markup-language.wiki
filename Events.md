@@ -75,7 +75,7 @@ The <b><i>transition</b></i> between pages can be
 
 <tr>
 <td>
-clearbranding,
+clearbranding
 (
 ) 
 </td>
