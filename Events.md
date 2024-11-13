@@ -152,7 +152,7 @@ $${\color{blue}bool}$$ refreshPage = true
 ) 
 </td>
 <td>
-Negotiates a third party login using [Firebase](https://firebase.google.com/docs/auth) [Authentication](./Authentication). This requires firebase [setup](https://firebase.google.com/docs/auth) and setup of the in [config.xml](./Config) file.
+Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a>. This requires firebase <a href="https://firebase.google.com/docs/auth">setup</a> and modfication to the <a href="https://firebase.google.com/docs/auth">config.xml</a> file.
 </td>
 </tr>
 
