@@ -18,7 +18,7 @@ A widgets ***scope*** can also be specified using the scope ***attribute*** in t
 
 ### SYSTEM
 
-SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [binding](./DataBinding) syntax. Values are assigned at the moment they are refererenced.
+SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [binding](./DataBinding) syntax and exist over the lifetime of the system.
 
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
@@ -40,7 +40,7 @@ SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [bindin
 
 ### APPLICATION (GLOBAL)
 
-APPLICATION level scope values are addressable using either **{APPLICATION**.*attribute*} or **{GLOBAL**.*attribute*} [binding](./DataBinding) syntax and remain addressable for the lifetime of the application.
+APPLICATION level scope values are addressable using either **{APPLICATION**.*attribute*} or **{GLOBAL**.*attribute*} [binding](./DataBinding) syntax and exist over the lifetime of the application.
 
 APPLICATION scope is based entirely on the ***global.xml*** file on the root server. When the application is launched, the system attempts to find and download this file. Once downloaded, this file is parsed and deseraized like any other [template](./Fml) page. It can contain any number of FML [widgets](./Widget). Adding [visual](./ViewableWidget) widgets is, although syntactically correct, of little use since this template is never rendered on the display. Typically ***global.xml** would only contains variable widgets like [&lt;VAR/>](./Variable), [&lt;INT/>](./Integer), or [&lt;BOOL/>](./Boolean), etc) and/or [data sources](./DataSource) that the developer wishes to make addressable from anywhere in the application and persist across the lifetime of the app. 
 
@@ -64,7 +64,7 @@ Dynamic USER bindables are **readonly**.
 
 ### STASH
 
-STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax and exist over the life of the application.
+STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax and exist over the lifetime of the application.
 
 STASH [bindings](./DataBinding) are dynamic and operate much like [cookies]() do on the web. They are created by way of the ***set()*** method. 
 
