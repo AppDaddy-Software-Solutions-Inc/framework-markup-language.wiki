@@ -1,12 +1,16 @@
 A widget's ***scope*** is analogous to a variable's scope in any standard programming language. If a variable by the same name, in this case by the same ***id***, is defined locally, that variable takes precedence over a variable by the same name defined at a higher level in the ***scope hierarchy***.
 
-Scope is an important concept and is used extensively in [data binding](./Databinding). A widgets ***id*** must be unique within the scope in which it is defined. When a widget is referenced by its ***id**, the system only looks ***up*** the scope ***scope hierarchy*** to find it. The only exception to this rule is if the scope's id is used as part of the [binding](./Databinding) syntax.
+Scope is an important concept and is used extensively in [data binding](./Databinding). 
 
-## Scope Heirarchy
+A widgets ***id*** must be unique within the scope in which it is defined. When a widget is referenced by its ***id**, the system only looks ***up*** the scope ***scope hierarchy*** to find it. The only exception to this rule is if the scope's id is used as part of the [binding](./Databinding) syntax.
 
-The ***scope heirarchy*** is made up of both system and user defined scope as shown in the following diagram:
+## Scope Hierarchy
 
-## Named Scopes
+The ***scope hierarchy*** is made up of both ***static*** and ***dynamic** scopes. 
+
+***Static*** scopes are named ***SYSTEM***, ***APPLICATION***, ***USER*** and ***STASH*** and are automatically created by the system for each and every application. These are explained in more deatil below.
+
+***Dynamic*** scopes on the other hand are created based on the ***template** FML. The [&lt;FRAMEWORK/>](./Framework) widget, and multi-child widgets like [&lt;LIST/>](./List), [&lt;GRID/>](./Grid), [&lt;MENU/>](./Menu) and many others, by default, create a their children with there own ***scope***. A widgets scope can alos be created by specifying the scope ***attribute*** in the widget markup.
 
 ### SYSTEM
 
