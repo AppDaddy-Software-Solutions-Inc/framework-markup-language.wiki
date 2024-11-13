@@ -38,7 +38,7 @@ USER level scope values are a mix of both ***static*** and ***dynamic*** values 
 
 ***Static*** [bindables](./DataBinding) are shown in the table below. 
 
-***Dynamic*** [bindables](./DataBinding) are set after the user successfully [authenticates](./Authentication) and are cleared again when  ***logoff()*** is called. These values are set from the public ***claims*** segment of the [json web token](https://jwt.io/introduction) or [jwt](https://jwt.io/introduction). For every ***claim***, a bindable is created and can be [bound](./DataBinding) using <b>{USER.<i>claim</i>}</b> where ***claim** is the name of the specific claim. 
+***Dynamic*** [bindables](./DataBinding) are set after the user successfully [authenticates](./Authentication) and are cleared again when  ***logoff()*** is called. These values are set from the public ***claims*** segment of the [json web token](https://jwt.io/introduction) or [jwt](https://jwt.io/introduction). For every ***claim*** a corresponding [bindable](./DataBinding) is created by the same name. 
 
 Dynamic USER bindables are **readonly**. 
 
