@@ -34,7 +34,11 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 
 ### USER
 
-USER level scope values are a mix of static values and dynamic values defined during login using the public claims section of the [json web token](https://jwt.io/introduction) or [jwt](https://jwt.io/introduction), returned after successful [authentication](./Authentication).
+USER level scope values are a mix of both static and dynamic values set during [authentication](./Authentication). Static values are defined on the table below. 
+
+Dynamic values are set after the user successfully [authenticates](./Authentication) and cleared on ***logoff()***. These values are set from the public ***claims*** segment of the [json web token](https://jwt.io/introduction) or [jwt](https://jwt.io/introduction). For every ***claim***, a bindable is created and can be [bound](./DataBinding) using <b>{USER.<i>claim</i>}</b> where ***claim** is the name of the specific claim. 
+
+Dynamic USER bindables are **readonly**. 
 
 | Name            | Type   | Default | Description |
 |-----------------|--------|---------|-------------|
