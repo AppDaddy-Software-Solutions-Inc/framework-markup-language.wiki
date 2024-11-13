@@ -161,9 +161,9 @@ Additionally, the provided <b><i>FIREBASE_API_KEY</b></i> and <b><i>FIREBASE_AUT
 <br><br>
 Default oauth provider scopes are <b><i>['email', 'profile']</b></i>.
 <br><br>
-On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests will include the providers <a href="https://jwt.io">json web token</a> in the request authorization header. 
+On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests will include the providers <a href="https://jwt.io">json web token</a> in the <b><i>request authorization header</b></i>. 
 <br><br>
-It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the response authorization header as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
+It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the <b><i>response authorization header</b></i> as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
 </td>
 </tr>
 
