@@ -127,31 +127,16 @@ In addition, the dialog includes 2 buttons, <b><i>left</b></i> and <b><i>right</
 
 <tr>
 <td>
-complete,
+copy
 (
+$${\color{blue}string}$$ text,
+[
+$${\color{blue}string}$$ toast = true,
+]
 ) 
 </td>
 <td>
-</td>
-</tr>
-
-<tr>
-<td>
-continue
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-copy,
-(
-) 
-</td>
-<td>
+Copies the specified <b><i>text</b></i> to the clipboard. If <b><i>toast</b></i> is true, a system toast message "<i>Copied to Clipboard ...</i>" is displayed.
 </td>
 </tr>
 
