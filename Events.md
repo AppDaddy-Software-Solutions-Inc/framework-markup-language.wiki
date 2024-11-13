@@ -164,6 +164,8 @@ Default oauth provider scopes are <b><i>['email', 'profile']</b></i>.
 On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests will include the providers <a href="https://jwt.io">json web token</a> in the <b><i>request authorization header</b></i>. 
 <br><br>
 It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the <b><i>response authorization header</b></i> as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
+<br><br>
+If <b><i>refreshPage</b></i> is set, the current page is refreshed after successful logon.
 </td>
 </tr>
 
