@@ -23,7 +23,7 @@ where
 ###### Example #1 : a simple binding using just the <b>id</id> to a single variable's value {v1}
 ```xml
 <VAR id="v1" value="hello world"/>
-<TEXT value="The value of v1 is {v1} and v1.value is {v1.value}"/>
+<TEXT value="The value of v1 is {v1}, same as using {v1.value}"/>
 ```
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/databinding-example1.xml)
 
