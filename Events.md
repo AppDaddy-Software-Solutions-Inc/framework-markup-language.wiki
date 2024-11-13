@@ -86,9 +86,9 @@ $${\color{blue}dynamic}$$ until = 1
 <td>
 Close pops pages off the navigation stack.  
 
-If <b><i>until </i></b> is an <i>integer</i> value, <b><i>back</i></b> will pop the specified number of pages or until the root page is encountered. 
+If <b><i>until </i></b> is an <i>integer</i>, <b><i>back</i></b> will pop the specified number of pages or until the root page is encountered. 
 
-If <b><i>until </i></b> is non-numeric <i>string</i> value, <b><i>until</i></b> is assumed to be the page name. If a page by that name is on the navigation stack, pages ahead of the page are removed from the navigation stack. 
+If <b><i>until </i></b> is non-numeric <i>string</i>, <b><i>until</i></b> is assumed to be the name of the page. If a page by that name is on the navigation stack, pages ahead of the page are removed from the navigation stack. 
 
 For example:
 <li>close()  - Pops the current page</li>
