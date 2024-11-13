@@ -34,11 +34,11 @@ SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [bindin
 
 APPLICATION level scope values are addressable using either **{APPLICATION**.*attribute*} or **{GLOBAL**.*attribute*} [binding](./DataBinding) syntax.
 
-They are made up of a mix of both static and dynamic values set when the application is first launched.
+They are made up of a mix of both static and dynamic values set when the application is first launched and remain in scope for the lifetime of the application. 
 
 ***Static*** [bindables](./DataBinding) are shown in the table below. 
 
-***Dynamic*** [bindables](./DataBinding) are set from the ***global.xml*** file on the root server. When the application is launched, the system attempts to find and download this file. 
+***Dynamic*** [bindables](./DataBinding) are set from the ***global.xml*** file on the root server. When the application is launched, the system attempts to find and download this file. On donwload, this file is evaluated as any other [template](./Fml) page and can contain widgets of any type. Since this template is never disaplyed, adding visual widgets is, although syntactically correct, of little use. Typically ***global.xml** only contains variables (like [&lt;VAR/>](./Variable), [&lt;INT/>](./Integer), [&lt;BOOL/>](./Boolean), etc) and [data sources](./DataSource).
 
 ### USER
 
@@ -60,8 +60,8 @@ Dynamic USER bindables are **readonly**.
 
 ### STASH
 
-STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax. 
+STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax and are adressable for the life of the application.
 
 STASH [bindings](./DataBinding) are dynamic and operate much like [cookies]() do on the web. They are created by way of the ***set()*** method. 
 
-STASH values are written to disk and exist indefinitely or until cleared using the ***clear()*** method.
+STASH values are written to permanent starage and exist indefinitely or until cleared using the ***clear()*** method.
