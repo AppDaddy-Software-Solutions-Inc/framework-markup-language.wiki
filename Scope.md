@@ -34,4 +34,7 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 
 ### USER
 
+USER level scope values are a mix of static values and dynamic values defined during login using the public claims section of the [json web token (jwt)](https://jwt.io/) returned after successful authentication.
+
+
 ### STASH
