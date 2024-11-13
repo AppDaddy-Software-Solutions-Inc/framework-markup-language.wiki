@@ -152,16 +152,19 @@ $${\color{blue}bool}$$ refreshPage = true
 ) 
 </td>
 <td>
-Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a>
+Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a> where 
+<b><i>provider</b></i> is <b><i>microsoft</b></i>, <b><i>facebook</b></i>, <b><i>google</b></i>, etc.
+
 <br><br>
 Before use, Firebase must be <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a> and <b><i>FIREBASE_API_KEY</b></i> and <b><i>FIREBASE_AUTH_DOMAIN</b></i> entries added to the <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Config">config.xml</a> file.
 
-The <b><i>provider</b></i> must match exactly that setup in <a href="https://firebase.google.com/docs/auth/where-to-start">Firebase</a>. Typically provider would be <b><i>microsoft</b></i>, <b><i>facebook</b></i>, <b><i>google</b></i>, etc.
-
+<br><br>
 Default oauth provider scopes are <b><i>['email', 'profile']</b></i>.
 
+<br><br>
 On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests will include the providers <a href="https://jwt.io">json web token</a> in the request authorization header. 
 
+<br><br>
 It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the response authorization header as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
 </td>
 </tr>
