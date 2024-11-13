@@ -88,11 +88,12 @@ Close pops pages off the navigation stack.
 
 If <b><i>until </i></b> is an <i>integer</i> value, <b><i>back</i></b> will pop the specified number of pages or until the root page is encountered. 
 
-For example:
-<li>back()  - Pops the current page</li>
-<li>back(5) - Pops 5 pages off the navigation stack</li>
-
 If <b><i>until </i></b> is non-numeric <i>string</i> value, <b><i>until</i></b> is assumed to be the page name. If a page by that name is on the navigation stack, pages ahead of the page are removed from the navigation stack. 
+
+For example:
+<li>close()  - Pops the current page</li>
+<li>close(5) - Pops 5 pages off the navigation stack</li>
+<li>close('main.xml') - Pops pages until page <b><i>main.xml</b></i> </li>
 </td>
 </tr>
 
