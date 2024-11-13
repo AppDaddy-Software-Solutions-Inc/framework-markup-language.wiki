@@ -34,6 +34,11 @@ SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [bindin
 
 APPLICATION level scope values are addressable using either **{APPLICATION**.*attribute*} or **{GLOBAL**.*attribute*} [binding](./DataBinding) syntax.
 
+They are made up of a mix of both static and dynamic values set when the application is first launched.
+
+***Static*** [bindables](./DataBinding) are shown in the table below. 
+
+***Dynamic*** [bindables](./DataBinding) are set from the ***global.xml*** file on the root server. When the application is launched, the system attempts to find and download this file. 
 
 ### USER
 
