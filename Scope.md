@@ -32,13 +32,9 @@ SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [bindin
 
 ### APPLICATION (GLOBAL)
 
-APPLICATION level scope values are addressable using either **{APPLICATION**.*attribute*} or **{GLOBAL**.*attribute*} [binding](./DataBinding) syntax.
+APPLICATION level scope values are addressable using either **{APPLICATION**.*attribute*} or **{GLOBAL**.*attribute*} [binding](./DataBinding) syntax and remain addressable for the lifetime of the application.
 
-They are made up of a mix of both static and dynamic values set when the application is first launched and remain in scope for the lifetime of the application. 
-
-***Static*** [bindables](./DataBinding) are shown in the table below. 
-
-***Dynamic*** [bindables](./DataBinding) are set from the ***global.xml*** file on the root server. When the application is launched, the system attempts to find and download this file. On donwload, this file is evaluated as any other [template](./Fml) page and can contain widgets of any type. Since this template is never disaplyed, adding visual widgets is, although syntactically correct, of little use. Typically ***global.xml** only contains variables (like [&lt;VAR/>](./Variable), [&lt;INT/>](./Integer), [&lt;BOOL/>](./Boolean), etc) and [data sources](./DataSource).
+APPLICATION scope is based entirely on the ***global.xml*** file on the root server. When the application is launched, the system attempts to find and download this file. Once downloaded, this file is parsed and deseraized like any other [template](./Fml) page. It can contain any number of FML [widgets](./Widget). Adding [visual](./ViewableWidget) widgets is, although syntactically correct, of little use since this template is never rendered on the display. Typically ***global.xml** would only contains variable widgets like [&lt;VAR/>](./Variable), [&lt;INT/>](./Integer), or [&lt;BOOL/>](./Boolean), etc) and/or [data sources](./DataSource) that the developer wishes to make addressable from anywhere in the application and persist across the lifetime of the app. 
 
 ### USER
 
