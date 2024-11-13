@@ -145,7 +145,7 @@ Copies the specified <b><i>text</b></i> to the clipboard. If <b><i>toast</b></i>
 <td>
 logon
 (
-dynamic provider,
+$${\color{blue}string}$$ provider,
 [
 $${\color{blue}bool}$$ refreshPage = true
 ]
