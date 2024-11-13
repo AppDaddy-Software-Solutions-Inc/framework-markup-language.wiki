@@ -64,7 +64,7 @@ Dynamic USER bindables are **readonly**.
 
 ### STASH
 
-STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax and are adressable for the life of the application.
+STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax and exist over the life of the application.
 
 STASH [bindings](./DataBinding) are dynamic and operate much like [cookies]() do on the web. They are created by way of the ***set()*** method. 
 
