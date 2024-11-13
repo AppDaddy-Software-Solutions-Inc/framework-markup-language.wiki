@@ -20,7 +20,7 @@ where
 
 - **offset** (<i>Optional</i>) is used only when the **attribute** being bound is a ***list***. In these instances, **offset** represents the position in the list. If not supplied it defaults to 0, the first element. 
 
-###### Example #1 : a simple binding using just the <b>id</id> to a single variable's value {v1}
+###### Example #1 : a simple binding using just <b>id</id>
 ```xml
 <VAR id="v1" value="hello world"/>
 <TEXT value="The value of v1 is {v1}, same as using {v1.value}"/>
