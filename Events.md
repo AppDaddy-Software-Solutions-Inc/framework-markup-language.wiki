@@ -160,7 +160,9 @@ The <b><i>provider</b></i> must match exactly that setup in <a href="https://fir
 
 Default oauth provider scopes are <b><i>['email', 'profile']</b></i>.
 
-On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests include the returned <a href="https://jwt.io">json web token</a> in the <b><i>Authorization</b></i> header. In some instances, the remote server may wish to validate this <a href="https://jwt.io">jwt</a> with the specific provider and return a local <a href="https://jwt.io">jwt</a> in the response Authorization header as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>
+On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests will include the providers <a href="https://jwt.io">json web token</a> in the request authorization header. 
+
+It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the response authorization header as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
 </td>
 </tr>
 
