@@ -36,19 +36,11 @@ Pops an alert dialog with the specified <b><i>title</b></i> and <b><i>message</b
 <td>
 back
 (
-$${\color{blue}dynamic}$$ page = 1
+$${\color{blue}dynamic}$$ until = 1
 ) 
 </td>
 <td>
-Back pops pages off the navigation stack. 
-
-If <b><i>page</i></b> is an <i>integer</i> value, <b><i>back</i></b> will pop the specified number of pages or until the root page is encountered. 
-
-For example:
-<li>back()  - Pops the current page</li>
-<li>back(5) - Pops 5 pages off the navigation stack</li>
-
-If <b><i>page</i></b> is non-numeric <i>string</i> value, <b><i>page</i></b> is assumed to be the page name. If a page by that name is on the navigation stack, pages ahead of the page are removed from the navigation stack. 
+This is a convenience method for <b><i>close()</b></i> an is intended for the sole purpose of readability. Refer to the <b><i>close()</b></i> method below.
 </td>
 </tr>
 
@@ -86,13 +78,24 @@ Application <b><i>branding</b></i> is a build in feature in FML mobile for setti
 
 <tr>
 <td>
-close,
+close
 (
+$${\color{blue}dynamic}$$ until = 1
 ) 
 </td>
 <td>
+Close pops pages off the navigation stack.  
+
+If <b><i>until </i></b> is an <i>integer</i> value, <b><i>back</i></b> will pop the specified number of pages or until the root page is encountered. 
+
+For example:
+<li>back()  - Pops the current page</li>
+<li>back(5) - Pops 5 pages off the navigation stack</li>
+
+If <b><i>until </i></b> is non-numeric <i>string</i> value, <b><i>until</i></b> is assumed to be the page name. If a page by that name is on the navigation stack, pages ahead of the page are removed from the navigation stack. 
 </td>
 </tr>
+
 
 <tr>
 <td>
