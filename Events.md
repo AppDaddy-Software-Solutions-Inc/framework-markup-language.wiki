@@ -155,7 +155,9 @@ $${\color{blue}bool}$$ refreshPage = true
 Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a> where 
 <b><i>provider</b></i> is <b><i>microsoft</b></i>, <b><i>facebook</b></i>, <b><i>google</b></i>, etc.
 <br><br>
-Before use, Firebase must be configured as per these <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a>instructions. Additionally, the rpovided <b><i>FIREBASE_API_KEY</b></i> and <b><i>FIREBASE_AUTH_DOMAIN</b></i> entries must be added to the <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Config">config.xml</a> file.
+Before use, Firebase must be configured as per these <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a> instructions. 
+<br><br>
+Additionally, the provided <b><i>FIREBASE_API_KEY</b></i> and <b><i>FIREBASE_AUTH_DOMAIN</b></i> entries must be added to the <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Config">config.xml</a> file.
 <br><br>
 Default oauth provider scopes are <b><i>['email', 'profile']</b></i>.
 <br><br>
