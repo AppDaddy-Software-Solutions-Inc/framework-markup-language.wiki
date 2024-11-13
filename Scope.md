@@ -34,7 +34,13 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 
 ### USER
 
-USER level scope values are a mix of static values and dynamic values defined during login using the public claims section of the [json web token (jwt)](https://jwt.io/) returned after successful authentication.
+USER level scope values are a mix of static values and dynamic values defined during login using the public claims section of the [json web token (jwt)](https://jwt.io/) returned after successful [authentication](./Authentication).
+
+| Name            | Type   | Description |
+|-----------------|--------|-------------|
+| connected       | bool   | Indicates is the user has successfully [authenticated](./Authentication) |
+| rights          | int    | Indicates the current rights level. This value is only set after the user has successfully [authenticated](./Authentication) and is based on the ***rights** value in the [jwt](https://jwt.io/)'s public claims segment. |
+
 
 
 ### STASH
