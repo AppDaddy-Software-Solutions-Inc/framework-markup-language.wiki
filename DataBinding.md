@@ -4,7 +4,7 @@ Bound data is always defined inside of curley braces **{}** along with the <b>id
 
 ## Binding Syntax
 
-<font size="+1">→ <b>{</b><i>@scope</id>.<b>id</b>.<i>attribute</i>.<i>node1.node2 ... </i>:<i>offset</i><b>}</b></font>
+<font size="+6">→ <b>{</b><i>@scope</id>.<b>id</b>.<i>attribute</i>.<i>node1.node2 ... </i>:<i>offset</i><b>}</b></font>
 
 where
 
