@@ -10,7 +10,7 @@ The ***scope heirarchy*** is made up of both system and user defined scope as sh
 
 ### SYSTEM
 
-System level scope values are referenced using **{SYSTEM**.*attribute*} binding syntax. Values are assigned at the moment they are refererenced.
+SYSTEM level scope values are addressable using **{SYSTEM**.*attribute*} [binding](./DataBinding) syntax. Values are assigned at the moment they are refererenced.
 
 | Name            | Type   | Description |
 |-----------------|--------|-------------|
@@ -34,7 +34,7 @@ System level scope values are referenced using **{SYSTEM**.*attribute*} binding 
 
 ### USER
 
-USER level scope values are a mix of both ***static*** and ***dynamic*** values set during [authentication](./Authentication). 
+USER level scope values are addressable using **{USER**.*attribute*} [binding](./DataBinding) syntax. They are made up of a mix of both ***static*** and ***dynamic*** values set during [authentication](./Authentication). 
 
 ***Static*** [bindables](./DataBinding) are shown in the table below. 
 
@@ -51,3 +51,9 @@ Dynamic USER bindables are **readonly**.
 
 
 ### STASH
+
+STASH level scope values are addressable using **{STASH**.*attribute*} [binding](./DataBinding) syntax. 
+
+STASH [bindings](./DataBinding) are dynamic and operate much like [cookies]() do on the web. They are created by way of the ***set()*** method. 
+
+STASH values are written to disk and exist indefinitely or until cleared using the ***clear()*** method.
