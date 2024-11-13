@@ -152,7 +152,7 @@ $${\color{blue}bool}$$ refreshPage = true
 ) 
 </td>
 <td>
-Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a>. This requires firebase <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a> and modfication to the <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Config">config.xml</a> file.
+Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a>. This requires firebase <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a> and <b><i>FIREBASE_API_KEY</b></i> and <b><i>FIREBASE_AUTH_DOMAIN</b></i> corresponding entries setup in the <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Config">config.xml</a> file.
 </td>
 </tr>
 
