@@ -338,16 +338,6 @@ Displays the specified <b><i>message</b></i> as a system toast for <b><i>duratio
 
 <tr>
 <td>
-trigger
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
 wait
 (
 $${\color{blue}int}$$ seconds
