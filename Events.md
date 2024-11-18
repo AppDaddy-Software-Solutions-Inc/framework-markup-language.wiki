@@ -349,19 +349,6 @@ Sleeps for the specified number of seconds before executing the next event in th
 </tr>
 
 </table>
-
-## Examples
-
-[See All Event Examples Here](https://fml.dev/#/assets/templates/examples/examples.xml)
-
-###### (*fig. a*)
-A sequence of [`EVENTS`] that set a [`VAR`] and close the page when confirmed.  
-```xml
-<FML id="temp1">
-	<VAR id="test" value="3">
-	<BUTTON onclick="test.set(4);continue('error', 'Continue?', 'Did you want to test?');temp1.close('');'">
-</FML>
-```
  
 ## Other Widgets You May Find Useful:
 - [Scope](./Scope)
