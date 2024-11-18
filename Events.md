@@ -152,7 +152,7 @@ $${\color{blue}bool}$$ refreshPage = true
 ) 
 </td>
 <td>
-Negotiates a third party login using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a> where 
+Negotiates a third party signin using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a> where 
 <b><i>provider</b></i> is <b><i>microsoft</b></i>, <b><i>facebook</b></i>, <b><i>google</b></i>, etc.
 <br><br>
 Before use, Firebase must be configured as per these <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a> instructions. 
@@ -162,6 +162,8 @@ Additionally, the provided <b><i>FIREBASE_API_KEY</b></i> and <b><i>FIREBASE_AUT
 Default oauth provider scopes are <b><i>['email', 'profile']</b></i>.
 <br><br>
 On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Http">HTTP</a> requests will include the providers <a href="https://jwt.io">json web token</a> in the <b><i>request authorization header</b></i>. 
+<br><br>
+Sets <b><i>{USER.connected}</b></i> to <b><i>true</b></i> and sets a <b><i>{USER.<claim>}</b></i> bindable for each public claim in the <a href="https://jwt.io">jwt</a>.
 <br><br>
 It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the <b><i>response authorization header</b></i> as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
 <br><br>
@@ -173,21 +175,17 @@ This is somewhat tricky to setup for mobile on Android as it requires a custom c
 
 <tr>
 <td>
-fblogon,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
 logoff,
 (
+[
+$${\color{blue}bool}$$ refreshPage = true
+]
 ) 
 </td>
 <td>
+Logs the current user out and signs out of third party signin. Sets <b><i>{USER.connected}</b></i> to <b><i>false</b></i> and clears all <b><i>{USER.<claim>}</b></i> bindables.
+<br><br>
+If <b><i>refreshPage</b></i> is set, the current page is refreshed after successful logon.
 </td>
 </tr>
 
