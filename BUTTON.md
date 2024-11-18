@@ -8,7 +8,7 @@ A &lt;BUTTON> has a cooldown of 0.3 seconds to prevent multiple clicks within th
 | Name    | Type   | Default | Description | Req |
 |---------|--------|---------|-------------|-----|
 | type    | string |  text       | Valid types are <b>text</b>, <b>outlined</b>, or <b>elevated</b> |   |
-| label   | string |  | This is a shortcut to supplying a simple &lt;TEXT/>(./Text) widget as the body. A &lt;BUTTON\> widget can specify a **label** or can contain other child widgets |  
+| label   | string |  | This is a shortcut to supplying a simple <a href="./Text">&lt;TEXT/></a> widget as the body. A &lt;BUTTON\> widget can specify a **label** or can contain other child widgets |  
 | enabled | bool   | true | Set the button state. If **false**, the  button's **onclick** event id disabled |    |
 | debounce | int | 300 | Subsequent button clicks within the specified period are ignored. Time is in milliseconds. Set debounce=0 to disable.   |    |
 
