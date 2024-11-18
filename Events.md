@@ -250,11 +250,12 @@ Encodes <b><i>content</b></i> as UTF8 and launches the platform's file save dial
 
 <tr>
 <td>
-showtemplate,
+showtemplate
 (
 ) 
 </td>
 <td>
+Downloads the current <b><i>template</b></i> to file.
 </td>
 </tr>
 
