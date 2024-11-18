@@ -180,12 +180,14 @@ It is a good practice for the remote server to validate this <a href="https://jw
 If <b><i>refreshPage</b></i> is set, the current page is refreshed after successful logon.
 <br><br>
 This is somewhat tricky to setup for mobile on Android as it requires a custom compile. We can help. Book a meeting with us and lets discuss it.
+<br><br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/logon-example1.xml">See it in Action</a>
 </td>
 </tr>
 
 <tr>
 <td>
-logoff,
+logoff
 (
 [
 $${\color{blue}bool}$$ refreshPage = true
@@ -196,6 +198,8 @@ $${\color{blue}bool}$$ refreshPage = true
 Logs the current user out and signs out of third party signin. Sets <b><i>{USER.connected}</b></i> to <b><i>false</b></i> and clears all <b><i>{USER.&lt;claim>}</b></i> bindables.
 <br><br>
 If <b><i>refreshPage</b></i> is set, the current page is refreshed after successful logon.
+<br><br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/logon-example1.xml">See it in Action</a>
 </td>
 </tr>
 
