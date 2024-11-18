@@ -156,7 +156,7 @@ $${\color{blue}bool}$$ refreshPage = true
 ) 
 </td>
 <td>
-Negotiates a third party signin using <a href="https://firebase.google.com/docs/auth">Firebase Authentication</a> where 
+Negotiates a third party signin using <a href="https://firebase.google.com/docs/auth">Firebase</a> authentication where 
 <b><i>provider</b></i> is <b><i>microsoft</b></i>, <b><i>facebook</b></i>, <b><i>google</b></i>, etc.
 <br><br>
 Before use, Firebase must be configured as per these <a href="https://firebase.google.com/docs/auth/where-to-start">setup</a> instructions. 
