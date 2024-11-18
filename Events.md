@@ -289,9 +289,16 @@ If <b><i>duration</b></i> &lt;=0, the sounds plays once to completion.
 <td>
 stash
 (
+$${\color{blue} string}$$ key,
+$${\color{blue} int}$$ value
 ) 
 </td>
 <td>
+Alternate method for setting a <a href="./Stash">STASH</a> value.
+<br><br>
+Sets the stash <b><i>key</b></i> to the specified <b><i>value</b></i>.
+<br><br>
+Example: <i>stash('first_name','joe')</i> 
 </td>
 </tr>
 
