@@ -30,7 +30,7 @@ Pops an alert dialog with the specified <b><i>title</b></i> and <b><i>message</b
 <li>warning</li>
 <li>none</li>
 
-<img src="https://pad.fml.dev/images/wiki-show-example.png" height="16"><a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/alert-example1.xml">See it in Action</a>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12"><a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/alert-example1.xml">&nbsp;&nbsp;See it in Action</a>
 
 </td>
 </tr>
