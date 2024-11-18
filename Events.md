@@ -43,6 +43,8 @@ $${\color{blue}dynamic}$$ until = 1
 </td>
 <td>
 This is a convenience method for <b><i>close()</b></i> an is intended for the sole purpose of readability. Refer to the <b><i>close()</b></i> method below.
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/back-example1.xml">See it in Action</a>
 </td>
 </tr>
 
@@ -101,7 +103,8 @@ For example:
 <li>close()  - Pops the current page</li>
 <li>close(5) - Pops 5 pages off the navigation stack</li>
 <li>close('main.xml') - Pops pages until page <b><i>main.xml</b></i> </li>
-</td>
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/close-example1.xml">See it in Action</a></td>
 </tr>
 
 
@@ -128,7 +131,8 @@ Pops a dialog box with the specified <b><i>title</b></i> and <b><i>message</b></
 <li>none</li>
 
 In addition, the dialog includes 2 buttons, <b><i>left</b></i> and <b><i>right</b></i>. The <b><i>left</b></i> button when clicked returns <b><i>true</b></i>, the <b><i>right</b></i> button returns <b><i>false</b></i>. If <b><i>false</b></i>, the method returns <b><i>false</b></i> and execution of subsequent methods terminates immediately. This is used quite often when confirming before submission of forms or when exiting a page. 
-</td>
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/continue-example1.xml">See it in Action</a></td>
 </tr>
 
 <tr>
