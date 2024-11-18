@@ -203,7 +203,7 @@ $${\color{blue}bool}$$ replaceAll = false
 ) 
 </td>
 <td>
-Opens the a window and loads the specified <b><i>url</b></i> where <b><i>url</b></i> is a valid web address <i>(ie. http://google.com)</i> or a full or partial path to an fml <b><i>template</b></i>. 
+Opens the a window and loads the specified <b><i>url</b></i> where <b><i>url</b></i> is a valid web address <i>(ie. http://google.com)</i>, a full or partial path to an fml <b><i>template</b></i> or the <b><i>id</b></i> of a <b><i>drawer</b></i>
 <br><br>
 If <b><i>modal</b></i> is set, the page is displayed in a popup window.
 <br><br>
