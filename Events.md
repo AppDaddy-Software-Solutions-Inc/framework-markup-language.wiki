@@ -318,7 +318,7 @@ $${\color{blue}string}$$ font = "Roboto"
 ) 
 </td>
 <td>
-Set the current <b><i>theme</b></i> to the specified <b><i>brightness (light, dark)</b></i> and <a href="./Color">color<a> scheme using the specified google <a href="./Color">font<a>.
+Set the current <b><i>theme</b></i> to the specified <b><i>brightness (light, dark)</b></i> and <a href="./Color">color<a> scheme using the specified google <a href="https://fonts.google.com">font<a>.
 </td>
 </tr>
 
