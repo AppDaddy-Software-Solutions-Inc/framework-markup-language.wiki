@@ -191,26 +191,6 @@ If <b><i>refreshPage</b></i> is set, the current page is refreshed after success
 
 <tr>
 <td>
-maximize,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-minimize,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
 open,
 (
 ) 
