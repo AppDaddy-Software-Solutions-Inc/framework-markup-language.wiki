@@ -207,7 +207,18 @@ Opens the a window and loads the specified <b><i>url</b></i> where <b><i>url</b>
 <br><br>
 If <b><i>modal</b></i> is set, the page is displayed in a popup window.
 <br><br>
-The <b><i>transition</b></i> is set, the page is displayed in a popup window.
+The <b><i>transition</b></i> defines how the page animates into view.
+<li>none</li> 
+<li>platform</li>
+<li>fade</li>
+<li>slideleft</li>
+<li>slideright</li>
+<li>zoom</li>
+<li>rotate</li>
+<br><br>
+If <b><i>replace</b></i> is set, the current page is removed and the new page is displayed in its place.
+<br><br>
+If <b><i>replaceAll</b></i> is set, all pgaes are removed and the specified page is displayed.
 
 </td>
 </tr>
