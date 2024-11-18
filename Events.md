@@ -250,14 +250,21 @@ Encodes <b><i>content</b></i> as UTF8 and launches the platform's file save dial
 
 <tr>
 <td>
-showtemplate
+set
 (
+$${\color{blue} string}$$ key,
+$${\color{blue} int}$$ value
 ) 
 </td>
 <td>
-Downloads the current <b><i>template</b></i> to file.
+Alternate method for setting a [bindable](./DataBinding). 
+<br><br>
+Sets the widget property identified by <b><i>id</b></i> to the specified <b><i>value</b></i>.
+<br><br>
+Example: <i>set('myicon.color','red')</i> 
 </td>
 </tr>
+
 
 <tr>
 <td>
@@ -280,7 +287,7 @@ If <b><i>duration</b></i> &lt;=0, the sounds plays once to completion.
 
 <tr>
 <td>
-start,
+stash
 (
 ) 
 </td>
@@ -290,7 +297,7 @@ start,
 
 <tr>
 <td>
-stash,
+theme
 (
 ) 
 </td>
@@ -300,7 +307,7 @@ stash,
 
 <tr>
 <td>
-stop,
+toast
 (
 ) 
 </td>
@@ -310,37 +317,7 @@ stop,
 
 <tr>
 <td>
-theme,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-toast,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-trigger,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-validate,
+trigger
 (
 ) 
 </td>
