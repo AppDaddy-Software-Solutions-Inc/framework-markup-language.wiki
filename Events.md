@@ -296,6 +296,8 @@ Plays the specified .wav or .mps sound file located at <b><i>url</b></i> for <b>
 If <b><i>url</b></i> is not specified, a default <b><i>beep</b></i> sound is played. 
 <br><br>
 If <b><i>duration</b></i> &lt;=0, the sounds plays once to completion. 
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/sound-example1.xml">See it in Action</a></td>
 </td>
 </tr>
 
