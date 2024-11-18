@@ -166,6 +166,8 @@ On valid login, subsequent <a href="https://github.com/AppDaddy-Software-Solutio
 It is a good practice for the remote server to validate this <a href="https://jwt.io">jwt</a> with the provider and return a local <a href="https://jwt.io">jwt</a> in the <b><i>response authorization header</b></i> as described <a href="https://github.com/AppDaddy-Software-Solutions-Inc/framework-markup-language/wiki/Authentication">here</a>.
 <br><br>
 If <b><i>refreshPage</b></i> is set, the current page is refreshed after successful logon.
+<br><br>
+This is somewhat tricky to setup for mobile on Android as it requires a custom compile. We can help. Book a meeting with us and lets discuss it.
 </td>
 </tr>
 
