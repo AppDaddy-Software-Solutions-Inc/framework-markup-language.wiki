@@ -215,11 +215,10 @@ The <b><i>transition</b></i> defines how the page animates into view.
 <li>slideright</li>
 <li>zoom</li>
 <li>rotate</li>
+<br>
+If <b><i>replace</b></i> is set, the current page is replaced by the new page.
 <br><br>
-If <b><i>replace</b></i> is set, the current page is removed and the new page is displayed in its place.
-<br><br>
-If <b><i>replaceAll</b></i> is set, all pgaes are removed and the specified page is displayed.
-
+If <b><i>replaceAll</b></i> is set, all pages are removed and the new page is displayed.
 </td>
 </tr>
 
