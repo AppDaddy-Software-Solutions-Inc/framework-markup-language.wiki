@@ -257,7 +257,7 @@ $${\color{blue} int}$$ value
 ) 
 </td>
 <td>
-Alternate method for setting a [bindable](./DataBinding). 
+Alternate method for setting a <a href="./DataBinding">bindable</a>
 <br><br>
 Sets the widget property identified by <b><i>id</b></i> to the specified <b><i>value</b></i>.
 <br><br>
