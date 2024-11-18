@@ -73,7 +73,11 @@ clearbranding
 ) 
 </td>
 <td>
-Application <b><i>branding</b></i> is a build in feature in FML mobile for setting a custom icon and title for an application. When the application is first launched. Once the application has been "branded", the only means avaible to clear this is vai the <b><i>clearbranding()</b></i> call. This method is rarely used an is more for development purposes. 
+Application <b><i>branding</b></i> is a build in feature in FML mobile for setting a custom icon and title for an application whene the application is launched for the first time. 
+<br><br>
+Once the application has been <b><i>branded</b></i>, the only way to clear the brading is via this method. 
+<br><br>
+This method is rarely used an is more for development purposes. 
 </td>
 </tr>
 
