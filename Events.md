@@ -318,17 +318,21 @@ $${\color{blue}string}$$ font = "Roboto"
 ) 
 </td>
 <td>
-Set the current <b><i>theme</b></i> to the specified <b><i>brightness (light, dark)</b></i> and <a href="./Color">color<a> scheme using the specified google <a href="https://fonts.google.com">font<a>.
+Set the current <b><i>theme</b></i> to the specified <b><i>brightness (light, dark)</b></i> and <a href="./Colors">color<a> scheme using the specified google <a href="https://fonts.google.com">font<a>.
 </td>
 </tr>
 
 <tr>
 <td>
-toast
+toast 
 (
-) 
+$${\color{blue} string}$$ message,
+[
+$${\color{blue} int}$$ duration = 2
+]
 </td>
 <td>
+Displays the specified <b><i>message</b></i> as a system toast for <b><i>duration</b></i> seconds.
 </td>
 </tr>
 
