@@ -244,67 +244,7 @@ $${\color{blue} string}$$ fileName = "file.txt"
 ) 
 </td>
 <td>
-Encodes <b><i>content</b></i> as UTF8 and lauches the platform's file save dialog.
-</td>
-</tr>
-
-<tr>
-<td>
-saveas,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-save,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-set,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-setbranding,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-showdebug,
-(
-) 
-</td>
-<td>
-</td>
-</tr>
-
-<tr>
-<td>
-showlog,
-(
-) 
-</td>
-<td>
+Encodes <b><i>content</b></i> as UTF8 and launches the platform's file save dialog.
 </td>
 </tr>
 
@@ -320,11 +260,20 @@ showtemplate,
 
 <tr>
 <td>
-sound,
+sound
 (
+[
+$${\color{blue} string}$$ url = "beep",
+$${\color{blue} int}$$ duration = 0
+]
 ) 
 </td>
 <td>
+Plays the specified .wav or .mps sound file located at <b><i>url</b></i> for <b><i>duration</b></i> seconds or until finished, whichever is less. 
+<br><br>
+If <b><i>url</b></i> is not specified, a default <b><i>beep</b></i> sound is played. 
+<br><br>
+If <b><i>duration</b></i> &lt;=0, the sounds plays once to completion. 
 </td>
 </tr>
 
