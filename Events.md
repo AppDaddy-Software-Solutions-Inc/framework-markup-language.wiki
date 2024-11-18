@@ -191,11 +191,24 @@ If <b><i>refreshPage</b></i> is set, the current page is refreshed after success
 
 <tr>
 <td>
-open,
+open
 (
+$${\color{blue}string}$$ url,
+[
+$${\color{blue}bool}$$ modal = false,
+$${\color{blue}string}$$ transition = "platform",
+$${\color{blue}bool}$$ replace = false,
+$${\color{blue}bool}$$ replaceAll = false
+]
 ) 
 </td>
 <td>
+Opens the a window and loads the specified <b><i>url</b></i> where <b><i>url</b></i> is a valid web address <i>(ie. http://google.com)</i> or a full or partial path to an fml <b><i>template</b></i>. 
+<br><br>
+If <b><i>modal</b></i> is set, the page is displayed in a popup window.
+<br><br>
+The <b><i>transition</b></i> is set, the page is displayed in a popup window.
+
 </td>
 </tr>
 
@@ -437,7 +450,7 @@ $${\color{blue}int}$$ seconds
 )
 </td>
 <td>
-Sleeps for the specified nu,ber of seconds before executing the next event in the chain.
+Sleeps for the specified number of seconds before executing the next event in the chain.
 </td>
 </tr>
 
