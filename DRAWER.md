@@ -17,8 +17,8 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 ## Methods
 | Name            | Description |
 |-----------------|-------------|
-| open(id)   | Opens the drawer by **id** if not already open |
-| close(id)  | Closes the drawer by **id** if not already closed |
+| open()          | Opens the drawer |
+| close()         | Closes the drawer  |
 
 ## Examples
 
