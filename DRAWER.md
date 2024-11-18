@@ -28,42 +28,43 @@ The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do 
 
 ```xml
 <FML>
-    <DRAWER id="topd" side="top">
-        <BOX color="#f1E393A0,#DFE8F5" start="bottom" end="top" center="true">
-            <BUTTON onclick="close('topd');"><TEXT value="TOP DRAWER" /><ICON icon="close" size="20" /></BUTTON>
-        </BOX>
+    <DRAWER id="topd" side="top" size="200" handle="true" color="#f1E393A0,#DFE8F5" start="bottom" end="top" center="true">
+		<BUTTON onclick="topd.close();"><TEXT value="TOP DRAWER" /><ICON icon="close" size="20" /></BUTTON>
     </DRAWER>
     
-    <DRAWER id="bottomd" side="bottom" size="600" handle="true">
-        <BOX color="#f1E393A0,#DFE8F5" start="top" end="bottom" center="true">
-            <BUTTON onclick="close('bottomd');"><TEXT value="BOTTOM DRAWER" /><ICON icon="close" size="20" /></BUTTON>
-        </BOX>
+    <DRAWER id="bottomd" side="bottom" size="300" handle="true" color="#f1E393A0,#DFE8F5" start="top" end="bottom" center="true">
+        <BUTTON onclick="bottomd.close();"><TEXT value="BOTTOM DRAWER" /><ICON icon="close" size="20" /></BUTTON>
     </DRAWER>
     
-    <DRAWER id="leftd" side="left" size="200">
-        <BOX color="#f111998e,#38ef7d" start="right" end="left" center="true">
-            <BUTTON onclick="close('leftd');"><TEXT value="LEFT DRAWER" /><ICON icon="close" size="20" /></BUTTON>
-        </BOX>
+    <DRAWER id="leftd" side="left" size="200" handle="true" color="#f111998e,#38ef7d" start="right" end="left" center="true">
+        <BUTTON onclick="leftd.close();"><TEXT value="LEFT DRAWER" /><ICON icon="close" size="20" /></BUTTON>
     </DRAWER>
     
-    <DRAWER id="rightd" side="right" size="300" handle="true">
-        <BOX color="#f111998e,#38ef7d" start="left" end="right" center="true">
-            <BUTTON onclick="close('rightd');"><TEXT value="RIGHT DRAWER" /><ICON icon="close" size="20" /></BUTTON>
-        </BOX>
+    <DRAWER id="rightd" side="right" size="300" handle="true" color="#f111998e,#38ef7d" start="left" end="right" center="true">
+        <BUTTON onclick="rightd.close();"><TEXT value="RIGHT DRAWER" /><ICON icon="close" size="20" /></BUTTON>
     </DRAWER>
 
-    <POS top="={SYSTEM.screenheight}/2 - 90" left="={SYSTEM.screenwidth}/2 - 30">
-        <BUTTON onclick="open('topd')"><ICON icon="keyboard_double_arrow_down" /></BUTTON>
-    </POS>
-    <POS top="={SYSTEM.screenheight}/2 + 30" left="={SYSTEM.screenwidth}/2 - 30">
-        <BUTTON onclick="open('bottomd')"><ICON icon="keyboard_double_arrow_up" /></BUTTON>
-    </POS>
-    <POS left="={SYSTEM.screenwidth}/2 - 90" top="={SYSTEM.screenheight}/2 - 30">
-        <BUTTON onclick="open('leftd')"><ICON icon="keyboard_double_arrow_right" /></BUTTON>
-    </POS>
-    <POS left="={SYSTEM.screenwidth}/2 + 30" top="={SYSTEM.screenheight}/2 - 30">
-        <BUTTON onclick="open('rightd')"><ICON icon="keyboard_double_arrow_left" /></BUTTON>
-    </POS> 
+    <BOX center="true" layout="column">		
+			
+		<BUTTON onclick="topd.open()">
+			<ICON icon="keyboard_double_arrow_down"/>
+		</BUTTON>
+
+		<ROW expand="false">
+			<BUTTON onclick="leftd.open()">
+				<ICON icon="keyboard_double_arrow_right" />
+			</BUTTON>
+
+			<BUTTON onclick="rightd.open()">
+				<ICON icon="keyboard_double_arrow_left" />
+			</BUTTON>
+		</ROW>
+
+		<BUTTON onclick="bottomd.open()">
+			<ICON icon="keyboard_double_arrow_up" />
+		</BUTTON>
+			
+    </BOX>
 </FML>
 ```
 
