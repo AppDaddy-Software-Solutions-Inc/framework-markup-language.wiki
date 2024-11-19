@@ -331,6 +331,8 @@ $${\color{blue}string}$$ font = "Roboto"
 </td>
 <td>
 Set the current <b><i>theme</b></i> to the specified <b><i>brightness (light, dark)</b></i> and <a href="./Colors">color<a> scheme using the specified google <a href="https://fonts.google.com">font<a>.
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/theme-example1.xml">See it in Action</a></td>
 </td>
 </tr>
 
