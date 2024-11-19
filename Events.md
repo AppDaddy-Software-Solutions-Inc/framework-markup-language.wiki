@@ -296,7 +296,7 @@ Plays the specified .wav or .mps sound file located at <b><i>url</b></i> for <b>
 If <b><i>url</b></i> is not specified, a default <b><i>beep</b></i> sound is played. 
 <br><br>
 If <b><i>duration</b></i> &lt;=0, the sounds plays once to completion. 
-<br>
+<br><br>
 <img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/sound-example1.xml">See it in Action</a></td>
 </td>
 </tr>
@@ -331,7 +331,7 @@ $${\color{blue}string}$$ font = "Roboto"
 </td>
 <td>
 Set the current <b><i>theme</b></i> to the specified <b><i>brightness (light, dark)</b></i> and <a href="./Colors">color<a> scheme using the specified google <a href="https://fonts.google.com">font<a>.
-<br>
+<br><br>
 <img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/theme-example1.xml">See it in Action</a></td>
 </td>
 </tr>
