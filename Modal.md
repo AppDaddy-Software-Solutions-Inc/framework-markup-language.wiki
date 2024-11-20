@@ -27,7 +27,6 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 <td>
 open
 (
-]
 ) 
 </td>
 <td>
@@ -41,7 +40,6 @@ Opens the modal window.
 <td>
 close
 (
-]
 ) 
 </td>
 <td>
