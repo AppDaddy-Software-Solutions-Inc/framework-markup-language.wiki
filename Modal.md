@@ -17,9 +17,41 @@ The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and
 | closable    | bool |  true  |     |
 | dismissible | bool |  true  |     |
 
-<!-- | x      | int     | n/a     |     |
-| y      | int     | n/a     |     |
-| color  | color   | transparent |     | -->
+## Methods
+<table>
+
+<th>Name</th>
+<th>Description</th>
+
+<tr>
+<td>
+open
+(
+]
+) 
+</td>
+<td>
+Opens the modal window.
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/modal-example1.xml">See it in Action</a>
+</td>
+</tr>
+
+<tr>
+<td>
+close
+(
+]
+) 
+</td>
+<td>
+Closes the modal window.
+<br>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/modal-example1.xml">See it in Action</a>
+</td>
+</tr>
+
+</table>
 
 
 ### Examples
