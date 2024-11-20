@@ -56,7 +56,9 @@ Outlined buttons are transparent in the center letting the background through wi
 ![elevated](https://fml.dev/images/docs/buttonelevated.png)
 
 ```xml
-<BUTTON id="elevatedbtn" type="elevated" label="*Elevated Button*" onclick="elevatedbtn.color.set('random'); txt.color.set('random');" radius="36" color="grey" />
+<BUTTON id="elevatedbtn" color="red"  type="elevated"  enabled="true" onclick="elevatedbtn.color.set('random');" radius="36">
+   <TXT value="Elevated"/>  
+</BUTTON> 
 ```
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/button-example2.xml)
