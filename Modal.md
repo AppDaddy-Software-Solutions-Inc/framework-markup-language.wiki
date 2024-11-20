@@ -33,7 +33,7 @@ open
 <td>
 Opens the modal window.
 <br>
-<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/modal-example1.xml">See it in Action</a>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/modal-example1.xml">See it in Action</a>
 </td>
 </tr>
 
@@ -47,7 +47,7 @@ close
 <td>
 Closes the modal window.
 <br>
-<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/event/modal-example1.xml">See it in Action</a>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/modal-example1.xml">See it in Action</a>
 </td>
 </tr>
 
