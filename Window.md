@@ -5,13 +5,13 @@ The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, an
 ## Attributes
 | Name            | Type    | Default | Description | Req      |
 |-----------------|---------|---------|-------------|----------|
-| titlebar        | boolean |  true   |  If <b></i>false</b></i>, the default window style header is omitted |
-| title           | string  |         |  The title to display in the window's header bar.           |
-| resizable       | bool    |  true   |  If the window can be manually re-sized using the mouse or minimized or maximized by clicking on the minimize/maximize button in the header toolbar.|
+| titlebar        | boolean |  true   |  If <b></i>false</b></i>, the default header is hidden |
+| title           | string  |         |  The title to display in the header           |
+| resizable       | bool    |  true   |  If the window can be manually re-sized using the mouse or minimized/maximized using the minimize/maximize button in the header toolbar.|
 | draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
-| closable        | bool    |  true   |  If the window can be manually manually closed by clicking on the close button in the header toolbar. |
-| modal           | bool    |  false  |  If the window is opened as <b></i>modal</b></i>           |
-| dismissible     | bool    |  true   |  If <b></i>false</b></i> and <b></i>modal</b></i> is <b></i>true</b></i>, the window is not automatically dismissed when clicking outside of the window display. |
+| closable        | bool    |  true   |  If the window can be manually closed by clicking on the close button in the header toolbar. |
+| modal           | bool    |  false  |  If the window is opened as <b></i>modal</b></i>. This defeats all interaction outside the window until closed.            |
+| dismissible     | bool    |  true   |  If <b></i>false</b></i> and <b></i>modal</b></i>, the window is not automatically dismissed by clicking outside of the window display. |
 
 ## Methods
 <table>
