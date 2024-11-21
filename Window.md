@@ -7,10 +7,10 @@ The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, an
 |-----------------|---------|---------|-------------|----------|
 | titlebar        | boolean |  true   |  If <b></i>false</b></i>, the defualt window style header is omitted |
 | title           | string  |         |  The title to display in the window's header bar.           |
-| resizable       | bool    |  true   |  If the window can be manually resized using the mouse           |
-| draggable       | bool    |  true   |  If the window can be manually moved by dragging           |
-| closable        | bool    |  true   |             |
-| modal           | bool    |  false  |  If the window is opened in a modal format           |
+| resizable       | bool    |  true   |  If the window can be manually re-sized using the mouse or minimized or maximized by clicking on the minimize/maximize button in the header toolbar.|
+| draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
+| closable        | bool    |  true   |  If the window can be manually manually closed by clicking on the close button in the header toolbar. |
+| modal           | bool    |  false  |  If the window is opened as <b></i>modal</b></i>           |
 | dismissible     | bool    |  true   |  If <b></i>false</b></i> and <b></i>modal</b></i> is <b></i>true</b></i>, the window is not automatically dismissed when clicking outside of the window display. |
 
 ## Methods
