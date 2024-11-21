@@ -15,6 +15,7 @@ The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that c
 |  |
 | draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
 | closable        | bool    |  true   |  If the window can be manually closed by clicking on the close button in the header toolbar. |
+| <h3>Modality</h3>
 | modal           | bool    |  false  |  If the window is opened as <b></i>modal</b></i>. This defeats all interaction outside the window until closed.            |
 | dismissible     | bool    |  true   |  If <b></i>false</b></i> and <b></i>modal</b></i>, the window is not automatically dismissed by clicking outside of the window display. |
 
