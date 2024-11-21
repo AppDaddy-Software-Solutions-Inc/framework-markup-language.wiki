@@ -30,7 +30,7 @@
 - [&lt;HEADER/&gt;](./Header)
 - [&lt;LIST/&gt;](./List)
 - [&lt;MAP/&gt;](./Map)
-- [&lt;MODAL/&gt;](./Modal)
+- [&lt;WINDOW/&gt;](./Window)
 - [&lt;PAGER/&gt;](./Pager)
 - [&lt;ROW/&gt;](./Row)
 - [&lt;SCROLLER/&gt;](./Scroller)
