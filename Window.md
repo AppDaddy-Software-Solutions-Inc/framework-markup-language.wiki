@@ -56,26 +56,40 @@ Closes the window.
 ### Examples
 ###### Template
 ```xml
-<FML>
-    <CENTER>
-        <BOX color="#F0F0F0" width="370" height="120" center="true" radius="8">
-            <PADDING all="10" halign="end" valign="center" >
-                <BUTTON id="policybtn" visible="true" label="Please view and accept our policy to submit" onclick="m1.open()"/>
-                <BUTTON id="submitbtn" enabled="false" label="Submit" onclick="toast('submitted');policybtn.visible.set(true);submitbtn.enabled.set(false);"/>
-            </PADDING>
-        </BOX>
-    </CENTER>
-    
-    <MODAL id="m1" title="Policy" width="300" height="200" color="orange">
-        <BOX valign="around" halign="center">
-            <TEXT id="policy">Some Policy</TEXT>
-            <ROW halign="around">
-                <BUTTON label="Cancel" onclick="m1.close()"/>
-                <BUTTON label="Agree" onclick="m1.close();policybtn.visible.set(false);submitbtn.enabled.set(true);"/>
-            </ROW>
-        </BOX>
-    </MODAL>
-</FML>
+<COL center="true" radius="8" bordercolor="lightblue" borderwidth="2"  pad="10" expand="false" height="200">
+
+	<ROW expand="false" margin="10"> 
+		<BUTTON id="policybtn" visible="true"  onclick="m1.open()">
+			<TEXT label="Click to view and accept our policy" color="lightblue"/>
+		</BUTTON>
+
+		<BUTTON id="licensebtn" visible="true"  onclick="m2.open()">
+			<TEXT label="Click to view our license" color="lightblue"/>
+		</BUTTON>
+	</ROW>
+
+	<BUTTON id="submitbtn" type="outlined" enabled="false" label="Submit" onclick="toast('submitted');policybtn.visible.set(true);submitbtn.enabled.set(false);"/>
+	
+</COL>
+
+<!-- Policy  Window -->
+<!-- Both window can be opened at the same time! -->
+<WINDOW id="m1" title="Policy" radius="25" width="300" height="200" color="transparent" draggable="true" resizeable="true" closeable="true" modal="true" valign="around" halign="center">
+	<TEXT id="policy">Some Policy</TEXT>
+	<TEXT id="policy" size="12" color="black">try dragging, resizing or minimizing me!</TEXT>
+	<ROW halign="around">
+		<BUTTON label="Cancel" onclick="m1.close()"/>
+		<BUTTON label="Agree" onclick="m1.close();policybtn.visible.set(false, visible);submitbtn.enabled.set(true);"/>
+	</ROW>
+</WINDOW>
+
+<!-- License  Window -->
+<!-- Both windows can be opened at the same time! -->
+<WINDOW id="m2" titlebar="false" width="300" height="200" color="blue" draggable="true" resizeable="true" closeable="true" modal="false" valign="around" halign="center">
+	<TEXT id="policy">Our License</TEXT>
+	<TEXT id="policy" size="12" color="black">try dragging, resizing or minimizing me!</TEXT>
+	<BTN label="close" type="elevated" onclick="m2.close()"/>
+</WINDOW>
 ```
 ![Modal](https://fml.dev/images/docs/modal.gif)
 
