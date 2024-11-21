@@ -1,6 +1,6 @@
 ## **&lt;WINDOW/>** : [**&lt;BOX/>**](./Box)
 
-The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, and closed. 
+The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that can be moved, resized, and/or closed. 
 
 ## Attributes
 | Name            | Type    | Default | Description | Req      |
@@ -29,11 +29,11 @@ $${\color{blue}bool}$$ modal = false
 ) 
 </td>
 <td>
-Opens the modal window. 
+Opens the window. 
 <br><br>
 If <b><i>modal</b></i> is <b><i>true</b></i>, the window is displayed with a modal background curtain.
 <br><br>
-<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/modal-example1.xml">See it in Action</a>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/window-example1.xml">See it in Action</a>
 </td>
 </tr>
 
@@ -44,9 +44,9 @@ close
 ) 
 </td>
 <td>
-Closes the modal window.
+Closes the window.
 <br><br>
-<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/modal-example1.xml">See it in Action</a>
+<img src="https://pad.fml.dev/images/wiki-show-example.png" height="12">&nbsp;&nbsp;<a href="https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/window-example1.xml">See it in Action</a>
 </td>
 </tr>
 
