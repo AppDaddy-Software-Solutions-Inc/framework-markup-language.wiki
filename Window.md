@@ -3,14 +3,15 @@
 The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, and closed. 
 
 ## Attributes
-| Name        | Type    | Default | Req |
-|-------------|---------|---------|:---:|
-| title       | string  |         |     |
-| resizable   | bool    |  true   |     |
-| draggable   | bool    |  true   |     |
-| modal       | bool    |  false  |     |
-| closable    | bool    |  true   |     |
-| dismissible | bool    |  true   |     |
+| Name            | Type    | Default | Description | Req      |
+|-----------------|---------|---------|-------------|----------|
+| titlebar        | boolean |  true   |  If <b></i>false</b></i>, the defualt window style header is omitted |
+| title           | string  |         |  The title to display in the window's header bar.           |
+| resizable       | bool    |  true   |  If the window can be manually resized using the mouse           |
+| draggable       | bool    |  true   |  If the window can be manually moved by dragging           |
+| closable        | bool    |  true   |             |
+| modal           | bool    |  false  |  If the window is opened in a modal format           |
+| dismissible     | bool    |  true   |  If <b></i>false</b></i> and <b></i>modal</b></i> is <b></i>true</b></i>, the window is not automatically dismissed when clicking outside of the window display. |
 
 ## Methods
 <table>
