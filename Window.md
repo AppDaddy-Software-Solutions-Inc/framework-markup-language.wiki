@@ -7,7 +7,11 @@ The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that c
 |-----------------|---------|---------|-------------|----------|
 | titlebar        | boolean |  true   |  If <b></i>false</b></i>, the default header is hidden |
 | title           | string  |         |  The title to display in the header           |
-| resizable       | bool    |  true   |  If the window can be manually re-sized using the mouse or minimized/maximized using the minimize/maximize button in the header toolbar.|
+| <h3>Resize</h3>
+| resizeable      | bool    |  true   |  If the window can be manually resized using the mouse or minimized/maximized using the minimize/maximize button in the header toolbar. Can be specified as a comma separated list (**width**, **height**) for setting **resizeablewidth** and **resizeableheight**.|
+| resizeablewidth  | bool   |          | If the window can be manually resized horizontally | 
+| resizeableheight | bool   |          | If the window can be manually resized vertically | 
+| 
 | draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
 | closable        | bool    |  true   |  If the window can be manually closed by clicking on the close button in the header toolbar. |
 | modal           | bool    |  false  |  If the window is opened as <b></i>modal</b></i>. This defeats all interaction outside the window until closed.            |
