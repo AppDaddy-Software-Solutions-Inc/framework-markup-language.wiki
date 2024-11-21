@@ -3,16 +3,14 @@
 The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, and closed. 
 
 ## Attributes
-| Name   | Type    | Default | Req |
-|--------|---------|---------|:---:|
-| title  | string  |   n/a   |     |
-| width  | int / % | shrinks |     |
-| height | int / % | shrinks |     |
-| resizable   | bool |  true  |     |
-| draggable   | bool |  true  |     |
-| modal       | bool |  true  |     |
-| closable    | bool |  true  |     |
-| dismissible | bool |  true  |     |
+| Name        | Type    | Default | Req |
+|-------------|---------|---------|:---:|
+| title       | string  |         |     |
+| resizable   | bool    |  true   |     |
+| draggable   | bool    |  true   |     |
+| modal       | bool    |  false  |     |
+| closable    | bool    |  true   |     |
+| dismissible | bool    |  true   |     |
 
 ## Methods
 <table>
