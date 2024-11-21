@@ -8,7 +8,7 @@ The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that c
 | titlebar        | boolean |  true   |  If <b></i>false</b></i>, the default header is hidden |
 | title           | string  |         |  The title to display in the header           |
 | <h3>Resize</h3>
-| resizeable      | bool    |  true   |  If the window can be manually resized using the mouse or minimized/maximized using the minimize/maximize button in the header toolbar. Can be specified as a comma separated list (**width**, **height**) for setting **resizeablewidth** and **resizeableheight**.|
+| resizeable      | bool    |  true   |  If the window can be manually resized using the mouse or minimized/maximized using the minimize/maximize button in the header toolbar. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **resizeablewidth** and **resizeableheight**.|
 | resizeablewidth  | bool   |          | If the window can be manually resized horizontally | 
 | resizeableheight | bool   |          | If the window can be manually resized vertically | 
 |  |
