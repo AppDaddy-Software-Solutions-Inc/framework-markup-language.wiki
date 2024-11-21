@@ -1,9 +1,6 @@
-## **&lt;MODAL/>** : [**&lt;BOX/>**](./Box)
+## **&lt;WINDOW/>** : [**&lt;BOX/>**](./Box)
 
-The `MODAL` widget creates an overlaying panel that can be moved, (re)sized, and closed. 
-
-### Restrictions
-- Ensure the `MODAL` is a direct child of the template.
+The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, and closed. 
 
 ## Attributes
 | Name   | Type    | Default | Req |
