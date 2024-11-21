@@ -5,7 +5,7 @@ The &lt;WINDOW/> widget creates an window overaly that can be moved, resized, an
 ## Attributes
 | Name            | Type    | Default | Description | Req      |
 |-----------------|---------|---------|-------------|----------|
-| titlebar        | boolean |  true   |  If <b></i>false</b></i>, the defualt window style header is omitted |
+| titlebar        | boolean |  true   |  If <b></i>false</b></i>, the default window style header is omitted |
 | title           | string  |         |  The title to display in the window's header bar.           |
 | resizable       | bool    |  true   |  If the window can be manually re-sized using the mouse or minimized or maximized by clicking on the minimize/maximize button in the header toolbar.|
 | draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
