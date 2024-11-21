@@ -93,4 +93,4 @@ Closes the window.
 ```
 ![Modal](https://fml.dev/images/docs/modal.gif)
 
-![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/modal-example1.xml)
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/window-example1.xml)
