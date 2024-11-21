@@ -74,7 +74,7 @@ Closes the window.
 
 <!-- Policy  Window -->
 <!-- Both window can be opened at the same time! -->
-<WINDOW id="m1" title="Policy" radius="25" width="300" height="200" color="transparent" draggable="true" resizeable="true" closeable="true" modal="true" valign="around" halign="center">
+<WINDOW id="m1" title="Policy" radius="25" width="300" height="200" color="red,orange" draggable="true" resizeable="true" closeable="true" modal="true" valign="around" halign="center">
 	<TEXT id="policy">Some Policy</TEXT>
 	<TEXT id="policy" size="12" color="black">try dragging, resizing or minimizing me!</TEXT>
 	<ROW halign="around">
