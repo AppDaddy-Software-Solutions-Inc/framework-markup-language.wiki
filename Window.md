@@ -5,6 +5,7 @@ The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that c
 ## Attributes
 | Name            | Type    | Default | Description | Req      |
 |-----------------|---------|---------|-------------|----------|
+| <h3>Header</h3>
 | titlebar        | boolean |  true   |  If <b></i>false</b></i>, the default header is hidden |
 | title           | string  |         |  The title to display in the header           |
 | <h3>Resize</h3>
