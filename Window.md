@@ -13,8 +13,7 @@ The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that c
 | resizeablewidth  | bool   |  true   | If the window can be manually resized horizontally | 
 | resizeableheight | bool   |  true   | If the window can be manually resized vertically | 
 | <h3>Drag</h3> |
-| draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
-| resizeable      | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **draggablewidth** and **draggableheight**.|
+| draggable      | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **draggablewidth** and **draggableheight**.|
 | draggablewidth  | bool   |  true   | If the window can be dragged horizontally | 
 | draggableheight | bool   |  true   | If the window can be dragged vertically | 
 | <h3>Modality</h3>
