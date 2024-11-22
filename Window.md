@@ -10,10 +10,13 @@ The &lt;WINDOW/> (formerly &lt;MODAL/>) widget creates a new popup window that c
 | title           | string  |         |  The title to display in the header           |
 | <h3>Resize</h3>
 | resizeable      | bool    |  true   |  If the window can be manually resized using the mouse or minimized/maximized using the minimize/maximize button in the header toolbar. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **resizeablewidth** and **resizeableheight**.|
-| resizeablewidth  | bool   |          | If the window can be manually resized horizontally | 
-| resizeableheight | bool   |          | If the window can be manually resized vertically | 
+| resizeablewidth  | bool   |  true   | If the window can be manually resized horizontally | 
+| resizeableheight | bool   |  true   | If the window can be manually resized vertically | 
 | <h3>Drag</h3> |
 | draggable       | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse          |
+| resizeable      | bool    |  true   |  If the window can be manually moved by dragging the window using the mouse. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **draggablewidth** and **draggableheight**.|
+| draggablewidth  | bool   |  true   | If the window can be dragged horizontally | 
+| draggableheight | bool   |  true   | If the window can be dragged vertically | 
 | <h3>Modality</h3>
 | modal           | bool    |  false  |  If the window is opened as <b></i>modal</b></i>. This defeats all interaction outside the window until closed.            |
 | dismissible     | bool    |  true   |  If <b></i>false</b></i> and <b></i>modal</b></i>, the window is not automatically dismissed by clicking outside of the window display.
