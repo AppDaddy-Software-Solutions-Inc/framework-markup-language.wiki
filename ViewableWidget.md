@@ -30,9 +30,7 @@ This is an inherited class and cannot be created directly in markup.
 | margin, margins | double | 0        | The reserved space (pixels) on the onside of the widget. Can be a single value or a comma seperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | <h3>Drag and Drop</h3>
-| draggable      | bool    |  false   |  If the widget can be manually dragged using the mouse. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **draggablewidth** and **draggableheight**.|
-| draggablewidth  | bool   |  false | If the widget can be dragged horizontally | 
-| draggableheight | bool   |  false    | If the widget can be dragged vertically | 
+| draggable      | bool    |  false  | If the widget can be manually dragged using the mouse. |
 | droppable         | bool   | false     | Widget can be a drop target, allowing draggable widgets to be dropped onto this widget. Refer to the `ondrop` event below | |
 | candrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
 | <h3>Resize</h3>
