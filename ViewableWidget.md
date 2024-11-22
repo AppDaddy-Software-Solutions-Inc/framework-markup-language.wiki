@@ -31,11 +31,17 @@ This is an inherited class and cannot be created directly in markup.
 | pad, padding   | double | 0        | The reserved space (pixels) on the inside of the widget. Can be a single value or a comma sperated list up up to 4 values (Top, Right, Bottom, Left) | |
 | <h3>Drag and Drop</h3>
 | draggable      | bool    |  false   |  If the widget can be manually dragged using the mouse. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **draggablewidth** and **draggableheight**.|
-| draggablewidth  | bool   |  true   | If the widget can be dragged horizontally | 
-| draggableheight | bool   |  true   | If the widget can be dragged vertically | 
+| draggablewidth  | bool   |  false | If the widget can be dragged horizontally | 
+| draggableheight | bool   |  false    | If the widget can be dragged vertically | 
 | droppable         | bool   | false     | Widget can be a drop target, allowing draggable widgets to be dropped onto this widget. Refer to the `ondrop` event below | |
 | candrop           | string   |  | If specified, canDrop is a single or comma seperaated list of draggable widget ids that are permitted to be dropped onto this widget. If left empty, any draggable can be dropped onto this widget. If specified, only draggables with id's in the list are permitted | |
-| resizeable      | bool    | false  | Creates a widget with a resize handle, that when dragged, changes the widgets width and height.  |
+| <h3>Resize</h3>
+| resizeable      | bool    |  false |  Creates a widget with a resize handle, that when dragged, changes the widgets width and height. <br><br>Can be specified as a comma separated list (**width**, **height**) for setting **resizeablewidth** and **resizeableheight**.|
+| resizeablewidth  | bool   |  false | If the widget can be manually resized horizontally | 
+| resizeableheight | bool   |  false | If the widget can be manually resized vertically | 
+| <h3>Drag</h3> |
+
+
 | <h3>Transforms</h3>
 | opacity         | double | 1       | The opacity of the widget and its children from 0.0 (invisible) - 1.0 (normal)  |
 | rotate          | double | 0 | The angle rotation of the widget as expressed as a value between 0-360 degrees.  |
