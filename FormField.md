@@ -7,7 +7,6 @@ The base class from which all widgets that can be used to collect data inside or
 |---------|--------|---------|-------------------------------------------------------------------------------|
 | value | string | |  The field's value. |
 | default | string |  |   The default value when null or empty  |
-| dirty | bool |  |   If the field has been touched. |
 | visible  | bool   | true    | Widget is visible or hidden. <br>**Note:** Hidden fields are not posted unless **post=true**  |
 | editable | bool   | true |   If the field is editable. Allows for highlighting of text and focus of the field.  ||
 | enabled  | bool   | true |   If the field is editable and has styling to denote disabled, as well as blocks focus. ||
