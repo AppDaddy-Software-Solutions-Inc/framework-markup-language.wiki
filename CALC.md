@@ -19,23 +19,6 @@ The &lt;CALC/> transform is used to calculate summary information in a [data sou
 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
-## Other Widgets You May Find Useful:
-
-## Operation List
-
-- sum: The average value of all occurrences of a specified source in the data, outputs the value to the target on each row, see [fig. 1](#fig-1)
-- avg: The average value of all occurrences of a specified source in the data, outputs the value to the target on each row, see [fig. 2](#fig-2)
-- min: The minimum value of all occurrences of a specified source in the data, outputs the value to the target on each row, see [fig. 3](#fig-3)
-- max: The maximum value of all occurrences of a specified source in the data, outputs the value to the target on each row, see [fig. 4](#fig-4)
-- count: The count of the number of existing source fields, outputs the value to the target on each row the source exists, see [fig. 5](#fig-5)
-- eval: An eval statement acting as the source for each datarow, outputting the evaluated value to the target, see [fig. 6](#fig-6)
-- total: An operation that returns the total occurrences of a fields value in the dataset, and outputs the value to the target, see [fig. 7](#fig-7)
-
-
-###### eval operation note
-
-The eval operation uses an evaluation statement as the source instead of a data key.
-
 ## Examples
 
 All examples will use this example data from this endpoint: `api.web/cities/nearby`
@@ -362,10 +345,8 @@ Combining sequences of operations allows you to use previous `CALC`s within a la
 </DATA>
 ```
 
-
-
 ### Other Widgets You May Find Useful
-- [Datasources](./Datasources)
-- [`FILTER`](./Filter)
-- [`PIVOT`](./Pivot)
-- [`SORT`](./Sort)
+- [Datasources](./Datasource)
+- [&lt;FILTER/>](./Filter)
+- [&lt;PIVOT/>](./Pivot)
+- [&lt;SORT/>](./Sort)
