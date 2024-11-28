@@ -13,9 +13,9 @@ Be careful to specify a **target** field that is unique since calculations will 
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
 | operation       | string |         | The calculation to perform  | ✔ |
-| source          | string |         | Data key to perform the operation on[*](#eval-operation-note) | ✔ |
-| target          | string |         | New data key in each row to assign the calculation to         | ✔ |
-| precision       | int    |         | Round the calculation precision value from the decimal | |
+| source          | string |         | The name of the field to use in the **operation** | ✔ |
+| target          | string |         | The name of the field to store the result of the **operation** | ✔ |
+| precision       | int    |         | If the reult of the **operation** is numeric, **precision** can be used to round the result to the specified number of digits | |
 
 ## Examples
 
