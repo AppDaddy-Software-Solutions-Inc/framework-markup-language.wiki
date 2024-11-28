@@ -12,10 +12,10 @@ Be careful to specify a **target** field that is unique since calculations will 
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
-| operation       | string |         | Calculation to perform, see [operations](#Operation-List) | ✔ |
+| operation       | string |         | The calculation to perform  | ✔ |
 | source          | string |         | Data key to perform the operation on[*](#eval-operation-note) | ✔ |
-| target          | string |         | New data key in each row to assign the calculation to | ✔ |
-| precision       | int    |         | Round the calculation precision value from the decimal, see [fig. 4](#fig-4)| |
+| target          | string |         | New data key in each row to assign the calculation to         | ✔ |
+| precision       | int    |         | Round the calculation precision value from the decimal | |
 
 ## Examples
 
@@ -24,32 +24,6 @@ Be careful to specify a **target** field that is unique since calculations will 
 For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 ## Other Widgets You May Find Useful:
-- [Layout Basics](./Layout-Basics)
-- [Row](./Row)
-- [Column](./Column)
-- [Stack](./Stack)
-
-
-## Overview  <!-- omit in toc -->
-
-#### Restrictions: 
-> Like with all operational children of `Datasource`, they execute in order so you need to be aware that if you execute an operation on a data field created by a `CALC`, that it is in fact already created above. See [fig. 7](#fig-7) for a working example of this.
-
-#### Parent: 
-[Datasources](./Datasources)
-
-#### Children:
-None
-
-## Widget Attributes
-
-| Name    | Type    | Default | Description | Req |
-|---------|---------|---------|-------------|:---:|
-| operation | string | null | Calculation to perform, see [operations](#Operation-List) | ✔ |
-| target | string | null | New data key in each row to assign the calculation to | ✔ |
-| source | string | null | Data key to perform the operation on[*](#eval-operation-note) | ✔ |
-| precision | int | null | Round the calculation precision value from the decimal, see [fig. 4](#fig-4)| |
-
 
 ## Operation List
 
@@ -60,6 +34,7 @@ None
 - count: The count of the number of existing source fields, outputs the value to the target on each row the source exists, see [fig. 5](#fig-5)
 - eval: An eval statement acting as the source for each datarow, outputting the evaluated value to the target, see [fig. 6](#fig-6)
 - total: An operation that returns the total occurrences of a fields value in the dataset, and outputs the value to the target, see [fig. 7](#fig-7)
+
 
 ###### eval operation note
 
