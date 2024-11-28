@@ -2,15 +2,13 @@
 
 The &lt;CALC/> transform is used to calculate summary information in a [data source](./DataSource). 
 
-The **operation** is applied to each row in the data set and the resulting value stored in the specified **target** field. 
-
 &lt;CALC/>'s are often used to calculate row totals, min or max values etc. It is also useful when used in combination with other data [**transforms**](./Transform) like [**&lt;FILTER/>**](./Filter). 
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-|                 |        |         | 
-| operation       | string |         | The calculation to perform  | ✔ |
+| operation       | string |         | The operation to perform.<list><li>sum - sums of the specified **source** field</li>
+<li>sum - sums of the specified **source** field</li>| ✔ |
 | source          | string |         | The name of the field to use in the **operation** | ✔ |
 | target          | string |         | The name of the field to store the result of the **operation**, <br><br>Be careful to specify a name that is unique since calculations will overwrite fields by the same name. | ✔ |
 | precision       | int    |         | If the reult of the **operation** is numeric, **precision** can be used to round the result to the specified number of digits | |
