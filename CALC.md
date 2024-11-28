@@ -12,7 +12,7 @@ The **operation** is applied to each row in the data set and the resulting value
 |                 |        |         | 
 | operation       | string |         | The calculation to perform  | ✔ |
 | source          | string |         | The name of the field to use in the **operation** | ✔ |
-| target          | string |         | The name of the field to store the result of the **operation**, <br><br>Be careful to specify a target field that is unique since calculations will overwrite fields by the same name. | ✔ |
+| target          | string |         | The name of the field to store the result of the **operation**, <br><br>Be careful to specify a name that is unique since calculations will overwrite fields by the same name. | ✔ |
 | precision       | int    |         | If the reult of the **operation** is numeric, **precision** can be used to round the result to the specified number of digits | |
 
 ## Examples
