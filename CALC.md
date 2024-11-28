@@ -7,8 +7,7 @@ The &lt;CALC/> transform is used to calculate summary information in a [data sou
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
-| operation       | string |         | The operation to perform.<list><li>sum - sums of the specified **source** field</li>
-<li>sum - sums of the specified **source** field</li>| ✔ |
+| operation       | string |         | The operation to perform.<list><li>sum - sums of the specified **source** field</li><li>sum - sums of the specified **source** field</li></list>| ✔ |
 | source          | string |         | The name of the field to use in the **operation** | ✔ |
 | target          | string |         | The name of the field to store the result of the **operation**, <br><br>Be careful to specify a name that is unique since calculations will overwrite fields by the same name. | ✔ |
 | precision       | int    |         | If the reult of the **operation** is numeric, **precision** can be used to round the result to the specified number of digits | |
