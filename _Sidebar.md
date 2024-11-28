@@ -133,7 +133,6 @@
 # ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Transforms
   - [&lt;CALC/&gt;](./Calc)
   - [&lt;DISTINCT/&gt;](./Distinct)
-  - [&lt;EVAL/&gt;](./Eval)
   - [&lt;FILTER/&gt;](./Filter)
   - [&lt;PIVOT/&gt;](./Pivot)
   - [&lt;SORT/&gt;](./Sort)
