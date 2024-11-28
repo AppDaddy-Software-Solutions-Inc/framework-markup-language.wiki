@@ -1,3 +1,41 @@
+## Name : [Inherited](./Inherited)
+
+
+#### Restrictions:
+
+## Attributes
+| Name            | Type   | Default | Description | Req      |
+|-----------------|--------|---------|-------------|----------|
+|                 |        |         | 
+
+## Properties
+| Name            | Values | Default | Description |
+|-----------------|--------|---------|-------------|
+|                 |        |         |             |
+
+## Events
+| Name            | Description |
+|-----------------|-------------|
+|                 |             | 
+
+## Methods
+| Name            | Description |
+|-----------------|-------------|
+|                 |             |
+
+## Examples
+
+![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example2.xml)
+
+For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
+
+## Other Widgets You May Find Useful:
+- [Layout Basics](./Layout-Basics)
+- [Row](./Row)
+- [Column](./Column)
+- [Stack](./Stack)
+
+
 ## Overview  <!-- omit in toc -->
 The [`CALC`](./Calc) is a child of [Datasources](./Datasources) that runs a calculation on all rows of the data, such as totals, sums, max, and adds the specified target field to each row. The [`CALC`](./Calc)provides immense functionality on numeric data from the [Datasources](./Datasources) by running a calculation on the data set and then adding it to each data row returned.
 
