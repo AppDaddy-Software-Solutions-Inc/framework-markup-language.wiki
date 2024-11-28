@@ -2,9 +2,11 @@
 
 The &lt;CALC/> transform is used to calculate row data in a [data source](./DataSource). 
 
-The **operation** is applied to each row in the data set and the resulting value stored in the specified **target** field. This is often used to calculate running totals, min or max values etc. It is also useful when used in combination with other data [**transforms**](./Transform) like [**&lt;FILTER/>**](./Filter). 
+The **operation** is applied to each row in the data set and the resulting value stored in the specified **target** field. 
 
-Be careful to specfiy a **target** field that is unique to the recordset since calculations will overwrite exitiong fields by the same name.
+&lt;CALC/>'s are often used to calculate row totals, min or max values etc. It is also useful when used in combination with other data [**transforms**](./Transform) like [**&lt;FILTER/>**](./Filter). 
+
+Be careful to specify a **target** field that is unique since calculations will overwrite fields by the same name.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
