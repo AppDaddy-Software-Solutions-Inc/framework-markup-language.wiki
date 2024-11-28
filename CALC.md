@@ -17,21 +17,6 @@ Be careful to specify a **target** field that is unique since calculations will 
 | target          | string |         | New data key in each row to assign the calculation to | ✔ |
 | precision       | int    |         | Round the calculation precision value from the decimal, see [fig. 4](#fig-4)| |
 
-## Properties
-| Name            | Values | Default | Description |
-|-----------------|--------|---------|-------------|
-|                 |        |         |             |
-
-## Events
-| Name            | Description |
-|-----------------|-------------|
-|                 |             | 
-
-## Methods
-| Name            | Description |
-|-----------------|-------------|
-|                 |             |
-
 ## Examples
 
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/box-example2.xml)
