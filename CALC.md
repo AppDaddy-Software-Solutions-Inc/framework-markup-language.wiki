@@ -1,6 +1,6 @@
 ## **&lt;CALC/>** : [**Transform**](./Transform)
 
-The &lt;CALC/> transform is used to calculate row data in a [data source](./DataSource). 
+The &lt;CALC/> transform is used to calculate summary information in a [data source](./DataSource). 
 
 The **operation** is applied to each row in the data set and the resulting value stored in the specified **target** field. 
 
