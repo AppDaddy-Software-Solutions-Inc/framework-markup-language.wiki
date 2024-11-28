@@ -11,7 +11,7 @@ The &lt;CALC/> transform is used to calculate summary information in a [data sou
 | source          | string |         | The name of the field to use in the **operation** | ✔ |
 | target          | string |         | The name of the field to store the result of the **operation**, <br><br>Be careful to specify a name that is unique since calculations will overwrite fields by the same name. | ✔ |
 | precision       | int    |         | If the result of the **operation** is numeric, **precision** can be used to round the result to the specified number of digits | |
-| group          | string  |         | A `;` separated list of one or more field names to use for grouping within the specified the **operation** | |
+| group          | string  |         | A `;` separated list of one or more field names to use for grouping within the **operation** | |
 
 ## Examples
 
