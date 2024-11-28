@@ -139,13 +139,13 @@
   - [&lt;SORT/&gt;](./Sort)
   - [&lt;SUBQUERY/&gt;](./Subquery)
 
-# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Image Sources
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Image Transforms
   - [&lt;CROP/&gt;](./Crop)
   - [&lt;FLIP/&gt;](./Flip)
   - [&lt;GRAYSCALE/&gt;](./GrayScale)
   - [&lt;RESIZE/&gt;](./Resize)
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Background Services
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Background Services
 - [Postmaster Service](./Postmaster)
 - [Janitor Service](./Janitor)
 - [Mirror Service](./Mirror)
