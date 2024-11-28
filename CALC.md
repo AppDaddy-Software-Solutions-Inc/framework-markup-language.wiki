@@ -1,12 +1,19 @@
-## **&lt;CALC/>** : [**TransformModel**](./TransformModel)
+## **&lt;CALC/>** : [**Transform**](./Transform)
 
+The &lt;CALC/> transform is used to calculate row data in a [data source](./DataSource). 
 
-#### Restrictions:
+The **operation** is applied to each row in the data set and the resulting value stored in the specified **target** field. This is often used to calculate running totals, min or max values etc. It is also useful when used in combination with other data [**transforms**](./Transform) like [**&lt;FILTER/>**](./Filter). 
+
+Be careful to specfiy a **target** field that is unique to the recordset since calculations will overwrite exitiong fields by the same name.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
+| operation       | string |         | Calculation to perform, see [operations](#Operation-List) | ✔ |
+| source          | string |         | Data key to perform the operation on[*](#eval-operation-note) | ✔ |
+| target          | string |         | New data key in each row to assign the calculation to | ✔ |
+| precision       | int    |         | Round the calculation precision value from the decimal, see [fig. 4](#fig-4)| |
 
 ## Properties
 | Name            | Values | Default | Description |
@@ -37,7 +44,6 @@ For in-depth examples and full applications, [visit fml.dev](https://fml.dev/)!
 
 
 ## Overview  <!-- omit in toc -->
-The [`CALC`](./Calc) is a child of [Datasources](./Datasources) that runs a calculation on all rows of the data, such as totals, sums, max, and adds the specified target field to each row. The [`CALC`](./Calc)provides immense functionality on numeric data from the [Datasources](./Datasources) by running a calculation on the data set and then adding it to each data row returned.
 
 #### Restrictions: 
 > Like with all operational children of `Datasource`, they execute in order so you need to be aware that if you execute an operation on a data field created by a `CALC`, that it is in fact already created above. See [fig. 7](#fig-7) for a working example of this.
