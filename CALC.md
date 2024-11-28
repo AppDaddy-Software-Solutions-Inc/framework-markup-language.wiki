@@ -6,15 +6,13 @@ The **operation** is applied to each row in the data set and the resulting value
 
 &lt;CALC/>'s are often used to calculate row totals, min or max values etc. It is also useful when used in combination with other data [**transforms**](./Transform) like [**&lt;FILTER/>**](./Filter). 
 
-Be careful to specify a **target** field that is unique since calculations will overwrite fields by the same name.
-
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
 |-----------------|--------|---------|-------------|----------|
 |                 |        |         | 
 | operation       | string |         | The calculation to perform  | ✔ |
 | source          | string |         | The name of the field to use in the **operation** | ✔ |
-| target          | string |         | The name of the field to store the result of the **operation** | ✔ |
+| target          | string |         | The name of the field to store the result of the **operation**, <br><br>Be careful to specify a target field that is unique since calculations will overwrite fields by the same name. | ✔ |
 | precision       | int    |         | If the reult of the **operation** is numeric, **precision** can be used to round the result to the specified number of digits | |
 
 ## Examples
