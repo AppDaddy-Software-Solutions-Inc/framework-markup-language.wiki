@@ -4,6 +4,8 @@ A [`FILTER`](./Filter) is always a child of a [Datasource](./Datasources). Datas
 
 The [`FILTER`](./Filter) is useful for removing data from a [Datasource](./Datasources) that is not relevant or would be a hinderance to the widget you are supplying the data to.
 
+For filters that involve multiple values rather than a single field, you should consider using a [&lt;CALC/>](./Calc) transform ahead of the &lt;FILTER/> in order to generate a calculated field in which to filter.
+
 #### Restrictions: 
 > The filter can only filter fields in the data using boolean eval expressions with comparison operators
 
