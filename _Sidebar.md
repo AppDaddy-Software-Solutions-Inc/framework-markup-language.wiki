@@ -130,8 +130,7 @@
 - [&lt;BEACON/&gt;](./Beacon)
 - [&lt;ZEBRA/&gt;](./Zebra)
 
-### ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Manipulation
-- Data Transforms
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Data Transforms
   - [&lt;CALC/&gt;](./Calc)
   - [&lt;DISTINCT/&gt;](./Distinct)
   - [&lt;EVAL/&gt;](./Eval)
@@ -140,7 +139,7 @@
   - [&lt;SORT/&gt;](./Sort)
   - [&lt;SUBQUERY/&gt;](./Subquery)
 
-- Image Transforms
+# ![logo](https://fml.dev/images/fml-logo-20x20x.png) Image Sources
   - [&lt;CROP/&gt;](./Crop)
   - [&lt;FLIP/&gt;](./Flip)
   - [&lt;GRAYSCALE/&gt;](./GrayScale)
