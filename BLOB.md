@@ -1,6 +1,6 @@
 ## **&lt;BLOB/>**: [**&lt;VARIABLE/>**](./Variable)
 
-The **&lt;BLOB/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;BLOB/>** widget <ul><b>does not</ul></b> decode binding strings. This is helpful when the developer wishes to store strings that may contain {} syntax or when calling a forEach() loop on a list.
+The **&lt;BLOB/>** widget holds a value. Unlike **&lt;VAR/>**, the **&lt;BLOB/>** widget __does not__ decode binding strings. This is helpful when the developer wishes to store strings that may contain {} syntax or when calling a forEach() loop on a list.
 
 ## Examples
 
