@@ -864,6 +864,20 @@ Returns the <i><b>index</b></i> in the <i><b>list</b></i> of the specified <i><b
 </td>
 </tr>
 
+<tr>
+<td>
+toList
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ where
+)  
+→ $${\color{blue}list}$$ 
+</td>
+<td>
+Returns the elements in the <i><b>list</b></i> matching the specified <i><b>where</b></i> clause.<br><br>Note: <i><b>Bindings</b></i> which reference fields in the record need to be defined using dot notation prefixed with <i><b>{data...}</b></i>. Because binding translations are done ahead of time, you need to pass a literal (un-translated) string as the <i><b>where</b></i> clause. Tbis is accomplished by using a 
+</td>
+</tr>
+
 
 <tr><td colspan="2"><h3>GeoSpacial</h3></td></tr>
 
