@@ -995,7 +995,7 @@ Returns the maximum of all elements in the <i><b>list</b></i> for the specified 
 
 <tr>
 <td>
-value
+read
 (
 $${\color{blue}list}$$ list, 
 $${\color{blue}string}$$ field
@@ -1003,10 +1003,24 @@ $${\color{blue}string}$$ field
 → $${\color{blue}dynamic}$$ 
 </td>
 <td>
-Returns the value of the first element in the <i><b>list</b></i> for the specified <i><b>field</b></i>.
+Reads the value of the first element in the <i><b>list</b></i> for the specified <i><b>field</b></i>.
 </td>
 </tr>
 
+<tr>
+<td>
+write
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field
+$${\color{blue}string}$$ value
+)  
+→ $${\color{blue}dynamic}$$ 
+</td>
+<td>
+Writes the value to the first element in the <i><b>list</b></i> for the specified <i><b>field</b></i>.<br><br>Note: This does not automatically cause the <a href="./DataBroker">databroker</a> to notify its listeners. To do this use the <i><b>notify()</b></i> method.
+</td>
+</tr>
 
 <tr><td colspan="2"><h3>GeoSpacial</h3></td></tr>
 
