@@ -1018,7 +1018,7 @@ $${\color{blue}string}$$ value
 → $${\color{blue}dynamic}$$ 
 </td>
 <td>
-Writes the value to the first element in the <i><b>list</b></i> for the specified <i><b>field</b></i>.<br><br>Note: This does not automatically cause the <a href="./DataBroker">databroker</a> to notify its listeners. To do this use the <i><b>notify()</b></i> method.
+Writes the value to the first element in the <i><b>list</b></i> for the specified <i><b>field</b></i>.<br><br>Note: This does not automatically cause the <a href="./DataBroker">databroker</a> to notify its listeners. To do this use the databroker's <i><b>notify()</b></i> method.
 </td>
 </tr>
 
