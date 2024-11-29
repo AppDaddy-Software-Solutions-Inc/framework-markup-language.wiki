@@ -869,12 +869,141 @@ Returns the <i><b>index</b></i> in the <i><b>list</b></i> of the specified <i><b
 toList
 (
 $${\color{blue}list}$$ list, 
+[
 $${\color{blue}string}$$ where
+]
 )  
 → $${\color{blue}list}$$ 
 </td>
 <td>
-Returns the elements in the <i><b>list</b></i> matching the specified <i><b>where</b></i> clause.<br><br>Note: <i><b>Bindings</b></i> which reference fields in the record need to be defined using dot notation prefixed with <i><b>{data...}</b></i>. Because binding translations are done ahead of time, you need to pass a literal (un-translated) string as the <i><b>where</b></i> clause. This is accomplished by using a <a href="./Blob">&lt;BLOB/></a> variable.
+Returns the elements in the <i><b>list</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+first
+(
+$${\color{blue}list}$$ list, 
+[
+$${\color{blue}string}$$ where
+]
+)  
+→ $${\color{blue}list}$$ 
+</td>
+<td>
+Returns the first element in the <i><b>list</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+last
+(
+$${\color{blue}list}$$ list, 
+[
+$${\color{blue}string}$$ where
+]
+)  
+→ $${\color{blue}list}$$ 
+</td>
+<td>
+Returns the last element in the <i><b>list</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+sum
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field,
+[
+$${\color{blue}string}$$ where
+]
+)  
+→ $${\color{blue}double}$$ 
+</td>
+<td>
+Returns the sum of all elements in the <i><b>list</b></i> for the specified <i><b>field</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+average/avg
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field,
+[
+$${\color{blue}string}$$ where
+]
+)  
+→ $${\color{blue}double}$$ 
+</td>
+<td>
+Returns the average of all elements in the <i><b>list</b></i> for the specified <i><b>field</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+count/cnt
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field,
+[
+$${\color{blue}string}$$ where
+]
+)  
+→ $${\color{blue}int}$$ 
+</td>
+<td>
+Returns the count of all elements in the <i><b>list</b></i> for the specified <i><b>field</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+minimum/min
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field,
+$${\color{blue}string}$$ where
+)  
+→ $${\color{blue}double}$$ 
+</td>
+<td>
+Returns the minimum of all elements in the <i><b>list</b></i> for the specified <i><b>field</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+maximum/max
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field,
+$${\color{blue}string}$$ where
+)  
+→ $${\color{blue}double}$$ 
+</td>
+<td>
+Returns the maximum of all elements in the <i><b>list</b></i> for the specified <i><b>field</b></i> matching the <i><b>where</b></i> clause. <br><br>Note: The <i><b>where</b></i> clause need's to be passed as a literal (un-translated) string. This can be achieved using a <a href="./Blob">&lt;BLOB/></a> variable in place of the actual <i><b>where</b></i> and instead paasing a binding to the variable in its place.
+</td>
+</tr>
+
+<tr>
+<td>
+value
+(
+$${\color{blue}list}$$ list, 
+$${\color{blue}string}$$ field
+)  
+→ $${\color{blue}dynamic}$$ 
+</td>
+<td>
+Returns the value of the first element in the <i><b>list</b></i> for the specified <i><b>field</b></i>.
 </td>
 </tr>
 
