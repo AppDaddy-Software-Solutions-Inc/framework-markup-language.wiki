@@ -6,6 +6,7 @@ The **&lt;MAP/>** widget is used to display a map. It is based off of ['leaflet.
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:--------:|
 | zoom            | int    | 16      | The initial zoom level of the map view: 1 - 20.       |
+| fit             | bool   | true    | Fits map markers within the map. Autonmtically set to true after map is manually adjusted by zoom or pan. |
 | height          | int    | max     | The height of the map window. Default sized to fit available space.  |
 | width           | int    | max     | The width of the map window. Default sized to fit available space.   |
 | latitude        | int    | null    |   The starting center point latitude of the map |
