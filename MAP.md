@@ -6,7 +6,7 @@ The **&lt;MAP/>** widget is used to display a map. It is based off of ['leaflet.
 | Name            | Type   | Default | Description | Req |
 |-----------------|--------|---------|-------------|:--------:|
 | zoom            | int    | 16      | The initial zoom level of the map view: 1 - 20.       |
-| fit             | bool   | true    | Fits map markers within the map. Autonmtically set to true after map is manually adjusted by zoom or pan. |
+| fit             | bool   | true    | Fits [&lt;MARKER/>](./Marker)'s within the map view. Automatically set to true after map is manually adjusted by zoom or pan. |
 | height          | int    | max     | The height of the map window. Default sized to fit available space.  |
 | width           | int    | max     | The width of the map window. Default sized to fit available space.   |
 | latitude        | int    | null    |   The starting center point latitude of the map |
@@ -55,7 +55,7 @@ An XML example with the initial camera position set to the users [`GPS`]() locat
 ![logo](https://pad.fml.dev/images/wiki-show-example.png) [See it in Action](https://pad.fml.dev/#/templates/fmlpad.xml?example=templates/examples/map-example1.xml)
 
 ## Other Widgets You May Find Useful:
-- [**&lt;MARKER/>**](./Marker)
-- [**&lt;LAYER/>**](./Layer)
+- [&lt;MARKER/>](./Marker)
+- [&lt;LAYER/>](./Layer)
 - [Datasources](./Datasources)
 
