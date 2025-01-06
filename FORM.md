@@ -1,16 +1,20 @@
 ## **&lt;FORM/>** : [**&lt;BOX/>**](./BOX)
 
-The &lt;FORM/> widget its used to group one or more form [field](./FormField)'s together and **post** their serialized **value**'s to a [data source](./DataSource) when the &lt;FORM/> is submitted via a call to its **submit()** method.
+Sure, here’s a reworded version of your text:
 
-When one of the forms [field](./FormField)'s are modified by the user, the form's **dirty** property is set to **true**. If the form is **dirty**, any attempt to exit the form before calling **save()** or **submit()** invokes the default dialog to **continue** or **quit**. This behavior can be defeated by setting the **warnonexit** property to **false**.
+---
 
-The structure of the posting body can be set <u>manually</u> by defining a static &lt;BODY/> tag inside of the associated [data source](./DataSource)(s). Typically the **body** is formatted in either [xml](https://en.wikipedia.org/wiki/XML) or [json](https://en.wikipedia.org/wiki/JSON).
+The `<FORM/>` widget is designed to group multiple form fields and submit their serialized values to a data source upon calling its `submit()` method.
 
-If no static &lt;BODY/> tag is defined in the [data source](./DataSource), the form automatically formats the body on its behalf when **submit()** is called. Any [field](./FormField)'s that have been modified by the user are serialized. Any [field](./FormField)'s that are hidden (**visible=false**) are ignored unless the fields **post** property is **true**. 
+When a user modifies any form field, the form's `dirty` property is set to true. If the form is dirty, attempting to exit the form without calling `save()` or `submit()` triggers a default dialog that prompts the user to continue or quit. This behavior can be disabled by setting the `warnonexit` property to false.
 
-Before a &lt;FORM/> can be submitted, the &lt;FORM/> does a validation. This involves checking to make sure all **mandatory** fields that are **visible** have a value and none of its field's are **alarming**. &lt;FORM/>'s with missing or incorrect values <u>cannot be submitted</u>.
+You can manually define the structure of the posting body by including a static `<BODY/>` tag within the associated data source(s). Typically, the body is formatted in XML or JSON.
 
-A &lt;FORM/> can contain child &lt;FORM/>'s. When **submit()** is called, child forms are submitted first. If a child form fails **submit()** for validation reasons, the submission stops.
+If no static `<BODY/>` tag is defined, the form automatically formats the body upon calling `submit()`. Fields modified by the user are serialized, while hidden fields (with `visible=false`) are ignored unless their `post` property is set to true.
+
+Before submission, the form validates by checking that all mandatory, visible fields have values and none of the fields are alarming. Forms with missing or incorrect values cannot be submitted.
+
+A form can contain child forms. When `submit()` is called, child forms are submitted first. If a child form fails validation, the submission process stops.
 
 ## Attributes
 | Name            | Type   | Default | Description | Req      |
