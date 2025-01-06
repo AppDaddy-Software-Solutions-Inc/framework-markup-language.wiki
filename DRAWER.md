@@ -1,6 +1,6 @@
 ## **&lt;DRAWER/>** : [**&lt;BOX/>**](./BOX)
 
-The **&lt;DRAWER/>** widget adds open/closable sliding drawer overlays which do not take up screen space when closed.
+The **&lt;DRAWER/>** widget is used to create sliding drawer overlays. Drawers do not take up screen space when closed.
 
 #### Restrictions:
 - Only 1 drawer can be in the open position at a time
